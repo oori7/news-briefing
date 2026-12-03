@@ -1,0 +1,568 @@
+{
+ "id": "2026-12-04-am",
+ "date": "2026-12-04",
+ "slot": "am",
+ "collected_at": "2026-12-04 08:08 KST",
+ "window": "12/03 20:50 ~ 12/04 08:08 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 한겨레 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, YTN, CNN",
+ "domestic": [
+  {
+   "title": "젠슨 황 미국 상원 청문회 출석 및 논란",
+   "summary": "조선일보와 중앙일보 등에 따르면, 젠슨 황 엔비디아 최고경영자(CEO)가 미국 상원 청문회에 출석해 여야 의원들의 초당적인 질타를 받았다. 의원들은 중국 스파이 의혹을 받는 앨리스 황과의 관계 및 자사 반도체의 중국 밀반입 문제를 도마에 올리며 안보 불감증과 관리 부실을 강하게 추궁했다. 젠슨 황은 기밀 취급 인가를 보유하고 있음에도 앨리스 황과의 관계를 신고하지 않았다고 시인하며, 올초까지 성관계가 있었다고 밝혔다. 다만 의원들의 질의 속에서 그는 \"사랑하지 않았다\"고 해명하는 한편, 관련 의혹에 대한 포렌식 조사 협조를 약속했다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "美 여야, 젠슨 황에 한목소리 질타… “당신이 그렇게 순진한가”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/GZSGINJQMZTDOYLBMIYTIYJQMU/",
+     "published": "12/4 06:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "米与野党、ジェンスン・フアンCEOを一斉叱責…「そんなに世間知らずか」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/04/CRKQHRSU6FAC5OJBS7VV52HD5Q/",
+     "published": "12/4 06:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "젠슨 황 “기밀 취급 인가 받았지만 앨리스 황과 관계는 신고 안 해”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/G4YWMYTFGRRTKZJZG4ZTQNZWGI/",
+     "published": "12/4 06:34"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ジェンスン・フアン氏「機密取扱認可受けたが、アリス・フアン氏との関係申告せず」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/04/UI52OBMIYVD25C4G5H7HHUNG6I/",
+     "published": "12/4 06:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠슨 황 “앨리스 황과 성관계 올해 초까지…사랑하지 않았다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzNklLZUppbnVtbnBxY2tzWmRURUEtTzh4N01rbUZFZ1hBbmhuN3BtSFJlUWFJS0tJUXM2ZDAwbEdOM0VpcU1OblRpSjVvaWZLOURtRWdn?oc=5",
+     "published": "12/4 05:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠슨 황, 中 공산당에 ‘핵심 기술 美 이전 금지’ 약속…“비공개 합의” 인정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY1duUFBzSGVmSGFWV1VNVGYxS3JTY2J2TWpvLXUyQmc5alY4R0FyMURQTDZncXNzZUdwR05qMGVYZjMya3lhcTYtcmVpaFNCRFlHTjlB?oc=5",
+     "published": "12/4 04:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠슨 황 직접 조사도 없이 정부가 “안보 보증”…밴스가 먼저 제안했다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDSW1zNFdfSzYyVnBxQXB0WHNsaXlzVEdkQ3dRZTVwbDRVQVdoZEl1dUZJUWxhcVVGWlFxamh6RXBOckxuQk9yQWpBVDktc1NhaHpILVZB?oc=5",
+     "published": "12/4 06:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠슨 황은 美 의회 불려다니는데…불륜 상대는 ‘행방 묘연’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1na3VhQjBZVWlIMTB5S0VIS2d2Ukd3R2NLalhwSjBnT2VZLVNRaG1HWTNSbDVmNFVEelFBSEtiZDluWU55ZTRod0tPRHgxdjhOZlhlaTdR?oc=5",
+     "published": "12/4 01:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "김정은 중국 국빈 방문 마치고 귀국",
+   "summary": "조선일보, 중앙일보, 경향신문 등에 따르면, 김정은 북한 국무위원장이 중국 국빈 방문 일정을 성공적으로 마치고 4일 새벽 전용열차 편으로 귀국했다. 조선중앙통신 등은 김 위원장이 전날 톈진역에서 왕후닝 전국인민정치협상회의 주석 등의 환송을 받으며 북한으로 향했다고 보도했다. 방중 기간 동안 김 위원장은 톈진의 유제품 공장과 스마트 항만 등을 방문해 중국의 발전 성과를 직접 체감하며 기뻐했고, 시진핑 국가주석과의 회담을 통해 북중 관계를 한층 발전시켰다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "金正恩氏、訪中終え帰国…「中国の発展成果を直接体感」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/04/7EQPUWT3YFG4BKFTEFPJ7QQKA4/",
+     "published": "12/4 07:11"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "김정은, 방중 마치고 귀국… “중국 발전 성과 직접 체감”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/HFSTKNJRHEZDGMTGMYYDMYZSHE/",
+     "published": "12/4 07:11"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "쇼핑백 들고 활짝 웃은 김정은·이설주…톈진 상점가 ‘파격 행보’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iU0FnLXVhd3F4dGtxWXk0aVYzRVNkWGMxRmsyeFk3YU1TdFNqZEg3NmZHNmIzQWxsZXZPTGJUT3g3QUpjaUFFLVBIY1djUFVKYU9fRmN3?oc=5",
+     "published": "12/3 23:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 김정은, 국빈 방중 마치고 4일 새벽 귀국",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUWVsLVBxbDIyaUhHcUFvcVRodk1pMzJoMTdrYTljQmNwVHRua2JNdkk1eVVUMUdwYzFnWURnR1VhQzg3NXZXMWt1R1luWkNIWDB3YjlR?oc=5",
+     "published": "12/4 06:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김정은, 방중 마치고 오늘 새벽 귀국…“발전성과 체감 기뻐”",
+     "url": "https://www.khan.co.kr/article/202612040727001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/4 07:27"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘중국의 발전’ 배우고 간 김정은",
+     "url": "https://www.khan.co.kr/article/202612032153015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "북, 러에 경제 대표단…‘줄타기 외교’ 실리 극대화",
+     "url": "https://www.khan.co.kr/article/202612032116015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:16"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김정은, 톈진서 1박2일 ‘도시 인프라’ 시찰…도시계획전람관·고문화거리 등 상업 공간 집중 방문",
+     "url": "https://www.khan.co.kr/article/202612032116005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:16"
+    }
+   ]
+  },
+  {
+   "title": "AI 기반 암호체계 위협 우려와 뉴욕증시 혼조",
+   "summary": "조선일보와 중앙일보 등에 따르면, 미 국가안보국(NSA)이 인공지능(AI)이 기존 암호 체계를 위협할 수 있다고 이례적인 경고를 내놓으면서 3일 뉴욕증시가 업종별로 혼조세를 보였다. 보안 위협 우려로 가상화폐 관련주는 급락해 비트코인이 2년여 만에 최저가로 떨어지는 등 침체를 겪은 반면, 사이버 보안 관련 주는 급등세를 기록했다. 메타와 마이크로소프트 등 대형 기술주와 은행주는 약세를 보였고, 다우지수는 8거래일 만에 하락 마감했다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "뉴욕증시, 엔비디아 약세·보안주 급등 속 혼조 마감",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/HAYDKZDCMY2TOMDCGRTDOZRSGM/",
+     "published": "12/4 07:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美 “암호 체계 바꿔라” 경고에 보안주 14% 급등… 다우는 8거래일 만에 하락",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/",
+     "published": "12/4 06:33"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "12만6000달러에서 5만달러로… 비트코인 덮친 ‘크립토 윈터’ 언제 끝나나",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/04/H4DGZJZZZNB4NHCVDCPYDVDAQQ/",
+     "published": "12/4 06:17"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "米「暗号体系変えよ」警告でセキュリティー株14％急騰…ダウ8営業日ぶり下落",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/04/PWRCWHFP35DSZAKKEPTFJWVEU4/",
+     "published": "12/4 06:33"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“양자내성암호 전환…시간없다 서둘러라” 미 NSA 이례적 경고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TZXpQRnFja2NlSHdiVFZYREpBbjNVa0Vvd012UTBGeVFGZXloVVBSdjVoeHBMdktMVmJWSEpyN2dTdVVDRGhETlUwOHg2TnlLOFdxVmtR?oc=5",
+     "published": "12/4 00:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612048627i",
+     "published": "12/4 06:20"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "비트코인, 하루새 10%대 급락…美 NSA \"암호체계 보안 위협\"",
+     "url": "https://www.hankyung.com/article/2026120385261",
+     "published": "12/3 23:02"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "AI發 암호화 보안 충격…기술주·은행주·비트코인 급락 [월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612038507i",
+     "published": "12/3 22:02"
+    }
+   ]
+  },
+  {
+   "title": "12·3 계엄 2주년 및 정치권 공방",
+   "summary": "중앙일보와 경향신문 등에 따르면, 12·3 내란 2주년을 맞은 3일 정치권은 거센 공방을 벌였다. 여당인 국민의힘은 당 차원의 공식적인 사과 없이 오히려 이재명 정권의 행태가 '연성 내란'이라고 비판했으나 일부 비당권파 인사들은 고개를 숙였다. 반면 이재명 대통령은 국민주권의날 기념식 연설을 통해 내란 가담자를 철저히 단죄하겠다고 밝혔다. 광장에 모인 시민들이 민생경제의 어려움을 호소하며 정치권에 실망감을 드러낸 가운데, 거대 야당의 사법부 수장 탄핵 추진과 계파 갈등으로 인해 정치권이 민생을 외면하고 있다는 지적이 제기되었다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "올해도 사과 안 한 장동혁, 오세훈·한동훈은 고개 숙였다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vZk8yYlpxOTg1NWVCSjZxWmk4NkVUQTd4dVJWWHdkSklNZHJvT21CMGstbUNMaGh5Y1Rpc2h3YlZZbUQxVy1WazRQNmpoTGs2SHAwMzJB?oc=5",
+     "published": "12/4 00:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[사설] 계엄의 강 아직도 건너지 못한 국민의힘",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TUWQ0aHhET0JGYk93a2tKS0pGR2R6Z1phUVZOUkpZQmxKRUFwc0F0anQ5UlVNZmxQRDVhbXJaR2gzcmVNUHZjRjNDR2NCU3dVQnk0bll3?oc=5",
+     "published": "12/4 00:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]민생 외면 여당, 여당 외면 민심",
+     "url": "https://www.khan.co.kr/article/202612032154005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:54"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]장동혁, 내란 사과 묻자 “지금이 진짜 내란”",
+     "url": "https://www.khan.co.kr/article/202612032141015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:41"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]이 대통령 “응원봉 열망 담아 사회대개혁 속도…내란 가담자 철저히 단죄”",
+     "url": "https://www.khan.co.kr/article/202612032141005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:41"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]내란 핵심 인물 확정 판결 ‘0’…지난한 ‘단죄’의 시간, 사법 불신만 키웠다",
+     "url": "https://www.khan.co.kr/article/202612032136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:36"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]2년 만에 고개 숙인 인권위…“윤석열 방어권 보장 권고 반성”",
+     "url": "https://www.khan.co.kr/article/202612032122025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:22"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[12·3 내란 2년]윤석열 등 내란범 ‘정치 무대’ 된 법정…‘윤석열·김건희’ 영치금만 21억",
+     "url": "https://www.khan.co.kr/article/202612032122015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:22"
+    }
+   ]
+  },
+  {
+   "title": "내년도 예산안 국회 통과 후 후폭풍",
+   "summary": "조선일보와 경향신문 등에 따르면, 국회가 총지출 825조 원 규모의 내년도 예산안을 처리한 이후 후폭풍이 이어지고 있다. 국회 심사 과정에서 국가채무 전망치는 정부안보다 줄었으나 미래기금을 활용한 국채 발행 축소와 추가 재정지출로 인해 관리재정수지 적자는 오히려 확대된 것으로 나타났다. 반도체 호황에 따른 일시적 세수 증가에 기대어 근시안적인 예산을 늘렸다는 지적과 함께, 예산안 통과 직후 의원들의 대규모 해외 출장이 이어지면서 외유성 논란도 제기되고 있다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "내년 국방예산 70조원…대신證 “한화에어로·LIG D&A 등 방산주 수혜”",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/04/MU2WCMTDMZRGMZJSG4ZGGMJXMU/",
+     "published": "12/4 07:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "정부는 돈잔치, 국민은 빚걱정",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/04/COMFYRZ3JBD6RHZTF2JAKWDVOQ/",
+     "published": "12/4 00:56"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "예산안 통과되자마자… 의원들 “해외 출장 갑시다”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/04/LDXEVBKXVNC2TCVTCJAJJJWVLQ/",
+     "published": "12/4 00:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국가채무 전망 10조 줄었지만…재정수지 적자 4조 넘게 늘어",
+     "url": "https://www.khan.co.kr/article/202612032102025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:02"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국회, 다 쓰지도 못한 지역상품권 예산 보완은커녕 되레 ‘증액’",
+     "url": "https://www.khan.co.kr/article/202612032102015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'슈퍼 예산'에 4조 원 추가...'밀실 협상' 비판",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiTmp5UEV6ZzNGTXZmWUZhRVZJRmhtdk1NSmttdmdHcF9pNGVMNElHVk9STjJSR3BsZFlSM2c4Qkw1eDFrWFpmVUZPWU5MQk15VU4xR0tmaTdSc0FPUjNMZGYwa21SVHJ5UjNXS1dRcw?oc=5",
+     "published": "12/3 22:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "구자욱 308억 FA 계약과 프로야구 파장",
+   "summary": "조선일보 등에 따르면, SSG 랜더스가 구자욱과 8년 총액 308억 원이라는 KBO 역대 최대 규모의 FA 계약을 체결하며 프로야구 판동에 큰 파장을 일으켰다. 삼성과 두산의 경쟁 속에서 영입에 성공한 SSG는 2028년 청라돔 개장에 발맞춰 우승 경쟁력을 강화하겠다는 포부를 밝혔다. 한편, 구자욱 영입에 실패한 두산 베어스는 플랜B를 가동해 LG 트윈스의 홍창기 등 남은 야수 자원 영입을 노리겠다고 나서며 FA 시장의 전반적인 몸값이 들썩이고 있다고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘미쳤다’ 계약금만 150억, 42세까지 35억 보장…구자욱 308억 계약, ‘승자의 저주’ 피할까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/04/MU3DGOLDGQYTAZJVMVTDGNTGGQ/",
+     "published": "12/4 07:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘구자욱 놓쳤는데’ 두산 왜 FA 시장 잔류 선언했나, 플랜B 전격 가동→LG 출루머신 노린다 “줄곧 관심 가졌던 선수”",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/04/MU2GINTCME3GCZJVGQ2TMNBSGQ/",
+     "published": "12/4 06:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ク・ジャウク逃した斗山、FA市場撤退せず…ホン・チャンギ狙う",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/04/NEA4PLCQRNET7C6PLMBLZVFN7Q/",
+     "published": "12/4 06:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'구자욱 308억' 나비효과 터지나, '플랜B' 홍창기 몸값도 심상치 않다…절박한 영입전 불붙을까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/04/MQZTANBTGYZDIM3CME2WCMTBHA/",
+     "published": "12/4 06:34"
+    }
+   ]
+  },
+  {
+   "title": "인천 아파트서 지하 전기설비 폭발 사고",
+   "summary": "경향신문과 YTN 등에 따르면, 인천시 부평구 산곡동의 한 아파트 단지 지하에서 전기설비가 폭발하는 사고가 발생했다. 이 사고로 아파트 관계자인 60대 남성과 외부 업체 직원 등 3명이 얼굴과 손 등에 2~3도 화상을 입고 병원으로 옮겨졌으나 생명에는 지장이 없는 것으로 확인됐다. 또한 폭발 여파로 1280세대 규모의 아파트 단지 전체가 5시간 동안 정전되어 주민들이 큰 불편을 겪었으며, 소방당국은 전기설비 교체 작업 중 사고가 난 것으로 보고 정확한 원인을 조사 중이라고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "인천 아파트서 지하 전기설비 폭발···3명 화상·5시간 정전",
+     "url": "https://www.khan.co.kr/article/202612032145001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 21:45"
+    },
+    {
+     "outlet": "YTN",
+     "title": "인천 산곡동 아파트 전기설비 폭발...3명 화상",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XT281dVM3UXNUMk1INmZ5cnNoajZrQWtpd2lUNzRsSjVMU0t0QkhfS3R4Tjc0Z1JMZ2RjY04tVUZXdGdDRjhaOEhmeFQyZEwzOVJJMENsdldFc1lpX3c?oc=5",
+     "published": "12/3 21:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "포항 해병대 사격장 총기 안전 점검 중 사고",
+   "summary": "경향신문과 YTN 등에 따르면, 경북 포항시 해병대 1사단 사격장에서 위관급 장교 A씨가 총기 안전 점검을 하던 중 총상을 입는 사고가 발생했다. A씨는 사격 통제 업무 중 소총 내 남은 탄을 확인하는 과정에서 오발 사고로 다리에 총상을 입은 것으로 전해졌다. 사고 직후 A씨는 해군포항병원을 거쳐 국군수도병원으로 후송되었으며, 생명에는 지장이 없는 상태라고 군 당국은 밝혔으며 현재 정확한 사고 경위를 조사 중이라고 언론들은 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "포항 해병대 사격장서 총기 안전 점검 중 총상···장교 병원 후송",
+     "url": "https://www.khan.co.kr/article/202612032201001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 22:01"
+    },
+    {
+     "outlet": "YTN",
+     "title": "포항 해병대 사격장서 총기 사고...장교 다리 총상",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OT3dTSW5DY01RamhuWjRYc0JlN3NndTBlelBlUHAzdzhVcmNTVUF1c2pqc3ZvZ1BhaEV1VFBqTm9fLWlTQ3VfX1dzYkVUTDNUaUQzX0lBTW4zdFM5MXc?oc=5",
+     "published": "12/3 21:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Senate Hearing with Nvidia CEO Jensen Huang",
+   "summary": "NBC News reported on a tense Senate hearing involving Nvidia CEO Jensen Huang regarding chip exports to China and personal matters. Senator Tim Scott opened by assessing potential national security risks, while Senator Elizabeth Warren asserted that Huang \"repeatedly lied to the American people\" about his company's actions. Additionally, Senator John Kennedy questioned Huang about missed red flags concerning an alleged Chinese spy. Senator Mark Warner pressed him on private calls with Donald Trump, and Senator Ricketts challenged his overall credibility.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang",
+     "url": "https://www.nbcnews.com/video/kennedy-asks-jensen-huang-about-red-flags-he-missed-with-alice-huang-274601541806",
+     "published": "Dec 3, 2:57 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Sen. Warren says Nvidia CEO Jensen Huang 'repeatedly lied to the American people'",
+     "url": "https://www.nbcnews.com/video/sen-warren-delivers-opening-statement-at-hearing-with-nvidia-ceo-jensen-huang-274581061543",
+     "published": "Dec 3, 10:24 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Warner questions Jensen Huang about his calls with Trump while not Nvidia's CEO",
+     "url": "https://www.nbcnews.com/video/warner-questions-jensen-huang-about-his-calls-with-trump-while-not-nvidia-s-ceo-274585157532",
+     "published": "Dec 3, 11:06 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "'Our national security was jeopardized': Sen. Scott opens hearing with Jensen Huang",
+     "url": "https://www.nbcnews.com/video/sen-scott-delivers-opening-statement-at-hearing-with-jensen-huang-274578501759",
+     "published": "Dec 3, 10:10 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+     "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+     "published": "Dec 3, 5:50 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn?oc=5",
+     "published": "Dec 3, 2:34 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Warren reminds Huang he’s under oath in testy exchange",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2FkWkNEaVF2T2QzV2RqaDA5Mko4cmJhTktQOEFoQ1VlUUFCaXBHOHdPbm9CLXRpbTM5MU9CNkI1NzN2Ukcwa0VOejEyTmFRS0VTNzN4aWpTOC04RHhrTG1Nb2E0Zm5JQlNLTm1ScDRfa1pzbExqajZRMGQ0RF9GeHdNMmNtSE5Rbmd6WTdR?oc=5",
+     "published": "Dec 3, 11:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Key takeaways from Jensen Huang's heated congressional hearing",
+     "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278",
+     "published": "Dec 3, 5:30 PM ET"
+    }
+   ],
+   "title_ko": "엔비디아 CEO 젠슨 황 청문회 개최",
+   "summary_ko": "NBC 뉴스는 중국으로의 칩 수출 및 개인적 사안과 관련해 젠슨 황 엔비디아 CEO가 참석한 청문회 소식을 보도했다. 팀 스콧 상원의원은 국가 안보 위협 여부를 조사하며 청문회를 시작했고, 엘리자베스 워런 상원의원은 황 CEO가 자사 행위에 대해 \"미국 국민에게 거듭 거짓말을 했다\"고 주장했다. 아울러 존 케네디 의원은 중국 스파이 의혹 인물과 관련된 경고 신호를 지적했고, 마크 워너 의원은 트럼프와의 통화 내역을 추궁했으며 리키츠 의원은 그의 신뢰성에 의문을 제기했다."
+  },
+  {
+   "title": "Russian Strikes across Ukraine",
+   "summary": "NBC News and CNN reported on a deadly series of daylight Russian strikes across Ukraine, which killed dozens of people. NBC News noted that jet-powered drones targeted Kyiv, hitting residential structures, shopping centers, foreign embassies, and a historic opera house amid U.S. warnings about the war expanding. CNN highlighted the destruction at a Kyiv shopping center and broadcast footage of the projectile impacts. Meanwhile, CNN also reported that Poland's foreign minister claimed Putin's offensive has \"sputtered to a halt.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Russian drone attacks across Ukraine kill dozens",
+     "url": "https://www.today.com/video/russian-drone-attacks-across-ukraine-kill-dozens-274587205865",
+     "published": "Dec 3, 12:01 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Shopping mall and opera house hit as Russia unleashes daytime attacks on Kyiv",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572",
+     "published": "Dec 3, 7:05 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Putin’s offensive has sputtered to a halt, says Polish FM",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWJHQWxSem5NWV9nTF9pa21hdTZ2SXIwVlMtckpoanFwWVNzYUtMQk9mWFp4WF80QWc5OHNRbm5vMWR1X3dlUEE1MTEySTExWnVwSGNUa0NZQmNHY245OWV6cDVGQ0VUQ05nMmJhemJhS3lTSU1ITkdhY1JuZmhTQ0tMcjNFcklvQzQySHFLTWZmX2tTNzhrUXZNUHkzX19O?oc=5",
+     "published": "Dec 3, 1:42 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Moment projectile strikes central Kyiv and aftermath of the attack",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1hOUWNid3FDNE1wYkltYXAxYVRFWTN0aFpfbDY1VVBfODhVV0tlTVpZZloxMjJYOV9hYXlSbWVWQ08zR3pUeU5oQUxiUUFpR3RaQmZKU2pCX3BVSXY4ZEFwS1lfUHk4U051dnVURjNFSHh0UTFUX0NsNDdlRzJnR1F1SG4yaU1vV005dUk2b0JIQWoyaTdKWmFlQUphLWpVTGY0?oc=5",
+     "published": "Dec 3, 7:17 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Russian strike hits shopping center in Kyiv",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHZ5TXlaN2NGdHZtazRtQUtHRkJpcUxnQVRLcDJOcVk5Z1lwVVN1NFIya0dkUmctdDBfTEJuYmI2RjJCZDJNVWU0b3lOenRSRVFqdEFYeldLWnVlX1Ata1hOYm85bFRkTkJnQ2lPeS1adGE2eEo0ZFF5MHNtNDRudjBEUlE1ZjRoUHhIOHY0b1BpWFc4Tnc?oc=5",
+     "published": "Dec 3, 7:08 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러시아의 우크라이나 전역 공습",
+   "summary_ko": "NBC 뉴스와 CNN은 수십 명의 사망자를 낸 러시아의 대대적인 우크라이나 낮 시간대 공습을 보도했다. NBC 뉴스는 분쟁 확산에 대한 미국의 경고 속에 제트 추진 드론이 키이우의 주거용 건물, 쇼핑몰, 외국 대사관, 역사적인 오페라 하우스를 타격했다고 전했다. CNN은 키이우 쇼핑센터의 피해 상황을 조명하고 발사체 충격 영상과 함께 전황을 전했다. 한편 CNN은 푸틴의 공세가 \"주춤거리며 멈춰 섰다\"는 폴란드 외무장관의 발언도 함께 보도했다."
+  },
+  {
+   "title": "Crypto Market Drops Over AI Security Concerns",
+   "summary": "NBC News and CNN reported a steep decline in cryptocurrency prices, including Bitcoin, driven by emerging cybersecurity fears surrounding artificial intelligence. NBC News explained that the market sell-off followed warnings from U.S. security officials, including the NSA, regarding AI advances in cryptography and tech industry calls for post-quantum security standards. CNN emphasized that rapid AI breakthroughs are destabilizing traditional data security, framing the situation as a wake-up call that AI is \"upending everything we knew\" about keeping digital data safe.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Crypto prices plunge over concerns that AI could undermine digital security",
+     "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
+     "published": "Dec 3, 10:35 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rdEV4OHI0WklGM1NfMi1taDVCQl9PXzdxTVpVbzZSOHpqZ3VoeC1KajhOWk1Lc1k3RkM3M3NidmFUcnZ1dmt5QUx5eDlIRk11R2tWaTEwX18wYndLbjZETHVPT2I3cUFUQkdn?oc=5",
+     "published": "Dec 3, 3:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5",
+     "published": "Dec 3, 11:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "AI's Cybersecurity Wake-Up Call",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQjFObVlMbXpWcnNWWHZkbXRNUEE1UUZyRFpFYXlsVVlOOXhFaTJnX0JxUEZZQjhnTDlDTU52MWtjck1kLWpXQzZBc05nSHRqSXFndFNtUF91N19FMXZXTnU2ZnFoT2dfSDFQMl9qN1dDNHBQVFRqR2VNc3FNY21fa1RHZklvcGYtMU5Xc2ZfMk9VdmM?oc=5",
+     "published": "Dec 3, 4:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "AI 보안 우려에 따른 가상화폐 시장 급락",
+   "summary_ko": "NBC 뉴스와 CNN은 인공지능 관련 사이버 보안 우려로 인해 비트코인을 비롯한 주요 가상화폐 가격이 급락했다고 보도했다. NBC 뉴스는 NSA 등 미 안보 당국자들이 암호학 분야의 AI 발전에 대해 경고하고 IT 기업들이 양자 이후 보안 표준 도입을 촉구함에 따라 매도세가 나타났다고 설명했다. CNN은 급격한 AI 발전이 기존 데이터 보안 체계를 흔들고 있으며, 이는 디지털 데이터 보호에 대한 기존 통념을 \"모두 뒤흔들고 있다\"고 경고했다."
+  },
+  {
+   "title": "Trump Administration Plans Overhaul of School Meals",
+   "summary": "ABC News and CNN covered the Trump administration's new proposed nutrition standards for the national school lunch program. ABC News reported that Health Secretary Robert F. Kennedy Jr. and Agriculture Secretary Brooke Rollins announced guidelines aimed at providing \"real, healthy food\" to 30 million students daily. The proposal prioritizes protein, limits highly processed foods, reduces added sugars, and bans deep-fat frying while introducing a research definition for ultra-processed foods. CNN added coverage of the Agriculture Secretary explaining this school meal overhaul plan.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Agriculture Secretary breaks down administration’s plan to overhaul school meals",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWFNVmMtY3lPWm9WeVg4aHRDUmtFOS10aW5UMmpoRFJ4UUV6N3lVQlJvWnN2WUJoejFYMjQ0Sy1ZRVJudnplT2VMekZpYlF5QzljdWlHTVlyZlRRTkx2U3h5YmcySkl1a0xQTjhLX1pKd3dCU0dxcmVVWkRQa1hsUEw0ZVZxMDlBbnc?oc=5",
+     "published": "Dec 3, 9:20 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump administration announces 1st draft research definition of ultra-processed foods",
+     "url": "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434",
+     "published": "Dec 3, 12:16 PM ET"
+    }
+   ],
+   "title_ko": "트럼프 행정부의 학교 급식 개편 계획",
+   "summary_ko": "ABC 뉴스 및 CNN은 전국 학교 급식 프로그램을 개편하기 위한 트럼프 행정부의 새로운 영양 기준 제안을 보도했다. ABC 뉴스는 로버트 F. 케네디 주니어 보건복지부 장관과 브루크 롤린스 농무부 장관이 매일 3000만 명의 학생들에게 \"진짜 건강한 음식\"을 제공하기 위한 지침을 발표했다고 전했다. 이안은 단백질을 우선시하고 가공식품과 설탕 첨가를 제한하며 튀김 요리를 금지하는 한편 초가공식품의 연구용 정의를 제시했다. CNN도 급식 개편안에 대한 농무장관의 설명을 함께 전했다."
+  },
+  {
+   "title": "White House Response to Epstein Files Legislation",
+   "summary": "CNN reported on legislative developments surrounding a proposed bill regarding the release of Jeffrey Epstein files. According to CNN's reporting, the White House has declined to confirm whether President Donald Trump would sign the new legislation if passed by Congress. CNN further examined the political odds and potential legislative path of whether this newly introduced Epstein files bill will successfully become law. Due to limited text excerpts provided, these details represent the only confirmed information reported by the media outlet.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "White House won’t commit to Trump signing new Epstein files bill",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZDBrc0hVS1JEeGF6LXotTnlOVTVfZ0ZELXNEMEp0aUplcWlpSjhiclVCYkdwaFNrQ3IyX1RueG85YXlHVmRTWXVGNGhoWktDM0pZS3gyM3YyVEZtWW8xMzJrNWt1TFhyZjJNRDhybEM?oc=5",
+     "published": "Dec 3, 10:05 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The Odds: Will the new Epstein bill become law?",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEg5Qlhjb0hBdWF0eERidWZLYzQ2bWhqc1FwN3pWeHlzZXZzc2xuVEo0SEpab05ScHBlc3lITExjcUgtbUsxaERYczRweXhGSXVOVjZodEVmR2s2QVN0RWsxRWdwc3E0amVUTFA2R0pkam10Rklsd0UtU1p6ay13MnI3YmwzU0NiRkUteHdHX1dGS010QUE?oc=5",
+     "published": "Dec 3, 9:09 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엡스타인 문서 입법에 대한 백악관 반응",
+   "summary_ko": "CNN은 제프리 엡스타인 관련 문서 공개를 다룬 신규 법안의 입법 동향을 보도했다. CNN 보도에 따르면 백악관은 법안이 의회를 통과하더라도 도널드 트럼프 대통령이 서명할지에 대해 확답을 피했다. 또한 CNN은 이 새 엡스타인 법안이 실제로 법률로 제정될 수 있을지에 대한 정치적 가능성과 입법 전망을 분석했다. 제공된 기사 발췌 내용이 제한적이므로 본 요약은 언론사가 보도한 확인된 정보만을 바탕으로 작성되었다."
+  },
+  {
+   "title": "Popularity and Sales Surge of Uncrustables",
+   "summary": "ABC News and CNN reported on the surging popularity of Uncrustables sandwiches. ABC News highlighted that the brand achieved a major milestone by surpassing $1 billion in net sales. Parent company J.M. Smucker assured consumers it is expanding its manufacturing facilities to keep up with high demand. Meanwhile, CNN published a feature explaining why American travelers are taking these packaged sandwiches with them to international destinations like Iceland. Based on available excerpts, these media reports focused on the brand's rapid commercial growth.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Why Americans are bringing Uncrustables to Iceland",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFdVSW5vUTdHQ3ZLMnZEeXhGN2JUN3hYS0FyencyZ3dRTlZiV3UtRnR5a2ZIWW5JSGNZWXlSdDljcE5zaUtaTVdFd241b1ZzR21rcmZsV2htWFg1X0FnTno2MzlLU2NiWi1jLUVvN2UzTTZqT2V4MXlQcjlGRUI5MWxaS055TnQ5VFZWaVRxQ25sZEEwWkZaQnNZTWhLVFdqeXpkb0Z0MUM1dw?oc=5",
+     "published": "Dec 3, 11:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Uncrustables soar to record sales, company assures they can meet demand",
+     "url": "https://abcnews.com/video/138593911/",
+     "published": "Dec 3, 2:44 PM ET"
+    }
+   ],
+   "title_ko": "언크러스타블의 인기 상승과 매출 급증",
+   "summary_ko": "ABC 뉴스와 CNN은 언크러스타블(Uncrustables) 샌드위치의 폭발적인 인기 상승을 보도했다. ABC 뉴스는 해당 브랜드가 순매출 10억 달러를 돌파하는 주요 성과를 거두었다고 강조했다. 제조사인 J.M. 스머커 측은 높은 수요에 부응하기 위해 생산 시설을 확장하고 있다고 밝혔다. 한편 CNN은 미국인 여행객들이 아이슬란드 같은 해외로 이 포장 샌드위치를 챙겨가는 이유를 조명하는 기사를 보도했다. 제공된 발췌문에 기반할 때, 해당 보도들은 브랜드의 급격한 상업적 성장에 초점을 맞추었다."
+  },
+  {
+   "title": "Radio Host Diane Rehm Plans Medically Assisted Death",
+   "summary": "CNN reported that longtime public radio host Diane Rehm intends to pursue a medically assisted death. According to the news coverage, Rehm made this decision following a recent cancer diagnosis. Because only brief article headlines were provided in the source material, further specific details regarding her timeline, personal statements, or medical condition remain undisclosed. Based on the available text excerpts, these media reports confirm her planned choice for medically assisted end-of-life care following her diagnosis.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Longtime radio host Diane Rehm plans medically assisted death after cancer diagnosis",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSFlfU0pOU1BGd1hyMTVwaFFPVmctU2VNUnZhQUJMckdoMWNFTHVlQ1ctVnVBcHQ2bDdtcEtQN0RDNDhZZFJoUjVnSjNOUVg2VjN0Vnl3SWoyb0xkMHR4ckZwN0xQSzdOWUttTnpZMy1pWHZ3U3Vrb3F5c24?oc=5",
+     "published": "Dec 3, 12:34 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Longtime radio host Diane Rehm plans medically assisted death",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGlGNUtVdkVfbTdmZ180ZE5yREZYY2g0RVotbUYtWUo3ZjBJWkhfc0ZxcGRVVDAyamxSUWtndlh5dGw5NUNEd0kycDQ2Z2V1TjRpZWhoU1lGTkkxZExZX3lpZDV0bmMyRGUwcWJ6QVRsOHlRZ3NYRVI3cnRHX0ZabUFTNS1EX21GV1lsSGlkSnhzdGJaaHNRYWRqa0Fsa2lEYWt2YUFrREVxWmI2?oc=5",
+     "published": "Dec 3, 5:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "라디오 진행자 다이앤 렘의 조력 사망 계획",
+   "summary_ko": "CNN은 오랜 경력의 라디오 진행자 다이앤 렘(Diane Rehm)이 의사 조력 사망을 진행할 계획이라고 보도했다. 보도에 따르면 렘은 최근 암 진단을 받은 후 이러한 결정을 내린 것으로 전해졌다. 출처 자료에는 간략한 기사 제목만 제공되었으므로 향후 일정, 개인적 소회 또는 구체적 건강 상태에 대한 세부 정보는 공개되지 않았다. 제공된 발췌문을 바탕으로 할 때 언론 보도는 암 진단 이후 결정한 그녀의 조력 사망 계획만을 확인하고 있다."
+  }
+ ]
+}
