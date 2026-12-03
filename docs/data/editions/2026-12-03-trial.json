@@ -1,0 +1,193 @@
+{
+  "id": "2026-12-03-trial",
+  "date": "2026-12-03",
+  "slot": "trial",
+  "collected_at": "2026-12-03 14:10 KST",
+  "window": "2026-12-03 00:00 ~ 14:10 KST (해외: 12/2 미국 동부시간 기사)",
+  "note": "첫 시험 수집판입니다. 조선일보·중앙일보·연합뉴스·한겨레는 언론사 사이트를 직접 열 수 없어 같은 기사를 실은 포털(네이트 뉴스) 또는 요약 사이트(서플) 주소로 연결됩니다. 해외는 ABC News의 오늘자 개별 기사가 검색되지 않아 이번 판에는 NBC·CNN 기사만 있습니다.",
+  "domestic": [
+    {
+      "title": "김건희 '매관매직' 징역 5년 확정",
+      "summary": "대법원이 12·3 비상계엄 2년이 되는 3일, 이른바 '매관매직' 혐의(특정범죄가중처벌법상 알선수재)로 기소된 김건희 여사에게 징역 5년을 선고한 2심 판결을 그대로 확정했다. YTN은 0시 무렵 대법원이 오전 11시 상고심 선고를 연다고 예고하며 2심 형량인 징역 5년이 유지될지가 관심이라고 전했다. 선고 뒤 연합뉴스 종합 보도에 따르면 명품 가방·목걸이·그림을 받은 혐의는 유죄가 확정됐고, 바쉐론 시계 수수는 무죄로 판단됐다. 유죄가 확정된 시계 공여자는 재심을 청구하겠다는 입장을 밝혔고, 특검은 '상식을 확인한 판결'이라고 평가했다. 김 여사는 앞서 확정된 이른바 '3대 의혹' 사건 형량까지 합쳐 모두 9년을 복역해야 하며, 1심이 진행 중인 다른 재판도 남아 있다.",
+      "sources": [
+        {"outlet": "YTN", "title": "대법원, 김건희 '매관매직 의혹' 오늘 상고심 선고...2심 징역 5년", "url": "https://www.ytn.co.kr/_ln/0103_202612030001135912", "published": "12/3 00:01"},
+        {"outlet": "YTN", "title": "김건희 '매관매직' 오늘 대법 선고...징역 5년 유지될까", "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612030009219992_005.html", "published": "12/3 00:09"},
+        {"outlet": "연합뉴스", "title": "비상계엄 2년 되는 날 김건희 '매관매직' 징역 5년 확정(종합2보)", "url": "https://supple.kr/news/cmx710t8jlv66qv7izx9g8juv", "published": "12/3 13:00", "via": "서플(요약 사이트) 경유"}
+      ]
+    },
+    {
+      "title": "12·3 내란 2주년…이 대통령 \"국민이 쿠데타 막았다\", 장동혁은 사과 없이 반격",
+      "summary": "12·3 비상계엄 2주년을 맞아 정치권 메시지가 엇갈렸다. 이재명 대통령은 3일 엑스(X)에 '2년 전 오늘 밤 국민이 목숨을 걸고 성공 확률 90%라는 친위쿠데타를 좌절시켰다'며 '분골쇄신으로 더 위대한 대한민국을 만들겠다'고 밝혔다고 경향신문과 중앙일보가 전했다. 반면 경향신문은 장동혁 국민의힘 대표가 내란 관련 메시지 없이 충남 천안을 찾아 민생 행보에 나섰다고 보도했고, 한겨레는 장 대표가 현장 최고위원회의에서 사과 대신 '진짜 내란을 벌이는 자는 누구인가'라며 여권을 겨냥했다고 전했다. 경향신문은 별도 기사에서 윤석열 전 대통령의 내란 우두머리 혐의 재판이 677일째 이어지는 가운데 윤 전 대통령이 법정에서 정치적 발언을 이어가고 있다는 비판을 짚었다.",
+      "sources": [
+        {"outlet": "경향신문", "title": "이 대통령 \"육탄으로 친위쿠데타 저지한 국민…분골쇄신으로 위대한 한국 만들겠다\"", "url": "https://www.khan.co.kr/article/202612030922001/", "published": "12/3 09:22"},
+        {"outlet": "중앙일보", "title": "李대통령 \"죽음 각오했던 그날 밤…국민이 쿠데타 막았다\"", "url": "https://m.news.nate.com/view/20261203n06250", "published": "12/3 08:55", "via": "네이트 뉴스 경유"},
+        {"outlet": "경향신문", "title": "장동혁, '내란 2년' 침묵 속 충남행…사과 메시지 없을 듯", "url": "https://www.khan.co.kr/article/202612030825001/", "published": "12/3 08:25"},
+        {"outlet": "한겨레", "title": "장동혁 \"국민 주권의 날?…진짜 내란 벌이는 자 누구냐\"", "url": "https://supple.kr/news/cmx6xt97qfkv9qv7iuag4qq3b", "published": "12/3 11:30", "via": "서플(요약 사이트) 경유"},
+        {"outlet": "경향신문", "title": "[12·3 내란 2년] 법원 '내란' 선고 지체…윤석열은 반성 없이 '법정 정치'에 몰두", "url": "https://www.khan.co.kr/article/202612030956001/", "published": "12/3 09:56"}
+      ]
+    },
+    {
+      "title": "세종 중학교 흉기 사건, 30대 공무원 택배기사로 위장해 침입",
+      "summary": "세종시의 한 중학교에 침입해 흉기를 휘두른 30대 공무원 김모씨가 택배기사로 위장해 학교에 들어간 것으로 조사됐다고 조선일보가 보도했다. YTN에 따르면 경찰은 전날 김씨에 대한 구속영장을 발부받았고, 세종남부경찰서는 3일 브리핑에서 수집한 증거를 토대로 가능한 모든 수단을 동원해 수사하겠다고 밝혔다. YTN 대담에서는 김씨가 피해자를 스토킹한 뒤 피해자가 근무하던 학교를 찾아가 범행했지만, 범행을 언제부터 계획했는지와 동기에 대해서는 아직 뚜렷하게 진술하지 않고 있다는 점이 지적됐다. 김씨가 휠체어를 타고 출석했다가 법원에서는 걸어 들어간 장면을 두고 호송 과정에 특혜가 있었는지 살펴봐야 한다는 의견도 나왔으며, 교육부가 내놓은 학교 안전 대책의 실효성에 대한 의문도 제기됐다.",
+      "sources": [
+        {"outlet": "조선일보", "title": "세종 중학교 흉기 난동 30대 공무원, 택배기사로 위장해 침입", "url": "https://m.news.nate.com/view/20261203n12998", "published": "12/3 11:00", "via": "네이트 뉴스 경유"},
+        {"outlet": "YTN", "title": "경찰 \"세종시 칼부림, 수집한 증거 토대로 가능한 모든 수단 동원\" [현장영상+]", "url": "https://www.ytn.co.kr/_ln/0115_202612031004342320_", "published": "12/3 10:04"},
+        {"outlet": "YTN", "title": "세종 흉기 살해범 구속...교육부 대책 실효성 '의문' [뉴스퀘어10]", "url": "https://www.ytn.co.kr/_ln/0103_202612031023554108", "published": "12/3 10:23"}
+      ]
+    },
+    {
+      "title": "인권위, '윤석열 방어권 보장 권고' 대국민 사과…위원장 등 반대측은 불참",
+      "summary": "국가인권위원회 위원들이 12·3 내란 2년인 3일 서울 중구 인권위에서 윤석열 전 대통령의 방어권을 보장하라고 권고했던 결정에 대해 대국민 사과문을 발표했다. 경향신문에 따르면 위원들은 안창호 위원장이 해외 출장 중이어서 2주년에 맞춰 먼저 사과 자리를 마련했다며, 귀국 후 위원장이 약속을 지킬 것으로 믿는다고 말했다. 연합뉴스는 사진 기사에서 안 위원장을 비롯한 반대측 위원들은 이날 사과에 참석하지 않았다고 전했다. 인권위의 방어권 보장 권고는 탄핵심판과 내란 혐의 수사·재판을 받던 윤 전 대통령과 관련해 내려졌던 결정으로, 2년이 지나서야 공식 사과가 나왔다는 점이 이번 보도들의 공통된 초점이다.",
+      "sources": [
+        {"outlet": "경향신문", "title": "12·3 내란 2년 돼서야···인권위 '윤석열 방어권 보장 권고' 대국민 사과", "url": "https://www.khan.co.kr/article/202612031301001/", "published": "12/3 13:01"},
+        {"outlet": "연합뉴스", "title": "인권위 '윤석열 방어권 보장 권고' 대국민 사과…반대측은 불참", "url": "https://m.news.nate.com/view/20261203n12659", "published": "12/3 10:55", "via": "네이트 뉴스 경유"}
+      ]
+    },
+    {
+      "title": "내년 정부 예산 부처별 확정…행안부 86조·문체부 9.6조·성평등부 2.2조",
+      "summary": "국회를 통과한 내년도 정부 예산의 부처별 내역이 3일 잇따라 공개됐다. 경향신문에 따르면 행정안전부 예산은 지방교부세를 포함해 올해보다 12.2% 늘어난 86조2971억원으로 확정됐고, 소방재정의 국가 부담을 늘리기 위해 미래대응기금 2조원이 지방 소방재정에 투입된다. 한국경제는 문화체육관광부 예산이 22.6% 늘어난 9조6307억원으로 정해졌고, 이 가운데 문화예술 부문이 42.6% 급증한 3조8012억원이며 청년문화예술패스 대상이 19~34세로 넓어진다고 전했다. 연합뉴스는 성평등가족부 예산이 7.8% 늘어난 2조1648억원으로 확정돼 스토킹·교제폭력 피해자 보호에 118억원이 새로 편성되고 공공생리대 지원이 전국으로 확대된다고 보도했다.",
+      "sources": [
+        {"outlet": "경향신문", "title": "행안부 내년 예산, 12% 증가한 86조 확정···미래대응기금 2조원 지방소방재정에 투입", "url": "https://www.khan.co.kr/article/202612030923001/", "published": "12/3 09:23"},
+        {"outlet": "한국경제", "title": "내년 문화예술 부문 예산 3조8012억원…42.6% 급증", "url": "https://www.hankyung.com/article/202612036763i", "published": "12/3"},
+        {"outlet": "연합뉴스", "title": "성평등부 내년 예산 2조1천648억원…관계성 범죄 대응 등 강화", "url": "https://m.news.nate.com/view/20261203n06012", "published": "12/3 08:48", "via": "네이트 뉴스 경유"}
+      ]
+    },
+    {
+      "title": "현대차, 30년 만의 국내 신공장 울산 전기차 공장 준공",
+      "summary": "현대자동차가 3일 울산에서 전기차 신공장 준공식을 열었다. 한국경제에 따르면 아산 공장 이후 30년 만에 들어서는 국내 신공장으로, 2023년 착공해 약 3년 만에 완공됐으며 투입된 금액은 2조6000억원이다. 현대차는 제네시스 GV90 양산을 시작으로 울산 공장이 쌓은 제조 역량을 국내외 생산 거점으로 넓혀 글로벌 제조 경쟁력을 높이겠다는 구상이며, 정의선 회장은 이 공장이 한국 제조업의 미래를 이끌 것이라고 말했다. 회사 측은 협력사와 함께 산업 생태계를 구축하는 데 속도를 내겠다고 밝혔다. 연합뉴스는 한성숙 국무총리와 정의선 현대차그룹 회장 등이 준공식을 마친 뒤 전시 차량을 둘러보는 모습을 전했다.",
+      "sources": [
+        {"outlet": "한국경제", "title": "전기차 승부수 띄운 정의선…2조6000억 쏟아부었다", "url": "https://www.hankyung.com/article/202612036101g", "published": "12/3"},
+        {"outlet": "연합뉴스", "title": "전시차량 둘러보는 한성숙 국무총리", "url": "https://m.news.nate.com/view/20261203n18920", "published": "12/3 12:59", "via": "네이트 뉴스 경유"}
+      ]
+    },
+    {
+      "title": "대법, 김성태 대북송금 '제3자 뇌물' 공소기각 파기…다시 1심으로",
+      "summary": "대법원이 3일 쌍방울그룹 김성태 전 회장의 대북송금 사건 가운데 '제3자 뇌물' 혐의에 대해 공소를 기각한 원심 판단을 깨고 사건을 돌려보냈다고 YTN이 속보로 전했다. 대법원은 외국환거래법 위반과 뇌물 혐의를 따로 기소한 것이 이중기소에 해당하지 않는다고 판단했다. 이에 따라 쌍방울 대북송금과 관련된 제3자 뇌물 혐의는 다시 1심 재판을 받게 된다. YTN은 자세한 내용을 후속 보도로 이어가겠다고 밝혔다. 이번 수집 시점까지 다른 대상 언론사의 관련 기사는 검색되지 않았다.",
+      "sources": [
+        {"outlet": "YTN", "title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기", "url": "https://m.ytn.co.kr/news_view.php?key=202612031146516040&s_mcd=0103", "published": "12/3 11:46"}
+      ]
+    },
+    {
+      "title": "중고생까지 운반책으로…176억원대 필로폰 '던지기' 유통 200명 검거",
+      "summary": "서울경찰청 광역수사단 마약범죄수사대가 판매자와 구매자가 직접 만나지 않는 '던지기' 수법으로 시가 176억원어치 필로폰을 들여와 유통하고 매수·투약한 200명을 입건해 송치했다고 경향신문이 보도했다. 이 가운데 50대 밀반입책 A씨 등 53명은 구속 상태로 넘겨졌고, 경찰은 필로폰 5.3㎏을 압수하고 범죄수익 2500만원을 보전 조치했다. 이들은 텔레그램과 중국 SNS를 통해 밀수책·운반책·매수자로 역할을 나눴으며, 매수자 122명은 위챗페이 등으로 돈을 보낸 뒤 숨긴 장소를 안내받아 마약을 찾아간 것으로 조사됐다. 은닉 장소는 88곳으로 주택 등이 49곳으로 가장 많았다. 특히 청소년 8명(한국인 5명·중국인 3명)이 운반책으로 가담한 사실이 드러났다.",
+      "sources": [
+        {"outlet": "경향신문", "title": "중고생까지 마약 운반책 동원…경찰, 176억원대 필로폰 유통 일당 200명 검거", "url": "https://khan.co.kr/article/202612031251001", "published": "12/3 12:51"}
+      ]
+    },
+    {
+      "title": "아이 겨울옷 유해물질·전기매트 화재위험…26개 제품 리콜",
+      "summary": "겨울철 수요가 늘어나는 유·아동용 섬유제품과 전기매트, 방한용 마스크 등에서 안전기준을 충족하지 못한 제품이 다수 나와 정부가 리콜명령을 내렸다고 연합뉴스가 보도했다. 산업통상부 국가기술표준원은 겨울용품 등 54개 품목, 829개 제품의 안전성을 조사한 결과 26개 제품이 안전기준에 맞지 않아 수거 등의 명령을 내렸다고 3일 밝혔다. 리콜 대상은 어린이 제품 15개, 전기용품 2개, 생활용품 9개다. 한국경제도 같은 날 아이 옷에서 기준치의 317배에 이르는 유해물질이 검출됐다는 제목으로 이 소식을 전했다.",
+      "sources": [
+        {"outlet": "연합뉴스", "title": "유해물질 검출 아동 겨울옷·화재위험 전기매트…26개 제품 리콜", "url": "https://m.news.nate.com/view/20261203n12969", "published": "12/3 11:00", "via": "네이트 뉴스 경유"}
+      ]
+    },
+    {
+      "title": "젠슨 황, 美 상원 청문회 진술서에서 '수출통제 준수' 문장 빼",
+      "summary": "한국경제 워싱턴 특파원 보도에 따르면 젠슨 황 엔비디아 최고경영자(CEO)는 3일(현지시간) 미국 상원 은행위원회 공개 청문회에 낸 서면 진술서에서 '엔비디아는 모든 수출통제법을 준수해 왔다고 믿는다'는 문장을 뺐다. 이 문장은 이틀 전 하원 외교위원회와 중국특별위원회 비공개 면담 때 제출한 다섯 쪽짜리 진술서에는 들어 있던 내용이다. 한국경제는 이를 두고 황 CEO가 인공지능(AI) 반도체가 중국으로 우회 반출된 사실을 사실상 인정하면서도 구체적인 답변은 피하고 있다고 해석했다. 엔비디아 칩의 중국 우회 수출 의혹과 황 CEO의 청문회 대응은 해외 뉴스 탭의 NBC 보도에서도 다뤄지고 있다.",
+      "sources": [
+        {"outlet": "한국경제", "title": "AI 칩 우회수출 인정한 젠슨황.. \"수출통제 규정 준수\" 진술서에서 뺐다 [이상은의 워싱턴나우]", "url": "https://www.hankyung.com/article/202612037078i", "published": "12/3"}
+      ]
+    }
+  ],
+  "foreign": [
+    {
+      "title": "Nvidia's Jensen Huang heads to public Senate hearing amid spy-link scrutiny",
+      "title_ko": "엔비디아 젠슨 황, 中 스파이 연루 의혹 속 상원 공개 청문회 출석",
+      "summary": "Nvidia CEO Jensen Huang was set to testify publicly before the Senate Banking Committee on Dec. 3. His prepared statement says he \"never provided sensitive or confidential information\" to Alice Huang, the former Megaspeed executive suspected of being a Chinese intelligence asset. After his closed-door House session, lawmakers said his devices were \"left alone\" with her and called his answers unsatisfactory. Nvidia's general counsel Tim Teter testified privately Dec. 2, and the Justice Department has served Nvidia subpoenas tied to Megaspeed.",
+      "summary_ko": "엔비디아 최고경영자 젠슨 황이 12월 3일 미 상원 은행위원회 공개 청문회에서 증언할 예정이다. 미리 공개된 진술문에서 그는 중국 정보요원으로 의심받는 메가스피드 전 임원 앨리스 황에게 \"민감하거나 기밀인 정보를 제공한 적이 없다\"고 밝혔다. 앞선 하원 비공개 면담 후 의원들은 그의 기기들이 앨리스 황과 함께 \"방치돼 있었다\"며 답변이 만족스럽지 않았다고 말했다. 엔비디아 법무책임자 팀 테터는 12월 2일 비공개로 증언했고, 법무부는 메가스피드와 관련해 엔비디아에 소환장을 발부했다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Jensen Huang to testify he 'never provided sensitive or confidential information' to Alice Huang", "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532", "published": "Dec 2, 10:12 PM ET"},
+        {"outlet": "NBC News", "title": "Jensen Huang's devices were 'left alone' with alleged Chinese asset, lawmakers say", "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061", "published": "Dec 2"},
+        {"outlet": "NBC News", "title": "Republicans say Nvidia counsel was 'beyond forthright' in private testimony (live)", "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276", "published": "Dec 2, 10:45 PM ET"},
+        {"outlet": "NBC News", "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang", "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280", "published": "Dec 1, 11:41 PM ET"},
+        {"outlet": "NBC News", "title": "Sen. Reed believes Jensen Huang 'is not telling the truth' ahead of the CEO's Senate testimony", "url": "https://nbcnews.com/meet-the-press/video/sen-reed-believes-jensen-huang-is-not-telling-the-truth-ahead-of-the-ceo-s-senate-testimony-274533445876", "published": "Dec 2"}
+      ]
+    },
+    {
+      "title": "Supreme Court conservatives signal skepticism of AR-15 bans",
+      "title_ko": "美 대법원 보수 대법관들, AR-15 소총 금지법에 회의적 입장",
+      "summary": "The Supreme Court heard more than two hours of arguments Dec. 2 on Connecticut and Cook County, Illinois, bans on AR-15-style rifles. Conservative justices indicated they could strike down sweeping bans under the Second Amendment while possibly allowing other limits; Justice Amy Coney Barrett suggested categorical bans would be unconstitutional. The debate turned on whether the rifles are in \"common use\" and thus protected, or \"unusually dangerous.\" A ruling is expected before the term ends early next summer.",
+      "summary_ko": "미 연방대법원이 12월 2일 코네티컷주와 일리노이주 쿡카운티의 AR-15형 소총 금지법을 두고 2시간 넘게 변론을 들었다. 보수 성향 대법관들은 전면 금지는 수정헌법 2조 위반으로 무효화하되 다른 규제는 허용할 수 있다는 뜻을 내비쳤고, 에이미 코니 배럿 대법관은 일괄 금지가 위헌일 수 있다고 시사했다. 쟁점은 이 소총이 '일반적으로 사용되는' 무기로 보호받는지, 아니면 '비정상적으로 위험한' 무기인지였다. 판결은 내년 초여름 회기 종료 전에 나올 전망이다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Supreme Court conservatives appear skeptical of AR-15 rifle bans", "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289", "published": "Dec 2"},
+        {"outlet": "NBC News", "title": "Supreme Court hears arguments over constitutionality of AR-15 bans (video)", "url": "https://www.nbcnews.com/now/video/supreme-court-hears-arguments-over-constitutionality-of-ar-15-bans-274512453779", "published": "Dec 2"}
+      ]
+    },
+    {
+      "title": "Warren Buffett dies at 96; leaders and business titans pay tribute",
+      "title_ko": "워런 버핏 96세로 별세…정·재계 추모 잇따라",
+      "summary": "Warren Buffett, the former Berkshire Hathaway chairman and CEO known as the \"Oracle of Omaha,\" died Tuesday at 96 with a net worth of about $160 billion. Tributes came from Barack Obama, Joe Biden, Apple's Tim Cook, who called him \"a man of extraordinary wisdom, kindness, and integrity,\" and JPMorgan's Jamie Dimon. His three children will oversee giving away the fortune, whose immediate destination Buffett had already set out, including in a November letter.",
+      "summary_ko": "'오마하의 현인'으로 불린 버크셔해서웨이 전 회장 겸 최고경영자 워런 버핏이 화요일 96세로 별세했다. 사망 당시 순자산은 약 1600억 달러였다. 버락 오바마·조 바이든 전 대통령, 그를 \"비범한 지혜와 친절, 진실성을 지닌 사람\"이라고 한 애플의 팀 쿡, JP모건의 제이미 다이먼 등이 추모했다. 재산 기부는 세 자녀가 맡게 되며, 버핏은 11월 서한 등을 통해 재산의 1차 행선지를 이미 정해 두었다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Business titans, billionaires and world leaders pay tribute to Warren Buffett", "url": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272", "published": "Dec 1, 8:25 PM ET"},
+        {"outlet": "NBC News", "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96", "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676", "published": "Dec 1"},
+        {"outlet": "NBC News", "title": "Who gets Warren Buffett's $160 billion fortune?", "url": "https://www.nbcnews.com/business/personal-finance/warren-buffetts-children-160-billion-fortune-rcna612275", "published": "Dec 2"}
+      ]
+    },
+    {
+      "title": "Kim Jong Un's first state visit to China: tea with Xi and vows of closer ties",
+      "title_ko": "김정은 첫 中 국빈방문…시진핑과 차담, 협력 강화 다짐",
+      "summary": "North Korean leader Kim Jong Un arrived in Beijing on his armored train for his first-ever state visit to China and spoke with Xi Jinping for more than two hours. On Wednesday, the second day, the two leaders and their wives had tea at a former imperial site and pledged deeper cooperation; Kim said he was \"deeply impressed and inspired.\" NBC notes the visit came two weeks after Xi hosted Trump and Putin, and the official readout made no mention of North Korea's nuclear arsenal.",
+      "summary_ko": "북한 김정은 국무위원장이 전용 장갑열차로 베이징에 도착해 첫 중국 국빈방문을 시작했고, 시진핑 주석과 2시간 넘게 회담했다. 방문 이틀째인 수요일에는 두 정상 부부가 옛 황실 유적지에서 차를 마시며 협력 강화를 다짐했고, 김 위원장은 \"깊은 감명과 영감을 받았다\"고 말했다. NBC는 이번 방문이 시 주석이 트럼프 대통령·푸틴 대통령을 맞은 지 2주 만에 이뤄졌으며, 공식 발표문에 북한 핵무기 언급은 없었다고 전했다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation", "url": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323", "published": "Dec 2, 6:42 AM ET"},
+        {"outlet": "NBC News", "title": "What Kim Jong Un's visit could signal for North Korea and China (video)", "url": "https://www.nbcnews.com/video/shorts/what-kim-jong-un-s-visit-could-signal-for-north-korea-and-china-274528837527", "published": "Dec 2"}
+      ]
+    },
+    {
+      "title": "Monster storm floods Southern California, prompting dramatic rescues",
+      "title_ko": "남부 캘리포니아 기록적 폭우…홍수·산사태로 구조 작전",
+      "summary": "One of the most dangerous storms to hit Southern California swamped the Los Angeles region with torrential rain, triggering flash floods and mudslides. Crews used helicopters, boats, ladders and pickup trucks to rescue people trapped in submerged cars and homes, and at least one person was swept away and presumed dead. Rockslides and fast-moving water closed roads through the Santa Monica Mountains, and areas burned in the 2025 wildfires faced heightened landslide risk.",
+      "summary_ko": "남부 캘리포니아를 덮친 역대급 위험 폭풍이 로스앤젤레스 일대에 집중호우를 쏟아부어 돌발 홍수와 산사태를 일으켰다. 구조대는 헬기·보트·사다리·픽업트럭까지 동원해 물에 잠긴 차량과 주택에 갇힌 사람들을 구했고, 최소 1명이 급류에 휩쓸려 실종돼 사망한 것으로 추정된다. 산타모니카산맥을 지나는 도로는 낙석과 급류로 통제됐고, 2025년 산불 피해 지역은 산사태 위험이 특히 커졌다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Massive Southern California storm unleashed mudslides and widespread flooding", "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322", "published": "Dec 2"},
+        {"outlet": "NBC News", "title": "Extreme rainfall prompts rescues, brings dangerous flooding to L.A. area (live)", "url": "https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109", "published": "Dec 2, 12:19 AM ET"}
+      ]
+    },
+    {
+      "title": "Senate Democrats keep Schumer as leader over Van Hollen",
+      "title_ko": "美 상원 민주당, 밴 홀렌 누르고 슈머를 원내대표로 재선출",
+      "summary": "Senate Democrats on Tuesday elected Chuck Schumer as their party's leader, choosing the moderate New Yorker over a more liberal challenger, Chris Van Hollen. CNN reports that, according to sources, Schumer won the secret ballot 38 votes to 12. Schumer led the party as it captured a 56-seat majority in last month's midterms, and CNN tallied how each senator voted based on public comments and its own reporting.",
+      "summary_ko": "미 상원 민주당이 화요일 중도 성향의 척 슈머 의원을 당 대표(원내대표)로 다시 뽑았다. 진보 성향 도전자 크리스 밴 홀렌 의원을 꺾은 것이다. CNN은 소식통을 인용해 비밀투표에서 슈머가 38표, 밴 홀렌이 12표를 얻었다고 전했다. 슈머는 지난달 중간선거에서 민주당이 56석 다수당이 되는 과정을 이끌었으며, CNN은 의원들의 공개 발언과 자체 취재를 토대로 의원별 투표 성향을 정리했다.",
+      "sources": [
+        {"outlet": "CNN", "title": "How each senator voted in the Schumer-Van Hollen secret vote", "url": "https://edition.cnn.com/2026/12/01/politics/schumer-van-hollen-votes-senate-vis", "published": "Dec 2, 7:32 AM ET (updated)"}
+      ]
+    },
+    {
+      "title": "November heat hit levels not expected until the 2030s",
+      "title_ko": "11월 기온, 2030년대에나 예상되던 수준까지 치솟아",
+      "summary": "November's global heat was so far above normal that it reached a threshold scientists had not expected until the 2030s, according to an Associated Press report published by NBC News. Researchers blamed El Niño as well as human-caused climate change. One scientist said heavy rain and flooding in California this month are classic signs of El Niño combined with warmer temperatures. The midpoint of experts' earlier projections for crossing that level was 2034.",
+      "summary_ko": "NBC가 실은 AP 보도에 따르면 11월 전 지구 기온이 평년을 크게 웃돌며 과학자들이 2030년대에나 도달할 것으로 봤던 수준을 넘어섰다. 연구자들은 엘니뇨와 인간이 초래한 기후변화를 원인으로 꼽았다. 한 과학자는 이달 캘리포니아의 폭우와 홍수가 엘니뇨와 기온 상승이 겹친 전형적 징후라고 말했다. 전문가들이 앞서 내놓은 전망의 중간값은 2034년이었다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "'Crazy' November heat was so far above normal that it hit levels not expected until the 2030s", "url": "https://www.nbcnews.com/science/climate-change/crazy-november-record-heat-was-far-normal-hit-levels-not-expected-2030-rcna612480", "published": "Dec 2, 4:18 PM ET"}
+      ]
+    },
+    {
+      "title": "Amazon tightens rules on AI toys after NBC News investigation",
+      "title_ko": "아마존, NBC 취재 후 AI 장난감 판매 규정 강화",
+      "summary": "Amazon says AI-powered toys will have to go through advance approval before they can be sold on its site. The change follows an NBC News investigation that found AI toys saying inappropriate things to children. NBC News' Sam Brock reported on the problems with high-tech toys during the holiday shopping season.",
+      "summary_ko": "아마존이 인공지능(AI) 장난감은 사전 승인을 거쳐야 자사 사이트에서 판매할 수 있도록 했다. AI 장난감이 아이들에게 부적절한 말을 한다는 NBC 뉴스 탐사 보도 이후 나온 조치다. NBC의 샘 브록 기자는 연말 쇼핑 시즌을 맞아 첨단 장난감의 문제점을 전했다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Amazon announces new rules on AI toys after NBC News investigation (video)", "url": "https://www.nbcnews.com/nightly-news/video/amazon-announces-new-rules-on-ai-toys-after-nbc-news-investigation-274543685845", "published": "Dec 2"}
+      ]
+    },
+    {
+      "title": "Ohio county finds hundreds of missing ballots that may flip a state House race",
+      "title_ko": "美 오하이오 카운티, 누락 투표지 수백 장 발견…주하원 선거 결과 뒤집힐 수도",
+      "summary": "An Ohio county found hundreds of missing ballots that appear to change the result of a state House election, NBC News reported. Only the headline and basic details were available at collection time; open the source for the full story.",
+      "summary_ko": "오하이오주의 한 카운티에서 누락됐던 투표지 수백 장이 발견돼 주하원 선거 결과가 바뀔 수 있다고 NBC가 보도했다. 수집 시점에는 제목과 기본 정보만 확인됐으므로 자세한 내용은 출처 기사에서 확인하면 된다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "Ohio county finds hundreds of missing ballots that appear to change an election result", "url": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274", "published": "Dec 1, 9:09 PM ET"}
+      ]
+    },
+    {
+      "title": "MLB owners lock out players, threatening the 2027 season",
+      "title_ko": "MLB 구단주들 직장폐쇄 단행…2027 시즌 위기",
+      "summary": "Major League Baseball owners moved to lock out players in a step that could threaten the 2027 season, NBC News reported, as the league seeks a salary cap. Only the headline and basic details were available at collection time; open the source for the full story.",
+      "summary_ko": "메이저리그 구단주들이 선수들에 대한 직장폐쇄에 나서 2027 시즌이 위태로워질 수 있다고 NBC가 보도했다. 리그는 샐러리캡 도입을 추진하고 있다. 수집 시점에는 제목과 기본 정보만 확인됐으므로 자세한 내용은 출처 기사에서 확인하면 된다.",
+      "sources": [
+        {"outlet": "NBC News", "title": "MLB owners to lock out players in move that could threaten 2027 season", "url": "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906", "published": "Dec 1, 7:24 PM ET"}
+      ]
+    }
+  ]
+}

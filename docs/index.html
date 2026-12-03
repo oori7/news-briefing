@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루 두 번 뉴스 브리핑</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 조간 1면처럼 단정하고 빠르게 읽히는 브리핑
+   IDEA: 접힌 신문 — 왼쪽 철끈(날짜 목록), 오른쪽 지면(이슈 기사)
+   PICTURE: 지면 상단 제호와 판(오전판/저녁판) 표시, 이슈마다 굵은 헤드라인
+   COLOUR and TYPE: 흰 종이 + 먹색 잉크 + 인쇄 빨강 한 가지 / Noto Serif KR 헤드라인 + Noto Sans KR 본문
+   LAYOUT: 왼쪽 날짜 사이드바, 오른쪽 탭(국내/해외)과 이슈 카드 목록; 좁은 화면에선 날짜가 위로 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--paper:light-dark(#f6f6f4,#1b1c1e);--ink:light-dark(#141414,#ecebe8);--sub:light-dark(#5a5a58,#a9a8a4);--rule:light-dark(#dcdcd8,#34353a);--red:light-dark(#c8201a,#ff6b5e);--chip:light-dark(#fbe9e7,#3a1f1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{background:var(--paper);border-right:1px solid var(--rule);padding:24px 16px;position:sticky;top:0;height:100vh;overflow-y:auto}
+aside h2{font:700 13px/1.4 "Noto Sans KR";color:var(--sub);margin:0 0 12px}
+.day{margin-bottom:14px}
+.day-name{font:700 15px/1.4 "Noto Serif KR",serif;margin:0 0 6px}
+.ed{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 12px;border:1px solid transparent;border-radius:8px;background:none;color:var(--ink);font:500 15px "Noto Sans KR";text-align:left;cursor:pointer}
+.ed:hover{border-color:var(--rule)}
+.ed[aria-current=true]{background:var(--bg);border-color:var(--ink)}
+.ed .n{margin-left:auto;font-size:13px;color:var(--sub)}
+.ed:focus-visible,.tab:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{padding:clamp(20px,4vw,48px) max(4vw,16px);max-width:1000px}
+.mast{border-bottom:3px double var(--ink);padding-bottom:14px;margin-bottom:18px}
+.mast h1{font:800 clamp(30px,5vw,46px)/1.05 "Noto Serif KR",serif;margin:0;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--sub);font-size:14px}
+.meta b{color:var(--red);font-weight:700}
+.tabs{display:flex;gap:8px;margin:0 0 8px;border-bottom:1px solid var(--rule)}
+.tab{min-height:44px;padding:8px 18px;border:0;border-bottom:3px solid transparent;background:none;color:var(--sub);font:700 17px "Noto Sans KR";cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.tab .n{font-weight:500;font-size:14px;margin-left:4px}
+.outlets{font-size:13px;color:var(--sub);margin:8px 0 18px}
+.issue{border-bottom:1px solid var(--rule);padding:22px 0}
+.rank{font:700 13px "Noto Sans KR";color:var(--red)}
+.issue h3{font:800 clamp(21px,2.6vw,26px)/1.3 "Noto Serif KR",serif;margin:4px 0 4px;text-wrap:balance}
+.issue .ko-title{font-size:15px;color:var(--sub);margin:0 0 8px}
+.issue p.sum{margin:8px 0 12px;max-width:68ch;white-space:pre-line}
+.issue p.tr{margin:0 0 12px;max-width:68ch;padding:12px 14px;background:var(--paper);border-left:3px solid var(--red);white-space:pre-line}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{font-size:13px;padding:2px 10px;border-radius:99px;background:var(--chip);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);font:500 15px "Noto Sans KR";cursor:pointer}
+.btn[aria-expanded=true]{background:var(--ink);color:var(--bg)}
+.src{list-style:none;margin:12px 0 0;padding:0;border-top:1px dashed var(--rule)}
+.src li{padding:10px 0;border-bottom:1px dashed var(--rule);display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px}
+.src .o{font-weight:700;font-size:14px}
+.src a{text-decoration-color:var(--red);text-underline-offset:3px}
+.src .t{display:block;font-size:13px;color:var(--sub);white-space:nowrap}
+.src .via{font-size:12px;color:var(--sub)}
+.note{margin-top:24px;padding:14px 16px;background:var(--paper);font-size:14px;color:var(--sub)}
+.empty{padding:40px 0;color:var(--sub)}
+@media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--rule);padding:12px 16px;overflow-x:auto}aside h2{display:none}.days{display:flex;gap:12px}.day{margin:0;flex:none}.day-eds{display:flex;gap:6px}.ed{width:auto}.src li{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.issue{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside aria-label="지난 브리핑">
+    <h2>날짜별 브리핑</h2>
+    <div class="days" id="days"><p class="empty">불러오는 중…</p></div>
+  </aside>
+  <main>
+    <header class="mast">
+      <h1 id="h1">하루 두 번 뉴스 브리핑</h1>
+      <div class="meta" id="meta"></div>
+    </header>
+    <div class="tabs" role="tablist" aria-label="카테고리">
+      <button class="tab" role="tab" id="tab-domestic" aria-selected="true" data-cat="domestic">국내 뉴스<span class="n" id="n-domestic"></span></button>
+      <button class="tab" role="tab" id="tab-foreign" aria-selected="false" data-cat="foreign">해외 뉴스<span class="n" id="n-foreign"></span></button>
+    </div>
+    <p class="outlets" id="outlets"></p>
+    <section id="list" aria-live="polite"></section>
+    <p class="note" id="note" hidden></p>
+  </main>
+</div>
+<script>
+{
+const OUT={domestic:'조선일보 · 중앙일보 · 한겨레 · 경향신문 · 한국경제 · 연합뉴스 · YTN',foreign:'NBC News · CNN · ABC News'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const WD=['일','월','화','수','목','금','토'];
+const dayLabel=d=>{const [y,m,dd]=d.split('-').map(Number);const w=new Date(y,m-1,dd).getDay();return `${m}월 ${dd}일 (${WD[w]})`};
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let index=[],cur=null,cat=store.get('cat')||'domestic',cache={};
+
+async function getJSON(p){const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()}
+
+function renderDays(){
+  const byDay={};index.forEach(e=>(byDay[e.date]=byDay[e.date]||[]).push(e));
+  const days=Object.keys(byDay).sort().reverse();
+  document.getElementById('days').innerHTML=days.map(d=>`<div class="day"><p class="day-name">${esc(dayLabel(d))}</p><div class="day-eds">${
+    byDay[d].sort((a,b)=>b.id.localeCompare(a.id)).map(e=>`<button class="ed" data-id="${esc(e.id)}" aria-current="${cur===e.id}">${esc(e.label)}<span class="n">${Number(e.count)||0}건</span></button>`).join('')
+  }</div></div>`).join('')||'<p class="empty">아직 브리핑이 없습니다.</p>';
+}
+
+function issueHTML(it,i,foreign){
+  const srcs=it.sources||[];
+  const outlets=[...new Set(srcs.map(s=>s.outlet))];
+  const id=`s-${i}`;
+  return `<article class="issue">
+    <span class="rank">${i+1}</span>
+    <h3>${esc(it.title)}</h3>
+    ${foreign&&it.title_ko?`<p class="ko-title">${esc(it.title_ko)}</p>`:''}
+    <div class="chips">${outlets.map(o=>`<span class="chip">${esc(o)}</span>`).join('')}</div>
+    <p class="sum">${esc(it.summary)}</p>
+    ${foreign&&it.summary_ko?`<p class="tr" id="tr-${i}" hidden>${esc(it.summary_ko)}</p>`:''}
+    <div class="row">
+      <button class="btn" data-src="${id}" aria-expanded="false" aria-controls="${id}">출처 보기 (${srcs.length})</button>
+      ${foreign&&it.summary_ko?`<button class="btn" data-tr="tr-${i}" aria-expanded="false" aria-controls="tr-${i}">한국어 번역 보기</button>`:''}
+    </div>
+    <ul class="src" id="${id}" hidden>${srcs.map(s=>`<li><span class="o">${esc(s.outlet)}<span class="t">${esc(s.published||'')}</span></span><span><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a>${s.via?`<br><span class="via">${esc(s.via)}</span>`:''}</span></li>`).join('')}</ul>
+  </article>`;
+}
+
+function renderEdition(ed){
+  const e=index.find(x=>x.id===ed.id)||{};
+  document.getElementById('h1').textContent=`${dayLabel(ed.date)} ${e.label||''}`.trim();
+  document.getElementById('meta').innerHTML=`<span><b>${esc(e.label||'')}</b></span><span>수집 ${esc(ed.collected_at||'')}</span><span>대상 기간 ${esc(ed.window||'')}</span>`;
+  ['domestic','foreign'].forEach(c=>document.getElementById('n-'+c).textContent=`${(ed[c]||[]).length}`);
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.cat===cat));
+  document.getElementById('outlets').textContent='대상 언론사: '+OUT[cat];
+  const items=ed[cat]||[];
+  document.getElementById('list').innerHTML=items.length?items.map((it,i)=>issueHTML(it,i,cat==='foreign')).join(''):'<p class="empty">이 시간대에 새로 올라온 기사를 찾지 못했습니다.</p>';
+  const note=document.getElementById('note');
+  if(ed.note){note.hidden=false;note.textContent=ed.note}else note.hidden=true;
+}
+
+async function open(id){
+  cur=id;renderDays();
+  try{const ed=cache[id]||(cache[id]=await getJSON(`data/editions/${id}.json`));if(cur===id)renderEdition(ed)}
+  catch(err){document.getElementById('list').innerHTML='<p class="empty">이 브리핑을 불러오지 못했습니다.</p>'}
+  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+}
+
+document.addEventListener('click',ev=>{
+  const ed=ev.target.closest('.ed');if(ed){open(ed.dataset.id);return}
+  const tab=ev.target.closest('.tab');if(tab){cat=tab.dataset.cat;store.set('cat',cat);if(cache[cur])renderEdition(cache[cur]);return}
+  const b=ev.target.closest('[data-src],[data-tr]');if(b){const el=document.getElementById(b.dataset.src||b.dataset.tr);const o=el.hidden;el.hidden=!o;b.setAttribute('aria-expanded',o);if(b.dataset.tr)b.textContent=o?'번역 닫기':'한국어 번역 보기';else b.textContent=(o?'출처 닫기':'출처 보기')+` (${el.children.length})`}
+});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h!==cur&&index.some(e=>e.id===h))open(h)});
+
+(async()=>{
+  try{index=(await getJSON('data/index.json')).editions||[]}catch(e){document.getElementById('days').innerHTML='<p class="empty">목록을 불러오지 못했습니다.</p>';return}
+  index.sort((a,b)=>b.id.localeCompare(a.id));
+  const h=location.hash.slice(1);
+  if(index.length)open(index.some(e=>e.id===h)?h:index[0].id);
+  else document.getElementById('list').innerHTML='<p class="empty">아직 브리핑이 없습니다. 아침 7시·저녁 7시에 채워집니다.</p>';
+})();
+}
+</script>
+</body>
+</html>

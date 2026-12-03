@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""하루 두 번 뉴스 브리핑 생성기.
+
+1) 언론사 RSS(실패하면 Google 뉴스 RSS)에서 지난 판 이후 새 기사만 모은다.
+2) Gemini 무료 등급으로 비슷한 기사를 묶고(카테고리별 최대 10개) 요약·번역한다.
+3) docs/data/editions/<id>.json 과 docs/data/index.json 을 쓴다.
+
+외부 패키지 없이 파이썬 표준 라이브러리만 쓴다.
+Gemini 호출은 한 번 실행에 최대 MAX_CALLS 번이며, 429(무료 한도 초과)를 받으면
+재시도하지 않고 즉시 호출을 멈춘다. 요금이 나가지 않게 하는 핵심은
+'결제 계정을 연결하지 않은 프로젝트의 API 키'를 쓰는 것이다(README 참고).
+"""
+import email.utils
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+KST = timezone(timedelta(hours=9))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "docs", "data")
+EDITIONS = os.path.join(DATA, "editions")
+FEEDS = os.path.join(ROOT, "scripts", "feeds.json")
+
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+# 무료 등급(Free of charge)으로 제공되는 모델만 순서대로 시도한다.
+MODELS = [m.strip() for m in os.environ.get(
+    "GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
+MAX_CALLS = int(os.environ.get("MAX_GEMINI_CALLS", "6"))
+MAX_ISSUES = 10
+MAX_ITEMS_PER_OUTLET = 60
+UA = "Mozilla/5.0 (compatible; NewsBriefingBot/1.0; +https://github.com)"
+
+log = lambda *a: print(*a, file=sys.stderr, flush=True)
+
+
+# ---------------------------------------------------------------- 수집
+def http_get(url, timeout=15, limit=3_000_000):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(limit), r.geturl()
+
+
+def clean(text, n=None):
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:n] if n else text
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        d = None
+    if d is None:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=KST)
+    return d
+
+
+def parse_feed(raw):
+    """RSS 2.0 / Atom을 (title, link, published, desc) 목록으로."""
+    root = ET.fromstring(raw)
+    out = []
+    strip = lambda t: t.split("}")[-1]
+    for el in root.iter():
+        tag = strip(el.tag)
+        if tag not in ("item", "entry"):
+            continue
+        f = {"title": "", "link": "", "date": "", "desc": ""}
+        for c in el:
+            t = strip(c.tag)
+            if t == "title":
+                f["title"] = c.text or ""
+            elif t == "link":
+                f["link"] = (c.text or c.get("href") or "").strip() or f["link"]
+            elif t in ("pubDate", "published", "updated", "date") and not f["date"]:
+                f["date"] = c.text or ""
+            elif t in ("description", "summary", "encoded") and not f["desc"]:
+                f["desc"] = c.text or ""
+        out.append((clean(f["title"]), f["link"], parse_date(f["date"]), clean(f["desc"], 400)))
+    return out
+
+
+def google_news_url(domain, foreign):
+    q = urllib.parse.quote(f"site:{domain} when:1d")
+    if foreign:
+        return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
+    return f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
+
+
+def collect(cfg, foreign, start, end, seen):
+    items, report = [], {}
+    for src in cfg:
+        got, used = [], None
+        for url in src["feeds"]:
+            try:
+                raw, _ = http_get(url)
+                rows = parse_feed(raw)
+                if rows:
+                    got, used = rows, "rss"
+                    break
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! {src['outlet']} RSS 실패 {url}: {e}")
+        if not got:
+            try:
+                raw, _ = http_get(google_news_url(src["domain"], foreign))
+                got, used = parse_feed(raw), "google"
+                # Google 뉴스 제목 끝의 " - 언론사명" 제거
+                got = [(re.sub(r"\s+-\s+[^-]+$", "", t), l, d, de) for t, l, d, de in got]
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! {src['outlet']} Google 뉴스 실패: {e}")
+        kept = 0
+        for title, link, pub, desc in got:
+            if not title or not link or pub is None or link in seen:
+                continue
+            if not (start < pub <= end + timedelta(minutes=5)):
+                continue
+            seen.add(link)
+            items.append({"id": f"{'f' if foreign else 'd'}{len(items)}", "outlet": src["outlet"],
+                          "title": title, "url": link, "pub": pub, "desc": desc, "via": used})
+            kept += 1
+            if kept >= MAX_ITEMS_PER_OUTLET:
+                break
+        report[src["outlet"]] = f"{kept}건({'RSS' if used == 'rss' else 'Google 뉴스' if used else '실패'})"
+        log(f"  {src['outlet']}: {report[src['outlet']]}")
+    return items, report
+
+
+def article_text(url, n=1800):
+    """기사 본문 일부(og:description + 본문 문단). 실패하면 빈 문자열."""
+    if "news.google.com" in url:
+        return ""
+    try:
+        raw, _ = http_get(url, timeout=12, limit=1_500_000)
+    except Exception:  # noqa: BLE001
+        return ""
+    page = raw.decode("utf-8", "ignore")
+    page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
+    m = re.search(r'(?is)<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']+)', page)
+    parts = [clean(m.group(1))] if m else []
+    for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", page):
+        t = clean(p)
+        if len(t) > 40:
+            parts.append(t)
+        if sum(map(len, parts)) > n:
+            break
+    return " ".join(parts)[:n]
+
+
+# ---------------------------------------------------------------- Gemini
+class QuotaStop(Exception):
+    pass
+
+
+calls = 0
+dead_models = set()
+stopped = None  # 한 번 멈추면 이번 실행에서는 더 이상 호출하지 않는다
+
+
+def gemini(prompt):
+    """JSON을 돌려받는 Gemini 호출. 429면 QuotaStop으로 즉시 중단."""
+    global stopped
+    if stopped:
+        raise QuotaStop(stopped)
+    try:
+        return _gemini(prompt)
+    except QuotaStop as e:
+        stopped = str(e)
+        raise
+
+
+def _gemini(prompt):
+    global calls
+    if not API_KEY:
+        raise QuotaStop("GEMINI_API_KEY 없음")
+    for model in MODELS:
+        if model in dead_models:
+            continue
+        if calls >= MAX_CALLS:
+            raise QuotaStop(f"실행당 호출 상한 {MAX_CALLS}회 도달")
+        calls += 1
+        body = json.dumps({
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+        }).encode()
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            data=body, headers={"Content-Type": "application/json", "x-goog-api-key": API_KEY})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.load(r)
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(text)
+        except urllib.error.HTTPError as e:
+            msg = e.read()[:300].decode("utf-8", "ignore")
+            if e.code == 429:
+                raise QuotaStop(f"무료 한도 초과(429) — {model}")
+            log(f"  ! Gemini {model} HTTP {e.code}: {msg}")
+            if e.code in (400, 403, 404):
+                dead_models.add(model)  # 이 키로 못 쓰는 모델 → 다음 무료 모델
+        except (KeyError, IndexError, json.JSONDecodeError, TimeoutError, urllib.error.URLError) as e:
+            log(f"  ! Gemini {model} 응답 처리 실패: {e}")
+        time.sleep(3)
+    raise QuotaStop("사용 가능한 무료 모델 없음")
+
+
+def cluster(items, foreign):
+    lines = "\n".join(f'{it["id"]}\t{it["outlet"]}\t{it["title"]}\t{it["desc"][:160]}' for it in items)
+    lang = "영어" if foreign else "한국어"
+    prompt = f"""다음은 지난 몇 시간 동안 새로 올라온 {'미국' if foreign else '한국'} 언론사 기사 목록이다(id, 언론사, 제목, 설명).
+같은 사건·주제를 다룬 기사끼리 묶어 이슈를 만들어라.
+- 뉴스 가치가 큰 이슈 최대 {MAX_ISSUES}개만 고른다. 여러 언론사가 함께 다룬 이슈를 우선하고, 운세·날씨 예보·광고성 기사·사진만 있는 기사는 빼라.
+- 각 이슈 제목은 {lang}로 짧게(예: '한국 대선 결과').
+- 목록에 있는 id만 쓰고, 한 기사는 한 이슈에만 넣는다. 이슈당 기사는 최대 8개.
+JSON만 출력: {{"issues":[{{"title":"...","ids":["d1","d4"]}}]}} (중요한 순서)
+
+{lines}"""
+    res = gemini(prompt)
+    valid = {it["id"] for it in items}
+    out, used = [], set()
+    for iss in (res.get("issues") or [])[:MAX_ISSUES]:
+        ids = [i for i in iss.get("ids", []) if i in valid and i not in used][:8]
+        if ids:
+            used.update(ids)
+            out.append({"title": str(iss.get("title", "")).strip(), "ids": ids})
+    return out
+
+
+def summarize(issues, by_id, foreign):
+    blocks = []
+    for n, iss in enumerate(issues):
+        arts = []
+        for i in iss["ids"][:5]:
+            it = by_id[i]
+            body = it.get("text") or it["desc"]
+            arts.append(f'- [{it["outlet"]}] {it["title"]}\n  {body}')
+        blocks.append(f"### 이슈 {n}: {iss['title']}\n" + "\n".join(arts))
+    if foreign:
+        rule = ('각 이슈마다 "title"(영어 대표 제목), "title_ko"(한국어 제목), "summary"(영어 450~550자, '
+                '언론사별로 무엇을 보도했는지 종합), "summary_ko"(summary의 충실한 한국어 번역)를 써라.')
+        shape = '{"issues":[{"n":0,"title":"...","title_ko":"...","summary":"...","summary_ko":"..."}]}'
+    else:
+        rule = ('각 이슈마다 "title"(한국어 대표 제목)과 "summary"(한국어 400~500자, '
+                '"○○일보는 …라고 전했다"처럼 언론사별 보도 내용을 종합)를 써라.')
+        shape = '{"issues":[{"n":0,"title":"...","summary":"..."}]}'
+    prompt = f"""아래 이슈별 기사 발췌만 근거로 요약하라.
+{rule}
+- 발췌에 없는 사실·숫자·배경지식을 덧붙이지 마라. 정보가 적으면 짧게 쓰고 제목만 확인된 기사라고 밝혀라.
+- 원문 문장을 그대로 길게 옮기지 말고 자기 말로 다시 써라. 직접 인용은 짧게, 이슈당 1개까지.
+JSON만 출력: {shape}
+
+{chr(10).join(blocks)}"""
+    res = gemini(prompt)
+    got = {int(x.get("n", -1)): x for x in res.get("issues", []) if isinstance(x, dict)}
+    return got
+
+
+# ---------------------------------------------------------------- 조립
+def fmt_pub(d, foreign):
+    if foreign:
+        et = d.astimezone(timezone(timedelta(hours=-5)))  # 표기용 미 동부(표준시)
+        return et.strftime("%b %-d, %-I:%M %p ET")
+    return d.astimezone(KST).strftime("%-m/%-d %H:%M")
+
+
+def source_row(it, foreign):
+    row = {"outlet": it["outlet"], "title": it["title"], "url": it["url"], "published": fmt_pub(it["pub"], foreign)}
+    if it["via"] == "google":
+        row["via"] = "Google 뉴스 링크(원문으로 이동)"
+    return row
+
+
+def fallback_issues(items, foreign):
+    """Gemini를 못 쓸 때: 언론사별 최신 기사 1개씩을 RSS 설명과 함께 보여준다."""
+    out, outlets = [], []
+    for it in sorted(items, key=lambda x: x["pub"], reverse=True):
+        if it["outlet"] in outlets:
+            continue
+        outlets.append(it["outlet"])
+        iss = {"title": it["title"], "summary": it["desc"] or "(요약 없음 — 출처에서 원문을 확인하세요)",
+               "sources": [source_row(it, foreign)]}
+        if foreign:
+            iss["title_ko"], iss["summary_ko"] = "", ""
+        out.append(iss)
+    return out[:MAX_ISSUES]
+
+
+def build_category(items, foreign, notes):
+    name = "해외" if foreign else "국내"
+    if not items:
+        return []
+    by_id = {it["id"]: it for it in items}
+    try:
+        issues = cluster(items, foreign)
+        for iss in issues:  # 본문 일부 가져오기(이슈당 최대 4건)
+            for i in iss["ids"][:4]:
+                by_id[i]["text"] = article_text(by_id[i]["url"])
+        summ = summarize(issues, by_id, foreign)
+    except QuotaStop as e:
+        notes.append(f"{name}: Gemini 사용 중단({e}). 요약 없이 언론사별 최신 기사만 표시합니다.")
+        return fallback_issues(items, foreign)
+    out = []
+    for n, iss in enumerate(issues):
+        s = summ.get(n, {})
+        row = {"title": s.get("title") or iss["title"], "summary": s.get("summary", ""),
+               "sources": [source_row(by_id[i], foreign) for i in iss["ids"]]}
+        if foreign:
+            row["title_ko"], row["summary_ko"] = s.get("title_ko", ""), s.get("summary_ko", "")
+        out.append(row)
+    return out
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def main():
+    now = datetime.now(KST)
+    slot = os.environ.get("SLOT") or ("am" if now.hour < 12 else "pm")
+    ed_id = f"{now:%Y-%m-%d}-{slot}"
+    label = "아침 7시" if slot == "am" else "저녁 7시"
+
+    index = load_json(os.path.join(DATA, "index.json"), {"editions": []})
+    prev = sorted([e for e in index["editions"] if e["id"] != ed_id], key=lambda e: e["collected_iso"] if "collected_iso" in e else e["id"])
+    start = now - timedelta(hours=13)
+    if prev and prev[-1].get("collected_iso"):
+        last = datetime.fromisoformat(prev[-1]["collected_iso"])
+        if now - last < timedelta(hours=24):
+            start = last
+    seen = set()
+    for e in prev[-4:]:
+        for c in ("domestic", "foreign"):
+            for iss in load_json(os.path.join(EDITIONS, f"{e['id']}.json"), {}).get(c, []):
+                seen.update(s["url"] for s in iss.get("sources", []))
+
+    cfg = load_json(FEEDS, {})
+    log(f"[{ed_id}] 기간 {start:%m-%d %H:%M} ~ {now:%m-%d %H:%M} KST")
+    notes = []
+    dom_items, dom_rep = collect(cfg["domestic"], False, start, now, seen)
+    for_items, for_rep = collect(cfg["foreign"], True, start, now, seen)
+    domestic = build_category(dom_items, False, notes)
+    foreign = build_category(for_items, True, notes)
+
+    missing = [o for o, r in {**dom_rep, **for_rep}.items() if r.startswith("0건")]
+    if missing:
+        notes.append("이번 시간대에 새 기사를 찾지 못한 언론사: " + ", ".join(missing))
+    via_google = [o for o, r in {**dom_rep, **for_rep}.items() if "Google" in r and not r.startswith("0건")]
+    if via_google:
+        notes.append("Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): " + ", ".join(via_google))
+
+    edition = {"id": ed_id, "date": f"{now:%Y-%m-%d}", "slot": slot,
+               "collected_at": f"{now:%Y-%m-%d %H:%M} KST",
+               "window": f"{start:%m/%d %H:%M} ~ {now:%m/%d %H:%M} KST",
+               "note": " / ".join(notes), "domestic": domestic, "foreign": foreign}
+    os.makedirs(EDITIONS, exist_ok=True)
+    with open(os.path.join(EDITIONS, f"{ed_id}.json"), "w", encoding="utf-8") as f:
+        json.dump(edition, f, ensure_ascii=False, indent=1)
+
+    entry = {"id": ed_id, "date": edition["date"], "slot": slot, "label": label,
+             "count": len(domestic) + len(foreign), "collected_at": edition["collected_at"],
+             "collected_iso": now.isoformat(timespec="seconds")}
+    index["editions"] = [e for e in index["editions"] if e["id"] != ed_id] + [entry]
+    with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+    log(f"완료: 국내 {len(domestic)} · 해외 {len(foreign)} 이슈, Gemini 호출 {calls}회")
+
+
+if __name__ == "__main__":
+    main()

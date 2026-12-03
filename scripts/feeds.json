@@ -1,0 +1,16 @@
+{
+  "domestic": [
+    {"outlet": "조선일보", "domain": "chosun.com", "feeds": ["https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml"]},
+    {"outlet": "중앙일보", "domain": "joongang.co.kr", "feeds": []},
+    {"outlet": "한겨레", "domain": "hani.co.kr", "feeds": ["https://www.hani.co.kr/rss/"]},
+    {"outlet": "경향신문", "domain": "khan.co.kr", "feeds": ["https://www.khan.co.kr/rss/rssdata/total_news.xml"]},
+    {"outlet": "한국경제", "domain": "hankyung.com", "feeds": ["https://www.hankyung.com/feed/all-news"]},
+    {"outlet": "연합뉴스", "domain": "yna.co.kr", "feeds": ["https://www.yna.co.kr/rss/news.xml"]},
+    {"outlet": "YTN", "domain": "ytn.co.kr", "feeds": []}
+  ],
+  "foreign": [
+    {"outlet": "NBC News", "domain": "nbcnews.com", "feeds": ["https://feeds.nbcnews.com/nbcnews/public/news"]},
+    {"outlet": "CNN", "domain": "cnn.com", "feeds": []},
+    {"outlet": "ABC News", "domain": "abcnews.go.com", "feeds": ["https://abcnews.go.com/abcnews/topstories", "https://abcnews.go.com/abcnews/internationalheadlines"]}
+  ]
+}
