@@ -2,14 +2,20 @@
  "id": "2026-12-03-pm",
  "date": "2026-12-03",
  "slot": "pm",
- "collected_at": "2026-12-03 15:03 KST",
- "window": "12/03 02:03 ~ 12/03 15:03 KST",
- "note": "해외: Gemini 사용 중단(실행당 호출 상한 6회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / 이번 시간대에 새 기사를 찾지 못한 언론사: 한겨레 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, YTN, CNN",
+ "collected_at": "2026-12-03 20:50 KST",
+ "window": "12/03 07:50 ~ 12/03 20:50 KST",
+ "note": "해외: Gemini 사용 중단(실행당 호출 상한 10회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / 이번 시간대에 새 기사를 찾지 못한 언론사: 한겨레 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, YTN, CNN",
  "domestic": [
   {
    "title": "김건희 매관매직 징역 5년 확정",
-   "summary": "중앙일보, 한국경제, YTN 등 여러 언론사는 대법원이 공직 인사 청탁 대가로 금품을 수수한 이른바 '매관매직' 혐의로 기소된 김건희 여사에게 징역 5년을 선고한 원심을 확정했다고 전했다. 다만 재판 과정에서 쟁점이 되었던 3990만원 상당의 바쉐론 콘스탄틴 시계 수수 혐의에 대해서는 무죄가 확정되었다. 한국경제는 대법원 제2부(주심 오경미 대법관)가 특정범죄가중법상 알선수재 혐의로 기소된 김 여사의 상고를 모두 기각하고 원심을 유지했다고 보도했다. YTN 등에 따르면 김 여사는 이번 판결에 대해 \"판결 수용\" 입장을 밝힌 것으로 전해졌다.",
+   "summary": "조선일보, 중앙일보, YTN 등 여러 언론사는 대법원이 청탁 대가로 금품을 받은 혐의로 기소된 김건희 여사에게 징역 5년을 확정했다고 보도했다. 이번 판결로 기존 형량과 합쳐 총 징역 9년이 되었으며, 중앙일보는 재판 과정에서 '바쉐론 시계'는 무죄로 판단되었다고 덧붙였다. 한편 김 여사는 현재 정당법 위반과 직권남용 혐의로 1심 재판을 별도로 진행 중인 것으로 전해졌다.",
    "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "’12·3 비상계엄' 2년 되는 날… 김건희 매관매직 징역 5년 확정",
+     "url": "https://www.chosun.com/national/court_law/2026/12/03/242PTCSVOBAG7GTSLRY3CFH32M/",
+     "published": "12/3 11:13"
+    },
     {
      "outlet": "중앙일보",
      "title": "[속보] 김건희 ‘매관매직’ 징역 5년 확정…‘바쉐론 시계’는 무죄",
@@ -21,14 +27,21 @@
      "outlet": "중앙일보",
      "title": "김건희 ‘매관매직’ 혐의 징역 5년 확정…‘바쉐론 시계’는 무죄",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mbXJhTFU5aXlwMUF3MFY3M1ZpM0xJVUpmb1puUTFBRjdLZm1OTVA2dFN0QllaaHJHMUpheFFETk1WMmFGbGZ0MWpJdDJBNHJyYlcwQ3RB?oc=5",
-     "published": "12/3 12:25",
+     "published": "12/3 18:49",
      "via": "Google 뉴스 링크(원문으로 이동)"
     },
     {
      "outlet": "한국경제",
-     "title": "[포토] 매관매직 사건 김건희…대법원 징역 5년 원심 확정",
-     "url": "https://www.hankyung.com/article/202612037169i",
-     "published": "12/3 13:37"
+     "title": "김건희 '매관매직' 징역 5년 확정",
+     "url": "https://www.hankyung.com/article/2026120383261",
+     "published": "12/3 18:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김건희 '매관매직' 징역 5년 확정...총 징역 9년",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWWdBMTNWVUFjb2NVcmwxMU5yZGk1M3JobVFTSFVDNV9QeFZjNVFkek1mNkMtTUQtU0lhMGJVbzA1NkpGUHdsbzRwRTI5dFZIMWlMVTdON2tFMXZTY1J0czdSZkJmTUxuaFpCYXhFNA?oc=5",
+     "published": "12/3 14:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
     },
     {
      "outlet": "YTN",
@@ -46,60 +59,357 @@
     },
     {
      "outlet": "YTN",
-     "title": "김건희 '매관매직' 징역 5년 확정...총 징역 9년",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWWdBMTNWVUFjb2NVcmwxMU5yZGk1M3JobVFTSFVDNV9QeFZjNVFkek1mNkMtTUQtU0lhMGJVbzA1NkpGUHdsbzRwRTI5dFZIMWlMVTdON2tFMXZTY1J0czdSZkJmTUxuaFpCYXhFNA?oc=5",
-     "published": "12/3 14:31",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "'V0' 막강 영부인의 몰락...말바꾸기·거짓말 안 통했다",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RTTVpSFpjWjFhV0dTY0l6YjROd2NUek9rYjJjMjBMTDJzYjZsaGFSMk5UTHlOMFJJaVR3QjYtYzdjRGNCR3RIUTB6bXBUVVVLSTFhMkNIcWpFcWIwS3c?oc=5",
-     "published": "12/3 14:33",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "대법원, 김건희 '매관매직 사건' 징역 5년 확정 [현장영상+]",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CYlFETzlrYkxJa19wcThmV3VxLXRvYldjSWVjS0N4Q0F0ODJsVnNUbWhaaU83R0I2Z3pleW1RLVVMQWNUaWJXdFpBT2RueEt1ZUZBOThQSjBOOEREeGRReFNvRW5QZUF4VDlZZG90WVZiMFQ1LUE?oc=5",
-     "published": "12/3 11:04",
+     "title": "김건희, '매관매직' 징역 5년 확정...총 징역 9년",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5OXJIZGRtWDluVFo0bmRsNmtMTVdncHJUUWxxT3RxWXZxUkEwY2QtbExEU2Q1VF9rcHRYbHZxM3JhSmNMbHl5Q0cyN2NVUHVVOUtXU3RQNGxwSzVCTFE?oc=5",
+     "published": "12/3 15:44",
      "via": "Google 뉴스 링크(원문으로 이동)"
     }
    ]
   },
   {
-   "title": "구자욱, SSG와 8년 308억 역대 최대 FA 계약",
-   "summary": "조선일보, 한국경제, 연합뉴스 등은 프로야구 자유계약선수(FA) 시장의 최대어로 꼽힌 구자욱이 SSG 랜더스와 8년 총액 308억 원에 계약을 체결하며 KBO 역대 최고액을 기록했다고 보도했다. 조선일보와 연합뉴스 등에 따르면 이번 계약은 계약금 150억 원, 연봉 129억 원, 옵션 29억 원 등으로 구성되었으며, SSG 구단은 2028년 청라돔 개장에 대비한 지속적인 우승 경쟁력 구축을 위해 영입을 추진했다고 설명했다. 삼성 라이온즈 출신으로 올 시즌 타격 2관왕과 한국시리즈 MVP를 차지한 구자욱은 입단식에서 \"프로 입단 이후 15년간 지금의 나를 만들어 준 삼성 구단과 코치진, 동료 선수들, 그리고 한결같은 사랑과 응원을 보내주신 삼성 팬 여러분께 진심으로 감사드린다\"며 소감을 전했고, 야구로 받은 사랑을 환원하기 위해 3억 원 이상을 기부할 계획이라고 밝혔다.",
+   "title": "구자욱 SSG 8년 308억 계약",
+   "summary": "조선일보, 중앙일보, 경향신문 등은 프로야구 FA 시장의 최대어 구자욱이 SSG 랜더스와 8년 총액 308억 원의 역대 최고액 계약을 체결했다고 전했다. 조선일보는 구자욱이 삼성 라이온즈를 떠나는 아쉬움을 전하며 SSG의 청라돔 시대 비전에 동참해 그라운드에서 실력으로 가치를 증명하겠다는 포부를 밝혔다고 보도했다. 경향신문에 따르면 이번 계약은 계약금 150억 원과 연봉 129억 원 등을 포함한 KBO리그 역사상 초대형 규모다.",
    "sources": [
     {
      "outlet": "조선일보",
-     "title": "삼성 우승 주장 구자욱, SSG로… 8년 308억원 역대 최대 계약",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/03/EXYDAGDTHVC7JL5QNPA2QSGVRY/",
-     "published": "12/3 14:35"
+     "title": "308억을 벌게 되면 어떤 기분일까...'야구 재벌' 구자욱 \"영광스럽지만, 무거운 책임감\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/03/GE4WGYRQHFSGKNBSGM4DCYZVMY/",
+     "published": "12/3 20:17"
     },
     {
-     "outlet": "조선일보",
-     "title": "‘진짜 미쳤다’ SSG, FA 최대어 구자욱 잡았다…8년 308억 역대 최대 계약 “지속적인 우승 경쟁력 위해 영입” [공식 발표]",
-     "url": "https://www.chosun.com/sports/baseball/2026/12/03/MIYTQNJZGRRTEZLEHFSDQNRVME/",
-     "published": "12/3 14:35"
+     "outlet": "중앙일보",
+     "title": "삼성 떠나는 구자욱, SSG와 8년 총액 308억원 계약…KBO 역대 최고액 ‘잭팟’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwdmczQkhuOGJCaHZhMmdHd2JGTWdUNUtwTVU3Tno3Q0lpaG01bERXQUhWQ2stNXRFSGd2MVdzZFdhUGNwNjJzaFpKelZJU3JoRE1Da1J3?oc=5",
+     "published": "12/3 14:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "구자욱 ‘308억 SSG행’ 깜짝…“MLB 대신 KBO 최고액” 日도 주목",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wV25lc0tYVV9UOWtWaFNzNTZ1Q1VYU3FPVFVITjNqUGZkR2dNY3dhRWZKRmpHakNabGUwS2hkeGZuR2NoU2s2LVo5NEMyZWxUaVFpc2dn?oc=5",
+     "published": "12/3 16:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "SSG 구자욱의 작별인사…“15년 사랑받은 삼성 떠나기 쉽지 않았다, 평생 잊지 못할 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SbjBqM3ZiMEVvbFBuZExNcjhBSmhzU1BsYXBpWjhBcS1RZGtOSjlIeUpEQUR6bjBRaGtnSWlwNzlkVG1DemFJQlNQR2ZCaUc4X0lKQWhn?oc=5",
+     "published": "12/3 15:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "구자욱, FA 최고 대박…‘8년 308억’에 SSG행",
+     "url": "https://www.khan.co.kr/article/202612032010015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 20:10"
     },
     {
      "outlet": "한국경제",
-     "title": "미국행 접은 구자욱…'마곡에 집 샀다' 소문에 입 열었다",
-     "url": "https://www.hankyung.com/article/2026120373417",
-     "published": "12/3 14:17"
-    },
-    {
-     "outlet": "연합뉴스",
-     "title": "구자욱, SSG와 8년 총액 308억원 FA 계약…KBO 역대 최고액",
-     "url": "https://www.yna.co.kr/view/AKR20261203130100007",
-     "published": "12/3 14:36"
+     "title": "구자욱, SSG와 8년 308억 계약…KBO 역대 최고액",
+     "url": "https://www.hankyung.com/article/2026120382621",
+     "published": "12/3 18:16"
     }
    ]
   },
   {
-   "title": "대법원, 김성태 대북송금 뇌물 혐의 '공소기각' 파기 환송",
-   "summary": "중앙일보, 경향신문, 한국경제, YTN 등은 대법원이 김성태 전 쌍방울 그룹 회장의 대북송금 관련 뇌물공여 혐의에 대해 1심의 공소기각 판결을 파기환송한 원심판결을 확정했다고 보도했다. 경향신문 등에 따르면 공소청은 1심 선고 직후 쌍방울의 대북송금이 이재명 대통령을 위한 제3자 뇌물에 해당한다고 보고 뇌물공여 혐의로 추가 기소했으나, 1심은 이를 이중기소로 보아 공소기각 판결을 내렸었다. 그러나 2심과 대법원은 외국환거래법 위반죄와 뇌물공여죄가 입법 목적과 범죄 주체 등이 달라 법률적으로 다른 행위에 해당하므로 이중기소에 해당하지 않는다고 판단했다. 이에 따라 해당 사건은 1심 법원인 수원지법으로 내려가 다시 재판을 받게 되었다.",
+   "title": "태권도 북한 유네스코 단독 등재",
+   "summary": "조선일보, 경향신문, YTN 등의 보도에 따르면 유네스코 무형유산보호협약 정부간위원회는 중국 샤먼에서 열린 제21차 회의에서 북한의 전통무술 태권도를 인류무형유산 대표목록에 단독 등재했다. 경향신문은 우리 정부가 추진하려던 남북 공동 등재는 절차적 미비와 남북관계 경색 등으로 무산되었으며, 국가유산청이 향후 한국 태권도의 단독 또는 확장 등재를 추진하겠다는 입장을 밝혔다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "태권도, 北 인류무형유산 됐다... 남북 공동 등재 무산",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/RNRM6RAY6ZHVNNYFE34DP3VKOY/",
+     "published": "12/3 16:11"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "북한, 태권도 유네스코 단독 등재…‘남북 공동’ 무산",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rSGpIUXBGTEZuV0JBMEt6NkVGQk5WSFhzeVI0Um16X2pBbHRwWXlWdEpPdDF2NHFROEY0ZGlEcUF5TmgxMDZkam1ITVQwVmFKaGhlRDB3?oc=5",
+     "published": "12/3 12:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "북한 태권도, 유네스코 단독 등재",
+     "url": "https://www.khan.co.kr/article/202612032031015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 20:31"
+    },
+    {
+     "outlet": "YTN",
+     "title": "북한, 태권도 인류무형유산 단독 등재...남북공동 무산",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xR3lOWjhHOS1ndVkxYTQ0eTdtYWxCaDdVUnhKWi1QUW1OLVo2NDJ6MVd0TVFBbElrc3ZaczM4a3BFb095TlBwYk1qVVFSaE9NYkwtblpqc2ktU3ltbERGRTk5ckFIa3ZxdXJLRDI3Zw?oc=5",
+     "published": "12/3 18:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "한준호 후보자 원광보건대 졸업 누락 사과",
+   "summary": "조선일보, 한국경제, 연합뉴스 등은 한준호 행정안전부 장관 후보자가 인사청문요청안에 연세대 편입 전 원광보건대 졸업 이력 및 증명서를 누락한 사실이 드러나 공식 사과했다고 보도했다. 후보자 측은 최종 학력만 제출하는 것으로 오인하여 발생한 착오라고 해명했으며, 국회의 추가 자료 제출 요구에 성실히 임할 방침인 것으로 전해졌다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘연대 원주캠퍼스 편입’ 한준호, 보건대 졸업 이력은 제출안해",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/03/OI5BYSLHHBHKZGXCUA3PTG3GVU/",
+     "published": "12/3 20:24"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“최종 학력만 내면 되는 줄” 한준호 행안장관 후보자, 원광보건대 졸업 누락 사과",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/03/MFSGCOBXMNRDONZSHBTDCNDEGA/",
+     "published": "12/3 20:06"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「最終学歴だけでよいと」ハン・ジュンホ行政安全部長官候補、円光保健大卒業漏れ謝罪",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/03/SWXUJWG7J5BBVP54RSYJMHES3I/",
+     "published": "12/3 20:06"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "한준호 \"연세대 편입 전 원광보건대 졸업 누락…국민께 사과\"",
+     "url": "https://www.hankyung.com/article/2026120384327",
+     "published": "12/3 19:30"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한준호 \"인사청문요청안에 원광보건대 졸업증명서 누락…사과\"",
+     "url": "https://www.yna.co.kr/view/AKR20261203184800530",
+     "published": "12/3 18:19"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호 후보자 \"원광보건대 졸업 이력 누락 사과\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qc3FZSWZXb2hYdjlpek8zSW9VbVhsRmRzNGdwUkxjenMzZ1pldk5scGZXMXFQQ1p5Q2J3RnVGM0dVa0lHenVfSlViVUlpcDVPNThZcTVYcHdzaVQxQXc?oc=5",
+     "published": "12/3 19:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "AI 부정행위 세무사 수석 구속영장 기각",
+   "summary": "조선일보, 경향신문, 연합뉴스 등에 따르면 생성형 AI와 초소형 전자기기를 이용해 세무사 시험에서 부정행위를 저질렀다고 자수한 수석 합격자 한모 씨에 대한 구속영장이 서울중앙지법에서 기각되었다. 법원은 한 씨가 범행을 자수하고 수사에 성실히 임한 점 등을 들어 증거 인멸이나 도주 우려가 낮다고 판단했다. 한편 한 씨는 초소형 카메라와 이어폰 등을 동원해 답안을 조작한 혐의를 받고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[속보] AI 부정행위 ‘세무냥이’, 구속영장 기각",
+     "url": "https://www.chosun.com/national/court_law/2026/12/03/B5OVIOG6TJEVTJMGIWIBZOCTCE/",
+     "published": "12/3 20:13"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘AI 부정행위 자수’ 세무사시험 수석 구속영장 기각…“증거인멸 염려 적어”",
+     "url": "https://www.khan.co.kr/article/202612032034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 20:34"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261203051351004",
+     "published": "12/3 20:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\"",
+     "url": "https://www.yna.co.kr/view/AKR20261203193200004",
+     "published": "12/3 20:09"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'AI 부정행위' 세무사 수석합격자 구속영장 기각",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vaXlKTGF4WW1EcDNnWFFQTDkzdU4zYU90NjhMeUY5eGRPZkpTYk1qU3JKb1lYN0lYSmlBYU1uNHZtdFg4X0pkSWM3UV8tZWkzYS1rYmdhRDZpVlN5MXc?oc=5",
+     "published": "12/3 20:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "태안 침몰 해광호 조타실 실종자 수색",
+   "summary": "조선일보, 경향신문, 연합뉴스 등은 충남 태안 격렬비열도 인근 해저에서 침몰한 어선 해광호의 수중수색 결과, 선체의 조타실이 사라지고 좌현 중앙에서 선미 쪽으로 화재 흔적이 발견되었다고 보도했다. 해경은 선내 격실의 천장이 열려 있고 생활용품이 떠다니는 것을 확인했으나, 승선했던 실종 선원 7명은 아직 발견하지 못해 추가 조사를 이어가고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "해저서 침몰 어선 찾았지만…조타실 사라지고 7명 오리무중",
+     "url": "https://www.chosun.com/national/incident/2026/12/03/Y2TTDABQBFGJFJZZMDKKH3RYRU/",
+     "published": "12/3 19:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "泰安沖の海底でヘグァン号発見、操舵室なく7人不明",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/03/72VA7D37CRDODFDZM7LT6WQRU4/",
+     "published": "12/3 19:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "해광호 선체 수색했지만 실종자는 없었다···선체서 화재 흔적",
+     "url": "https://www.khan.co.kr/article/202612031927001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 19:27"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "태안 침몰 해광호, 조타실 사라져…격실 천장 열리고 그을음",
+     "url": "https://www.yna.co.kr/view/AKR20261203191900063",
+     "published": "12/3 19:40"
+    },
+    {
+     "outlet": "YTN",
+     "title": "태안 침몰 해광호 선체 그을음...조타실 사라져",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51MEh1ZlB3WXA1eENIeVB2WWZ6d2pWeV9Wb1hrNm1BLVhnRFEybF9WSVJoa09MLVBFUDFEZjNHclFraWYxVU1wZzRHWlo0T0FpVXZVSGluYW5Yd3RJaEE?oc=5",
+     "published": "12/3 19:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "DL이앤씨 이해욱 회장 업무지시 배제 대책",
+   "summary": "경향신문과 연합뉴스 등은 DL이앤씨가 이해욱 DL그룹 회장의 심야 직원 소집 등 '갑질' 논란 이후 이사회를 열고 조직관리 쇄신책을 발표했다고 전했다. 이사회는 앞으로 회장의 임직원 직접 업무 지시를 금지하고 대표이사를 거치도록 하겠다고 밝혔으나, 논란의 당사자인 이 회장의 직접적인 사과나 책임 있는 조치가 빠져 진정성에 대한 비판이 제기되고 있다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] DL이앤씨 “대표이사 통해서만 임직원 업무지시”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkanJfdFJaOHoxenpKdXJNakhkbktKdFdkajljQVJRN3FQLUl6dGhIZ0FBQ1VnMzdMR0tuNGNSaUhOZjNzNHBYai1RbWxaampPY2pybUZB?oc=5",
+     "published": "12/3 09:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘갑질’ DL 이해욱, 직접 사과는 없고 대책도 핵심 빠져",
+     "url": "https://www.khan.co.kr/article/202612032026005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 20:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "갑질 의혹 당사자 DL회장 사과 빠진 대응책…\"진정성 의심\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261203069952003",
+     "published": "12/3 18:52"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 DL이앤씨, 이해욱 회장 직접 업무지시에서 배제",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WMmIxSTlQdEtHYVo3eWh2d0NwY3Rpd0ZYSGVXc3pSRXY3eTJGTVBzTEJmZUNNRkRKNGRGMnZjc1VJbmRSaWlaRnhkZlR3SXFFSDI5WW5iRHR0WTN1V0E?oc=5",
+     "published": "12/3 09:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"이해욱 공화국·모두 한통속\"...대책 발표에도 직원들은 '분노'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BSkFVd1NldWNQY0lkZHBWZm05bU1WODRlTGd6bXZROFoxQ3d3XzBvMFIyNUo1WjUyTm5qWC1nMFJUbTRsYXFjdnhKV2N5QWFxelBsMjB2dUdTYWJuY2c?oc=5",
+     "published": "12/3 16:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'형식적 사과'조차 없는 이해욱...여전한 오너리스크",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UUEFUQkFXNzljZVJ1bl82NUJwWHMwWk9sWDRXdmYyV0dmNVRLNDJQRzNfTnkwWE91N2FIRnluc1h0VGw5REQ1RVRYbVZkWGxhcFZ1ZEM1bWZTUXRxdTNZcS05RjMza3U1eWpRSDRhWmdodEtNbGc?oc=5",
+     "published": "12/3 18:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] DL이앤씨, 이해욱 회장 직접 업무지시에서 배제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwSHF5SjQzM1J6T291YjZtcEpBbkl2SGpQMWI5MXhiMjY0alE0N0VHbnJpQS1kTG1LVTJfV2Y2RTVvalBxOUk3MndaZHBwRE9VUlJnM2xrNTVjQ0ZhZEJCWVlneGxYM0M5TG5CeklnMA?oc=5",
+     "published": "12/3 09:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "비상계엄 2년 및 국민주권의 날 기념식",
+   "summary": "조선일보는 12·3 비상계엄 2주년 기념식에서 이기인 개혁신당 비대위원장이 이재명 대통령에게 조희대 대법원장 탄핵 반대를 직접 요구했으나 거절당했다고 보도했다. 이 위원장은 단식 농성을 이어가며 법치주의 수호를 주장했고, 이 대통령은 내란 가담자 처벌과 제도적 개혁의 필요성을 강조한 것으로 전해졌다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“대법원장 탄핵 반대해달라” 이기인에 李 “이런 데서 하는 얘기 아냐”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/03/MJSWMNZRGE4TGOBXMZRGKNDCGE/",
+     "published": "12/3 20:27"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "이기인 “대법원장 탄핵 반대해달라” 요구에 李대통령 “이런 데서 하는 얘기 아냐”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/03/LPOEWA2IUFBRDNDQ2AMZVJCIOI/",
+     "published": "12/3 20:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "イ・ギイン氏「大法院長弾劾反対を」李大統領「ここでする話ではない」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/03/KVNFXI6QMFD3FHLPS7OHIMLSNQ/",
+     "published": "12/3 20:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "반성 없는 윤석열 “대적 세력 다스려달라”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/03/NIHLHTL7GFBLZPFMOK2MG2HWBU/",
+     "published": "12/3 14:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「非常戒厳は正当だった」宣布から2年、国会前で擁護集会",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/03/XWJTM5O7WVCMVOU5PSAKTGOQO4/",
+     "published": "12/3 19:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "계엄 2주년에도 “비상계엄은 정당했다”… 국회 앞 계엄 옹호 집회",
+     "url": "https://www.chosun.com/national/national_general/2026/12/03/O3UHWUNOIFC7JJ3MANRJZ2CWKM/",
+     "published": "12/3 19:55"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "尹, 계엄 2년에 옥중기도문 공개…“대적세력 다스려달라”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbEtXREVUUHNKS1pONkxrbW8xQzJuNUZYYjQ1WXltSEVxV0dpSnVWdEtwdHBKbEFsenJOaGdsa3RFdVNrVmYyOGxxLUJ2cWgyMDU4NmlB?oc=5",
+     "published": "12/3 14:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[시론]민주주의 구했는데, 다시 구하라?",
+     "url": "https://www.khan.co.kr/article/202612031957035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 19:57"
+    }
+   ]
+  },
+  {
+   "title": "현대차 울산 전기차 공장 준공",
+   "summary": "경향신문, 한국경제 등은 현대자동차가 울산공장 내 옛 주행시험장 부지에 연간 20만 대 생산 규모의 울산EV공장을 준공하며 30년 만에 국내 신공장을 가동했다고 보도했다. 경향신문은 정의선 회장이 준공식에서 전동화 전환의 이정표이자 협력업체와의 상생을 강조했으며, 신공장에는 서로 다른 소재를 접합하는 신기술과 협동로봇 등 첨단 공정이 도입되어 제네시스 GV90 등을 양산하고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "‘신기술 집약’ 신공장서…현대차, 전동화 미래 ‘시동’",
+     "url": "https://www.khan.co.kr/article/202612032025015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/3 20:25"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "GV90 직접 올라타더니 \"너무 좋다\"…한성숙 총리도 '감탄' [영상]",
+     "url": "https://www.hankyung.com/article/202612038391H",
+     "published": "12/3 19:43"
+    },
+    {
+     "outlet": "YTN",
+     "title": "30년 만의 자동차 공장...국산 전기차, 정부 지원에 탄력?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qMGU2V1VEYW9TMVR5bzRlUnloVnVaNmJ5cndNN1dFeDM3MmY3SEp0MFlxZlV6Y0lkRGdLT1lPMTYtcUVUMjJ1WDY3U3c5MjdQM3VtUFluZzVkaXZ2RzJjcTZraTh0OFpLbVNrNU1IU0o3MEV6VXc?oc=5",
+     "published": "12/3 18:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "현대차, 울산 전기차 공장 준공식...30년 만의 신공장",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VV3ItbnNsMG5WTlhabk04Y1VOVlBsc1ZtTlJCUDBqRlNRYVVpRFlFcUtsUTlZYmNzOUJYcDRQeFl1MF8xZzd4Z1FrUDRyQmE1SFFfZTJFT3MwR2ozSEVHb0xmZzVpVkViNVk0Wk1qeUJ2dzN3dUE?oc=5",
+     "published": "12/3 15:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "정의선 회장 \"세액공제 혜택 소비자에게...협력업체와 상생\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUEc1SmQ1WE12QnVIT3h3cUNEaWFkeFFuV3ZMdzNGMVZLbTVOcldWdlpUMmo4a0EwOG5UOTI3cHFLUEdFTGItLTRDNlVtNmF1LVY5WldjYVdpU0FZRVE?oc=5",
+     "published": "12/3 18:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "title": "대법원 김성태 대북송금 뇌물 공소기각 파기",
+   "summary": "중앙일보와 YTN은 대법원이 김성태 전 회장의 '대북송금 뇌물' 혐의에 대해 원심의 공소기각 결정을 파기하고 사건을 1심 법원으로 돌려보냈다고 보도했다. 대법원은 해당 혐의가 이중기소에 해당하지 않는다고 판단했으며, 이번 판결이 향후 관련 특검 수사에 미칠 영향에 관심이 모아지고 있다.",
    "sources": [
     {
      "outlet": "중앙일보",
@@ -116,18 +426,6 @@
      "via": "Google 뉴스 링크(원문으로 이동)"
     },
     {
-     "outlet": "경향신문",
-     "title": "[속보]대법, 김성태 대북송금 뇌물 혐의 “이중기소 아니다”···다시 1심 재판으로",
-     "url": "https://www.khan.co.kr/article/202612031137001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "published": "12/3 11:37"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "[속보] 대법, 김성태 '대북송금 뇌물' 공소기각 파기 확정…1심 다시",
-     "url": "https://www.hankyung.com/article/2026120369867",
-     "published": "12/3 11:35"
-    },
-    {
      "outlet": "YTN",
      "title": "[속보] 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PNHNoTG9Qc1BNX01VU0FGTjN0Y1ZtVjEyNFBFU3NuMDFneUg4UVAtLTFWV1NnOVRqSWREQlJDVnhibTlQRklxNkxjbmxld05QU0lzWkR6VzlSZERQcmNpVERMa0Eya2xmbVlsR1FaVQ?oc=5",
@@ -136,331 +434,24 @@
     },
     {
      "outlet": "YTN",
-     "title": "속보 대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52cWZYVE5TamJIOE9IQXo1YkxhSFM4ekRYT3JpdGx4UXVyN1pQekozUHg4SXlRUE1nUlZTUmtkdkNZLWJhVDM0Z3p4bXpVMDdzdmx2dmRxNTVZcXAxR3QwOUJUTUxLekpxMEdHRlpFeWdic3UwZUE?oc=5",
-     "published": "12/3 11:46",
+     "title": "\"대북송금, 이중기소 아니다\"...조작 특검 수사 영향은?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12S2o2T05RNXVSRDExb2MwMzk5VE1YaHhzUTNBMHZkU2N6dHZlaUtaS0hrRUR5d2VFV05PRkV2cHFoZDdKZzVmWGNSYU5FcFN2MjR3bThVcU1oV2lUNnk3SmZtaldfcDB3TlFyaGtzRQ?oc=5",
+     "published": "12/3 16:44",
      "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "대법, 김성태 대북송금 뇌물 혐의 '공소기각' 파기",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vcXNwaUhSQ1lacjlkUHNvU2l5Wmg1ck9TMms5c3lKZGd6T0l5ZjRoY0tSSFlYaUFuMFVEU2pVelMta2RnajhpOGZLcHVOX0ZnU3ladFdadWxFa19Fb0xDVWxjRk9raXJHZm1FcUFpaG1IaWVKT0E?oc=5",
-     "published": "12/3 11:46",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "대법 \"쌍방울 대북송금 뇌물죄 '이중기소' 아니다\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTzE1MGpWVWhnQzJOdDliY04xWVVLSTBmTzRkZTZiaDFERDlVT0hhc3hGREFQVzRxXzBudGk4V0NzU0dScFhsMXRxeHgtYmdGVGpJY0dzMkxQb21xNXVWTk1VYWhmcVlKa2FKQzN4dGF2b1piZXc?oc=5",
-     "published": "12/3 12:31",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    }
-   ]
-  },
-  {
-   "title": "북한 태권도 유네스코 인류무형유산 단독 등재",
-   "summary": "중앙일보, 경향신문, 한국경제, YTN 등은 북한의 태권도가 유네스코 인류무형유산 대표목록에 단독 등재되었다고 보도했다. 경향신문에 따르면 유네스코 무형유산보호협약 정부간위원회는 중국 샤먼에서 열린 제21차 회의에서 '조선민주주의인민공화국의 전통무술-태권도'의 등재를 결정했다. 이로써 북한은 아리랑, 김치 담그기, 씨름 등에 이어 여섯 번째 인류무형유산을 보유하게 되었다. 한국 정부는 그동안 남북 공동등재를 추진해 왔으나 북한의 호응을 얻지 못했고, 올해 3월 단독 신청서를 제출했으나 북한이 먼저 단독 등재되면서 남북 공동등재는 무산되었다. 전문가들은 이번 등재가 태권도의 기원이나 종주국 지위를 판정하는 것은 아니며, 대표목록은 나라마다 전승 방식에 따라 각각 등재할 수 있는 제도라고 설명했다.",
-   "sources": [
-    {
-     "outlet": "중앙일보",
-     "title": "[속보] 북한, 태권도 유네스코 단독 등재…‘남북 공동’ 무산",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rSGpIUXBGTEZuV0JBMEt6NkVGQk5WSFhzeVI0Um16X2pBbHRwWXlWdEpPdDF2NHFROEY0ZGlEcUF5TmgxMDZkam1ITVQwVmFKaGhlRDB3?oc=5",
-     "published": "12/3 12:40",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "경향신문",
-     "title": "북한 태권도, 유네스코 인류무형유산 단독 등재",
-     "url": "https://www.khan.co.kr/article/202612031247001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "published": "12/3 12:47"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "'국기' 태권도, 북한에 먼저 뺏겼다…유네스코 단독 등재",
-     "url": "https://www.hankyung.com/article/202612037308H",
-     "published": "12/3 14:11"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "태권도, 北 인류무형유산 됐다…남북 공동 등재 무산",
-     "url": "https://www.hankyung.com/article/202612037189i",
-     "published": "12/3 14:06"
-    },
-    {
-     "outlet": "YTN",
-     "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...남북공동 무산",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUakFHTVR4T0ExVFlwWlR6Sl9Jci1rV05oRnJxOGUxdjBpX0ZBb0N5OFQwbTZLWmJIZUdyVUlHRFNKSTVsZ1kxM29BRVZtUTNRdUExd3pDN2IyWFFjM1E?oc=5",
-     "published": "12/3 14:25",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "북한, 태권도 유네스코 인류무형유산 단독 등재",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbzNUQmxKbG92b3JLOUhSc2ZIaV9pSmNEaU42R3ozb1lOekV3cDhFMWI3RWhZSXZCQ3liTWRWSEdncXNlMjZwaS1xdVJOT1NObTZsTHVhQXl0aVZRWDg3anUycjVON3VMY1NvaTNDZEN5aVhseGc?oc=5",
-     "published": "12/3 13:20",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    }
-   ]
-  },
-  {
-   "title": "윤석열 전 대통령 계엄 2주기 옥중 기도문 공개",
-   "summary": "조선일보, 중앙일보, 한국경제 등은 12·3 비상계엄 선포 2년을 맞아 윤석열 전 대통령의 옥중 기도문이 공개되었다고 보도했다. 조선일보 등에 따르면 윤 전 대통령 측 법률대리인단이 공개한 기도문에서 윤 전 대통령은 \"대적 세력을 다스려달라\"며 주님을 대적하는 세력의 척결을 호소하는 메시지를 전했다. 언론들은 이번 옥중 메시지가 계엄 선포 2주기를 맞아 나라의 근본이 무너지고 존망의 위기에 처했다고 주장하며 지지층 결집과 현 상황에 대한 정치적 입장을 우회적으로 드러낸 것으로 풀이했다.",
-   "sources": [
-    {
-     "outlet": "조선일보",
-     "title": "[속보] 尹, “대적 세력 다스려달라”…계엄 2년에 옥중기도문",
-     "url": "https://www.chosun.com/national/court_law/2026/12/03/NIHLHTL7GFBLZPFMOK2MG2HWBU/",
-     "published": "12/3 14:19"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "【速報】ユン前大統領、戒厳2年で獄中祈祷文「敵対勢力を治めて」",
-     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/03/F7CCKIFIPZGAPAH3EFXYNNTJHI/",
-     "published": "12/3 14:19"
-    },
-    {
-     "outlet": "중앙일보",
-     "title": "[속보] 尹, 계엄 2년에 옥중기도문 공개…“대적세력 다스려달라”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbEtXREVUUHNKS1pONkxrbW8xQzJuNUZYYjQ1WXltSEVxV0dpSnVWdEtwdHBKbEFsenJOaGdsa3RFdVNrVmYyOGxxLUJ2cWgyMDU4NmlB?oc=5",
-     "published": "12/3 14:15",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "[속보] 尹, 계엄 2년에 옥중기도문 공개…\"대적세력 다스려달라\"",
-     "url": "https://www.hankyung.com/article/2026120373607",
-     "published": "12/3 14:17"
-    }
-   ]
-  },
-  {
-   "title": "서울 아파트값 95주 만에 하락 반전",
-   "summary": "조선일보, 경향신문, 한국경제, 연합뉴스 등은 서울 아파트 매매가격이 2년 8개월여 만에 하락세로 돌아섰다고 보도했다. 연합뉴스 등에 따르면 한국부동산원이 발표한 주간 아파트 가격 동향에서 서울 아파트 매매가격은 전주 대비 0.01% 하락하며 2024년 3월 이후 140주 만에 약세로 전환했다. 하락세는 강남 3구(강남·서초·송파구)를 중심으로 시작되어 마포·용산·성동구 등 주요 지역으로 확산되었으며, 서울 25개 자치구 중 10곳에서 하락 또는 보합세가 나타났다. 전문가들은 세제 개편에 따른 보유세 및 양도세 부담 증가 우려와 대출 규제 및 금리 인상 기조가 겹치면서 매수 심리가 위축되고 관망세가 이어진 것이 하락 반전의 원인이라고 분석했다.",
-   "sources": [
-    {
-     "outlet": "조선일보",
-     "title": "서울 아파트값 95주 만에 하락 전환…‘마용성’ 모두 마이너스",
-     "url": "https://www.chosun.com/economy/real_estate/2026/12/03/SUEN7MC7OFGUHJQNBL76ZVTPSE/",
-     "published": "12/3 14:00"
-    },
-    {
-     "outlet": "경향신문",
-     "title": "서울 아파트값 95주 만에 하락 반전···마포구 하락 전환 등 10개 자치구서 하락·보합",
-     "url": "https://www.khan.co.kr/article/202612031400001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "published": "12/3 14:00"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "서울 아파트값 95주 만에 꺾였다…강남 '급급급매'까지 속출",
-     "url": "https://www.hankyung.com/article/2026120366196",
-     "published": "12/3 14:00"
-    },
-    {
-     "outlet": "연합뉴스",
-     "title": "서울 아파트값 하락 추세로 이어지나…금리·대출 등 변수",
-     "url": "https://www.yna.co.kr/view/AKR20261203130800003",
-     "published": "12/3 14:46"
-    }
-   ]
-  },
-  {
-   "title": "DL이앤씨, 이해욱 회장 직접 업무지시 배제",
-   "summary": "중앙일보와 YTN 등은 DL이앤씨가 이해욱 회장의 직접적인 임직원 업무지시를 배제하고 대표이사를 통해서만 업무 지시가 이루어지도록 조직 운영 방식을 바꿨다고 보도했다. YTN은 이번 조치가 그간 논란이 되었던 '갑질' 경영 관행을 개선하기 위한 차원에서 단행된 것이라고 전하며, 사과 표명이 빠진 '반쪽짜리' 쇄신에 그쳤다는 지적도 함께 제기되고 있다고 보도했다.",
-   "sources": [
-    {
-     "outlet": "중앙일보",
-     "title": "[속보] DL이앤씨 “대표이사 통해서만 임직원 업무지시”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkanJfdFJaOHoxenpKdXJNakhkbktKdFdkajljQVJRN3FQLUl6dGhIZ0FBQ1VnMzdMR0tuNGNSaUhOZjNzNHBYai1RbWxaampPY2pybUZB?oc=5",
-     "published": "12/3 09:09",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "속보 DL이앤씨, 이해욱 회장 직접 업무지시에서 배제",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WMmIxSTlQdEtHYVo3eWh2d0NwY3Rpd0ZYSGVXc3pSRXY3eTJGTVBzTEJmZUNNRkRKNGRGMnZjc1VJbmRSaWlaRnhkZlR3SXFFSDI5WW5iRHR0WTN1V0E?oc=5",
-     "published": "12/3 09:14",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "DL이앤씨, '갑질' 이해욱 직접 업무지시 배제...사과 없는 '반쪽'",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWFhBQk9Sb0xjZ2lMVFFrbEZTQ1pvd2tTS2pDanZDZk9OWVN2OFVFQ2ZQdnJpUDJUYzEyemNMSlpyTTFzTzdaN1NIanVsdENkVGhHYkFMWUdNU1BiTWpDaEN3VGM2aXFlOGgyWmxfZVM4bnR4QkE?oc=5",
-     "published": "12/3 12:14",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "DL이앤씨 \"본사 근로감독 시 면담 보고 의무 없어\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fRUpYSWwxQ3FvdENFQS1SZ1hBbjJGUGt4b0M2SFhmUHdLQkhwbm5xczVBeUdxZVhwd18wbzkxN2hOVHJCUV9VTGtNYXFvU2xuNjhmWkxUT3NNcVNENllVNmtzMy1tVnlzVHU0Mnh5MjNZaDVQa0E?oc=5",
-     "published": "12/3 13:50",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "[속보] DL이앤씨, 이해욱 회장 직접 업무지시에서 배제",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwSHF5SjQzM1J6T291YjZtcEpBbkl2SGpQMWI5MXhiMjY0alE0N0VHbnJpQS1kTG1LVTJfV2Y2RTVvalBxOUk3MndaZHBwRE9VUlJnM2xrNTVjQ0ZhZEJCWVlneGxYM0M5TG5CeklnMA?oc=5",
-     "published": "12/3 09:14",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "'이해욱 갑질' DL이앤씨, 오전 9시 이사회 논의 결과 발표",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84emxsUjRaX0VWamRVNUpsRHNJd21uc2NiV0RzMy10a002a2plb3NDY2NXam1UQmJvbHNvTFhVdUdyR2NvYTRhSGJQSTRPNy1YemV1cUdmYU83dFlDQ29VR1hzSGVXVHB3WGFwdHU5TlRXOHMyWEE?oc=5",
-     "published": "12/3 08:35",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "DL이앤씨 \"본사 근로감독 시 면담 보고 의무 없어\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BRkVCb2xGc1lpSEJJbTZwblNzeGs5VFlFUXlfLTdRNjlqTHo4WWFPNWJIZkdRRDRQNEJGeVZoMEp3elhlWjlROWhjZ3RjUzRxRFZmanJFQjk3YnU3NTB3ZnNpSDJJSFU0c1c1d3Z4emQ4THhBa1E?oc=5",
-     "published": "12/3 12:35",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    }
-   ]
-  },
-  {
-   "title": "세종 중학교 흉기 난동 사건",
-   "summary": "경향신문, 한국경제, YTN 등은 세종시의 한 중학교에 무단으로 침입해 교직원들에게 흉기를 휘둘러 사상자를 발생시킨 30대 남성 A씨가 범행 당일 새벽 택배기사 복장으로 위장해 학교에 잠입했던 것으로 드러났다고 보도했다. 경향신문 등에 따르면 전직 세종시교육청 공무원인 A씨는 집을 나설 때부터 택배원 차림이었고, 가방 등에서 추가 흉기가 발견되어 사전에 범행을 치밀하게 준비한 것으로 파악됐다. 경찰 조사 결과 A씨는 과거 학교 행정실 직원인 B씨를 스토킹한 혐의로 송치되어 사건 발생 일주일 전에 파면되었던 것으로 확인되었으며, 경찰은 대주 주거지 압수수색을 통해 유서 성격의 문서와 범행 관련 검색 기록을 확보하는 한편 정확한 범행 동기와 경위를 수사하고 있다.",
-   "sources": [
-    {
-     "outlet": "경향신문",
-     "title": "“택배기사 차림으로 학교 침입”···세종 중학교 흉기난동범, 소지품서 흉기 추가 발견",
-     "url": "https://www.khan.co.kr/article/202612031128001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "published": "12/3 11:28"
-    },
-    {
-     "outlet": "한국경제",
-     "title": "세종 흉기난동범 수법 보니…택배기사 옷 입고 박스에 흉기 숨겨",
-     "url": "https://www.hankyung.com/article/2026120369647",
-     "published": "12/3 11:44"
-    },
-    {
-     "outlet": "YTN",
-     "title": "[속보] 택배기사 복장으로 상자에 흉기 넣고 중학교 침입",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zcGQ5a015OFB4SGxTNVF3Y2lnWWxXSUVJbDRPWEVOUFJwYzdjMW5sRUktcENSa3hTSzRHc0hUV3ExdFptbkFlSG9kQjNBLTl0U1JwejFWaUJqMGFuZkM5aFNxc1A4NlpueG5XTEFyOA?oc=5",
-     "published": "12/3 11:27",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "집 나설 때부터 택배 기사로 위장...흉기 미리 검색",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZWxEVzVmOGEwZ2ZfT1ZFTWFCV0hURy1VRDZhSEdKUVcxSTZ5dE9sZFp2MWdLZXhLR29lWktlUjZQN1FZeHI2ekZJa3BXbmdENjFVb1V1dGRiUUJrdGc?oc=5",
-     "published": "12/3 13:41",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    }
-   ]
-  },
-  {
-   "title": "국제법관협회, 조희대 대법원장 탄핵 추진 중단 촉구",
-   "summary": "조선일보, 중앙일보, YTN 등은 전 세계 약 100개국 판사 단체가 가입한 국제법관협회(IAJ)가 대한민국 야권의 조희대 대법원장 탄핵 추진 즉각 중단을 촉구하는 성명을 발표했다고 보도했다. 조선일보 등에 따르면 IAJ는 판결 내용이나 의견 차이를 이유로 판사를 탄핵하는 것은 사법부의 독립과 법치주의를 심각하게 훼손하는 행위라고 경고하며, 논란이 되는 법왜곡죄 역시 판사들에 대한 보복 수단으로 악용될 위험이 크다고 우려를 표명했다.",
-   "sources": [
-    {
-     "outlet": "조선일보",
-     "title": "국제법관협회 “조희대 대법원장 탄핵 즉각 중단해야”",
-     "url": "https://www.chosun.com/national/court_law/2026/12/03/Z4JXJPONMVGKHPQK5DD56XGMB4/",
-     "published": "12/3 14:22"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "国際裁判官協会「チョ・ヒデ大法院長弾劾、直ちに中止を」",
-     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/03/NMTNLXA75JHWJIDTQIWDQAVXJU/",
-     "published": "12/3 14:22"
-    },
-    {
-     "outlet": "중앙일보",
-     "title": "국제법관협회 “조희대 대법원장 탄핵 즉각 중단해야…사법 독립 위협”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydzE1MzVGQnZnSGJIOWNfNDdnWWRaWUlvdGlvQlFlUEhEcDVUVkt1V1ZFOTRPMEMyTi1FYkJrZjQ3VDlxZE9mVlJGZldGQTNpQnNHNXJ3?oc=5",
-     "published": "12/3 12:53",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    },
-    {
-     "outlet": "YTN",
-     "title": "국제법관협회 \"대법원장 탄핵 추진 즉각 중단해야\"",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JbnlEZEttSGNYbFFYWklDUmkxdXp2Rm1MQ3dhbVhlblpOODFFQm9IVTc3LUVrX2U4d3VZRmZYWUxpTGZETVVnVjJVY0lpc2FYYVdQd21obHFBVnoxVmc?oc=5",
-     "published": "12/3 14:08",
-     "via": "Google 뉴스 링크(원문으로 이동)"
-    }
-   ]
-  },
-  {
-   "title": "SK그룹, 2027년 정기 임원 인사 및 조직 개편 단행",
-   "summary": "조선일보 등은 SK그룹이 미래 성장 동력 확보와 리스크 관리 강화를 위해 대규모 조직 개편과 정기 임원 인사를 단행했다고 보도했다. 조선일보에 따르면 최태원 회장의 장녀인 최윤정 바이오팜 전략/AX부문장이 그룹 최고 의사결정 기구인 수펙스추구협의회에 합류하며 경영 전면에 나서게 되었다. 아울러 SK이노베이션은 경영진의 46%를 교체하고 1980년대생 임원 11명을 대거 발탁하는 파격적인 세대교체를 단행했으며, SK주식회사도 리밸런싱 전담 태스크포스(TF)를 정규 조직화하여 투자 관리 기능을 강화하는 등 그룹 전반의 체질 개선에 나섰다.",
-   "sources": [
-    {
-     "outlet": "조선일보",
-     "title": "SK㈜, 투자 컨트롤 타워 강화…리밸런싱 전담 TF, 정규 조직화",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/03/GBSTIOJWMVSTANZQHE2TGOBTGU/",
-     "published": "12/3 14:53"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "SK 임원 인사, 최태원 장녀 최윤정 그룹 경영 합류",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/03/6EZ2QP7IJNC6POP5B3MDBECCFY/",
-     "published": "12/3 13:54"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "SK이노베이션, 부문장급 46% 교체·80년대생 임원 11명 발탁…설루션전략실 신설",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/03/GA3TGNJXGZSWKZJQGI4DMYRTHE/",
-     "published": "12/3 14:24"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "‘최태원 장녀’ 최윤정, 수펙스협의회 합류… SK, 신규 임원 30% 1980년대생으로",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/03/MEYDQZDGG43TQYRSMY2DSNZXG4/",
-     "published": "12/3 14:20"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "SKチェ・テウォン会長の長女、SUPEX追求協議会入り…新任役員30％が1980年代生まれ",
-     "url": "https://www.chosun.com/jp/economy-jp/2026/12/03/BSINNQGQBRFCLJRGVJK52FRLTY/",
-     "published": "12/3 14:20"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "SKC, ISC 이상락·SK리비오 최달병 대표 선임… 최연소 임원 배출",
-     "url": "https://www.chosun.com/economy/industry-company/2026/12/03/G4YWEMZZG5TGKZRUMJSWMMLEME/",
-     "published": "12/3 14:15"
-    },
-    {
-     "outlet": "조선일보",
-     "title": "SKC、ISC代表にイ・サンラク氏、SKリビオ代表にチェ・ダルビョン氏…最年少役員も輩出",
-     "url": "https://www.chosun.com/jp/economy-jp/2026/12/03/Y7YI22CBDJHHFKDUMD4I73YHZM/",
-     "published": "12/3 14:15"
-    },
-    {
-     "outlet": "연합뉴스",
-     "title": "SK바이오팜, 최태원 회장 장녀 최윤정 전략·AX부문장으로 승진",
-     "url": "https://www.yna.co.kr/view/AKR20261203120400017",
-     "published": "12/3 14:40"
     }
    ]
   }
  ],
  "foreign": [
   {
-   "title": "Lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted CEO Jensen Huang’s testimony",
-   "summary": "After hearing testimony from Nvidia general counsel Tim Teter, Rep. Brian Mast, R-Fla, said that his statements contradicted what CEO Jensen Huang had told them the day before.",
-   "sources": [
-    {
-     "outlet": "NBC News",
-     "title": "Lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted CEO Jensen Huang’s testimony",
-     "url": "https://www.nbcnews.com/video/lawmakers-say-nvidia-s-top-lawyer-absolutely-contradicted-ceo-jensen-huang-s-testimony-274563653584",
-     "published": "Dec 3, 12:35 AM ET"
-    }
-   ],
-   "title_ko": "",
-   "summary_ko": ""
-  },
-  {
-   "title": "GOP Lawmaker: Nvidia CEO “Not Truthful” in Testimony",
-   "summary": "GOP Lawmaker: Nvidia CEO “Not Truthful” in Testimony CNN",
+   "title": "Transportation Secretary Sean Duffy: FAA needs to do a 'better job' of oversight after air traffic system meltdown",
+   "summary": "Transportation Secretary Sean Duffy: FAA needs to do a 'better job' of oversight after air traffic system meltdown CNN",
    "sources": [
     {
      "outlet": "CNN",
-     "title": "GOP Lawmaker: Nvidia CEO “Not Truthful” in Testimony",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hhTW9Rc0NWd2RlbUtGOExfWjZBcmtUX3lFbnlhM3NidDhtUnZyY3Q1cHNjMUFReVZSbDQwOVZxa0RwZzFMQ0pmdFhuV2NLMnJTNm04TkhFSnY4Qk5oSnpFTDdNZGljc3ROb29abi1Jc24tVDkxUGJwNUFWRkIxU3dZeU83X0tWcHByaWxoTGxzNEI3SjJHRTdTRHhZZUE?oc=5",
-     "published": "Dec 3, 12:29 AM ET",
+     "title": "Transportation Secretary Sean Duffy: FAA needs to do a 'better job' of oversight after air traffic system meltdown",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1hIUUpnbndWTzRRUUxqNlljel9sUkRFMmZZOVc2S01YZFNiRDJfUzg5b0szdkpnUWV2SEJEUy1VOG82TXNLSUQ4al80RlhwQkRzcjRSRmhUZUh6Qi01MmlRZUsyWExhSENhUlN0bDQwYUJJOW1sVFRGSVFFNERaSTd2YkJzY0p3VEtfbldvcnhTdmlwZkFoOQ?oc=5",
+     "published": "Dec 3, 6:32 AM ET",
      "via": "Google 뉴스 링크(원문으로 이동)"
     }
    ],
@@ -468,14 +459,28 @@
    "summary_ko": ""
   },
   {
-   "title": "What to know about the permitting reform bill Trump is expected to sign this week",
-   "summary": "Climate and environment groups are split on BAAJA, which would overhaul permitting.",
+   "title": "Last-minute turmoil threatens Israeli bid to oust Netanyahu",
+   "summary": "A dramatic new twist from Naftali Bennett threatened to upend Gadi Eisenkot’s effort to form a government and oust Israeli Prime Minister Benjamin Netanyahu.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Last-minute turmoil threatens Israeli bid to oust Netanyahu",
+     "url": "https://www.nbcnews.com/world/israel/last-minute-turmoil-threatens-israeli-bid-oust-netanyahu-rcna612561",
+     "published": "Dec 3, 6:25 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "WATCH: Baltimore 8th graders return from epic Antarctica trip",
+   "summary": "Students at Paterson Park Public Charter School returned from their trip to Antarctica, where they saw different animals and landscapes most people would probably never get a chance to experience.",
    "sources": [
     {
      "outlet": "ABC News",
-     "title": "What to know about the permitting reform bill Trump is expected to sign this week",
-     "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782",
-     "published": "Dec 2, 8:46 PM ET"
+     "title": "WATCH: Baltimore 8th graders return from epic Antarctica trip",
+     "url": "https://abcnews.com/video/138626405/",
+     "published": "Dec 3, 6:17 AM ET"
     }
    ],
    "title_ko": "",
