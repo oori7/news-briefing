@@ -34,7 +34,21 @@ API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODELS = [m.strip() for m in os.environ.get(
     "GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 MAX_CALLS = int(os.environ.get("MAX_GEMINI_CALLS", "10"))
-MAX_ISSUES = 10
+# 분야별 이슈 개수(카테고리마다 합계 8). 모자라면 다른 분야의 다음 순위 이슈로 채운다.
+SECTIONS = [("경제", 3), ("정치", 2), ("사회", 1), ("연예·스포츠", 1), ("지구촌", 1)]
+MAX_ISSUES = sum(n for _, n in SECTIONS)
+SECTION_RULES = {
+    False: """- 경제: 경제정책·금융·증시·환율·부동산·산업·기업·IT/과학기술·일자리 (어느 나라 이야기든 경제 주제면 경제)
+- 정치: 한국 정치 — 대통령실·국회·정당·선거·정부 인사·외교안보·북한/남북관계·정치인 관련 수사와 재판
+- 사회: 한국 사회 — 사건사고·재난·법원/검찰(정치인 외)·교육·노동·복지·보건·환경
+- 연예·스포츠: 연예·방송·문화·스포츠
+- 지구촌: 한국 밖 다른 나라에서 일어난 일 — 외국 정부·국제 분쟁·해외 사건 (경제 주제는 제외)""",
+    True: """- 경제: 미국·세계 경제·기업·금융시장·기술 산업 (어느 나라 이야기든 경제 주제면 경제)
+- 정치: 미국 정치 — 백악관·의회·대법원·선거·연방정부 정책
+- 사회: 미국 사회 — 사건사고·재난·날씨 피해·보건·교육·이민 현장
+- 연예·스포츠: 연예·방송·문화·스포츠
+- 지구촌: 미국 밖 다른 나라에서 일어난 일 — 외국 정부·전쟁·국제 분쟁 (경제 주제는 제외)""",
+}
 MAX_ITEMS_PER_OUTLET = 60
 UA = "Mozilla/5.0 (compatible; NewsBriefingBot/1.0; +https://github.com)"
 
@@ -269,25 +283,49 @@ def _gemini(prompt):
 
 
 def cluster(items, foreign):
+    """후보 이슈를 넉넉히(최대 20개) 받아 분야를 붙인다. 분야별 개수 맞추기는 pick_by_quota가 한다."""
     lines = "\n".join(f'{it["id"]}\t{it["outlet"]}\t{it["title"]}\t{it["desc"][:160]}' for it in items)
     lang = "영어" if foreign else "한국어"
+    names = ", ".join(n for n, _ in SECTIONS)
     prompt = f"""다음은 지난 몇 시간 동안 새로 올라온 {'미국' if foreign else '한국'} 언론사 기사 목록이다(id, 언론사, 제목, 설명).
-같은 사건·주제를 다룬 기사끼리 묶어 이슈를 만들어라.
-- 뉴스 가치가 큰 이슈 최대 {MAX_ISSUES}개만 고른다. 여러 언론사가 함께 다룬 이슈를 우선하고, 운세·날씨 예보·광고성 기사·사진만 있는 기사는 빼라.
+같은 사건·주제를 다룬 기사끼리 묶어 이슈를 만들고, 각 이슈에 분야(section)를 하나 붙여라.
+분야는 다음 중 하나만 쓴다: {names}
+{SECTION_RULES[foreign]}
+- 후보 이슈를 최대 20개 고르되, 분야마다 있으면 다음 개수 이상 찾아라: 경제 5, 정치 3, 사회 3, 연예·스포츠 2, 지구촌 2.
+- 뉴스 가치가 큰 순서로 정렬한다. 여러 언론사가 함께 다룬 이슈를 우선하고, 운세·날씨 예보·광고성 기사·사진만 있는 기사는 빼라.
 - 각 이슈 제목은 {lang}로 짧게(예: '한국 대선 결과').
 - 목록에 있는 id만 쓰고, 한 기사는 한 이슈에만 넣는다. 이슈당 기사는 최대 8개.
-JSON만 출력: {{"issues":[{{"title":"...","ids":["d1","d4"]}}]}} (중요한 순서)
+JSON만 출력: {{"issues":[{{"title":"...","section":"경제","ids":["d1","d4"]}}]}}
 
 {lines}"""
     res = gemini(prompt)
     valid = {it["id"] for it in items}
+    allowed = {n for n, _ in SECTIONS}
     out, used = [], set()
-    for iss in (res.get("issues") or [])[:MAX_ISSUES]:
+    for iss in (res.get("issues") or [])[:20]:
         ids = [i for i in iss.get("ids", []) if i in valid and i not in used][:8]
-        if ids:
+        sec = str(iss.get("section", "")).strip()
+        if sec == "연예" or sec == "스포츠":
+            sec = "연예·스포츠"
+        if ids and sec in allowed:
             used.update(ids)
-            out.append({"title": str(iss.get("title", "")).strip(), "ids": ids})
+            out.append({"title": str(iss.get("title", "")).strip(), "section": sec, "ids": ids})
     return out
+
+
+def pick_by_quota(issues):
+    """분야별 정해진 개수만큼 고르고, 모자란 만큼 남은 이슈 중 순위가 높은 것으로 채운다."""
+    chosen, short = [], []
+    for sec, n in SECTIONS:
+        got = [i for i in issues if i["section"] == sec][:n]
+        chosen += got
+        if len(got) < n:
+            short.append(sec)
+    rest = [i for i in issues if i not in chosen]
+    chosen += rest[:MAX_ISSUES - len(chosen)]
+    order = {sec: k for k, (sec, _) in enumerate(SECTIONS)}
+    chosen.sort(key=lambda i: (order[i["section"]], issues.index(i)))
+    return chosen, short
 
 
 def summarize(issues, by_id, foreign):
@@ -350,28 +388,34 @@ def fallback_issues(items, foreign):
 
 
 def build_category(items, foreign, notes):
+    """(이슈 목록, 분야 부족 안내문)을 돌려준다."""
     name = "해외" if foreign else "국내"
     if not items:
-        return []
+        return [], ""
     by_id = {it["id"]: it for it in items}
     try:
-        issues = cluster(items, foreign)
+        issues, short = pick_by_quota(cluster(items, foreign))
         for iss in issues:  # 본문 일부 가져오기(이슈당 최대 4건)
             for i in iss["ids"][:4]:
                 by_id[i]["text"] = article_text(by_id[i]["url"])
         summ = summarize(issues, by_id, foreign)
     except QuotaStop as e:
         notes.append(f"{name}: Gemini 사용 중단({e}). 요약 없이 언론사별 최신 기사만 표시합니다.")
-        return fallback_issues(items, foreign)
+        return fallback_issues(items, foreign), ""
     out = []
     for n, iss in enumerate(issues):
         s = summ.get(n, {})
-        row = {"title": s.get("title") or iss["title"], "summary": s.get("summary", ""),
+        row = {"section": iss["section"], "title": s.get("title") or iss["title"], "summary": s.get("summary", ""),
                "sources": [source_row(by_id[i], foreign) for i in iss["ids"]]}
         if foreign:
             row["title_ko"], row["summary_ko"] = s.get("title_ko", ""), s.get("summary_ko", "")
         out.append(row)
-    return out
+    fill = ""
+    if short and len(out) >= MAX_ISSUES:
+        fill = f"이번 시간대에 {', '.join(short)} 기사가 부족해 다른 분야 이슈로 채웠습니다."
+    elif short:
+        fill = f"이번 시간대에 {', '.join(short)} 기사가 부족했습니다."
+    return out, fill
 
 
 def load_json(path, default):
@@ -421,8 +465,8 @@ def main():
     notes = []
     dom_items, dom_rep = collect(cfg["domestic"], False, start, now, seen)
     for_items, for_rep = collect(cfg["foreign"], True, start, now, seen)
-    domestic = build_category(dom_items, False, notes)
-    foreign = build_category(for_items, True, notes)
+    domestic, dom_fill = build_category(dom_items, False, notes)
+    foreign, for_fill = build_category(for_items, True, notes)
 
     missing = [o for o, r in {**dom_rep, **for_rep}.items() if r.startswith("0건")]
     if missing:
@@ -434,7 +478,8 @@ def main():
     edition = {"id": ed_id, "date": f"{now:%Y-%m-%d}", "slot": slot,
                "collected_at": f"{now:%Y-%m-%d %H:%M} KST",
                "window": f"{start:%m/%d %H:%M} ~ {now:%m/%d %H:%M} KST",
-               "note": " / ".join(notes), "domestic": domestic, "foreign": foreign}
+               "note": " / ".join(notes), "fill_note": {"domestic": dom_fill, "foreign": for_fill},
+               "domestic": domestic, "foreign": foreign}
     os.makedirs(EDITIONS, exist_ok=True)
     with open(os.path.join(EDITIONS, f"{ed_id}.json"), "w", encoding="utf-8") as f:
         json.dump(edition, f, ensure_ascii=False, indent=1)
