@@ -39,6 +39,10 @@ main{padding:clamp(20px,4vw,48px) max(4vw,16px);max-width:1000px}
 .outlets{font-size:13px;color:var(--sub);margin:8px 0 18px}
 .issue{border-bottom:1px solid var(--rule);padding:22px 0}
 .rank{font:700 13px "Noto Sans KR";color:var(--red)}
+.sec{display:flex;align-items:baseline;gap:10px;margin:30px 0 0;padding:0 0 8px;border-bottom:2px solid var(--ink);font:800 20px/1.3 "Noto Serif KR",serif}
+.sec:first-child{margin-top:6px}
+.sec .n{font:500 14px "Noto Sans KR";color:var(--sub)}
+.fill{font-size:13px;color:var(--sub);margin:0 0 4px}
 .issue h3{font:800 clamp(21px,2.6vw,26px)/1.3 "Noto Serif KR",serif;margin:4px 0 4px;text-wrap:balance}
 .issue .ko-title{font-size:15px;color:var(--sub);margin:0 0 8px}
 .issue p.sum{margin:8px 0 12px;max-width:68ch;white-space:pre-line}
@@ -86,6 +90,7 @@ const OUT={domestic:'조선일보 · 중앙일보 · 한겨레 · 경향신문 �
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const WD=['일','월','화','수','목','금','토'];
+const SECS=['경제','정치','사회','연예·스포츠','지구촌'];
 const dayLabel=d=>{const [y,m,dd]=d.split('-').map(Number);const w=new Date(y,m-1,dd).getDay();return `${m}월 ${dd}일 (${WD[w]})`};
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let index=[],cur=null,cat=store.get('cat')||'domestic',cache={};
@@ -129,7 +134,19 @@ function renderEdition(ed){
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.cat===cat));
   document.getElementById('outlets').textContent='대상 언론사: '+OUT[cat];
   const items=ed[cat]||[];
-  document.getElementById('list').innerHTML=items.length?items.map((it,i)=>issueHTML(it,i,cat==='foreign')).join(''):'<p class="empty">이 시간대에 새로 올라온 기사를 찾지 못했습니다.</p>';
+  const fill=(ed.fill_note||{})[cat];
+  let body;
+  if(!items.length)body='<p class="empty">이 시간대에 새로 올라온 기사를 찾지 못했습니다.</p>';
+  else if(items.some(it=>it.section)){
+    // 분야별로 묶어 보여준다(경제 → 정치 → 사회 → 연예·스포츠 → 지구촌). 번호는 이어서 매긴다.
+    const order=SECS.concat([...new Set(items.map(it=>it.section||'기타'))].filter(s=>!SECS.includes(s)));
+    let k=0;body=(fill?`<p class="fill">${esc(fill)}</p>`:'')+order.map(sec=>{
+      const g=items.filter(it=>(it.section||'기타')===sec);
+      if(!g.length)return '';
+      return `<h2 class="sec">${esc(sec)}<span class="n">${g.length}건</span></h2>`+g.map(it=>issueHTML(it,k++,cat==='foreign')).join('');
+    }).join('');
+  }else body=items.map((it,i)=>issueHTML(it,i,cat==='foreign')).join('');  // 분야 구분 이전 판
+  document.getElementById('list').innerHTML=body;
   const note=document.getElementById('note');
   if(ed.note){note.hidden=false;note.textContent=ed.note}else note.hidden=true;
 }
