@@ -90,13 +90,15 @@ const dayLabel=d=>{const [y,m,dd]=d.split('-').map(Number);const w=new Date(y,m-
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 let index=[],cur=null,cat=store.get('cat')||'domestic',cache={};
 
-async function getJSON(p){const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()}
+async function getJSON(p){const r=await fetch(`${p}?t=${Date.now()}`,{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()}
+// 판 순서: 수집 시각 최신순(이름순이면 '시험판'이 맨 앞에 와 버림)
+const byTime=(a,b)=>String(b.collected_at).localeCompare(String(a.collected_at));
 
 function renderDays(){
   const byDay={};index.forEach(e=>(byDay[e.date]=byDay[e.date]||[]).push(e));
   const days=Object.keys(byDay).sort().reverse();
   document.getElementById('days').innerHTML=days.map(d=>`<div class="day"><p class="day-name">${esc(dayLabel(d))}</p><div class="day-eds">${
-    byDay[d].sort((a,b)=>b.id.localeCompare(a.id)).map(e=>`<button class="ed" data-id="${esc(e.id)}" aria-current="${cur===e.id}">${esc(e.label)}<span class="n">${Number(e.count)||0}건</span></button>`).join('')
+    byDay[d].sort(byTime).map(e=>`<button class="ed" data-id="${esc(e.id)}" aria-current="${cur===e.id}">${esc(e.label)}<span class="n">${Number(e.count)||0}건</span></button>`).join('')
   }</div></div>`).join('')||'<p class="empty">아직 브리핑이 없습니다.</p>';
 }
 
@@ -132,15 +134,15 @@ function renderEdition(ed){
   if(ed.note){note.hidden=false;note.textContent=ed.note}else note.hidden=true;
 }
 
-async function open(id){
+async function open(id,setHash){
   cur=id;renderDays();
   try{const ed=cache[id]||(cache[id]=await getJSON(`data/editions/${id}.json`));if(cur===id)renderEdition(ed)}
   catch(err){document.getElementById('list').innerHTML='<p class="empty">이 브리핑을 불러오지 못했습니다.</p>'}
-  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+  if(setHash&&location.hash!=='#'+id)history.replaceState(null,'','#'+id);
 }
 
 document.addEventListener('click',ev=>{
-  const ed=ev.target.closest('.ed');if(ed){open(ed.dataset.id);return}
+  const ed=ev.target.closest('.ed');if(ed){open(ed.dataset.id,true);return}
   const tab=ev.target.closest('.tab');if(tab){cat=tab.dataset.cat;store.set('cat',cat);if(cache[cur])renderEdition(cache[cur]);return}
   const b=ev.target.closest('[data-src],[data-tr]');if(b){const el=document.getElementById(b.dataset.src||b.dataset.tr);const o=el.hidden;el.hidden=!o;b.setAttribute('aria-expanded',o);if(b.dataset.tr)b.textContent=o?'번역 닫기':'한국어 번역 보기';else b.textContent=(o?'출처 닫기':'출처 보기')+` (${el.children.length})`}
 });
@@ -148,7 +150,7 @@ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h&&h
 
 (async()=>{
   try{index=(await getJSON('data/index.json')).editions||[]}catch(e){document.getElementById('days').innerHTML='<p class="empty">목록을 불러오지 못했습니다.</p>';return}
-  index.sort((a,b)=>b.id.localeCompare(a.id));
+  index.sort(byTime);
   const h=location.hash.slice(1);
   if(index.length)open(index.some(e=>e.id===h)?h:index[0].id);
   else document.getElementById('list').innerHTML='<p class="empty">아직 브리핑이 없습니다. 아침 7시·저녁 7시에 채워집니다.</p>';
