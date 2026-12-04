@@ -33,7 +33,7 @@ API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 # 무료 등급(Free of charge)으로 제공되는 모델만 순서대로 시도한다.
 MODELS = [m.strip() for m in os.environ.get(
     "GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
-MAX_CALLS = int(os.environ.get("MAX_GEMINI_CALLS", "6"))
+MAX_CALLS = int(os.environ.get("MAX_GEMINI_CALLS", "10"))
 MAX_ISSUES = 10
 MAX_ITEMS_PER_OUTLET = 60
 UA = "Mozilla/5.0 (compatible; NewsBriefingBot/1.0; +https://github.com)"
@@ -105,27 +105,10 @@ def google_news_url(domain, foreign):
 
 def collect(cfg, foreign, start, end, seen):
     items, report = [], {}
-    for src in cfg:
-        got, used = [], None
-        for url in src["feeds"]:
-            try:
-                raw, _ = http_get(url)
-                rows = parse_feed(raw)
-                if rows:
-                    got, used = rows, "rss"
-                    break
-            except Exception as e:  # noqa: BLE001
-                log(f"  ! {src['outlet']} RSS 실패 {url}: {e}")
-        if not got:
-            try:
-                raw, _ = http_get(google_news_url(src["domain"], foreign))
-                got, used = parse_feed(raw), "google"
-                # Google 뉴스 제목 끝의 " - 언론사명" 제거
-                got = [(re.sub(r"\s+-\s+[^-]+$", "", t), l, d, de) for t, l, d, de in got]
-            except Exception as e:  # noqa: BLE001
-                log(f"  ! {src['outlet']} Google 뉴스 실패: {e}")
+
+    def take(src, rows, used):
         kept = 0
-        for title, link, pub, desc in got:
+        for title, link, pub, desc in rows:
             if not title or not link or pub is None or link in seen:
                 continue
             if not (start < pub <= end + timedelta(minutes=5)):
@@ -136,6 +119,32 @@ def collect(cfg, foreign, start, end, seen):
             kept += 1
             if kept >= MAX_ITEMS_PER_OUTLET:
                 break
+        return kept
+
+    for src in cfg:
+        kept, used = 0, None
+        for url in src["feeds"]:
+            try:
+                raw, _ = http_get(url)
+                rows = parse_feed(raw)
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! {src['outlet']} RSS 실패 {url}: {e}")
+                continue
+            if rows:
+                used = "rss"
+                kept += take(src, rows, "rss")
+                if kept:
+                    break
+        # RSS가 막혔거나, 열려도 이번 기간의 새 기사가 0건이면 Google 뉴스로 한 번 더
+        if not kept:
+            try:
+                raw, _ = http_get(google_news_url(src["domain"], foreign))
+                rows = [(re.sub(r"\s+-\s+[^-]+$", "", t), l, d, de)  # 제목 끝 " - 언론사명" 제거
+                        for t, l, d, de in parse_feed(raw)]
+                used = "google"
+                kept = take(src, rows, "google")
+            except Exception as e:  # noqa: BLE001
+                log(f"  ! {src['outlet']} Google 뉴스 실패: {e}")
         report[src["outlet"]] = f"{kept}건({'RSS' if used == 'rss' else 'Google 뉴스' if used else '실패'})"
         log(f"  {src['outlet']}: {report[src['outlet']]}")
     return items, report
@@ -180,42 +189,82 @@ def gemini(prompt):
     try:
         return _gemini(prompt)
     except QuotaStop as e:
-        stopped = str(e)
+        if "429" in str(e) or "상한" in str(e):
+            stopped = str(e)  # 한도 문제면 이번 실행에서 더 이상 호출하지 않음
         raise
 
 
+MIN_GAP = 13          # 초. 무료 등급 분당 5회 제한을 넘지 않게 호출 간격 유지
+MAX_ATTEMPTS = 16     # 실패 포함 전체 요청 상한(안전장치)
+attempts = 0
+last_call = 0.0
+
+
+def parse_json_text(data):
+    """응답에서 JSON 본문을 꺼낸다(생각 부분 제외, ``` 울타리 제거, 앞뒤 잡음 무시)."""
+    cand = (data.get("candidates") or [{}])[0]
+    parts = (cand.get("content") or {}).get("parts") or []
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    text = re.sub(r"^\s*```(?:json)?|```\s*$", "", text.strip())
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if m:
+            return json.loads(m.group(0))
+        raise ValueError(f"JSON 아님 (finishReason={cand.get('finishReason')}): {text[:200]!r}")
+
+
+def _post(model, prompt):
+    global attempts, last_call
+    if attempts >= MAX_ATTEMPTS:
+        raise QuotaStop(f"실행당 요청 상한 {MAX_ATTEMPTS}회 도달")
+    wait = MIN_GAP - (time.time() - last_call)
+    if wait > 0:
+        time.sleep(wait)
+    attempts += 1
+    last_call = time.time()
+    body = json.dumps({
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+    }).encode()
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+        data=body, headers={"Content-Type": "application/json", "x-goog-api-key": API_KEY})
+    with urllib.request.urlopen(req, timeout=240) as r:
+        return json.load(r)
+
+
 def _gemini(prompt):
+    """성공한 응답만 MAX_CALLS에 센다. 일시 오류(500/503/시간초과)는 같은 모델로 한 번 더."""
     global calls
     if not API_KEY:
         raise QuotaStop("GEMINI_API_KEY 없음")
     for model in MODELS:
         if model in dead_models:
             continue
-        if calls >= MAX_CALLS:
-            raise QuotaStop(f"실행당 호출 상한 {MAX_CALLS}회 도달")
-        calls += 1
-        body = json.dumps({
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
-        }).encode()
-        req = urllib.request.Request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            data=body, headers={"Content-Type": "application/json", "x-goog-api-key": API_KEY})
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                data = json.load(r)
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text)
-        except urllib.error.HTTPError as e:
-            msg = e.read()[:300].decode("utf-8", "ignore")
-            if e.code == 429:
-                raise QuotaStop(f"무료 한도 초과(429) — {model}")
-            log(f"  ! Gemini {model} HTTP {e.code}: {msg}")
-            if e.code in (400, 403, 404):
-                dead_models.add(model)  # 이 키로 못 쓰는 모델 → 다음 무료 모델
-        except (KeyError, IndexError, json.JSONDecodeError, TimeoutError, urllib.error.URLError) as e:
-            log(f"  ! Gemini {model} 응답 처리 실패: {e}")
-        time.sleep(3)
+        for retry in range(2):
+            if calls >= MAX_CALLS:
+                raise QuotaStop(f"실행당 호출 상한 {MAX_CALLS}회 도달")
+            try:
+                data = _post(model, prompt)
+                calls += 1
+                return parse_json_text(data)
+            except urllib.error.HTTPError as e:
+                msg = e.read()[:300].decode("utf-8", "ignore")
+                if e.code == 429:
+                    raise QuotaStop(f"무료 한도 초과(429) — {model}")
+                log(f"  ! Gemini {model} HTTP {e.code}: {msg}")
+                if e.code in (400, 403, 404):
+                    dead_models.add(model)  # 이 키로 못 쓰는 모델 → 다음 무료 모델
+                    break
+                time.sleep(15)              # 500/503: 잠시 뒤 재시도
+            except (TimeoutError, urllib.error.URLError) as e:
+                log(f"  ! Gemini {model} 연결 실패: {e}")
+            except (ValueError, KeyError, IndexError) as e:
+                calls += 1                  # 응답은 받았으므로 사용량으로 센다
+                log(f"  ! Gemini {model} 응답 형식 오류: {e}")
+                break                       # 같은 모델 재시도 대신 다음 모델
     raise QuotaStop("사용 가능한 무료 모델 없음")
 
 
@@ -335,16 +384,31 @@ def load_json(path, default):
 
 def main():
     now = datetime.now(KST)
-    slot = os.environ.get("SLOT") or ("am" if now.hour < 12 else "pm")
-    ed_id = f"{now:%Y-%m-%d}-{slot}"
-    label = "아침 7시" if slot == "am" else "저녁 7시"
-
+    mode = os.environ.get("MODE", "scheduled")  # scheduled(정기) | ondemand(새로 업데이트 버튼·수동 실행)
     index = load_json(os.path.join(DATA, "index.json"), {"editions": []})
-    prev = sorted([e for e in index["editions"] if e["id"] != ed_id], key=lambda e: e["collected_iso"] if "collected_iso" in e else e["id"])
+    if mode == "ondemand":
+        slot, ed_id, label = "ondemand", f"{now:%Y-%m-%d-%H%M}", f"수시 {now:%H:%M}"
+    else:
+        sched = os.environ.get("SCHEDULE", "").split()
+        if len(sched) >= 2 and sched[1].isdigit():
+            # 실행을 건 cron의 UTC 시(19~23시 = 한국 아침, 그 외 = 저녁)로 판을 정한다 → 늦게 시작해도 정확
+            slot = "am" if 19 <= int(sched[1]) <= 23 else "pm"
+        else:
+            slot = "am" if now.hour < 12 else "pm"
+        ed_id = f"{now:%Y-%m-%d}-{slot}"
+        label = "아침 7시" if slot == "am" else "저녁 7시"
+        # 정기 실행은 하루 두 시각 × (본 실행 + 예비 실행). 이번 판이 이미 있으면 예비 실행은 할 일이 없다.
+        if any(e["id"] == ed_id for e in index["editions"]):
+            log(f"[{ed_id}] 이미 만들어진 판이라 건너뜀")
+            return
+
+    # 직전 판(정기·수시 모두) 이후 기사만 모은다
+    prev = sorted([e for e in index["editions"] if e["id"] != ed_id],
+                  key=lambda e: e.get("collected_iso") or e["collected_at"])
     start = now - timedelta(hours=13)
     if prev and prev[-1].get("collected_iso"):
         last = datetime.fromisoformat(prev[-1]["collected_iso"])
-        if now - last < timedelta(hours=24):
+        if now - last < timedelta(hours=48):  # 실행이 한 번 빠져도 그 사이 기사를 놓치지 않게
             start = last
     seen = set()
     for e in prev[-4:]:
