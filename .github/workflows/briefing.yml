@@ -2,11 +2,18 @@ name: 뉴스 브리핑 갱신
 
 on:
   schedule:
-    # GitHub 예약 실행은 UTC 기준이고 몇 분~수십 분 늦게 시작될 수 있어서
-    # 7시보다 30분 일찍 돌린다: 06:30 KST(=21:30 UTC), 18:30 KST(=09:30 UTC)
-    - cron: "30 21 * * *"
-    - cron: "30 9 * * *"
-  workflow_dispatch: {}   # Actions 탭에서 'Run workflow'로 수동 실행
+    # GitHub 예약 실행은 UTC 기준이고, 붐비면 늦어지거나 건너뛰어질 수 있다.
+    # 그래서 판마다 세 번(붐비지 않는 :07 / :47 / :27분) 걸어 두고,
+    # 먼저 성공한 실행이 판을 만들면 나머지는 바로 건너뛴다.
+    # 아침판: 05:07, 05:47, 06:27 KST (= 20:07, 20:47, 21:27 UTC)
+    - cron: "7 20 * * *"
+    - cron: "47 20 * * *"
+    - cron: "27 21 * * *"
+    # 저녁판: 17:07, 17:47, 18:27 KST (= 08:07, 08:47, 09:27 UTC)
+    - cron: "7 8 * * *"
+    - cron: "47 8 * * *"
+    - cron: "27 9 * * *"
+  workflow_dispatch: {}   # Actions 탭 'Run workflow' → '수시' 판
 
 permissions:
   contents: write
@@ -18,11 +25,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -30,6 +37,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_GEMINI_CALLS: "10"
+          MODE: ${{ github.event_name == 'schedule' && 'scheduled' || 'ondemand' }}
+          SCHEDULE: ${{ github.event.schedule }}   # 늦게 시작해도 어느 판(아침/저녁)인지 알 수 있게
         run: python scripts/briefing.py
 
       - name: 결과 저장
@@ -41,5 +50,6 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "브리핑 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+            git pull --rebase --quiet origin main
             git push
           fi
