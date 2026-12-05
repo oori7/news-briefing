@@ -1,0 +1,565 @@
+{
+ "id": "2026-12-05-pm",
+ "date": "2026-12-05",
+ "slot": "pm",
+ "collected_at": "2026-12-05 17:53 KST",
+ "window": "12/05 05:52 ~ 12/05 17:53 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "트럼프 \"미국에 공장 안 지으면 최대 300% 관세\" 경고",
+   "summary": "경향신문은 트럼프 미국 대통령이 레이건국방포럼 연설에서 미국 내 공장을 짓지 않는 기업에 최대 300%의 관세를 부과하겠다고 밝혔다고 전했다. 그는 한국과 중국, 일본 등이 관세로 미국을 괴롭혔다고 주장하며, 관세를 무역뿐 아니라 외교와 안보 현안을 압박하는 수단으로 쓰겠다는 의도를 드러냈다. 다만 구체적 대상이나 법적 근거는 밝히지 않았으며, 한미 FTA로 대다수 품목이 무관세인 현실과 차이가 있다는 지적도 전해졌다. 아울러 트럼프 대통령은 반도체 및 AI 산업 육성과 1조5,000억 달러 규모의 국방예산 승인을 의회에 촉구했다. 한편 한국경제는 트럼프의 관세 압박과 국방예산 승인 요구를 전했으며, 중앙일보와 한겨레, YTN은 미국에 공장을 세우지 않을 경우 300% 관세를 매기며 한국을 거론했다는 소식을 제목 위주로 확인 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 “美에 공장 안 지으면 300% 관세”…한국도 콕 집었다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01X1hTMng5OXBXa1Nici05OEV6UzdJRHlVaTNIUjJlRGEwWnliMjk3cWdUWnBuYjZGQ2IzYXlXd2JnLXdfT0h1cEluaUxOYjRoN294YlVB?oc=5",
+     "published": "12/5 12:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "트럼프 “미국에 공장 안 지으면 300% 관세…전 세계가 우릴 관세로 괴롭혀”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQm1tbktJVDZLVnIwOW5QcGhOWEljX3FqRWxfWjJ1X3h6Y3h0bC0yb0EzcnV6aHlsTi0zUnlQTjh2QTJOS3M4eGZiVGhoU3JjS2c1ZWNWNndFcTJaS0dXRkRnWVRCRFRYSDJLbnFFOA?oc=5",
+     "published": "12/5 14:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+     "url": "https://www.khan.co.kr/article/202612051225001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 12:25"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"미국 공장 안 지으면 300% 관세\"…한국도 거론한 트럼프",
+     "url": "https://www.hankyung.com/article/2026120512407",
+     "published": "12/5 13:18"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"미국에 공장 안 지으면 300% 관세 부과\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13Vmh4ZkpSbGpvYTduaFBYdm9KR2dXWXFWclk4M1k3bVpSMGUzY0VfdlAwVkdFbnNHcm1zcnl3aklvS200dlcyWDVfck55SEVYeXBZUURVdzNNOG1Za0tsd0tDS05pcUhpTnZNNmNLemxicHdQQ3c?oc=5",
+     "published": "12/5 14:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국 하원 청문회서 젠슨 황 엔비디아 CEO '모르쇠' 논란",
+   "summary": "경향신문은 젠슨 황 엔비디아 최고경영자가 미국 하원 비공개 청문회에서 “기억나지 않는다” 138차례, “모른다” 122차례 등 총 260번이나 답변을 회피했다고 전했다. 그는 중국 스파이 의혹 상대와의 접촉 및 중국의 엔비디아 칩 활용 여부 등에 대해 답변을 피했으며, 이에 의원들은 기억 장애를 묻거나 국가 안보 책임을 고의로 외면했다고 비판했다. 한국경제는 황 CEO가 해당 인물에게 먼저 접근했음을 증언하고 과거 멜라녹스 인수 당시 중국과의 비공개 합의 사실을 시인하면서 그동안 쌓아온 리더십 이미지에 타격을 입었다고 보도했다. 중앙일보와 한겨레는 황 CEO가 청문회에서 260여 차례나 기억나지 않거나 모른다는 식의 발언을 쏟아내 녹취록이 공개된 사실을 제목 위주로 다루었고, 한국경제의 또 다른 기사 역시 제목 수준으로 관련 이미지가 흔들리고 있음을 확인 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“기억 안 난다” 138번 “모른다” 122번…젠슨황 청문회 녹취록 공개",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xQ3JnRVlxWS1QWkVZeGZKWFlnVFRaWHBiaUdEWkJsaTNVU0RBNGpWeDJjODZRMnFIeV9KdjVCMXJBc3VMUHJuZWxNV3FyU2xhTGZ5Vm13?oc=5",
+     "published": "12/5 10:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "젠슨 황, 미 하원 청문회서 “모른다·기억 안 난다” 답변만 260회",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hSXBsY1VqcW5XWHphb09VT2h2aXBWcUhMSTVnTV82YUVHbHEwUE1PRGJ3RzJ5eTNFaDJrbDlFcl9McE44NkV5UmJtX0stTUN6dk5Sc1BHNHp2ZmFhbEcySF8xX3ZHelNmWXNmYjZUYw?oc=5",
+     "published": "12/5 15:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“기억 안 나” 138번, “모른다” 122번…젠슨 황, 청문회서 ‘모르쇠’",
+     "url": "https://www.khan.co.kr/article/202612051455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 14:55"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근\"…하원 청문회 회의록 공개",
+     "url": "https://www.hankyung.com/article/2026120513277",
+     "published": "12/5 15:46"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "직원 업무까지 챙긴다더니 \"모른다\"…젠슨 황 'AI 황제' 이미지 흔들",
+     "url": "https://www.hankyung.com/article/2026120511097",
+     "published": "12/5 09:33"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"내가 먼저 접근\"…젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+     "url": "https://www.yna.co.kr/view/AKR20261205034900091",
+     "published": "12/5 14:32"
+    },
+    {
+     "outlet": "YTN",
+     "title": "또 입장 바꾼 트럼프 \"젠슨 황 물러나면 반도체도 없어\" [앵커리포트]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0waExxRjZrNzlBdm5UYzZRTmN1VS0tc0lRY1VsNlZnNFg0MHV6c2hBMjJzdXJzYkQ3TFI0VTRla01zaExMV0EyY2ZFVDNvUDBRQjNSZGUtOHlOelBFZ0d6UldrUUFxeGxzU2Q5aVoxYw?oc=5",
+     "published": "12/5 13:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "AI 암호 해독 우려에 비트코인 5만 달러 선 붕괴",
+   "summary": "경향신문은 인공지능과 양자컴퓨터의 발전으로 기존 가상자산 암호체계가 뚫릴 수 있다는 우려에 비트코인 가격이 2년 4개월 만에 5만 달러 아래인 4만9,087달러로 폭락했다고 보도했다. 미국 국가안보국이 차세대 기술로 인한 암호체계 위협을 언급하면서 투매가 촉발됐고 주요 빅테크 기업들도 양자내성암호로의 전환을 촉구했다. 하지만 이번 연구가 비트코인의 서명 암호를 깬 것은 아니며 당장 광범위한 위협을 주는 단계는 아니라는 미국 보안 당국의 설명도 함께 전했다. 한편 한겨레는 인공지능과 양자컴퓨터의 가상자산 암호 해독 공포로 인해 비트코인이 6천만 원 아래로 추락했다는 사실을 제목으로 확인 보도했다. 전반적으로 가상화폐 시장은 기술 진보에 따른 암호 보안성 논란에 크게 흔들렸으나 실제 해킹 피해가 입증된 것은 아니라는 분석이 제시됐다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5",
+     "published": "12/5 15:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "AI 암호 위협에 비트코인 5만달러 붕괴…2년 4개월 만에 최저",
+     "url": "https://www.khan.co.kr/article/202612050753001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 07:53"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 비하 발언 및 학력 누락 논란",
+   "summary": "경향신문은 한준호 행정안전부 장관 후보자가 과거 “싱가포르는 세상에서 가장 더러운 인종들이 모여 사는 나라”라고 발언한 사실을 8월드와 스톰프 등 싱가포르 현지 언론들이 보도했다고 전했다. 중앙일보는 한 후보자의 싱가포르인 비하 발언 외신 보도 소식과 함께, 원광보건대 학력 누락 논란으로 국민의힘이 중수청에 고발장을 접수했다고 전했다. 또한 나경원 의원이 한 후보자를 두고 검증이 아닌 수사 대상이라며 수사권을 맡길 수 없다고 비판한 발언을 제목 위주로 다뤘다. 한겨레 역시 한 후보자가 원광보건대 학력 누락과 관련해 공무집행방해 혐의 등으로 고발당한 사실을 제목으로 확인 보도했다. 이번 사안은 인사청문회를 앞두고 과거 부적절한 인종 비하 발언과 학력 기재 누락에 따른 형사 고발 논란이 동시에 제기된 상황을 보여준다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“제일 더러운 인종”…한준호, 싱가포르인 비하 발언 외신도 보도",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXVFJBa1plMGRlQXpYNC1OQlVzVTBxS3M0NFk1SXNKWVEwbmlmSEVaRlQ4RlB3cmZnbzZ3ZzBtSm5Ebl9iTEZuQkdiem5ralZLYXp1N1VR?oc=5",
+     "published": "12/5 14:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한준호 행안후보 ‘학력 누락’ 논란…국힘, 중수청에 고발장 접수",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvWmx6bTQ2ZzBKbnY1TE1lU2EzUXNraWhtWGpwUE5sbGdMRVFKQ0x2RDR5UG1aUXc3Y3pYd25FbkNBYkEzSmRTellIQWtiTzNOVkRoc0R3?oc=5",
+     "published": "12/5 10:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "나경원 “한준호, 검증 아닌 수사 대상…수사권 맡길 수 없다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tNEF6SHZhdmxTdEtGbXdKbTUtN3NnR3ozRUVTMGJVdGE5NGhDNW9odlBDbjJPQVVjbnBacUx4aTRjZTV2R0szRGFHQjNhRjBCQlpEd19B?oc=5",
+     "published": "12/5 13:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HVUFiTTh5aFV1aU85OGJMMjlYMkJTQWllc29jWXlTajlPakdsenlYcDRKNHd2bzU1N1ZzdHVDMHRfSC0xN2pDdXEzNFNoZlMyNVgzMVlMWUpCdFBRWUs3VmY1V1l4UUlHUXphUEV5ZUlFa0tx?oc=5",
+     "published": "12/5 10:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“더러운 인종”…한준호 싱가포르 비하 발언, 현지 매체들도 보도",
+     "url": "https://www.khan.co.kr/article/202612051741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 17:41"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“날조 인생” vs “정치공세”…한준호 ‘학력 누락’ 여야 공방 계속",
+     "url": "https://www.khan.co.kr/article/202612051719001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 17:19"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "민주당 저격 ‘프로고발러’, 원광보건대 학력 누락한 한준호 중수청에 고발",
+     "url": "https://www.khan.co.kr/article/202612051333001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 13:33"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205030151001",
+     "published": "12/5 17:32"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "트럼프 \"김정은과 조만간 만날 것\" 북미 정상회담 시사",
+   "summary": "경향신문과 연합뉴스에 따르면 트럼프 미국 대통령은 폭스뉴스와의 인터뷰에서 김정은 북한 국무위원장과 좋은 관계를 맺고 있다며 “우리는 조만간 만날 것”이라고 밝혔다. 그는 김 위원장이 전임 오바마나 바이든 대통령은 존중하지 않아 만나려 하지 않았다고 말했으며, 시진핑 중국 국가주석과도 이 문제를 논의했고 중국 역시 북한의 핵 보유를 원하지 않는다고 덧붙였다. 연합뉴스는 트럼프 대통령이 백악관에서도 북중 정상회담 관련 질문에 만남을 언급했으나 대상이 김 위원장인지 북중 정상 모두인지는 불분명하다고 전했다. 한편 한국경제와 YTN은 트럼프가 김 위원장과 조만간 만날 것이라는 입장을 밝혔다고 전했으며, 한겨레는 트럼프가 북중 회담 질문을 끊으며 만남을 언급하면서도 구체적 회동 상대를 명확히 밝히지 않은 점을 제목으로 확인 보도했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NUk5mOUdzRTd5Vl9Oa2FqSy03bmdHZkVUNmtGQ25ZRkxCOGxUcEtPeVJ6TG9MVmxCaDlQTnBHekhza3JxNlhCRVZPUWQ0SlYtZU9RMmR4VjJPelZndVRDTU9rNnBCZXRZeVNEaldvQQ?oc=5",
+     "published": "12/5 16:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
+     "url": "https://www.khan.co.kr/article/202612051514001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 15:14"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "트럼프 \"김정은과 두 번 만났다…조만간 만날 것\"",
+     "url": "https://www.hankyung.com/article/2026120513087",
+     "published": "12/5 15:10"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205035300009",
+     "published": "12/5 14:41"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"김정은과 아주 좋은 관계...조만간 만날 것\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSEQ1c1M5QWZMbm5YNjdNZVQ1ZURyWUhLN1ZadWRrbTR4Sm90SExuWjVfa1VzNHRzQkF0aHRGNTIyWnlLNktYSXY1cTB5aGlCLWhyTVgxQzR4eU5iZi1BX2N1UzlhT1FEVGphYTRkc3AwVWdSMWc?oc=5",
+     "published": "12/5 15:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "경찰 연말연시 전국 음주운전 특별단속 646건 적발",
+   "summary": "경향신문은 경찰청이 연말연시를 맞아 4일 밤부터 5일 새벽까지 전국에서 동시 음주운전 단속을 벌여 총 646건을 적발했다고 보도했다. 이 중 면허 취소 수치는 382건, 정지는 250건이었으며 측정 거부도 14건에 달했다. 경찰은 12월부터 내년 1월 말까지 매주 금요일 전국 동시 단속과 주 2회 이상 일제 단속을 진행하고, 출근길 숙취운전과 낮 시간대 반주운전도 집중 점검할 방침이다. 경찰은 올해 1~10월 음주운전 사고와 사망자가 전년 대비 감소세를 보이고 있지만 연말 술자리가 늘어 방심하기 쉬운 만큼 특별단속을 강화했다고 설명했다. 한국경제는 전국 일제 단속에서 646건이 적발되고 면허 취소가 382건 나왔다는 통계를 전했다. 한겨레는 금요일 특별단속으로 600여 명이 잡혔다는 소식을 제목으로 확인 보도했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "금요일 ‘음주운전’ 특별단속했더니…6백여명 운전자 잡혔다",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzRVRyand1X0lKRENqVUpacFNCcE53ZjZ0VVJ6aXVzVllJUTQ2ekM1alU5dFFuNnJzdno4dFozTHV5TWhEdGFQajdTM2ZxQ3FnajYzeUNGSDR0WUFCNFVROTh2R3FVanNxSEYtaDk5U2RBZw?oc=5",
+     "published": "12/5 10:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘불금’ 음주운전 646건 적발…연말연시 전국 동시 단속",
+     "url": "https://www.khan.co.kr/article/202612051032011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 10:32"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "전국 음주운전 일제 단속서 646건 적발…면허취소 382건",
+     "url": "https://www.hankyung.com/article/2026120512847",
+     "published": "12/5 14:35"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "한일 야구 레전드 '드림 플레이어즈 게임' 6-6 무승부",
+   "summary": "연합뉴스는 서울 고척스카이돔에서 열린 ‘한일 드림 플레이어즈 게임 2026’에서 양국 은퇴 프로야구 선수들이 접전 끝에 6대 6 무승부를 기록했다고 전했다. 한국은 4회 박용택의 적시타와 김태균의 3점 홈런, 5회 황재균의 솔로 홈런으로 경기를 주도했으나 6회 일본의 홈런과 적시타로 오승환이 동점을 허용했다. 이로써 양국의 통산 전적은 1승 1무 1패가 됐다. 조선일보는 이번 대회에서 홈런 4방이 터지며 현역 시절을 방불케 하는 명승부가 펼쳐졌다고 전하면서, 박용택의 3안타와 김태균의 홈런 활약에도 불구하고 아쉽게 동점으로 끝났다고 평가했다. YTN은 김태균과 황재균의 홈런포 및 무승부 결과를 제목으로 전했다. 이번 경기는 일본에서 두 차례 열린 뒤 올해 처음 한국에서 개최돼 양국 야구 팬들의 큰 관심을 모았다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "은퇴한 분들 맞아요? 홈런 4방 WBC급 명승부...한-일 레전드, 아름다운 무승부 [고척 현장]",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/05/MUZDCNBZGEZDGZLFGJRGMYLDMI/",
+     "published": "12/5 17:39"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘김태균 3점포+박용택 3안타’ 타선 폭발 한국, 일본과 6-6 무승부…‘최고 구속’ 오승환, 아쉬운 동점 허용",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/05/GJRDGMBTHAZTANJTGA4TQOJRMQ/",
+     "published": "12/5 17:34"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "キム・テギュン3ラン＋パク・ヨンテク3安打、韓国は日本と6－6…オ・スンファン同点許す",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/05/MUDHGLQC2RGJHJA6TTWSVQ4V4I/",
+     "published": "12/5 16:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한일 야구 레전드 맞대결 6-6 무승부…김태균·황재균 홈런포",
+     "url": "https://www.yna.co.kr/view/AKR20261205043900007",
+     "published": "12/5 17:15"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김태균·황재균 홈런포...한일 드림 플레이어즈 게임 무승부",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpR2VCd1hhUmxZWE9qU1JwRVY5ZU13RmxZOUdELTBmSlBYUy14Z1h6Ti1VOGVSU1NHWl95ZmtyQUFULU5uQnR0X3Y0a3dsYXdUQzRzTEN5Zmtzd29hYmc?oc=5",
+     "published": "12/5 17:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 F-16 전투기 호르무즈 해협 추락…조종사는 구조",
+   "summary": "연합뉴스는 미 공군 F-16 전투기 1대가 호르무즈 해협 상공에서 추락했다고 전했다. 추락 원인을 두고 이란 군사사령부는 또 다른 미군 F-16 미사일에 피격된 아군 오인 사격이라고 발표한 반면, 현지 통신은 이란 방공망 격추를 주장해 이란 내부에서도 설명이 엇갈렸다. 트럼프 대통령은 기체 결함과 피격 가능성을 모두 열어두었다. 경향신문과 연합뉴스에 따르면 비상 탈출한 조종사는 무인 수상정 사로닉 코르세어에 의해 성공적으로 구조됐다. 양 매체는 최근 양국이 호르무즈 해협 통제권을 두고 상선 보호와 드론 공격 등 치열한 군사적 공방을 이어가고 있음을 짚었다. 중앙일보와 한겨레는 트럼프 대통령의 격추 불확실 언급 및 이란군의 미군 오인 사격 주장을 제목 위주로 전하며 관련 사고를 확인 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "美 F-16 전투기 호르무즈서 추락…트럼프 “격추 여부 불확실”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3OG5uSDJqdEZrQnRISGJyeEU1VmlEbi0xNzAzQWoxOV90djhHRGZzelpLeGI2bGV5X2I2cjRQUVJwcjk1UUFlV2JHVS1UT3ByNEZMdjJ3?oc=5",
+     "published": "12/5 09:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "호르무즈 근처서 미 전투기 추락…이란군 “미군끼리 오인 사격” 주장",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWElsN1RacWNFekI2MFJBQXZVNFlfMzk5bGZGY29tLXVSYkxqNEFQN0lUUmZNajA5RXpwYkZuNEstNnQ2b2VIcGRYbC1ZS1BNVktjNkI1ZTRDLVFuZUR2cXhPQUk2b243d3k2MkVEMVBleUdCV19BemFqUG5nZDJ0ZU1R?oc=5",
+     "published": "12/5 17:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+     "url": "https://www.khan.co.kr/article/202612050828001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 08:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205027251009",
+     "published": "12/5 17:37"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "House Releases Jensen Huang Testimony Transcript Amid Nvidia Investigations",
+   "summary": "NBC News reported extensively on escalating controversies surrounding Nvidia and its leadership. The House Foreign Affairs Committee released a 253-page transcript of CEO Jensen Huang's closed-door testimony before two subcommittees, in which he responded \"I do not recall\" 138 times to lawmakers' inquiries. In addition, Energy Secretary Chris Wright confirmed that Huang lost his security clearance granting access to national security projects, noting there are no plans to reinstate it. Meanwhile, NBC News also reported that Nvidia disclosed in an SEC filing an ongoing internal probe into an ex-Executive Vice President's ties with another firm connected to suspected Chinese chip smuggling. Consequently, Nvidia plans to delay an important securities filing, admitting senior management failed to disclose key relationships.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Jensen Huang testimony transcript released by House",
+     "url": "https://www.nbcnews.com/video/jensen-huang-testimony-transcript-released-by-house-274694725757",
+     "published": "Dec 4, 7:43 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "NVIDIA investigating former senior level executive",
+     "url": "https://www.nbcnews.com/nightly-news/video/nvidia-investigating-former-senior-level-executive-274692677988",
+     "published": "Dec 4, 7:12 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+     "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+     "published": "Dec 4, 7:01 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+     "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+     "published": "Dec 4, 6:12 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Nvidia says ‘senior management failed’ to report relationships, internal probes ongoing",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+     "published": "Dec 4, 5:07 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Takeaways from Jensen Huang’s closed-door interview",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzYWdJUDg2U29nV0dKeHpGWVRqSXRHbm9YelZ4ZUpoZ01mTWtlNkdiQ2lFY2lpWHJJbFlTM0luVXpuQXFaa0UwYkRyOG1KalVqYkpoSGdSWmZnUV9GMmZSTlVqMEJXTXNBbG9LeFFyLUkwLTVkS013cFpzNVBnUQ?oc=5",
+     "published": "Dec 4, 9:15 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+     "published": "Dec 4, 5:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony",
+     "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+     "published": "Dec 4, 11:08 PM ET"
+    }
+   ],
+   "title_ko": "미 하원, 젠슨 황 증언록 공개 및 엔비디아 내부 조사 진행",
+   "summary_ko": "NBC 뉴스는 엔비디아와 회사 경영진을 둘러싼 논란을 집중 보도했습니다. 미 하원 외교위원회는 젠슨 황 최고경영자(CEO)가 두 개 소위원회에서 비공개로 증언한 253페이지 분량의 녹취록을 공개했으며, 그는 의원들의 질의에 \"기억나지 않는다\"고 138차례 답한 것으로 나타났습니다. 이와 함께 크리스 라이트 에너지부 장관은 국가 안보 프로젝트 접근 권한을 부여하던 황 CEO의 보안 인가가 취소되었으며 이를 복원할 계획이 없다고 밝혔습니다. 한편 NBC 뉴스는 엔비디아가 미 증권거래위원회(SEC) 공시를 통해 전직 수석 부사장과 중국 칩 밀수 의혹 관련 기업 임원 간의 관계를 조사 중임을 밝혔다고 전했습니다. 그 결과 엔비디아는 주요 경영진이 관련 관계를 보고하지 못했음을 인정하며 주요 증권 서류 제출을 연기할 계획입니다."
+  },
+  {
+   "section": "경제",
+   "title": "CNN Reports Shockingly Weak US Jobs Data for November",
+   "summary": "Only headlines were provided for this issue. CNN reported on the release of unexpectedly weak United States employment numbers for November. According to the network's article headlines, the shockingly sluggish jobs data completely reversed the significant employment gains previously observed in October, raising questions about what the economic shift means for the public.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "What November’s shockingly weak jobs data means for you",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWThYekRnVVlXYzJHSXVtdXdmYTNqbEpIQU5VWGVWYWJrZXJXY25VVDg2R0FUUk5YZHpwMUZlT25pNnJBd19XRHhFd2hvQldNSy1hZktiMnB4VzFBa3ZBQ0J0YWRUVmFBcDR6RF9TdXZJdzVScF9uWFBJQ1BtRkZqNkhTOHFhdHhweFVOXzBtdFFIUQ?oc=5",
+     "published": "Dec 4, 3:57 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Weak November jobs report reverses strong gains in October",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlwVW1WMXlpXzBrdl9XcUVlS1l0SUxTamhqZW9obVhLTEk3MlNvdGpROWx1NXNtSVM3X0M0RXJpV0txQ1dTYXlfUGFzUXd6X3dOcHJaNUJXcnlTOVI2cHA2Y2FPelZsamk4cXlJdlo1QjVzWUpzNGFzY25GQm1NbGtrOUhsSXd6d0VPTmk2THIwMjdUbHo5VkI4cVJJMnNiS3Q2RzZCaWdmSUI2NVl1bE52cw?oc=5",
+     "published": "Dec 4, 5:49 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "CNN, 11월 미국 고용 지표 급격한 둔화 보도",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 11월 미국의 고용 지표가 예상외로 매우 저조하게 나타났다고 보도했습니다. 해당 매체의 헤드라인에 따르면, 이번 부진한 일자리 수치는 10월에 기록했던 강한 증가세를 완전히 뒤집은 것으로 일반 대중에게 미칠 영향에 주목하고 있습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Blacklisted Chinese AI Firm Tied to Hacking Reportedly Used Nvidia Chips",
+   "summary": "Only headlines were confirmed for this issue. CNN published reports indicating that a blacklisted Chinese artificial intelligence company with ties to hacking activities trained its models using an external company that relies on Nvidia semiconductor chips.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5",
+     "published": "Dec 4, 8:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nvidia Chips Linked to Blacklisted Chinese AI Firm Tied to Hacking",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDl6Q3pqTnVjNW9tM2tnNmg2WEpSN0VsS1pCM2NTc2RPN3RTbHdUaGczMFM2RXUwV1J6dnVWS3ppYm5MT1c4c1RKSnJMWGVLMEJWUElxc2cteGtTTHBIM2dDMGp2eEVTVGJtRy1mNFJrR1U2OVVFYzJrVnlhNFlfSFduV2I0d0FkNzJva3dDTW1MUzFUam04S2o4ZnQzWW9XUGc?oc=5",
+     "published": "Dec 4, 9:34 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "해킹 연계 블랙리스트 중국 AI 기업, 엔비디아 칩 활용 정황",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 해킹에 연루되어 제재 대상 블랙리스트에 오른 중국 인공지능 기업이 엔비디아 반도체 칩에 의존하는 업체를 활용해 인공지능 모델을 훈련했다고 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Donald Trump Appoints UN Ambassador Mike Waltz as White House Press Secretary",
+   "summary": "NBC News, ABC News, and CNN covered President Donald Trump's surprise decision to name current U.S. Ambassador to the United Nations Mike Waltz as his incoming White House press secretary. NBC News reported that Trump announced the appointment late Friday, noting Waltz had previously drawn attention for mistakenly adding a journalist to a Signal chat concerning military strikes in Yemen. ABC News added that Trump revealed the appointment via a late-night social media post, stating Waltz would assume duties on January 1, while a replacement for the United Nations position would be introduced later. CNN also reported the leadership announcement across its news headlines.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says U.N. ambassador Mike Waltz to be new White House press secretary",
+     "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+     "published": "Dec 4, 11:40 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnZJV3RzWnFWb0p6V01YcVNBMzd4N3J3VVVsS1YxVDJvM0Nfb3hya3hhN05ZSnpjXzM3dW9tUTlIaE10OEo3YzM3WlgyNWJLVzB3cXpMeW1qZDQzR2JHR2ZoV0FQNFZQSHJtQnlhMGRMQjB2T1VnbWVKVWNZTnpoaGdORkNTTm9r?oc=5",
+     "published": "Dec 5, 1:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump says he's naming Mike Waltz as new White House press secretary",
+     "url": "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343",
+     "published": "Dec 4, 11:38 PM ET"
+    }
+   ],
+   "title_ko": "도널드 트럼프, 마이크 왈츠 UN 대사를 백악관 대변인으로 지명",
+   "summary_ko": "NBC 뉴스, ABC 뉴스, CNN은 도널드 트럼프 대통령이 현 마이크 왈츠 유엔 주재 미국 대사를 차기 백악관 대변인으로 전격 지명한 소식을 보도했습니다. NBC 뉴스는 트럼프 대통령이 금요일 늦게 지명 사실을 발표했다고 전하며, 왈츠 대사가 과거 예멘 공습 관련 시그널 메신저 대화방에 기자를 실수로 초대한 일로 주목받았다고 언급했습니다. ABC 뉴스는 트럼프 대통령이 소셜 미디어 게시물을 통해 왈츠 대사가 1월 1일부터 역할을 맡게 되며 후임 유엔 대사는 추후 발표될 것이라 밝혔다고 덧붙였습니다. CNN 또한 헤드라인을 통해 해당 인사 소식을 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Renames California Sites for John Wayne Following Airport Dispute",
+   "summary": "ABC News and NBC News covered President Donald Trump signing an executive order renaming Southern California's San Bernardino National Forest as the John Wayne National Forest, while CNN also reported the naming decision. ABC News noted the action came after Orange County local officials voted to strip Wayne's name from Santa Ana's airport over historic racist comments. Speaking at the Ronald Reagan Presidential Library before Wayne's family, Trump denounced the airport move and asked the Interior Department to rename Santiago Peak to John Wayne Peak. NBC News added that Trump declared the Federal Aviation Administration would keep using the John Wayne Airport designation.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+     "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+     "published": "Dec 4, 10:22 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "President Trump renames California national forest after John Wayne",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRHBrWW56LUFERW9aci1oVUxUTllLZGZjc2RSSk1WdmJIdWZ0VlRScXpGbXVoM2Q2eDRjVFJrbmY1ODlTX3FBTG1fQm1hMElBVmpPUjBvTlRWY2VSeE1Ya0VYUE5kRzctR0IycDBUWWxvR0lrT0xn?oc=5",
+     "published": "Dec 4, 9:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump renames California national forest after John Wayne days after airport removal",
+     "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997",
+     "published": "Dec 4, 9:45 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 공항 명칭 변경에 맞서 캘리포니아 국유림을 존 웨인 숲으로 개명",
+   "summary_ko": "ABC 뉴스와 NBC 뉴스는 도널드 트럼프 대통령이 남부 캘리포니아의 샌버너디노 국유림을 '존 웨인 국유림'으로 개명하는 행정명령에 서명한 내용을 다루었으며, CNN 역시 개명 소식을 보도했습니다. ABC 뉴스는 오렌지 카운티 당국이 과거 인종차별적 발언을 이유로 산타애나 공항에서 존 웨인의 이름을 빼기로 의결하자 이번 조치가 나왔다고 설명했습니다. 로널드 레이건 대통령 도서관에서 존 웨인 유족이 지켜보는 가운데 연설한 트럼프 대통령은 공항의 결정을 비판하며 내무부에 산티아고 피크를 존 웨인 피크로 변경하도록 요청했습니다. NBC 뉴스는 트럼프 대통령이 연방항공청(FAA)에서는 존 웨인 공항 명칭을 계속 사용할 것이라고 밝혔다고 덧붙였습니다."
+  },
+  {
+   "section": "사회",
+   "title": "ICE Officer Shoots Individual at San Antonio Shopping Center",
+   "summary": "Only headlines were available for this issue. CNN reported that an Immigration and Customs Enforcement (ICE) officer shot an individual at a shopping center located in San Antonio, citing local police authorities.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "ICE officer shoots man at San Antonio shopping center, police say",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSlhMQ2otblExZlVvcGRoS3RuUDdlOUEtUWd1SF83RmNaT1Rkckl4dHRNTkRtanJOZS1vTE9JSXJoU0tmNjhLcmgwWWlJQjRkMGZnbzFQbEt3TTdPNUJyRjI1UFpqN2N1bDJhR3pubzZsQQ?oc=5",
+     "published": "Dec 4, 5:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "ICE officer shoots person at San Antonio shopping center, police say",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pMmV1NUpxd0pkYzlWX0dFRmRSUDV3MXY3cEJsYjhXdUdfWkw4VmFla2tZWTZFdng4alZ6VmtyMUJTM2NNQ0FSdFRBNF9MSHNKNEtSR3d4dFJ0SHF4VmF1aGljQ2hZMWl1Yy1RX2JxMXE?oc=5",
+     "published": "Dec 4, 5:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "샌안토니오 쇼핑센터에서 ICE 요원 총격 사건 발생",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 현지 경찰의 발표를 인용하여 샌안토니오의 한 쇼핑센터에서 이민세관단속국(ICE) 소속 요원이 한 인물에게 총격을 가했다고 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Phoebe Bridgers Implements Cell Phone Ban at Concerts",
+   "summary": "Only the headline was confirmed for this issue. CNN reported that musician Phoebe Bridgers has prohibited the use of mobile phones at her concerts.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "No phones allowed at Phoebe Bridgers concerts",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXBJX25kcE94a1d0YUtOVDVZUjhRMy1palczczNvalJxV3I4R29CcVZ0N29Pd0VqUkxXQXJ3VlNwaVdIdEhwcmUwTTBMRkU0MThhamlmbk1PMS10aHZoRWFDSHBveWhEMVZOaFNuT1pYWWJBY09vX25tLVB6blJmTTAzeGZjbjA0VGRBMFdQVS1ZR3hlTjkzb0JFVHdEUQ?oc=5",
+     "published": "Dec 5, 1:12 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "피비 브리저스 콘서트장 내 휴대전화 사용 금지",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 가수 피비 브리저스의 콘서트에서 관객들의 휴대전화 소지 및 사용이 전면 금지되었다고 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "US F-16 Downed Near Strait of Hormuz, Pilot Rescued by Drone Boat",
+   "summary": "NBC News and CNN reported on the crash of an American fighter jet near the Middle East. NBC News reported that a single-seat U.S. F-16 crashed over the Strait of Hormuz on Friday. The pilot successfully ejected and was subsequently rescued by an American drone boat before being transferred to shore for medical care. CNN confirmed through sources that the pilot was rescued after the aircraft went down near the strait, while also noting that Iranian authorities claimed the fighter jet may have been downed by friendly fire.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. pilot rescued by drone boat",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-pilot-rescued-by-drone-boat-274691653919",
+     "published": "Dec 4, 7:09 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+     "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+     "published": "Dec 4, 6:28 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmdjcjRibEtvNURSaEFUQVkzenNqQjJ2cVdGekxyVDJ6YmNaZHhrTFlTVExmdmdPbExGeXhIVG56ZDNwVzVCLTVlT0EtMGxUb1ZSbjUwQ3lCZENiRm5FZ2J3NHFrQ1UtS0U2ODJqLVU1dW45amtEa0YteDBkV1FHdzF5V3hBMHVWS1p4RDdXdw?oc=5",
+     "published": "Dec 4, 6:05 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUxLNFI5UUoxdkxyZXRnWWtkSzlpUzUzb3Fia3Y1RG84aVpIcU5WbFBUbktqQzRkTnQybUdhdHV6aUFSTDdrMGE2czE5Uk1aaXFhNlpIbndmTjRvcHdKa3BaM25jX1FxaXRBTkV0SzNwbkh0ZGVhYkoteWpSX2xXcm5hWmhNRHZWU184UVdwUDNMV0lF?oc=5",
+     "published": "Dec 4, 6:05 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNVA5ZGZHMnIxV1NMVXo1Y2pNbXBqa2owZ3RYUW02U2kzQ1Q3NE1IUjJvWlZBY0Z2dk5jVWJTSnFWQ1RJYWQ2eXFuSnN0TFRUa1J1Y1YyNXY4cEJfdUYyNV9KWEpUQXd5TDZGbVZ4U3dNNTFCUjc0QTRMUy1TWk84cHRWWnZBSUV2MWMtOWUyNXhZTzRfd3M0V3RkVjNmdlpEUEE?oc=5",
+     "published": "Dec 4, 6:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미군 F-16 호르무즈 해협 인근 추락 및 무인 수상정 조종사 구조",
+   "summary_ko": "NBC 뉴스와 CNN은 중동 인근에서 발생한 미군 전투기 추락 사고를 보도했습니다. NBC 뉴스는 단좌형 미국 F-16 전투기가 호르무즈 해협 상공에서 추락했다고 전했습니다. 조종사는 안전하게 탈출한 뒤 미군 무인 수상정에 의해 구조되었으며 치료를 위해 해안으로 이송 중이었습니다. CNN은 소식통을 인용해 전투기 추락 후 조종사가 구조된 사실을 확인하는 한편, 이란 측이 해당 전투기가 아군의 오인 사격으로 격추되었을 가능성을 주장했다고 보도했습니다."
+  }
+ ]
+}
