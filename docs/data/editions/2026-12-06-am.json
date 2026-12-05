@@ -1,0 +1,488 @@
+{
+ "id": "2026-12-06-am",
+ "date": "2026-12-06",
+ "slot": "am",
+ "collected_at": "2026-12-06 05:49 KST",
+ "window": "12/05 17:53 ~ 12/06 05:49 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "11번가·웅진씽크빅 등 기업 고객 개인정보 유출 잇달아",
+   "summary": "경향신문과 한겨레 등은 주요 기업들의 개인정보 유출 사고를 잇달아 전했다. 경향신문은 웅진씽크빅에서 지난 3일 외부 공격으로 인해 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 유출됐다고 보도했다. 유출된 정보에는 직원의 비밀번호뿐만 아니라 고객 자녀의 생년월일과 진단 이력까지 포함됐으며, 사측은 관계 기관에 신고 후 사과문을 게시했다. 또한 경향신문과 한겨레, 한국경제는 11번가에서도 지난 3일 외부 시스템 침입으로 7,485명의 개인정보가 유출돼 경로를 차단하고 관계 기관에 신고했다고 전했다. 11번가의 피해자 대부분은 판매자로 상품 페이지상의 이름과 연락처 등이 포함됐다. 한국경제는 컬리와 한국전력 등에서도 대규모 정보 유출이 발생했던 정황을 함께 짚었으며, YTN은 산업은행도 유출 가능성이 있어 근원 대책이 시급하다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 시스템 침입”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40WmdfVVdmUldoZFR0OG1XaFhneElrZjRiQTMxRDV4b2dHR2hkS1RWbDhnZ0Z5bm9JME05SVJpRExBckNmb0Z1TkNBejFqcVdsYms1bEM4SDk4eXhRYzhRX2hqU1NnVHlj?oc=5",
+     "published": "12/5 20:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "자녀 생년월일까지 털렸다…웅진씽크빅 개인정보 212건 유출",
+     "url": "https://www.khan.co.kr/article/202612052025001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 20:25"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
+     "url": "https://www.khan.co.kr/article/202612051848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 18:48"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자",
+     "url": "https://www.hankyung.com/article/2026120513947",
+     "published": "12/5 18:15"
+    },
+    {
+     "outlet": "YTN",
+     "title": "산업은행도 고객정보 유출 가능성...'근원 대책' 시급",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OV1hFX284bkpMLWdDT0lobFBfNGRJXzNROUEtaEFTbU1ObVN5WTEySkkxWmJnTXZBaVpBWm1nNi1WWllXckppLTBqWVpVTHRGZnZKb3JURXU5a1htS2trcDQ0WXg0dkpoMTlpc2V3YTVOemNiNXc?oc=5",
+     "published": "12/5 22:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "젠슨 황 청문회 증언과 미 의회 내 대중 강경론 확산",
+   "summary": "경향신문과 연합뉴스 등은 젠슨 황 엔비디아 최고경영자의 의회 청문회 출석과 대중 강경론 부상을 보도했다. 경향신문은 비공개 청문회 녹취록을 토대로 젠슨 황이 중국 정보기관 연계 의혹이 있는 앨리스 황에게 본인이 먼저 접근해 만남을 가졌다고 증언했으나, 정부로부터 보안 브리핑을 받거나 전자기기 접근 권한을 준 적은 없다고 밝혔다고 전했다. 연합뉴스는 미 백악관 부법률고문실이 출석 전 황 CEO 측에 \"외교정책이나 국가안보에 미칠 수 있는 영향을 신중하게 고려해야 한다\"는 지침을 전달했다고 전했다. 아울러 연합뉴스는 이번 사태를 계기로 미 의회 양당이 첨단 AI 반도체 수출 제한 등 대중 강경 압박을 강화하면서 도널드 트럼프 대통령의 미·중 무역 휴전 기조가 시험대에 올랐다고 월스트리트저널을 인용해 보도했다. YTN도 스캔들로 인한 미 의회 내 대중 강경론 부상을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "“내가 먼저 접근했다”…젠슨 황, 청문회서 ‘불륜 전말’ 증언",
+     "url": "https://www.khan.co.kr/article/202612051912001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 19:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "백악관, 젠슨황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
+     "url": "https://www.yna.co.kr/view/AKR20261206002400071",
+     "published": "12/6 04:57"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+     "url": "https://www.yna.co.kr/view/AKR20261206000400071",
+     "published": "12/6 00:27"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'젠슨 황 스캔들'로 미 의회 대중 강경론 부상",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZnN3ZVJ2MUhsN0Z5X1BlUkJYbnY5TEpaV1dXQi16Y2htRUl2NC1wOFZqZ19GbjdqMG8wa3lkWGlrakxSRXJZREFEZGtEQ0tSbWVaRHRaaW9WVlZVNVJ2N1RCOUcwTmFPRnhVand4WG9hSlNFZlE?oc=5",
+     "published": "12/6 03:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "양자컴퓨터 보안 우려 속 비트코인 급락세",
+   "summary": "연합뉴스와 한국경제는 인공지능과 양자컴퓨터의 발전에 따른 암호 해독 우려로 가상화폐 시장이 폭락했다고 보도했다. 연합뉴스에 따르면 비트코인 가격은 24시간 전보다 14% 넘게 떨어지며 4만 달러 선 붕괴 직전까지 몰려 약 2년 11개월 만에 최저치를 기록했다. 이는 최고가 대비 66% 떨어진 수치이자 한 달 만에 반토막 난 수준이다. 미 국가안보국 등의 양자내성암호 전환 촉구와 선물 시장 대규모 강제 청산이 겹쳐 공포-탐욕 지수가 8점까지 추락했다. 바이낸스는 현재 양자컴퓨터가 알고리즘을 해독할 증거는 없다며 131억 원대 산업 지원 계획을 밝혔고 일론 머스크도 즉각적인 위험은 없다고 선을 그었다. 한국경제는 양자컴 보안 우려와 금리 인상 불안 등으로 비트코인이 급락해 전체 유통량의 약 58%가 손실권에 진입했으며 한 달 새 시가총액 465조 원이 증발했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "바이낸스, 양자컴 보안 연구에 131억 지원…비트코인 12% 하락",
+     "url": "https://www.hankyung.com/article/2026120514307",
+     "published": "12/5 19:59"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+     "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+     "published": "12/6 03:46"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 인사청문회 여야 공방 격화",
+   "summary": "연합뉴스와 중앙일보, 한겨레 등은 한준호 행정안전부 장관 후보자를 둘러싼 정치권 공방을 집중 보도했다. 연합뉴스에 따르면 국민의힘은 한 후보자가 인사청문요청안에서 전문대 졸업 이력을 누락하고 연세대 편입 연도를 잘못 기재한 점, 멘사 회원 의혹 등을 문제 삼아 허위공문서 작성 및 공직선거법 위반 혐의로 고발을 검토하며 자진 사퇴를 압박했다. 또 개혁신당 이준석 의원과 한겨레는 한 후보자가 과거 인터뷰에서 싱가포르를 겨냥해 \"세상에서 제일 더러운 인종들이 모여 있는 나라\"라고 발언한 사실이 외신에 보도돼 논란이 커졌다고 전했다. 반면 더불어민주당은 단순 착오와 누락을 정정한 사안을 날조로 모는 정치 공세라고 맞섰으며, 연세대 동문인 모경종 의원은 학력 왜곡 주장을 반박하며 후보자를 두둔했다. YTN은 이를 거짓의 탑 대 문제될 부분 아님이라는 대립 구도로 제목 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "野 “한준호 학력세탁 고발”…연대 동문 與의원은 “자랑스럽다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RSzhJSnNORlVza0FEanQzekJWNi1fNFRhakZ6d2ZILUgxY1RCc2NHcHJuWkJvNXdHbGNUNEtyeFc4YlkyQ0hvOFpJMlVSOFUzZFBOb3JR?oc=5",
+     "published": "12/5 21:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“더러운…” 한준호 ‘인종 비하’ 발언, 홍콩 언론도 보도",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DRGwzMVlFUjcxdTFpRWFnNnhZUGdtblEtckdVUXdmN1huN2hGT3NFdGc4TmZGdm5TRXdUUXRYQ29YUF9IaTJ1bUMyNXJ1cXpxcFlNb1NCYlk2WFRuMXpFMTN6LXJrR2xrNjN4UjBVTDZxZ2d2?oc=5",
+     "published": "12/5 22:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "與, 쟁점입법·曺탄핵 추진에 野반발…'한준호·강금실' 공방도 격화",
+     "url": "https://www.yna.co.kr/view/AKR20261205034100001",
+     "published": "12/6 05:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261205030152001",
+     "published": "12/5 20:26"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호 공방...\"문제될 부분 아냐\"vs\"거짓의 탑\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mVXFZQldhVGFnODRTTnBESHpvYmdKTnBBZGU5R3pRVGxqZTN4bVd1d0dRTEdiTkpWczVETVNQc1lkYlRRNnMwUVFESlNqUnBzcEtwcHQweFBfWDk5Um5IWGM2TDBzQ1BzT004aEU5bWljV29FR1E?oc=5",
+     "published": "12/6 04:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "여야, 청문 정국 격돌 예고...당내 갈등은 닮은꼴",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOZFB6RVI1S05ERXhjYUE4bjgyUDNZS0dHa1pRd1hPYzBtcDBuTGFTLUg1ZXF5UDI0OUZXaXJOd1dwQzQ3ZldqWjU4NTVfTDFwZ3RZeWI1Nnk2bGRWWHc?oc=5",
+     "published": "12/5 22:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "민주당 조희대 대법원장 탄핵 추진에 국힘 장외투쟁 맞불",
+   "summary": "연합뉴스는 더불어민주당의 조희대 대법원장 탄핵 추진에 맞선 국민의힘의 반발과 당내 기류를 보도했다. 연합뉴스에 따르면 국민의힘은 경북 영주에서 규탄대회를 열고 이재명 대통령 관련 재판 재개를 촉구했다. 장동혁 대표는 대법원장 탄핵 추진을 \"한마디로 개가 주인을 무는 짓\"이라며 강력 규탄하고 전국 단위 총력 투쟁으로 전환할 수 있다고 밝혔다. 하지만 국민의힘 원내지도부 내부에서는 수적 열세 속에서 장외투쟁의 실효성에 회의적인 시각이 적지 않다고 연합뉴스는 전했다. 또한 조작징계 의혹을 둘러싼 한동훈 의원과의 갈등으로 장외 집회가 당권파 위주로 채워지는 등 단일대오 형성에 어려움을 겪는 모양새다. 한편 YTN은 사법 독립 위기 속에 판사들이 한목소리로 대법원장 탄핵에 단호히 반대하고 나섰다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 曺탄핵소추 대응 부심…계파갈등 속 단일대오 동력 우려",
+     "url": "https://www.yna.co.kr/view/AKR20261205041300001",
+     "published": "12/6 05:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205033551001",
+     "published": "12/5 19:49"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"단호히 반대\"...사법 독립 위기에 판사들 한목소리",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vRmM4RUc1MGIzVW1KN2ltS2tUeVlJaU91SzVpMGJtcGYwWFRGNldQcVlmeWNmTmRhR2RjdVpVWFljUHBua2R1S1h0VnkzQk1vblp0dkpzem90WktYenpCNEIyYjlkeE1QWEFqVFNWVDAwd2lLWmc?oc=5",
+     "published": "12/5 22:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "12월 이례적 겨울 폭우와 강풍·이상고온 피해",
+   "summary": "경향신문과 한국경제 등은 전국 각지에서 나타난 이례적인 겨울철 기상 이변을 전했다. 경향신문에 따르면 제주 지역은 중국 산둥반도 부근 저기압으로 따뜻한 남서풍이 유입되면서 일최고기온이 25.2도까지 치솟아 12월 기준 역대 최고 극값 1위를 기록했다. 한편 한국경제는 울릉도와 독도에 호우경보가 내려진 가운데 울릉읍 일대에 시간당 100㎜에 달하는 기록적 폭우가 쏟아져 긴급 재난문자가 발송됐다고 보도했다. 수도권에서도 강화·파주·동두천 등 7곳에서 12월 일강수량 역대 최고치를 경신했으며, 서울도 38.7㎜의 비가 내려 12월 역대 3위 강수량을 보였다. 강한 비바람으로 지붕 파손 등 피해가 잇따랐으며, 연합뉴스는 대구 신천대로에서 가로등이 쓰러지는 등 빗길 교통사고가 이어졌다고 전했다. 중앙일보 역시 주말까지 이어지는 겨울폭우 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "이례적 ‘겨울폭우’ 주말 더 쏟는다…12월 일강수량 곳곳 최고 기록",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNk9UWTgxd2taRS1SbUc3U2tXSUZQTVRQR0ZmRF9HZElDc256dG5MeDJldmVpcDdOZDdGaTlHR0xyLVYtVlJQTVVlZDVGYmNlcTVnOVh3?oc=5",
+     "published": "12/5 23:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "백록담 눈 녹겠네…12월인데 ‘25.2도’ 역대 최고기온 찍은 제주",
+     "url": "https://www.khan.co.kr/article/202612052204001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 22:04"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "지붕 날아가고 빗길 사고…겨울 폭우·강풍에 피해 속출",
+     "url": "https://www.hankyung.com/article/2026120514927",
+     "published": "12/5 21:52"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "겨울비에 수도권 7곳 12월 일강수량 신기록…서울 38.7㎜",
+     "url": "https://www.hankyung.com/article/2026120514087",
+     "published": "12/5 18:54"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대구서 빗길 교통사고 잇달아…신천대로 가로등 전도로 정체",
+     "url": "https://www.yna.co.kr/view/AKR20261205053700053",
+     "published": "12/5 22:31"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "지붕 날아가고 이정표 꺾어지고…제주 강풍 피해 31건(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205047351056",
+     "published": "12/5 22:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "겨울 호우에 '어리둥절'...12월 최고 일강우 기록도",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5YmNzdTkzekxOanpHd3VHWHEzWFF3UnZVVHdNVXVfVC1DZWFFbUEweTBwZ3Rqd01neHQxaGVmRkpCdktjOUlTRTg4S2UzUVg2aDVOZW0wbVZEN2wtYWc?oc=5",
+     "published": "12/5 21:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "지붕 날아가고 이정표 부러지고...제주서 강풍 피해 속출",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Wm9PUVRrRDN4MV96bXZaVzliWWpQb0RTbHRLVHpBcnUwajlhSEJRUU5tOFpkWXlMSEl0VlZRc0xKOG4tYWJjV0NBOE1ZN3p2Um93UXU4eGM4OFEtdXg1c1cxODd2TnRSTjgwdzlQUmtZUEstTFE?oc=5",
+     "published": "12/5 19:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "60여 년 무대 지킨 원로 연극배우 이호재 별세",
+   "summary": "경향신문과 연합뉴스는 대한민국 연극계의 거목인 원로배우 이호재가 5일 향년 85세로 별세했다고 전했다. 국립극단에 따르면 고인은 당일 오전 건강 이상으로 병원으로 이송돼 중환자실에서 치료를 받던 중 숨을 거뒀다. 고인은 전날 저녁까지도 국립극단 연극 무대에 올라 눈먼 예언자 역을 소화할 만큼 마지막 순간까지 연기 혼을 불태웠으며 극단은 잔여 공연을 중단했다. 1963년 '생쥐와 인간'으로 데뷔한 고인은 오태석의 1인극 '약장수'를 1,000회 이상 공연했고 '고도를 기다리며', '리어왕' 등 유수의 명작에서 활약했다. 또한 '전원일기', '비밀의 숲', '미스터 션샤인'과 영화 '검은 사제들' 등 매체를 넘나들며 대중적 사랑을 받았으며 보관문화훈장 수훈과 예술원 회원으로 선출되기도 했다. 연합뉴스는 고인이 생전 \"열 번을 공연하면 열 번 모두 다르고 똑같은 공연이란 존재하지 않는다\"며 연극에 대한 깊은 애정을 남겼다고 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+     "url": "https://www.khan.co.kr/article/202612060317001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 03:17"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261205054452005",
+     "published": "12/6 01:33"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "원로배우 이호재 별세…60여년 연기 외길 걸은 거목(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205054451005",
+     "published": "12/6 00:23"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "원로 연극배우 이호재 별세…'햄릿'·'에쿠우스' 출연",
+     "url": "https://www.yna.co.kr/view/AKR20261205054400005",
+     "published": "12/5 23:35"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "호르무즈 전투기 추락과 유조선 피격 속 미·이란 대립",
+   "summary": "연합뉴스와 경향신문, 조선일보는 호르무즈 해역에서 발생한 군사적 충돌과 미·이란 간의 고조되는 갈등을 전했다. 경향신문은 호르무즈 해협 상공에서 미군 F-16 전투기가 추락한 사건을 두고 이란 군사사령부는 또 다른 미군의 오인 사격을 주장하는 반면 이란 반관영 매체는 자국 방공망 격추를 보도하는 등 혼선이 빚어지고 있다고 전했다. 도널드 트럼프 미국 대통령은 피격 가능성과 기체 결함 가능성을 모두 열어뒀다. 연합뉴스는 호르무즈 인근 오만만 해역에서 유조선들이 잇따라 미확인 발사체에 맞아 화재와 부상자가 발생했다고 영국해사무역기구를 인용해 보도했다. 이란 외무장관은 \"상황이 언제든 통제 불능 상태로 빠져들 수 있다\"고 경고하며 장기전에 대비하고 있음을 밝혔다. 한편 조선일보는 이란이 종전 협상 교착 타개를 위해 영국에 중재를 요청했으나 거절당했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이란 “美와 종전 협상 교착에 영국에 중재 요청”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/06/GBSTSZJSHBRTAZTBGI3DSY3BHA/",
+     "published": "12/6 01:55"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
+     "url": "https://www.khan.co.kr/article/202612052124001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/5 21:24"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\"",
+     "url": "https://www.yna.co.kr/view/AKR20261206002900099",
+     "published": "12/6 05:40"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205050100099",
+     "published": "12/5 19:39"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 F-16 추락...\"미군 오인 사격\" VS. \"이란이 격추\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tTU5xNzZkalBYakp4TkgtYjU1bDFIRy0zUmhNZFlnakxNTWo3T0QxZmR3NVZiUlNJVldOZlpZc2tYcTB1VzdFNHRBRlhjUzVMcEFmbnkwX21jd1dLZlMtdkw0NF81Rjc5eUZtQkZJYWJqTzJfLVE?oc=5",
+     "published": "12/6 04:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"오만만 UAE 앞바다에서 유조선 잇단 피격\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTmZnYjVhMlVwMEJsTHV1SFJpcVVZMndvdEZEZnRhWkkxc2UxckxZb2wtc1ZqZkxIdFdNQkxWejBaZEFReEhTS0E3Q0hiekN4RzFYcTBEaWYzSTl3UGZaTjdZOVA1c0JnOGc1WXBuNV9wQTlGanc?oc=5",
+     "published": "12/5 20:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jaUl6M1pzazNhamdXVnRlcGR5VU1BMkg1ZFA5NnRBZm1YWWdZeVlpY2lJNDVtazhNUC1uYndkaloyenh4UjVNX2lSOThocVNETzkxQThlVmpqdUpJZjlGUkRDTjJyNlNyQ3M4ck9PRjdHYVJfTXc?oc=5",
+     "published": "12/5 20:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Debate and Implications of the Global AI Race",
+   "summary": "CNN raised questions about what winning the artificial intelligence race actually means in practice. The network also highlighted a discussion on its Smerconish podcast regarding the AI arms race, examining the potential costs involved in securing a victory. Because only the headlines were confirmed in the provided text, detailed reporting remains limited.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "What does winning the AI race actually mean?",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlVDdzdIRnE4djFOd3IxaHFqSkZ6RzJuc1d3dXl1SGxqcGw3aXdLTXdFYXZ5c0lyT0VtR2JIV2tDU29QUXlFcC1ONHpGdUpDSDFaY0pNMXhpOG9tQk5PRy12cndvSHFHbmRXdVd0TVd0YU5RaWR1Q0lNanE1TFpvYUxGUEJnb3M5bjNR?oc=5",
+     "published": "Dec 5, 12:17 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The AI Arms Race: Winning at What Cost? - Smerconish on CNN - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMklHbWFMUk9DQXR0eEg5WXV4WjRxU09HcVFvdVUxTENZRnJybTZvSjMtTE1VaXF2U2EzYlQyWDR4VzZvODNGek5QWDI0Ty1oNjl2Vlk0d3VCamRlTTN2N0VJeTA0RjFQV1RjM1NZQUpIaklXVEdqdXZnYTdrd0k0cEpfNHFNNDRZNC1zRlFZLVJwTTJKQy1OQzM0VXJYOGs?oc=5",
+     "published": "Dec 5, 2:18 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "글로벌 AI 경쟁의 함의와 논쟁",
+   "summary_ko": "CNN은 인공지능 경쟁에서 승리한다는 것이 실질적으로 무엇을 의미하는지 의문을 제기했습니다. 또한 CNN의 스머코니시 팟캐스트를 통해 AI 군비 경쟁에서 승리하기 위해 치러야 할 대가가 무엇인지 검토하는 논의를 다루었습니다. 제공된 발췌문에서는 기사 제목만 확인되었으므로 상세 보도 내용은 제한적입니다."
+  },
+  {
+   "section": "경제",
+   "title": "Americans Cut Food Spending as Grocery Bills Rise",
+   "summary": "CNN reported that American consumers are already cutting back on the amount of food they purchase, yet grocery expenses could still climb further. Because only the headline was provided in the source excerpt, further details about this economic trend were not included.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Americans are already buying less food, yet grocery bills could go up anyway",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
+     "published": "Dec 5, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "식료품비 상승 속 식품 소비를 줄이는 미국인들",
+   "summary_ko": "CNN은 미국 소비자들이 이미 식품 구매량을 줄이고 있음에도 식료품비가 계속 상승할 수 있다고 보도했습니다. 제공된 발췌문에서는 기사 제목만 확인되었으므로 이 경제적 추세에 관한 추가 세부 정보는 포함되어 있지 않습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Nvidia CEO Jensen Huang Faces Scrutiny Over Security Clearance",
+   "summary": "CNN published an article addressing why Nvidia CEO Jensen Huang's lack of awareness regarding his security clearance represents a major red flag. Detailed background and analysis were not available, as only the article headline was confirmed in the provided source text.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Why Jensen Huang’s ignorance of his security clearance is a red flag",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRW15d2owcVZ6aXBRS2xHZms0NEl4S29US0pzTXpUSUNmRVJRd1lVMDB2SHljVkFKZVJzTTFjZG9Ua0tRMmhMRGk3enRrdEMyWG9uWFJzN3c4UlNjbXRMZHd2eXJ5QTZ6UWRDQlZoVDVxUHNoSFd0Z3RudVpvSmJrQnJsRTBiaktq?oc=5",
+     "published": "Dec 5, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 CEO 젠슨 황의 보안 인가 관련 논란",
+   "summary_ko": "CNN은 엔비디아의 젠슨 황 CEO가 자신의 보안 인가에 대해 인지하지 못하고 있는 점이 왜 심각한 위험 신호인지 짚는 기사를 보도했습니다. 제공된 발췌문에서는 기사 제목만 확인되었기 때문에 구체적인 배경과 분석 내용은 포함되어 있지 않습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Names Mike Waltz as White House Press Secretary",
+   "summary": "CNN reported that Donald Trump has named Mike Waltz, who is referred to as the UN ambassador, to serve as the White House press secretary. The network also examined the professional and political benefits Waltz stands to gain by stepping into this new role. Because only headlines were confirmed, further background information was not provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "What Mike Waltz gains with his new role as press secretary",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFh0UnNvdWhXUmppTU1sNmIxU3kxblZGV3Bvc3FOaG5kTmVndU04WnJSU2dzTUZPSUJpTC1aaE1DTGlzak5WT0ZzRHNkQWU4UjJ5d19YdE90Zmd6MEdLTjd1eTRBemViOWN1d1JEZXlXNHZJSUdFbkliOV9SY1F2N1lqbDRjd3Bo?oc=5",
+     "published": "Dec 5, 12:54 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump names UN ambassador Mike Waltz White House press secretary",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW9MTlNKRzZwekw4OEFMcVVrZjdQWUdhak5taHRRQldYNEJnaVFrbGpKcE5PMDhnc2w2eTc0ekZQN1NqTTV4MmdwbER2bko3OG5Za2M2NDBHd0lLTngzRVdUZl9wSDZMQmVPYXZnazQxcEZLRHhKY3BqcGxzc2NxV3hnWjVWaWF2VmczcFBSLU1TOXFGSUpCWjMxQVFYa0g0cnEwQWt3TWlqREdWaWtR?oc=5",
+     "published": "Dec 5, 1:53 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 마이크 왈츠를 백악관 대변인으로 지명",
+   "summary_ko": "CNN은 도널드 트럼프가 유엔 대사로 언급된 마이크 왈츠를 백악관 대변인으로 지명했다고 보도했습니다. 아울러 해당 방송은 왈츠가 이 새로운 직책을 맡음으로써 어떤 이점을 얻게 될 것인지도 다루었습니다. 발췌문에서는 제목만 확인되었으므로 추가 배경 정보는 제공되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Howard Lutnick Faces Senate Scrutiny and Impeachment Calls",
+   "summary": "CNN reported that senators are getting ready to question Howard Lutnick—described as 'the most disliked guy in the Cabinet'—over a controversy involving Nvidia. Furthermore, the network noted that Representative Troy Carter is not ruling out the possibility of pursuing impeachment against Lutnick. Because only headlines were provided, additional details remain unavailable.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBydTk5QkIyNVpLNWZjRlZRNmlxb3N4MWFCSXlScTlQa185VjEta3lrdDFmSnlQNnFhREY4OV9RcGFvd19uN2QyYjRjTWZ5SkNlX19lY1hBbHo1THhZVU9FX3lHRW5LTzc2eXpTdjlER0gySGtLQ2tZMkJn?oc=5",
+     "published": "Dec 5, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Rep. Troy Carter not ruling out impeachment for Howard Lutnick",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWNySFo2QTJtS1N0ZTVKQ2szME12NUVRR194a1d5cFpCLXlpcWpMOWVYY2c3azN6RnVxUnNxWnBIY292c2lwQW8xUnNFbV8yZnRlNXoxUDluekh3Qzd1SVM5UHlNQnNXaFhUNEE0V1YtbmRISTRJT2tmSDVwdDByNC1GalVRdkdUUmt1OTRsR0xCbl9pUGc?oc=5",
+     "published": "Dec 5, 9:27 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "상원 청문 및 탄핵 가능성에 직면한 하워드 러트닉",
+   "summary_ko": "CNN은 상원의원들이 '내각에서 가장 인기 없는 인물'로 묘사된 하워드 러트닉을 상대로 엔비디아 스캔들에 대해 강도 높은 질문을 던질 준비를 하고 있다고 전했습니다. 또한 트로이 카터 하원의원이 러트닉에 대한 탄핵 가능성을 배제하지 않고 있다고 보도했습니다. 제공된 발췌문에서는 제목만 확인되었으므로 추가 세부 내용은 파악되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Fort Hood Shooter Nidal Hasan Executed by Firing Squad",
+   "summary": "NBC News and CNN reported that former Army Major Nidal Hasan was executed by a firing squad at Fort Hood on Saturday for his 2009 mass shooting, marking the first military execution in 65 years. ABC News detailed that the execution occurred at 2:17 p.m. ET by a 14-soldier volunteer squad, including four live shooters, nine blank shooters, and one officer, with one woman present. ABC News also noted Hasan's emergency stay requests to the Supreme Court were denied.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+     "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+     "published": "Dec 5, 5:00 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19kNnY5MFVwRWtsc0drN0FCY1dYc01veEc2ZVFMOHczNWRUZGhBazZvRTVSZk9kempZYzBtM0I1VFVLcVVaZFRUWnozTTB4a2s1MnhOTWpRY3VQTmhJU3g5VjNYd01ONzctZHRBdXdZOTMtMXZSYTJwVkcxVnhkZF9QbFN3RVE?oc=5",
+     "published": "Dec 5, 6:30 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Fort Hood shooter executed by firing squad",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUNldUJoWTRvTnBxdWFlWVdKbF9vOUQ4QnBVLWtpbVczUFoxRnY1WlBvdmxTbFBFN2VSZzVtSEktMllDLWhsU0pCeW1GUDBabGtKVnJ2UW53UkxsZGZ1aEQ3ekg3c3ZsRE0taTNpcXcyM3BlV1FkOHRGS0NXZUVpSUgzMHVJNXBGUllwNEF3RzdXN2VQQnJfeERB?oc=5",
+     "published": "Dec 5, 3:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Nidal Hasan dies by firing squad at Army base where he committed massacre",
+     "url": "https://abcnews.com/Politics/fort-hood-shooter-nidal-hasan-set-die-firing/story?id=138646233",
+     "published": "Dec 5, 3:30 PM ET"
+    }
+   ],
+   "title_ko": "포트 후드 총기 난사범 니달 하산, 총살형 집행",
+   "summary_ko": "NBC 뉴스와 CNN은 2009년 총기 난사를 저지른 전직 육군 소령 니달 하산이 토요일 포트 후드에서 총살형으로 처형되었으며, 이는 미군에서 65년 만에 집행된 사형이라고 보도했습니다. ABC 뉴스는 미 육군 발표를 인용해 실탄 사수 4명, 공포탄 사수 9명, 장교 1명으로 구성된 14명의 자원 병사(여군 1명 포함)에 의해 동부 시간 기준 오후 2시 17분에 집행되었다고 밝혔습니다. 또한 ABC 뉴스는 대법원이 하산의 사형 집행 정지 신청을 기각했다고 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Man United Fans Delay Match in Protest",
+   "summary": "CNN reported that protesting supporters obstructed the Manchester United team bus, resulting in a delayed kickoff for a Premier League match. Because only the headline of the article was confirmed from the source text, no further operational or contextual information was available.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94UTFxR0tTclNobGU0Tzh1S0s5Q0QyOUVmR3BaU0sxTkZJMXdxb2lNa3VVMWtHVlo0YldPRVRibU9WaDZqb3NNVDBmVGpCMGdkT2d4RGQwVVhoVnlOWUNlZXlLb3VXcWdtWVJCcTk4eFNKZw?oc=5",
+     "published": "Dec 5, 9:50 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "맨유 팬들의 시위로 프리미어리그 경기 지연",
+   "summary_ko": "CNN은 시위 중인 팬들이 맨체스터 유나이티드 구단 버스를 가로막아 프리미어리그 경기 시작이 지연되었다고 보도했습니다. 제공된 발췌문에서는 기사의 제목만 확인되었으므로, 구체적인 경기 상황이나 배경 정보는 확인할 수 없습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "MI6 Chief Cites Over 600,000 Russian Casualties in Ukraine",
+   "summary": "CNN reported that the chief of the British foreign intelligence service, MI6, delivered a rare public speech stating that more than 600,000 Russian soldiers have been killed in the war in Ukraine. Further specifics were unavailable, as only the article's headline was confirmed in the source excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+     "published": "Dec 5, 8:06 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "MI6 국장, 우크라이나전 러시아군 사상자 60만 명 이상 언급",
+   "summary_ko": "CNN은 영국 해외정보국(MI6) 국장이 이례적인 대중 연설을 통해 우크라이나 전쟁에서 60만 명이 넘는 러시아 군인이 사망했다고 밝혔음을 보도했습니다. 제공된 발췌문에서는 기사 제목만 확인되었기 때문에 추가적인 세부 정보는 제공되지 않았습니다."
+  }
+ ]
+}
