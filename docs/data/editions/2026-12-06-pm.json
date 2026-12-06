@@ -1,0 +1,540 @@
+{
+ "id": "2026-12-06-pm",
+ "date": "2026-12-06",
+ "slot": "pm",
+ "collected_at": "2026-12-06 17:53 KST",
+ "window": "12/06 05:49 ~ 12/06 17:53 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "양자컴퓨터 보안 우려 속 가상화폐 급락세",
+   "summary": "조선일보는 비트코인이 양자 기술의 보안 위협과 선물시장 강제 청산으로 급락했으며, 탈중앙화 구조로 인해 급격한 보안 체계 전환에 한계를 보여 기관들의 전망치 하향이 이어졌다고 전했다. 경향신문은 미국 국가안보국의 인공지능 발전 경고 이후 암호 체계 무력화 공포가 확산되며 비트코인이 4만 달러대까지 떨어졌다고 보도했다. 또한 주요 가상화폐들이 동반 폭락하고 이틀간 수십억 달러 규모의 손실 매도가 이어져 “사상 최대의 항복의 날”이라는 평가까지 나왔다고 덧붙였다. 중앙일보는 비트코인이 양자 공포로 한 달 만에 반토막 났으며 자산회사 발 2차 쇼크 우려가 나온다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "비트코인 8만→4만달러, 한 달 새 반 토막…‘양자 공포’에 약점 된 탈중앙화",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/06/CSNMRRW6BNBWHM5TWGZU4IXF3E/",
+     "published": "12/6 07:33"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "비트코인 ‘추락의 2막’...비트코인 자산회사發 ‘재쇼크’ 우려",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZcDM0N05hM1pTQW9FTUVHRE5NcjhyYUhaVDdTLXFYU2g4RTZKX3dPQ2M1S1pOY243bFdMNUIzamRhMVNsLUdVVjRESmU4S2hkOGFkS1Nn?oc=5",
+     "published": "12/6 16:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "비트코인, 양자공포에 한달 만에 반토막…4만달러 선까지 급락",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uY19QTjFzYzk3aWdxTy1lUFlNSXdFOFdhRzUwRDQ3ZTg4dFhEMjhjRVBrXzBiX0J4OHQ0OENla0RSaFVZRXkwWlVVaHlaWThvdV8wU1JR?oc=5",
+     "published": "12/6 09:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로",
+     "url": "https://www.khan.co.kr/article/202612061730001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 17:30"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "엔비디아 젠슨 황 청문회 사전 지침 및 의혹 논란",
+   "summary": "경향신문은 젠슨 황 엔비디아 최고경영자가 하원 청문회 출석 전 백악관으로부터 발언을 신중히 하라는 취지의 지침 이메일을 받았다고 보도했다. 황 CEO는 백악관 지시가 없었다고 부인했으나 변호인이 이메일 수신 사실을 시인했으며, 백악관은 통상적 조언이었다고 해명했다. 중앙일보는 백악관의 사전 지침 사실과 더불어 젠슨 황이 폭로한 트럼프의 요구, 시총 2600조 원 증발에 따른 소송전 우려 등을 전하는 제목의 기사를 실었다. 한국경제는 엔비디아가 실적보고서 제출 기한을 넘겨 회계 불일치 우려가 나온다는 제목만 확인된 기사를 내보냈다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "엔비디아 시총 2600조원 증발에 줄소송…美 변호인단 “젠슨 황 청문회는 노다지”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYzZXcDNnLS02VERWV0FjTlo5ZFVjQk1ORTNJUWpVYlZGTmpqTDJyeU5abFNVajlFV3JHSXBKVjVNbkRXNUhnb3VBQ1FBV0JOb1JYZ1d3?oc=5",
+     "published": "12/6 09:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "안보 내세우더니 수수료 흥정…젠슨 황이 폭로한 트럼프 요구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZXRNUlljRXl6Sk5LT05rM3JQbnJ6SkpETTR0M052RnRjU0I1WWJ2SFdfUWJIbEhBNzVrcjh5SkNfT1EzWEp5NlU4WjR3TG55b2JsMS1n?oc=5",
+     "published": "12/6 13:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "백악관, 청문회 앞두고 젠슨 황에 사전 지침…“외교·안보 고려해 신중히 발언”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MVGlETGRKSDFUYUxkckpZT3VnX1dqZ1QzcDJDSndoZW9KdU5HOHVQSjNFWlV1T01QT2JCQXVNTzJWaVA5TmhPM3p2UjJsX196WnhTclZR?oc=5",
+     "published": "12/6 09:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“백악관 지시 없었다”던 젠슨 황···“청문회 발언 신중히” 백악관 이메일 받았다",
+     "url": "https://www.khan.co.kr/article/202612061449001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 14:49"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+     "url": "https://www.hankyung.com/article/2026120622557",
+     "published": "12/6 17:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"이건 노다지\"…청문회 젠슨황의 '말말말' 주주 집단소송 무기됐다",
+     "url": "https://www.hankyung.com/article/2026120621337",
+     "published": "12/6 15:19"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 의회 대중 강경론 확산...백악관, 젠슨 황에 발언 지침",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JRl9BVXdxY1pHamV3OHNIc0JGbnVtWVJSWnRsbnZMaWlaYnp6QkZSNDBLbkYyRXRIdTgxMTZCRmJjX290eWFkb3BqNzNkMFNudUI5NlBsSnYyRFJIa3c?oc=5",
+     "published": "12/6 10:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "힘 얻는 '대중 강경론'...백악관, 젠슨 황에 '신중하게 발언하라' 지침 전달",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZnNkLU5EODQ5dGVCOE8yWk1IZXFHTDN6aUoyMUIzWXpSLTUwSUQydHhNd3ltdHdqaFZ1bktmUWM3NmlLUVFJUDJBYnQtbldaWkV2Wk5KeThmV0R4LVpiekxyY0JMRElwN1NscnFWaw?oc=5",
+     "published": "12/6 11:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성전자 노조 특별성과급 갈등과 내분 격화",
+   "summary": "경향신문은 전국삼성전자노동조합이 반도체(DS) 부문 특별경영성과급 지급을 막기 위해 가처분 신청 등 법적 대응에 나섰다고 전했다. 이에 반발한 반도체 부문 대의원들이 전원 사퇴하면서 전삼노가 완제품(DX) 중심으로 재편되고 있으며, 노조별 조합원 수에 따라 내년도 임단협 주도권 다툼이 치열해질 것으로 전망했다. 조선일보는 반도체와 완제품 부문 간 성과급 갈등으로 전삼노 내부 균열이 가속화하고 노노 갈등이 표면화됐다고 보도했다. 중앙일보는 성과급 대립 탓에 노조가 분열되면서 내년 임단협이 가시밭길에 접어들었다는 제목의 기사를 실었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "삼전 노조, 반도체 부문과 스마트폰·가전 부문 균열 가속",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/06/WZFGGAPSKJANNPYYQ5DIJX6REE/",
+     "published": "12/6 15:53"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "성과급 갈등에 두 쪽 난 삼성전자 노조…반도체·완제품 대립에 내년 임단협 ‘가시밭길’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FbkFCSjE0enI1d2VOX0xuSkFVSE1CUzNnVFFZV3Q0eDQzUUUxb0U0VkU4RUhlTjdVUEZwcE1YcUZ4YWVFaUQ2T0NnanRpWi1sTWlXVGhR?oc=5",
+     "published": "12/6 14:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "삼성전자 전삼노, 반도체 성과급 거부 “법적 대응”…DS 대의원 반발 사퇴, DX 위주로 재편",
+     "url": "https://www.khan.co.kr/article/202612061404001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 14:04"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 부부 청와대 관저 입주",
+   "summary": "조선일보는 이재명 대통령 부부가 취임 1년 6개월여 만에 한남동 관저 생활을 마치고 청와대 관저에 입주했다고 보도했다. 이로써 청와대가 국정 컨트롤타워의 기능을 회복했으나 관저 노후화 보수 공사로 이전이 지연됐다고 덧붙였다. 중앙일보와 한겨레는 각각 1672일 만, 4년 212일 만에 청와대로 완전히 복귀해 한남동 대통령 시대의 막을 내렸다는 취지의 기사 제목을 확인해 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李대통령 부부, 취임 1년 6개월 만에 靑 관저 입주",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/06/QHQKNDQPBNA5ZIJMMYRU4S4FUE/",
+     "published": "12/6 15:54"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 부부, 청와대 관저 입주…1672일만 ‘완전한 복귀’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JcVpmVEVmVlc0SlVVaEM2QkhSZzJyOGtCVmQ3RUo0RUNfRWFQdVVqaUpzd1BHYm5hZnNzRGRodXlKRndoZTBqcXFwdGYwdWtacmd4R2l3?oc=5",
+     "published": "12/6 17:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李, 청와대 관저 입주…막 내린 한남동 대통령 시대",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WG9DTV9OWXdWeUhvSDdUWjBFbEUxd2k0ZEpCNEZ1eDNlV1BLWlJuM2FWaDRWU0F0QjJwdEVIV1hjRU41THlrMWh3MXVIX0dHT3pmMDBR?oc=5",
+     "published": "12/6 16:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "막 내린 한남동 관저 시대…尹부부가 만든 엽기적 세 장면",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZXhMYW5GZ0dzS2NOWTBRbklRUmhrZl83YXBOcll4ZzdJMXBHdlhwbVpiQkxRT0tNRXdpdDlPZkhnUVQwM25iWUE1SG5kdUZMdEczOFhB?oc=5",
+     "published": "12/6 16:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 부부, 청와대 관저 입주…4년 212일 만에 제 모습",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iNjNVOVU5d05iV0JHVWIxb21fOGFLTW84eldiR2R1bjFyY21PZUtSYWEtR0hlenAwRGl0NndZbVFmVjkzVkNOOE5xNWljQjdOenZ3d0pkQ09lVEFISHN2bU9WMGh3T3VUN2tz?oc=5",
+     "published": "12/6 15:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
+     "url": "https://www.khan.co.kr/article/202612061634001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 16:34"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "李대통령 부부, 靑 관저로 입주…文 퇴임 후 1672일만의 복귀",
+     "url": "https://www.hankyung.com/article/2026120621797",
+     "published": "12/6 15:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 부부, 청와대 관저 입주…1천672일만 '완전한 靑 복귀'",
+     "url": "https://www.yna.co.kr/view/AKR20261206032400001",
+     "published": "12/6 15:38"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 싱가포르 비하 발언 논란",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 과거 싱가포르 국민을 비하한 발언과 관련해 외신 AFP를 통해 공식 사과했다고 보도했다. 해당 매체는 후보자의 학력 및 경력 논란을 함께 조명하며 다문화 정책 총괄 자질에 문제를 제기했고 국제 사회에서도 주목받고 있다고 전했다. 중앙일보와 한겨레는 후보자의 사과 표명 및 거짓말 의혹, 저서 내용과 관련한 논란을 다룬 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘인종 차별’ 논란 한준호, AFP에 “경솔한 표현 사과”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/06/HTQZDMD2WFCEXJ7QJGDYY2PJY4/",
+     "published": "12/6 14:29"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한준호 ‘거짓말 의혹’에…진중권 “글자 그대로 병이다, 위험”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJWHFzamJXU0NQbFQzZV9rbDFMbWRfbGsxUE1fOVNRaWwtMk9qTjV0dF8wekw0a3cwNF95UEFfdmp6RDFBMl9pdlVmbXBFU3ZKWTdHdWZn?oc=5",
+     "published": "12/6 09:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“외국인 정책 맡을 후보 ‘인종 비하’”…외신까지 번진 한준호 논란",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZkRZMFhsRklLTkFOYmZCYXp3d3VfLUxUQ0ozMUpZQi1Dd1I1ZWZsekhWVmp0UEhtU2ZhcGdaZmtuWUVqUlBtZmRmRTRsaTVQa0o3SEZR?oc=5",
+     "published": "12/6 14:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호, 노숙했다던 시기…저서에선 “가이드 일하며 싱가포르 방문”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Pa3NBekpmYTVQTi1WTnBCVTd6dmxCWGJCbnpnbXRTcWItQ045aFNBd0lmNVFzazBTeGNhZDBYRUhlSWNKTTNLYkRxM1MtRndlZXNjSE1VZ01lazVOQ0QxUWhrSjUyMWdSM0E?oc=5",
+     "published": "12/6 15:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘싱가포르 주민 비하’ 논란 한준호 “경솔한 표현 사과”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sbWlRenAteC1ua1ZxQ21RRnpvN3hmQ2hPQXJvRGhvamlwQjczanNKbmhKb0w4Z3FvMFdOLWJaOGhSVUFjYVNReW5raWlfc0FNXzVZSm9ES2ZXMGRCSHVZZVZ5TGh3NU1SOUttQXI1OEVTdjI1?oc=5",
+     "published": "12/6 14:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 학력 의혹 엄호 나선 민주당, “방어 어려워” 당혹감도…‘지명 철회·강행 다 나쁘지 않다’는 국힘",
+     "url": "https://www.khan.co.kr/article/202612061746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 17:46"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘싱가포르 비하 발언’ 한준호, 외신 통해 사과 “신중하지 못했다”",
+     "url": "https://www.khan.co.kr/article/202612061712001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 17:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "與, 한준호 학력논란에 \"오세훈도 편입\"…吳측 \"물타기 말라\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206032551001",
+     "published": "12/6 16:56"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "전국 이례적 겨울 폭우와 제주 우박 피해",
+   "summary": "조선일보는 한반도 전역에 엘니뇨 영향으로 고온다습한 남서풍이 유입되어 한겨울에 집중호우가 쏟아졌고 대구 등에서 기록적인 강수량을 나타냈다고 전했다. 또한 제주 서귀포시에서는 골프공 크기의 우박이 내려 농작물과 차량이 파손되는 등 신고 9건이 접수됐으나 인명 피해는 없었다고 보도했다. 중앙일보와 한겨레는 대설 시기에 내린 폭우 예보와 제주도의 우박 피해 및 고립 사고를 전하는 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "겨울 석 달 치 비가 하루 만에...한반도 덮친 ‘겨울장마’ 다음주까지",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/06/SFFF6Y5X2ZEWFALVWGQHPDYN4U/",
+     "published": "12/6 13:57"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“골프공만 한 우박이 와르르”… 서귀포 감귤밭·차량 유리창 파손",
+     "url": "https://www.chosun.com/national/national_general/2026/12/06/5C3357OMBBGRXI4CVHOH2HHZMU/",
+     "published": "12/6 16:58"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대설인데 눈 대신 겨울비…모레까지 전국에 최대 80㎜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2TFZpWTAzYWJTTDgtVk5nbjFhSWJXaFY0eVBvR1g3eUJ1YkVvTmJWaHFhX09NUkVuRWxGeUVMdmRsOEhrbFJ4dV9HWmxhbm1SMlR5d3pn?oc=5",
+     "published": "12/6 12:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "”귤 만한 얼음덩이가 우르르”...제주에 쏟아진 우박에 사고 잇따라",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QnVVREs4QnJxejhqcEJnblEtRF83b2RmQUllckVGR2RZN2lka19Ba1c1LUpoSUhGOW5HMGxVSGhxQ2tocUVLdHJNX0VWYU9KT1ByQjJB?oc=5",
+     "published": "12/6 16:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "제주에 탁구공만한 우박…차량 고립에 감귤 피해도",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMjdYY2VTaGJ3ZVF0ZHJUclZHNXNnRV9QSTdIZ0pMWFJ1RnhBd3hzODR6azlZZ1VnbU9KUWYxQWx5bXdQQXp2WFExNXAwR3FGcHlzOE5xQThPWXNlSWhFUg?oc=5",
+     "published": "12/6 17:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "전국 곳곳서 신기록 쓴 ‘12월 호우’…오락가락 10일까지 이어진다",
+     "url": "https://www.khan.co.kr/article/202612061430001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 14:30"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "곳곳 '12월 일강수량 신기록'…10일까지 전국에 비 이어져(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206037651530",
+     "published": "12/6 17:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "제주 서귀포에 골프공만 한 우박…차량·감귤 피해(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206035451056",
+     "published": "12/6 16:28"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "원로배우 이호재 별세에 잇따른 애도",
+   "summary": "조선일보는 60여 년간 연극 무대를 지키며 한국 현대 연극사의 거장으로 불린 이호재 배우가 85세로 별세했다고 전했다. 고인은 전날까지도 공연 일정을 소화하며 무대와의 약속을 지켰으며 같은 날 세상을 떠난 가수 김훈과 함께 연예계의 애도가 이어지고 있다고 보도했다. 중앙일보와 한겨레, 한국경제 역시 무대 투혼을 지킨 연극계 거목의 별세 소식을 다룬 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“관객 있는 한 무대 떠날 수 없어”… 노배우는 별세 전날까지 약속 지켰다",
+     "url": "https://www.chosun.com/culture-life/performance-arts/2026/12/06/GKPEM6K2AJBKRIE4OECZ3N5AAY/",
+     "published": "12/6 10:21"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "배우 이호재·가수 김훈, 같은 날 나란히 별세…\"황망해\" 연예계 애도 물결 [종합]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GBSDGNDBMNRWGYTGHAZTSZRWME/",
+     "published": "12/6 17:10"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "마지막 순간까지 무대 지켰다…‘60여년 연기 외길’ 이호재 별세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tZXZDZzNydUVBMElZZlNCQmFfdE1tU19DaVYtbkdPWXpObFgxT2IzdGtlTEhMZkU4QkU4WUFVUXBHZEhxakNfcFJOZ2hIZDVGbHJXMVVR?oc=5",
+     "published": "12/6 08:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zU0U5UXpzNTUwTzJieE9aQUpSbEZSTllFMmMwN2tQWkJZVlM4cjYyX2QyME1sdU1yOXd3Nnd3aGVJOWhFdXgxLTduS3lPWmIxekpjWEFVSGFpU2VYdTlvbFV0LU5FWWcxdS1Fck9nbmN5Zw?oc=5",
+     "published": "12/6 15:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'연극계 거목' 배우 이호재 별세",
+     "url": "https://www.hankyung.com/article/2026120622931",
+     "published": "12/6 17:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "김태리도 故이호재 빈소 조문…방송가 '추모 물결'",
+     "url": "https://www.hankyung.com/article/2026120622347",
+     "published": "12/6 16:39"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "전무송·김태리, 故이호재 빈소 조문…연극·방송계 추모 물결(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206021851005",
+     "published": "12/6 16:14"
+    },
+    {
+     "outlet": "YTN",
+     "title": "60여 년 외길 연극인 이호재, 향년 85세로 별세",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BYUtzT090ZEhLRmlnZDFGbXRiX1pFRWdVWFE4YloxdGMzM3lEVWlJM2JEdXJyNXdhWmJmbkwtRzRrczU0OGJpQmd1NFNVb1dRaldUMlZpNXpBR3h6WnlIM0c5OG83NDVCT3cxZVNpMGFFc0tmdWc?oc=5",
+     "published": "12/6 13:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미군, 기지 총기 난사범 니달 하산 총살형 집행",
+   "summary": "조선일보는 17년 전 텍사스주 포트후드 기지에서 총기 난사를 저지른 니달 하산 전 소령에 대해 미군이 총살형을 집행했다고 보도했다. 응보의 차원에서 당시 희생자 수와 같은 13명의 사수를 배치하고 사건 발생 시각에 맞춰 형을 집행했다고 덧붙였다. 연합뉴스는 13명을 살해한 하산에 대해 5일 총살형이 집행됐음을 알렸다. 중앙일보와 한겨레는 제2차 세계대전 이후 81년 만에 집행된 총살형 소식과 테러 선전 악용 우려를 담은 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "총기 난사한 그 기지, 같은 시간대에 희생자 수만큼 사수 세웠다… 美軍 81년 만의 총살형에 담긴 코드",
+     "url": "https://www.chosun.com/international/international_general/2026/12/06/GNAZRFZDTFEUNGUXFTALOWRSOE/",
+     "published": "12/6 15:12"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "2차 세계대전 이후 처음…‘군 기지 난사범’에 미군 총살형 집행",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbUQ5NXg4NDNYaWhZZWw0b3RvV0VGeXRBMEhnVG1YWjM4cklQTDQyNXZKUkV4VWUtWnlKdEF4U3QwZ2w1WnAzbXQ4cWlLdTN3WkR2Z0Z3?oc=5",
+     "published": "12/6 08:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미군, 81년 만에 총살형 집행…“테러 선전 이용될 것” 우려도",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1abS1HNVNjM2t0d0FRc2hnTHpJaEtTMXdtUDdyWkdINVJnTlJIRG9JZTZZaFZ1OTYxQ3dtT0ZJTHpmRVZpUnZtajRMbEhzd0ZMalZtYzZvTXhyQlRTTE4zUEFRYmk2X3Q3Tk5zR0pYTQ?oc=5",
+     "published": "12/6 12:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[쇼츠] 미군, '군기지 난사' 니달 하산 총살형",
+     "url": "https://www.yna.co.kr/view/AKR20261206034700704",
+     "published": "12/6 15:34"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "CIA Director Predicts Iran Will Deplete Oil Revenues Under US Blockade",
+   "summary": "According to NBC News, Central Intelligence Agency Director John Ratcliffe stated on Saturday in Simi Valley, California, that Iran will run out of oil to export and have no more oil revenue by the end of the month. Ratcliffe attributed this impending shortage to an ongoing U.S. naval blockade targeting the country. He further noted that the Iranian regime will be forced to make concessions as its national economy crumbles under the financial pressure of the naval operation.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "CIA director says Iran will run out of oil revenue by the end of the month",
+     "url": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046",
+     "published": "Dec 5, 9:21 PM ET"
+    }
+   ],
+   "title_ko": "CIA 국장, 미국의 봉쇄 조치로 이란의 석유 수입이 곧 고갈될 것이라 전망",
+   "summary_ko": "NBC 뉴스에 따르면 존 랫클리프 미국 중앙정보국(CIA) 국장은 토요일 캘리포니아주 시미밸리에서 미국의 해군 봉쇄 조치로 인해 이란이 이번 달 말까지 수출할 석유가 바닥나 석유 수입이 완전히 끊길 것이라고 밝혔습니다. 랫클리프 국장은 해군 봉쇄로 인해 국가 경제가 무너지면서 이란 정권이 결국 양보를 강요받게 될 것이라고 덧붙였습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Photo Captures Jensen Huang's Handwritten Notes During Senate Testimony",
+   "summary": "This event is confirmed only through the headline reported by CNN. According to CNN Politics, a photograph captured handwritten notes belonging to Nvidia CEO Jensen Huang during his testimony, an incident described in the report's title as a 'serious mistake.' No further reporting details, background information, or contextual elaborations were included in the provided text excerpt regarding what the notes contained or the specific subject of the hearing.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘Serious mistake’: Photo shows Jensen Huang’s handwritten notes during testimony | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTElwdWZyekdRaDhnLTJTYkltUk9KUEVtcEFpeEo2RllzcVprcldVOUh0bGhtS1VHU0d3UnVuRFVlcGVOY2ZETFlpVUhUN1FUUktUcEdkMjFuWFREZ0lJZy1DaHZDWGUzNFVkREFxeHp0X1RJcktZX1h4OHVnZE5fblZIN2IxakxISVl0a1JxRFAxcl9jV1ZGbGttTUw5SFhxUHlja213VGNBZw?oc=5",
+     "published": "Dec 6, 1:48 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "상원 청문회 중 촬영된 젠슨 황의 자필 메모 포착",
+   "summary_ko": "이 이슈는 CNN이 보도한 제목으로만 확인된 기사입니다. CNN 정치는 보도 제목을 통해 청문회 증언 도중 포착된 젠슨 황의 자필 메모 사진을 '심각한 실수'라고 전했습니다. 제공된 발췌문에는 메모의 구체적인 내용이나 청문회의 배경에 관한 추가적인 세부 정보는 포함되어 있지 않습니다."
+  },
+  {
+   "section": "경제",
+   "title": "AI Avatar Faces Public Backlash Over Allegations of Digital Blackface",
+   "summary": "This topic is verified solely through the headline provided by CNN. The report indicates that a virtual character named 'AI Emma' has come under scrutiny and is facing public criticism for allegedly engaging in 'digital blackface.' Because the provided source material is limited to the article's title, no additional details, statements, or factual context regarding the creators of the avatar or the specific nature of the controversy are available in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘AI Emma’ faces criticism for ‘digital blackface’",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWMyMi1ONnJraWU0cFllTllLRzdRQURMdWxFQ1BtU2lMNDVWRWlYV3VMa01jSV9WWm5CMlJaWHhOb1JKN3lobW0xRUxkMm92N0RhOVpNZnRFUXlJbDZOakt4ZzJickFCN2FEeVROTmdFS3prMldhQWd6dUJqNm5EYTBlZGM?oc=5",
+     "published": "Dec 5, 8:35 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "AI 아바타 'AI 엠마', 디지털 블랙페이스 논란으로 비판 직면",
+   "summary_ko": "이 이슈는 CNN에서 제공된 기사 제목으로만 확인되었습니다. 보도에 따르면 'AI 엠마'라는 이름의 인공지능 아바타가 '디지털 블랙페이스'를 행했다는 비판에 직면해 있습니다. 제공된 자료가 기사 제목에 한정되어 있어 해당 아바타의 제작자나 논란의 구체적 경위에 대한 추가 정보는 발췌문에서 확인할 수 없습니다."
+  },
+  {
+   "section": "정치",
+   "title": "US Fighter Pilot Downed Over Strait of Hormuz Investigated as Friendly Fire",
+   "summary": "NBC News reports that the downing of an American fighter pilot over the Strait of Hormuz is under active investigation as a potential case of friendly fire. Citing two U.S. officials familiar with the incident, the outlet detailed that military authorities are reviewing the circumstances surrounding the crash. NBC News correspondent Matt Bradley covered the development, while the excerpt contains no additional confirmed details regarding the pilot's condition.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "American pilot downed in Middle East investigated as friendly fire",
+     "url": "https://www.nbcnews.com/nightly-news/video/american-pilot-downed-in-middle-east-investigated-as-friendly-fire-274722373912",
+     "published": "Dec 5, 6:42 PM ET"
+    }
+   ],
+   "title_ko": "호르무즈 해협서 격추된 미국 전투기 조종사, 아군 오인 사격 가능성 조사",
+   "summary_ko": "NBC 뉴스는 호르무즈 해협 상공에서 격추된 미국 전투기 조종사 사건이 아군 간 오인 사격(friendly fire)일 가능성에 대해 조사가 진행 중이라고 보도했습니다. 해당 사안을 잘 아는 미국 당국자 2명의 말을 인용한 맷 브래들리 기자의 보도에 따르면 군 당국이 정확한 사고 경위를 조사하고 있으나, 조종사의 상태 등에 대한 추가 정보는 제공되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Donald Trump Faces Scrutiny Over Remarks Concerning Midterm Elections",
+   "summary": "This development is confirmed only by the article title provided from CNN. The brief headline states that Donald Trump appeared to forget that the midterm elections had already taken place. No further factual details, direct quotations, or contextual analysis regarding when or where the comments were made are present in the provided excerpt, leaving the headline as the sole piece of available information for this specific media update.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump seems to forget the midterms happened",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXo2bUI4MUIta1dneE85VnlYaS1USGpYQkYtNnR5WFlocnlLd2F1YkpIbXBiS3ZBUWJrbkpocXFQbXFWVzR0cnJfM0pGMXVYbG4zeGJCUVFJMzFSN3pUQkZRbUVOUmtFZlhmcmRiZWxCclhBcnFZNGVvOGZJMU5nNDhQNlpCcENXazlnVjc1ekd2Y0p1LUlVR19vZlJORlEtcl9IZzdKSlJiSW1UcU5qNmo0OA?oc=5",
+     "published": "Dec 5, 7:53 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "중간선거 관련 발언으로 의문을 자아낸 트럼프 전 대통령",
+   "summary_ko": "이 내용은 CNN이 보도한 기사 제목으로만 확인된 사안입니다. 해당 헤드라인은 도널드 트럼프가 중간선거가 이미 치러졌다는 사실을 잊은 것처럼 보인다고 전했습니다. 발췌문에는 트럼프의 발언 시기나 장소 등 구체적인 배경과 인용문이 전혀 포함되어 있지 않아 제목 이외의 상세한 사실관계는 확인할 수 없습니다."
+  },
+  {
+   "section": "사회",
+   "title": "US Military Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
+   "summary": "NBC News reported that the U.S. military executed Fort Hood shooter Nidal Hasan by firing squad, marking the first American military execution in 65 years. Hasan had been sentenced at a 2013 court-martial for the 2009 mass shooting that killed 13 people and wounded over 30. NBC News also revealed that Defense Department personnel were ordered to record the execution from several angles, though a potential livestream for Defense Secretary Pete Hegseth never took place. CNN only contributed a headline highlighting victims' reactions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. military executes Fort Hood gunman Nidal Hasan",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-military-executes-fort-hood-gunman-nidal-hasan-274727493539",
+     "published": "Dec 5, 7:46 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
+     "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027",
+     "published": "Dec 5, 8:08 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘I forgive him but I don’t respect him’: Fort Hood shooting victims speak after execution",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZl9BUEVKSHYyOHQ1cVh3RndqeDNkNXRUWXdwV3BCRnNodVFzVnlWM3hKYXpvZ1RlUDRrdy0xQVBocjBIUEk5dkcxNTdyN2tON3NTeWpCZUZPbEphYkt2NXltYm4tZU9nd2J0S3RRaVE5Zmc0RzZkYWptVzFvLWJsZ1NmY3JRTU5CTV9HTjVyd3dQM0NBT0tJUmhvWnR2cUQtWV8tb2Y2VnNMai1UeF9TeXd4RjRjV2xUbU5ZT1VlSENLaWViR05rWVdHTmlnWGV0QWc?oc=5",
+     "published": "Dec 5, 9:11 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미군, '포트후드 총기 난사' 니달 하산에 대해 65년 만의 사형 집행",
+   "summary_ko": "NBC 뉴스는 미군이 포트후드 기지 총기 난사범 니달 하산에 대해 총살형을 집행하며 65년 만에 처음으로 군 사형을 실시했다고 보도했습니다. 하산은 13명이 사망하고 30여 명이 다친 2009년 사건으로 2013년 군법회의에서 사형을 선고받았습니다. 국방부 관계자들에게 여러 각도에서 집행 과정을 촬영하라는 지시가 내려졌으며, 피트 헤그세스 국방장관을 위한 생중계 논의는 실현되지 않았습니다. CNN은 피해자들의 반응을 다룬 제목만 확인되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Saturday Night Live Cast Parodies Jensen Huang's Senate Appearance",
+   "summary": "This event is identified solely through the headline published by CNN. The article headline indicates that an alumnus of the comedy sketch show Saturday Night Live returned to perform a spoof of Nvidia CEO Jensen Huang’s recent Senate hearing. The provided text does not supply any additional information regarding which specific cast member returned, the sketches performed, or the context of the legislative hearing that was satirized.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘SNL’ alum return to spoof Jensen Huang’s Senate hearing",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0RaWjdHbHQ5Qzg4QW9VTUR3OGp2ekFyZFhCT3VtM1FhbXMzMVl0aFFRdVdrUHF4ZFE2WmZIQ2tQMWxkcjVaRXVrODRZbVg0VjFtUmJrRXF6b1Z0MnVMU1B0TXpFSjNpYlZLZTl1T05UTjV1MnZSRGthaTBMV0kyME1Zdk1XTklZdjNGZXpITWRjcG5wTW9zNUhBQjZsQnJMR2FBejllMG54LU9qSElNclRISQ?oc=5",
+     "published": "Dec 6, 2:21 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "SNL 출신 출연진, 젠슨 황의 상원 청문회 패러디",
+   "summary_ko": "이 이슈는 CNN에서 게재한 기사 제목으로만 확인되었습니다. 해당 보도의 제목은 '새터데이 나이트 라이브(SNL)' 출신 연기자가 출연해 최근 있었던 젠슨 황 엔비디아 CEO의 상원 청문회를 패러디했다고 전했습니다. 발췌문에는 어떤 출연진이 복귀했는지나 풍자 코너의 구체적인 내용 등 추가 정보는 들어있지 않습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "COP31 Climate Conference Concludes Without Final Joint Declaration",
+   "summary": "This development is confirmed strictly from the article title provided by CNN. The brief headline states that the COP31 climate conference concluded without issuing a joint declaration, posing questions regarding the next steps for international climate negotiations. The provided excerpt contains no further coverage, official statements, or explanatory context describing why the participating countries failed to achieve consensus.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "COP31 ends without joint declaration. What’s next?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0g0LU5yemR4Yk11bGo5WG96ZVpjVGdWRzhqVW13Ui1NYVQwa3FZWl94WGJIU1ZVSlBTMkJKb3ZZOGZuMDQ5WFlGOHAtSHNOU29DV01JN1o4Zks4VnE3NnI4U0FQRFpmTzRQbURURkxPZWJqM1hQM3AtUjkxWW95VUdzRS1UZTk0QTExTENTUENjM2tCeDVYelhXYkJHTUY3OVIzcUUzdFNKZTQ?oc=5",
+     "published": "Dec 5, 8:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "공동선언문 채택 없이 종료된 COP31 기후 회의",
+   "summary_ko": "이 사안은 CNN의 기사 제목으로만 확인된 내용입니다. 해당 헤드라인은 제31차 유엔기후변화협약 당사국총회(COP31)가 공동선언문을 채택하지 못한 채 마무리되었으며 향후 대책에 관한 의문을 제기하고 있음을 보여줍니다. 참가국 간 합의가 무산된 원인이나 공식 성명 등 추가 정보는 발췌문에 포함되어 있지 않습니다."
+  }
+ ]
+}
