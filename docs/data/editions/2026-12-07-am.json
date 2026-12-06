@@ -1,0 +1,649 @@
+{
+ "id": "2026-12-07-am",
+ "date": "2026-12-07",
+ "slot": "am",
+ "collected_at": "2026-12-07 05:48 KST",
+ "window": "12/06 17:53 ~ 12/07 05:48 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "트럼프 미국 대통령의 연방준비제도 기준금리 대폭 인하 요구",
+   "summary": "연합뉴스 등은 도널드 트럼프 미국 대통령이 연방공개시장위원회(FOMC) 회의를 앞두고 소셜미디어를 통해 연방준비제도(Fed·연준)에 기준금리의 대폭 인하를 거듭 촉구했다고 전했다. 트럼프 대통령은 미국의 금리가 지나치게 높으며 이는 연준의 잘못이라고 비판했다. 그는 \"우리는 소폭의 금리 인하가 아니라 대폭 인하가 필요하다\"라며 주택 시장과 다른 산업들이 위기에 처해 있다고 주장했다. 반면 시카고상품거래소 페드워치에 따르면 시장은 이번 FOMC 회의에서 연준이 기준금리를 인상할 확률을 100%로 반영하고 있어 트럼프 대통령의 요구와는 대조적인 전망을 보이고 있다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 “美금리 너무 높은 건 Fed 잘못…대폭 인하 필요”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYjNpbmZhWXcwLVUyY200Ylk3ZGNRNUFJWVBGaWVmanpnbXlrVUVCdWdaSUV3a2UydWtwTkYzcjlBbjM4OHdINkNWejNYZnhIMVdLYTNB?oc=5",
+     "published": "12/7 02:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미, 금리 인상 유력…올해 마지막 정례회의에 눈길",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT2x6bXFReFNyTlFNWUcyaU9INi1Mdk1abXRnaUxPMUtKTVFWQ2xpSEliMDl5bkx5cWhJYUVTT3dKcmJkejM4alpNb1p2aG5EekNOcE1XZU1kZmk3ZS1HRFZFWWJVZERxSVlDTERFWUd2UQ?oc=5",
+     "published": "12/6 18:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207001500071",
+     "published": "12/7 01:38"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"미 금리 너무 높은 건 연준 잘못...대폭 인하 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CV2t3UkhaNlktY2hCbjJvbWlveHdyZDFyT2xsaDRJRXBIUzhTaU1EcGYyX0pzb0UwUkUyaWpKSEt3ZDBSWVhRZ2RCM01QRm5sNDJvaEx5UTVJVnp5MXNtQ1F4WW8ybGx3ZDRCb0FzYWI1TURtTWc?oc=5",
+     "published": "12/7 03:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이번 주 FOMC 주목...나스닥 23시간 거래 영향은?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HTzRubGNKNkVQbmdhX0dSMzFWbTQ0NGhmcl95N21rZEE4ZEFsQ1ppUy0yYThWWHJPcGNCWU9iTUJweWJGNU5TV1dhN002VnMxQURPUmF5bDRRQzZLQlRUaktnR1dIeUpmWnNMMXhscw?oc=5",
+     "published": "12/6 23:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "엔비디아 젠슨 황 CEO를 둘러싼 백악관 지침 논란과 사법 리스크",
+   "summary": "연합뉴스, 경향신문, 한국경제 등은 엔비디아의 젠슨 황 최고경영자(CEO)가 하원 비공개 청문회 출석 전 백악관으로부터 발언 수위 조절을 지시하는 이메일을 받았다고 보도했다. 백악관 법률고문실은 정보 공개가 외교정책과 국가안보에 미칠 영향을 고려하라고 요구했으나, 황 CEO는 청문회 초기 백악관으로부터 어떤 지시도 받지 않았다고 답변해 진실 공방이 벌어졌다. 한편 미 법무부 장관은 엔비디아에 대한 조사가 잠재적 범죄 때문이 아니라 거래 기업들 때문이라며 사법 리스크를 방어했으나, 의회는 국가안보와 관련해 황 CEO의 신뢰성에 의문을 제기하며 강도 높은 공세를 이어가고 있다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "백악관, 젠슨 황에 “발언 신중히” 청문회 출석 전에 이메일 보냈다",
+     "url": "https://www.khan.co.kr/article/202612062042005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 20:42"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "젠슨 황 복귀에도 1320조 넘게 증발…엔비디아 덮친 '겹악재'",
+     "url": "https://www.hankyung.com/article/2026120623901",
+     "published": "12/6 17:58"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "거물잡던 한국계 前연방검사, 젠슨황에 성역없는 칼자루 겨눌까",
+     "url": "https://www.yna.co.kr/view/AKR20261207002100072",
+     "published": "12/7 02:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美법무, '젠슨황 리스크' 또 방어막…\"범죄혐의 조사 아냐\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207001800071",
+     "published": "12/7 02:16"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 법무, '젠슨황 리스크' 또 방어막...\"범죄혐의 조사 아냐\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13ZzNlUTM2Uzg2Wk1zcHNCU0RJdmFwRWRqaHNjanF3Y3BRTUM2LUhFRngzX0dDOW5xU1NiY3BCdTlJTy1PWWRja0dPUGVrNzEtT2M0Yldxa1JseFliNWc?oc=5",
+     "published": "12/7 03:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "인공지능(AI) 확산에 따른 청년 및 신입 채용 축소 우려",
+   "summary": "경향신문과 연합뉴스 등은 인공지능(AI) 기술의 빠른 확산이 노동시장의 채용 지형을 크게 바꾸고 있다고 보도했다. 한국경영자총협회 조사에 따르면 AI를 활용하는 기업 10곳 중 4곳 이상이 향후 청년 및 신입 채용 규모가 줄어들 것으로 전망했으며, 대기업과 중견기업의 축소 응답 비율이 특히 높았다. 반면 미국 노동시장에서는 AI 도입을 주도하고 오류를 검증할 수 있는 경력이 풍부한 고연차 '베테랑' 인력에 대한 수요와 구인 공고가 급증하는 양극화 현상이 나타나고 있어, 신입 일자리 감소와 숙련 인력 육성 부실에 대한 우려가 커지고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "의사 출신 경제학자 “1등부터 3500등까지 의대 가는 나라에 미래가 있나”",
+     "url": "https://www.chosun.com/economy/money/2026/12/07/7U2YNWMDMVHTBEJXXRKOHF35YY/",
+     "published": "12/7 05:30"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "AI 확산에…대기업 절반 “청년·신입 채용 줄어들 것”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSmdFSXZuMHNnczI3ZzFWWU1RYlhMbDg0aVpPTEkyLXA2cWVhcENZbG1ZbVVyUXJWaDRYbVpGYVdNWmxPNVJyR0R5SlRuTWZmaUxHUE1iLUU1blJ0UG9hUThCVTZqcDEzZkE?oc=5",
+     "published": "12/6 18:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "기업 99% “업무에 AI 활용”…10곳 중 4곳 “신입 채용 축소”",
+     "url": "https://www.khan.co.kr/article/202612062030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 20:30"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"美 AI 경제의 승자는 '베테랑'\"…고연차 구인공고 18% 급증",
+     "url": "https://www.yna.co.kr/view/AKR20261207003500072",
+     "published": "12/7 05:26"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 추진에 맞선 법원의 반발과 판사회의 소집",
+   "summary": "조선일보와 한겨레 등은 더불어민주당의 조희대 대법원장 탄핵 추진에 대응하여 전국 각급 법원에서 판사들이 연쇄적으로 회의를 소집하고 반대 입장을 결집하고 있다고 보도했다. 전국 최대 규모인 서울중앙지방법원을 시작으로 릴레이 판사회의가 이어지는 가운데, 사법부 독립 수호를 주장하는 법관들과 정치적 행위라며 비판하는 정치권 사이의 갈등이 한층 심화하면서 이번 사태가 사법부 탄핵 정국의 중요한 분수령이 될 것으로 전망되고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "「弾劾反対」全国の判事ら、きょうからリレー会議",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/07/5MECFPOXXZAXHGJV5KZQI5PHDI/",
+     "published": "12/7 00:54"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘탄핵 반대’ 오늘부터 전국 판사들 릴레이 회의",
+     "url": "https://www.chosun.com/national/court_law/2026/12/07/LSATCWAHGVBOVGPM3CTDMZUJ4M/",
+     "published": "12/7 00:54"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "이기인 ‘대법원장 탄핵 저지’ 단식 7일째…“정부·여당 응답해야”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GQTFIQ2hlSGd5NGhYOHVDTF94bnhrY0FuT254a0xzOC13YXBkSFJOdVBOa29GOXI0WXFONFdJN1o4SHNSekhzeThyWEQtdV9CQ0xUdE9B?oc=5",
+     "published": "12/6 19:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZFdObnA1UEM4R3dwYmJ1cXlvT3VuNk9xTUJNMER5X2pSTGRyRi1XalctMTJaMWVMcUJQOVFqRXlydWhsTEJLZVYtd09TRFU3U3o2UmhYNzRZRVJ3ZGw3RUVuMnlFbE5VT052Z3pib2NfV1gx?oc=5",
+     "published": "12/6 18:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵 발의’ 앞두고 연쇄 판사회의…입법·사법 긴장 고조",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YSUFrRTZvUzhrM2JiMHAwWXdRbURSYkJNelItQUl1SlY1c05Sal82a2ZuLU15R3F4Tml4UlQ2TERNZ0pyc0FfUzF2NEh1YnhxVk1kUXpxc2s3bl9YSTBfUW1qcjBZVTZwZl9ISjVFM2hkdw?oc=5",
+     "published": "12/6 22:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "7일 서울중앙지법 판사회의…‘탄핵 반대’ 전국 확산 분수령",
+     "url": "https://www.khan.co.kr/article/202612062104005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 21:04"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "법원장들 ‘집단행동’ 비판한 민주당에…국힘 “자기혐오하나”",
+     "url": "https://www.khan.co.kr/article/202612062103005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 21:03"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "민주, 曺 탄핵 속도…9일 의총 보고",
+     "url": "https://www.hankyung.com/article/2026120623821",
+     "published": "12/6 18:04"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행정안전부 장관 후보자의 학력 누락 및 이력 논란",
+   "summary": "경향신문과 조선일보 등은 한준호 행정안전부 장관 후보자를 둘러싼 학력 누락 및 과거 이력 관련 논란이 확산하고 있다고 보도했다. 원광보건대 졸업 사실을 누락한 데 이어, 과거 저서와 인터뷰에서 언급한 노숙 생활 경험과 여행사 가이드 활동 시기가 서로 일치하지 않는 등 앞뒤가 맞지 않는 행적이 도마에 올랐다. 여당은 단순 누락이라며 진화에 나섰으나, 야권은 후보자의 공직자 자격과 거짓말 의혹을 정조준하며 인사청문회의 최대 쟁점으로 부각하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울역 노숙했다는 1995년… 한준호 책엔 “가이드로 싱가포르 방문”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/07/2PDVGASLFVCUJCRN3ZR7FYBRLE/",
+     "published": "12/7 00:50"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[사설] 끝없는 한준호 후보자 거짓말 의혹…공직자 자격에 의문",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlVGx0TGZvX3J2ZVRJZnp5VWFPMkMyZ3NjVFlneE00VVYxbDMycV8yZXl2cWEwZkpuNXhnbm5zd0hOZ09iUC1iNi14b3RzNWpZcW11VzRR?oc=5",
+     "published": "12/7 00:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QMjFmOUFZSjVFbmtFU0tqa1RsX3BIdHZHa1NwMTcwZGkzb3FzSlY3NGx3cDJiMGFNTThSX0dNMHNHVmpSOW9tOUdYNlNOb1NsSDF1bGZXWGh3T1ZZUE8teUhMck5jUElELVE?oc=5",
+     "published": "12/6 19:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 학력 누락 논란…‘흙수저 서사’ 과장 의혹으로 확산",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUWU5YX2swU21lZFBPQVIzbURZSEhjVzM3cm9Lbi1Jd3hOcDdwc29pNm9seVdhMFhnOHdQOC1iaUxVWkpHMHNTUGxkMlFtWkpjZG5WQjVxMlFIemtXLWVuT0ViaFJuNzNZeEE?oc=5",
+     "published": "12/6 19:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호, 커지는 논란…학력·경력 다 도마에",
+     "url": "https://www.khan.co.kr/article/202612062119015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 21:19"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘학력 누락’으로 고발당한 한준호에…법조계 “범죄 혐의 성립 쉽지 않아”",
+     "url": "https://www.khan.co.kr/article/202612062106015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 21:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘 \"한준호, 허언증·인종비하…李대통령 지명 철회해야\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206035351001",
+     "published": "12/6 21:47"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'인종차별 논란' 한준호, 외신 통해 \"경솔한 표현 사과\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42NjVVSmFBeTd1Vl83Z1dFN1lXNjRLYzlQdTJQOGpSWFk3NkFvSndLSjU0azNBdjNOVlZYT1lrMjJtOGVoc0d6OS14ZmdOZ3JnM0trX1RCeGRpNVB1ZVdyYmlDWERXR1Y4dEdfdnRpelc0Tm5veUE?oc=5",
+     "published": "12/6 21:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "세종 중학교 흉기 난동범의 사전 답사 등 계획범죄 정황",
+   "summary": "경향신문과 YTN 등은 세종의 한 중학교에서 흉기 난동을 벌여 1명을 숨지게 한 35세 김건학이 범행 전 일주일 동안 세 차례나 학교를 찾아 현장을 답사하는 등 치밀하게 계획 범죄를 준비한 정황이 드러났다고 보도했다. 경찰에 따르면 김씨의 휴대전화에는 인터넷에서 검색한 학교 건물 배치도가 저장되어 있었고, 범행 당일 택배기사 복장으로 숨어 있던 건물 계단실도 사전 답사 때 확인한 것으로 조사됐다. 이번 사건을 계기로 학교 안전 인력의 열악한 처우와 불안정한 법적 지위 등 제도적 허점에 대한 개선 요구도 함께 제기되고 있다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "세종 흉기 난동범, 범행 전 3차례 학교 답사했다",
+     "url": "https://www.khan.co.kr/article/202612062053005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 20:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“외부인 확인 강제 못해”…지위 불안한 ‘배움터지킴이’",
+     "url": "https://www.khan.co.kr/article/202612062052005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 20:52"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'흉기 피습' 중학교 내일 수업 재개...교육청 등 현장 지원",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXVHVPeTNUV01VSEtHTlY2aW9UaG51RE0yeDVpLUlOcjdPc0VTR1RINVpvdDcyUVlBQ3E1bkFYckUzLTQ1RDRpMENJb3QyX1NFOXVEOFF2OTNJZF9uWjlJWmRtaUp4Y2lpMC14dFJTdnJmanNyUkE?oc=5",
+     "published": "12/6 22:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김건학, 범행 전 3차례 '학교 답사'...계획범죄 무게",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OOHU2V3ZkVnF3NkpLVk8yVUF2YVE5eGM5VWlHSmNSZkFxVDY2eVNvdnRPZUFFTmVUNXlGc0xsS2czN3M2cTA1VGN6NnQwSGIweDNDMmxyN2w5V3lpYjFNejB2czMzNl94R0F2Q3JGQzFqY1IxbEE?oc=5",
+     "published": "12/6 22:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김건학, 범행 전 3차례 학교 답사...사전 계획 정황",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBza0VTTDB1eDR1UlVMSlp6amMxbGlxak1aSG1nTEZfV05lRVJ2WEdZdGpDekV4Uks2NWRlYUdfbGNYcWI5X0V6TlR1R3ZScmlRYTZQZG95SlN2RlZ3a3VqZzZMZFY4amVBZFRHOTU3dFZod0g4S1E?oc=5",
+     "published": "12/6 22:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "원태인, 삼성 라이온즈와 4년 195억 원에 FA 잔류 계약",
+   "summary": "한겨레와 조선일보 등은 프로야구 삼성 라이온즈의 투수 원태인이 팀에 잔류하며 4년 총액 195억 원에 FA 계약을 체결했다고 보도했다. 투수 계약으로는 역대 최고 수준인 이번 계약에서 원태인은 타 구단이 더 많은 금액을 제시했음에도 팀을 우선적으로 생각하여 삼성 잔류를 선택한 것으로 알려졌다. 원태인의 대형 계약 체결로 토종 선발투수들의 몸값이 급등함에 따라 향후 다른 구단들의 FA 계약 규모에도 적지 않은 영향 미칠 것으로 예상된다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"외부 FA 없습니다\" 195억원 원태인 잡은 삼성, 이제 '우승 공신' 전병우에 총력전→보상선수 없는 C등급 지켜낼까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/07/G5TGKYZUHE3WIOJQMIYDOZBQMU/",
+     "published": "12/7 01:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "원태인 195억 충격파! 롯데가 멘붕이다 → 나균안 박세웅 100억 시작인가",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/07/GJQWCNJUGY2DANBRMZRGKYJRMM/",
+     "published": "12/7 01:13"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘푸른 피 에이스’ 원태인 삼성 남는다…4년 195억, 역대 최고 대우",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rNzNKRmZZTXhSSFdhY1gwSHBGV3Jpb0NGT29RMDNEU1RNLUtlaklMUmVRN1NVUllIb2NyN09HNHNjR0VXZkl1TF9Gek13YmhBbFRYOFUyUnhGcHIxNWhGcV9wa1ZHRUE?oc=5",
+     "published": "12/6 18:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘푸른 피 에이스’ 원태인 삼성 남는다…4년 195억 ‘역대 최고’",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRTDdJTE9td0x2Q2lFcXZGQWplenhSWDZXeVZEdXB6NzZOWlJqTnNkc185ZXlUUUs4dmozWTVEQXZRS2VhNDJlcmVsdEVpQ0kxRnhSSW1yQmFlN1ZsSlkwTGlIY25abk0?oc=5",
+     "published": "12/7 00:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "구자욱·페덱은 떠났는데…‘삼성 잔류’ 선택한 원태인",
+     "url": "https://www.khan.co.kr/article/202612062018015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/6 20:18"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'195억원' 삼성 택한 원태인 \"FA 선수 2주, 행복하지 않았다\"",
+     "url": "https://www.hankyung.com/article/2026120626147",
+     "published": "12/6 20:43"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "이스라엘 야권 아이젠코트 대표의 소수 정부 구성 선언과 네타냐후 실각 가시화",
+   "summary": "연합뉴스 등은 이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 연정 구성 마감 시한을 앞두고 이츠하크 헤르조그 대통령에게 새 정부 구성 완료를 공식 통보했다고 보도했다. 초정통파 정당과의 병역 징집 규제안 합의 불발로 소수 정부 출범을 강행한 아이젠코트 대표는 의회 신임 표결을 앞두고 있으며, 이 결과에 따라 약 19년 가까이 재임한 베냐민 네타냐후 총리의 실각 여부가 결정될 것으로 보인다. 새 정부가 의회 승인을 받으면 중동 전쟁 및 팔레스타인 관련 정책에도 변화가 생길지 주목된다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "[속보]이스라엘 아이젠코트 연정 구성 성공…네타냐후 19년 집권 막내리나",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5",
+     "published": "12/7 05:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261207003152079",
+     "published": "12/7 05:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207003151079",
+     "published": "12/7 04:42"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
+     "url": "https://www.yna.co.kr/view/AKR20261207003100079",
+     "published": "12/7 04:36"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 이스라엘 아이젠코트, 새 정부 구성 선언",
+     "url": "https://www.yna.co.kr/view/AKR20261207003000079",
+     "published": "12/7 04:29"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 아이젠코트 연정 시한 임박…네타냐후 실각 현실화?(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261206051051079",
+     "published": "12/7 01:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 아이젠코트 연정 시한 임박…네타냐후 실각 현실화?",
+     "url": "https://www.yna.co.kr/view/AKR20261206051000079",
+     "published": "12/6 21:40"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이스라엘 아이젠코트, 새 정부 구성 선언",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xY2NYNnNFbDBKOVhmOFpYeUxWVkoyeEhfaGtNZWF4X1g0bXF3cGNJTUNVamRqTmFOMWU1WkhiTzdpZGNLTGt5TTItVmtkam1DSDJTV254WTZxS1NkMlgxY3I3LWk2R2oxVmZkOXQ3QzNJYk43SkE?oc=5",
+     "published": "12/7 04:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Congressional Scrutiny of Nvidia and Jensen Huang",
+   "summary": "NBC News and CNN reported on congressional scrutiny involving Nvidia and CEO Jensen Huang. Attorney General Todd Blanche stated that the Justice Department lacks evidence that Nvidia or Huang broke laws and viewed them as a good corporate citizen, while noting investigations must run their course. Meanwhile, Sen. Chris Van Hollen argued that the core of the scrutiny is White House political corruption and expressed readiness to withhold Commerce Department funding over the chip export scandal involving Secretary Howard Lutnick. Additionally, Sen. Tillis voiced opposition to Trump's involvement in helping Huang regain his position, and Elizabeth Warren criticized Huang.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview",
+     "url": "https://www.nbcnews.com/meet-the-press/video/todd-blanche-says-he-doesn-t-believe-jensen-huang-nvidia-broke-laws-full-interview-274736709978",
+     "published": "Dec 6, 9:42 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
+     "url": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
+     "published": "Dec 6, 9:01 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Attorney general Todd Blanche says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+     "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+     "published": "Dec 6, 10:10 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Sen. Chris van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal",
+     "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+     "published": "Dec 6, 9:53 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sen. Tillis says he’s ‘not at all’ okay with Trump helping Jensen Huang get his job back",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4a3JtVUxZUmd6SlFKbDBXQlhfSGN1eVFWaEtmLUhhSnEzSlozUTlWanhiQ2xGWHRrcF9VZGpzbExlQ1pTeUZ1WGlnRmF5QVZXMlpMckdoZ1lGNkNsMW1BRFNYMlpueDFad3ppeENLMnd6a2JlVEhFRU5B?oc=5",
+     "published": "Dec 6, 11:39 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sen. Tillis: Lutnick’s actions on Nvidia are ‘undefendable, he needs to go’",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wTmVpcDNoNWNTTWQ0Wk5ZT2ZzLUI3eHBIeDdCTnRKZ1hWUEc1SUdFVzR2UzZBcUk4Q1FvbFBJbWpvVFZEbWJFNHRtZzFvSGZLTnF6UFFsWXV5UzRZRTdxN0VFUkNHVmI4dmRZeURDZUhseUE?oc=5",
+     "published": "Dec 6, 9:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Republican Senator John Kennedy wants to hear from Vice President Vance about Nvidia Scandal",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzNHlqakZURUhkWTZSdGhSaUc5bmM0akl2T2ZZWlRodE9kcmtTd09iX2tyNm5HbnhCMkpOSGg2V3NOelNDaWRTMXB2YXdwV3lyMU93bjNLZU9ZS0xucnVjSHE3cFh2cjQydWI3S282bTRnNFJ1Z3kwRA?oc=5",
+     "published": "Dec 6, 10:59 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
+     "published": "Dec 6, 11:43 AM ET"
+    }
+   ],
+   "title_ko": "엔비디아와 젠슨 황에 대한 의회 조사",
+   "summary_ko": "NBC 뉴스와 CNN은 엔비디아와 젠슨 황 CEO를 둘러싼 의회의 조사를 보도했다. 토드 블랑슈 법무부 장관은 엔비디아나 젠슨 황이 법을 위반했다는 증거가 없으며 이들이 우수한 기업 시민이라고 생각한다고 밝히면서도 조사가 진행되도록 둬야 한다고 언급했다. 한편 크리스 반 홀렌 상원의원은 이번 조사의 핵심이 백악관의 정치적 부패에 있다고 주장하며 하워드 루트닉 상무장관과 관련된 반도체 수출 스캔들에 대응해 상무부 예산을 보류할 준비가 되어 있다고 밝혔다. 아울러 틸리스 상원의원은 젠슨 황의 복귀를 도운 트럼프 대통령의 개입에 반대 입장을 표명했고, 엘리자베스 워런 의원은 젠슨 황을 비판했다."
+  },
+  {
+   "section": "경제",
+   "title": "Trump Demands Giant Fed Interest Rate Cut",
+   "summary": "NBC News reported that President Donald Trump strongly criticized the Federal Reserve in a social media post, demanding a \"giant\" interest rate cut just days before an expected rate hike. In his post written in all caps, the president stated that U.S. interest rates are far too high and urged the Fed to act quickly to lower them.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+     "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+     "published": "Dec 6, 1:09 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 연준에 대규모 금리 인하 요구",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 예상되는 금리 인상을 앞두고 소셜미디어를 통해 연방준비제도를 강하게 비판하며 '거대한' 수준의 금리 인하를 요구했다고 보도했다. 대문자로 작성된 게시글에서 트럼프 대통령은 미국의 금리가 너무 높다며 연준이 금리를 낮추기 위해 신속하게 행동할 것을 촉구했다."
+  },
+  {
+   "section": "경제",
+   "title": "Elon Musk's Robot Army Ambitions",
+   "summary": "CNN reported on Elon Musk's robot army ambitions, describing the plan as his most ambitious yet and potentially his biggest mistake. The provided excerpts contain only the title and no further details.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbURtNE1fQVNjWFl6YV9jYlo2eUljMnJlcXM0QlVyTGt6bW51dENva3ZFWHpfSlUzQzkxWGpubkVBalFvQ2doanlvdFdwdlZmMmkzb2FYNi10YTh5YW5pNnZZa3RkZTBiR0FFRlJ1anZYRC0wQ21QTXpJMzY?oc=5",
+     "published": "Dec 6, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "일론 머스크의 로봇 군대 야망",
+   "summary_ko": "CNN은 일론 머스크의 로봇 군대 야망에 대해 보도하며, 이 계획이 그의 가장 야심 찬 계획이자 동시에 가장 큰 실수가 될 수 있다고 전했다. 제공된 발췌문에는 제목 외에 추가 세부 정보가 포함되어 있지 않다."
+  },
+  {
+   "section": "정치",
+   "title": "Chuck Schumer Announces 2028 Retirement",
+   "summary": "NBC News and CNN reported that Senate majority leader-designate Chuck Schumer announced he will not seek re-election in 2028, ending a political career spanning nearly half a century and over twenty-five years as a senator. The announcement came shortly after Democratic senators backed him to be the next Senate majority leader, and Schumer noted that his mission to defeat Donald Trump had delayed his retirement.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Sen. Chuck Schumer says he will not seek re-election in 2028",
+     "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+     "published": "Dec 6, 5:47 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Schumer says mission to defeat Trump delayed retirement",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUxYNGxueWtWTjhzcTZ5Sm11dWFPZmlpT184c2NFOGl2bVlScmo5S2duenlVSUk1MXR4eE9fd3NjN0h4WkZITE5mSUNTYm0yNjhLeWd6Nnpuak1NVDZxYzhmQ3ZSZnFlSTJyNWNnOWZSNmEweUdmRGpQTXVmWmp4aEdTb0NHUmxjQ2Vwa1BFdlpVQ1RzWkZJM2RGU1ljeWV3N3VLVHFJRVgzYXhDQmdsUkdHTQ?oc=5",
+     "published": "Dec 6, 12:17 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sen. Chuck Schumer speaks with CNN on retirement announcement",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTZ1TE9NYUkxSG9wRnBvRVBUXzVBQ3NIa2VPQmZrelFjUllVdU1iZWZmNnBjc1RNQVpHZlBkd2hsWVExTE0tX3I5NWJGc3VPSkQ3bmVDWWpDUmJST3lVTG1ZcG1IdmFsaGdOWGJOUkZMVTM4NmR3ZkRoelhsdkNlY1cyRE1NOE1VcGpz?oc=5",
+     "published": "Dec 6, 12:04 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rbzh6eVVTX3k1MUxyVTNWVlFHNnd2RDQwWUZUdW1lVDZGOC04UlFxYlpiNjBfZC1JNDAwY2FVS3lxTmJJblRvanBDamVpMDFVZjlzSWZxYlZ0cXRtSDBvQVp1OW1GLVdKV3UwbDAyWEJfcnFlaWhVVw?oc=5",
+     "published": "Dec 6, 5:18 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sen. Chuck Schumer to retire in 2028",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjFnWDZ3ZFlNeWFjVTdWaG5kWExaYkxDSkV1Y2FiZDZpWlhJVS1UVnZ4WGQyNmZZRDlnRTIxWl9zeUprdzJKNWxINi1aRGl3N19fVmpGeGpwYmR1R2ZTdnZERWUtQUhwUGowWG9HLXhIZGZsczFSbG00OXdDX0o1MlBmbGxxbVBiS2hTTWFKUERWMW5QNFNnOG9WSQ?oc=5",
+     "published": "Dec 6, 7:39 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3cUxfM20wUEVHWUcwQW5oN0dFNmczb3l2dXZUN21uWmJVTTA5YkdadFU4b2pGUXdFRlF0dElocmVOZHlTb2p4RGNqeGpjRFRfV1ZrRi01VXhSM2YzRDl6QjZWemY1TnAwdDF1YVRFWXpETnlDSUlPLVRPUnV4QQ?oc=5",
+     "published": "Dec 6, 7:39 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Schumer on 2028 retirement: ‘A journey of a lifetime’ | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlJyVWJsbEJmdUUwckdYcXBKa3ZyQk5HRzBfSTRRVU05T2hiQld3NUQ3VkRGVXgyMHFMbmZhcTBVeTRVZ3RhZzFJZGNvTHR5RjItRlE5cnUyWExPRS1HZmNvdXExeWRFSUlUZ1JpckRsc1Ayc1diRlBZV1Roc091dVBVNC1YUTFQYXBVZHkzVFRiaEtYVlJfWWZHUHcwbmFDTFBhSlpB?oc=5",
+     "published": "Dec 6, 11:56 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Sen. Chuck Schumer says he won't run for reelection in 2028",
+     "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307",
+     "published": "Dec 6, 1:33 PM ET"
+    }
+   ],
+   "title_ko": "척 슈머, 2028년 정계 은퇴 발표",
+   "summary_ko": "NBC 뉴스와 CNN은 차기 상원 다수당 원내대표로 지명된 척 슈머가 2028년에 재출마하지 않겠다고 발표했다고 보도했다. 이로써 그는 상원의원으로 25년 이상을 보낸 것을 포함해 거의 반세기 동안 이어진 정치 경력을 마무리하게 된다. 이번 발표는 민주당 상원의원들이 그를 차기 원내대표로 지지한 지 얼마 되지 않아 나왔으며, 슈머는 도널드 트럼프를 저지하려는 임무 때문에 은퇴가 지연되었다고 언급했다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Proof of Citizenship Case",
+   "summary": "CNN reported on a proof of citizenship Supreme Court case that puts the influence of Justices Thomas and Alito to the test. The provided excerpts contain only the title and no further details.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Proof of citizenship case puts Thomas and Alito’s influence to the test",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHJoUExObUVMbGdxOWRaVHpxM051U2dOVXV1bXh0eEtoYlpjUnRmdUhUVlp6enVzWlpaWUV1WHpWT3Z5X19jSzFaSkVQcUpQYVVxUEhnZi1nMHY3ODBGOVJjc0pzbmN3STFMQ0xvU1ZrNEJHMEpraTZ5bTdydXoxVHN3OERTREZZdlE5Vg?oc=5",
+     "published": "Dec 6, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대법원 시민권 증명 소송",
+   "summary_ko": "CNN은 토머스와 알리토 대법관의 영향력을 시험대에 올리는 시민권 증명 대법원 소송에 대해 보도했다. 제공된 발췌문에는 제목 외에 추가 세부 정보가 포함되어 있지 않다."
+  },
+  {
+   "section": "사회",
+   "title": "Deadly Tornadoes and State of Emergency in Arkansas",
+   "summary": "NBC News and CNN reported that Arkansas Governor Sarah Huckabee Sanders declared a state of emergency after overnight tornadoes struck the northwestern region of the state, causing severe damage to homes and structures, particularly in Siloam Springs near the Oklahoma border. Additionally, the National Weather Service reported tornadoes in Louisiana and Mississippi, and tornado watches were issued across several states.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Arkansas declares state of emergency after tornado devastation",
+     "url": "https://www.nbcnews.com/weather/tornadoes/tornado-damages-arkansas-city-rcna613088",
+     "published": "Dec 6, 11:18 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Arkansas governor declares state of emergency after tornado tears through Siloam Springs",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5",
+     "published": "Dec 6, 11:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tornado watches issued across several states",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkRYa3JhRzhQaWszek9FQklrdXRjUkttX3BIX0E5MWthaUZaS3BSQ0FPeXpicXpqRFN2RzJTNnVQMVU0b2pkZVE5MGF3b3pXQVNtRzdRZWp3VGJkaFQyb1BoMmo5ejZoT19qalI1dWJGMU9EdTdibGRoaExwd21Wdzdla2tLMWNqVWpV?oc=5",
+     "published": "Dec 6, 4:56 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Arkansas governor declares state of emergency after tornado tears through Siloam Springs",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vR0NPX0V0TzVIbjNIT2hWblRUZHVjSjVwcFJrYWRaWEpCbnhBM0Y2bF9idmlPQy0yb1NkSXpFbk01QXhJLVJLMlB1VkZKOGJCMFBWMVd2ZlBOejlCYzlYZDRFN0tib0UwTUFYRld1Vzg0T0FoY1p0MGRZaE0?oc=5",
+     "published": "Dec 6, 11:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "아칸소주 치명적인 토네이도 및 비상사태 선포",
+   "summary_ko": "NBC 뉴스와 CNN은 아칸소주의 새라 허커비 새샌더스 주지사가 주 북서부를 강타한 야간 토네이도로 인해 주택과 시설들이 심각한 피해를 입은 후 비상사태를 선포했다고 보도했다. 특히 오클라호마 국경 근처의 실로암 스프링스에서 큰 피해가 발생했다. 또한 국립기상청은 루이지애나와 미시시피에서도 토네이도가 보고되었다고 밝혔으며 여러 주에 걸쳐 토네이도 주의보가 발령되었다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Death of 'Chicago Med' Star Marlyne Barrett",
+   "summary": "NBC News reported that actor Marlyne Barrett, known for her roles in television series such as \"Chicago Med\" and \"The Wire,\" died Saturday at the age of 48 following a brief illness. Wolf Entertainment confirmed her passing in a statement, and reports noted she had entered remission from uterine and ovarian cancer two years prior.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
+     "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
+     "published": "Dec 6, 11:12 AM ET"
+    }
+   ],
+   "title_ko": "'시카고 메드' 출연 배우 말린 바렛 사망",
+   "summary_ko": "NBC 뉴스는 '시카고 메드'와 '더 와이어' 등의 TV 시리즈로 잘 알려진 배우 말린 바렛이 짧은 투병 끝에 토요일 48세를 일기로 사망했다고 보도했다. 울프 엔터테인먼트는 성명을 통해 그녀의 부음을 확인했으며, 보도에 따르면 그녀는 2년 전에 자궁암과 난소암 완치 판정을 받은 바 있다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israeli Coalition Formed to Oust Netanyahu",
+   "summary": "NBC News and CNN reported that former military chief and opposition leader Gadi Eisenkot announced he has formed a government ahead of an evening deadline, bringing him closer to replacing Prime Minister Benjamin Netanyahu. Eisenkot still requires parliamentary approval and plans to continue talks with ultra-Orthodox parties. Meanwhile, the Israel Defense Forces announced the death of Nafiz Sabih, the fifth leader of Hamas's military wing since the war began.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+     "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+     "published": "Dec 6, 2:30 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+     "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+     "published": "Dec 6, 5:00 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5",
+     "published": "Dec 6, 2:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Netanyahu rival faces looming deadline to announce new government",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTDVvdlhPTU84NUh0ODBjYzRxdjFTc0hjOVMyX0RTNWVnZXBLeHlvMkZKSjE4NjYyTHg5NmZrYnRwc04zcGNBZS1nOEdBZmdfZGh5YjlDZmFBbllNNVE5azcyNGZNc2YxT0w4Y3lGdjE3WGQwS2pIMmR2VVZ4eWNBMUpCRlBwNGNUOEE?oc=5",
+     "published": "Dec 6, 9:04 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israeli opposition leader Gadi Eisenkot announces new government formed, setting stage for Netanyahu's exit",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaU5OUTRHc0pYWU1lNW1VdlVvbld2NlVhYktnQm1jVzJXY0w2SUE3QXdsOXNzc190cnRPRklRbHNWTE52R1k0RnQ4d3ozZXRYMnUzdnFIR3RuQ1FNZWh5eUJ4SnF5d3haZmtUeFBCclJPUFFONVlYdnFvc2Rpam82dEppS2QyQ0JkY0VScjl2LWl5ZktNa25F?oc=5",
+     "published": "Dec 6, 2:52 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "네타냐후 축출을 위한 이스라엘 연립정부 결성",
+   "summary_ko": "NBC 뉴스와 CNN은 전 군 참총장이자 야당 지도자인 가디 아이젠코트가 저녁 마감 시한을 앞두고 새 정부를 결성했다고 발표하며 벤자민 네타냐후 총리를 교체하는 데 한 걸음 더 다가섰다고 보도했다. 아이젠코트는 여전히 의회의 승인이 필요하며 초정통파 정당들과의 대화를 이어갈 계획이다. 한편 이스라엘군은 전쟁 발발 이후 하마스 군사 조직의 다섯 번째 지도자인 나피즈 사비히가 사망했다고 밝혔다."
+  }
+ ]
+}
