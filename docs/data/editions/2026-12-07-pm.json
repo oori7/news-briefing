@@ -1,0 +1,560 @@
+{
+ "id": "2026-12-07-pm",
+ "date": "2026-12-07",
+ "slot": "pm",
+ "collected_at": "2026-12-07 18:32 KST",
+ "window": "12/07 05:48 ~ 12/07 18:32 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "LG에너지솔루션, 사이버 공격으로 글로벌 생산 중단 후 순차 재가동",
+   "summary": "조선일보는 LG에너지솔루션이 외부 사이버 공격을 받아 전 세계 생산 시설 가동을 중단했다고 전했다. 랜섬웨어로 추정되는 공격 이후 추가 피해를 막기 위해 네트워크를 차단했으나, 대응 솔루션 적용을 통해 15개 생산 시설 중 7곳의 가동을 재개하고 남은 시설도 순차 복구 중이라고 보도했다. 아울러 경찰청 국가수사본부가 사건 경위에 대한 내사에 착수했으며 재계 전반에서 보안 경각심과 투자 강화 움직임이 일고 있다고 덧붙였다. 중앙일보는 LG전자의 사이버 공격 정황 및 LG엔솔 전 세계 공장의 가동 중단 소식을 제목으로 전했다. LG엔솔 측은 시스템 대응과 추가 조사를 진행하고 있으며 안전 점검을 마치는 대로 복구를 이어갈 계획이다. 사측은 \"추가 피해 방지를 위해 네트워크를 차단했다\"며 경찰 내사 결과와 사태 수습 상황을 주시하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "LG엔솔, 사이버 공격에 글로벌 셧다운… 재계가 ‘해킹 공포’에 휩싸였다",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/07/MRRTOYJUGY3TMMBQME2TKMBYGA/",
+     "published": "12/7 18:01"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국가수사본부, ‘LG엔솔 사이버 공격’ 내사 착수",
+     "url": "https://www.chosun.com/national/incident/2026/12/07/SJDUV7LASNCQRLRMPBKTOQ5EQA/",
+     "published": "12/7 17:33"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "LG엔솔, 사이버 공격으로 멈춘 글로벌 생산 시설 15곳 중 7곳 재가동",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/07/57OQQGNIRZFPPCG3VHELWEXZUA/",
+     "published": "12/7 16:05"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[단독] “업무차질” LG전자 사이버 공격 정황…LG엔솔 전세계 공장 올스톱",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odFJsNExwZktwZEgtTU15SlFNUmYxbXd0UEl6VFgzZGNPUFlrOG42Y2VJd2t4TFNGT2YxWm0wMndsd3NXX1lpRTNHTWc4bG11YzV1a3ZB?oc=5",
+     "published": "12/7 10:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "LG엔솔, 사이버 공격에 글로벌 생산시설 가동 중단",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pYXBVUmlsZTBBRTZ1RG9WYzlVQWJIQURycDlDbXlmZzVuVFZ1NVpjb3NZTXlDbU8yYUlqNHNGRG93RTV2d3V4djNYNnZXTDVaaElnN3dB?oc=5",
+     "published": "12/7 10:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTEN0VjJQVnNQMmRjaXkxd1BLNVRGMkRrZXI5VWJEbEVjdnRTcVAyNFpOTjZmVGFMWEJhSUc5S0s1Z3U4TjhUbmdJdWpsVWhQdG1oVTZFaDNxQW11Z0xGVlk5ZzJwVk5xNXc?oc=5",
+     "published": "12/7 10:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "LG엔솔 사이버공격에 공장 멈추자 업계 긴장감도 높아져…전문가들, “핵심 기능 유지 방안 마련해야”",
+     "url": "https://www.khan.co.kr/article/202612071714001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 17:14"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "사이버 공격에 생산공장 멈춘 LG에너지솔루션, 오후3시쯤 생산공장 15곳 중 7곳 재가동",
+     "url": "https://www.khan.co.kr/article/202612071654001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 16:54"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "원·달러 환율 2년여 만에 최저치 하락 및 증시 변동성 확대",
+   "summary": "조선일보는 미국 고용지표 둔화로 인한 달러 약세와 국내 기업의 달러 매도가 이어지면서 원·달러 환율이 1314.4원까지 내려가 2년 2개월 만에 최저치를 기록했다고 보도했다. 또한 엔화 대비 원화 환율 역시 19년 만에 최저 수준으로 떨어지며 원화 강세가 이어졌다고 덧붙였다. 중앙일보와 한겨레는 미 기술주 급락 여파에도 불구하고 코스피와 코스닥이 1%대 상승으로 장을 시작했다고 전했다. 하지만 YTN은 속보를 통해 \"변동성 장세에 코스피, 0.34% 내린 5,223선 마감\"이라며 장 초반 상승세를 유지하지 못하고 하락 마감한 시장 상황을 보도했다. 주요 언론들은 달러 약세 흐름 속에 국내 증시가 장중 변동성을 보이며 하락 마감한 금융시장 동향에 주목했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "달러 대비 원화 환율 1314.4원… 2년 2개월 만에 최저",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/07/MPKIXO5KEZFTDBYKQ6SNV7EMOY/",
+     "published": "12/7 18:08"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "코스피 1%대 상승 출발…코스닥도 1%대 올라",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43NGpCQkhDUFhEdzJySC0ySnk0SG9YblRUSURBemxkQ2REeHltYnhNWEhnTXR1cTJhUjJMSkZ0d3Z3ZUhZNS13TG9ucXNhSnpacXEzd01R?oc=5",
+     "published": "12/7 09:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미 기술주 급락 악재 뚫고…코스피 1%대 상승 출발",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZWp6MkZHMUdsRFE2cVRMSlg1VlFQV0EwaHJMa0lOeGkwQnA3bnpDQkFOOHBHMmR1dzBjVFpXbFhoZmN1ODVndWo1MGVXWm1NQS01VmZGaTV6WEthQWkyaFVSYnMxM1p6eUJTR1pKUklDdw?oc=5",
+     "published": "12/7 09:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 변동성 장세에 코스피, 0.34% 내린 5,223선 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWE1kQjdRQXhjUU5fMXJiZU1OYmt2QzZxaGlEMkZ1cWhfOGF6dm9vNEwtbzFyNEdERDE3THlXcWlXanctcEMzUENOTnc1VXZyWFNkWS1PTDQ5V0xtR1ItX3lEQjE2cWlQRi1vU0trcw?oc=5",
+     "published": "12/7 15:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "코오롱티슈진 TG-C, 미국 임상 3상 두 번째 실패",
+   "summary": "조선일보는 코오롱티슈진의 골관절염 치료제 TG-C가 두 번째 미국 임상 3상에서도 통계적 유의성을 확보하지 못해 통증 및 기능 개선 효능 입증에 실패했다고 전했다. 회사는 임상 데이터를 바탕으로 미 FDA와 향후 개발 방향을 협의할 방침이다. 연합뉴스는 535명이 참여한 이번 임상에서 생리식염수인 위약군의 반응이 높게 나타나 1차 유효성 평가변수를 충족하지 못했다고 보도했다. 사망자 1명이 발생했으나 약물 투여와 무관하다고 회사는 설명했다. 연합뉴스는 또한 관찰값 중심 분석 시 유효성이 나타난다는 사후 분석 결과를 전하며 전승호 대표의 말을 인용했다. 전 대표는 \"사후 탐색적 분석에서 발견된 바이오마커 관련 신호는 향후 환자 선별 전략을 검토할 수 있는 과학적 단서\"라며 후속 개발 의지를 밝혔다. 한편 코오롱생명과학은 애프터마켓에서 10%대 급등했다고 연합뉴스가 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "코오롱티슈진, 두 번째 임상 3상도 실패…통증·기능 개선 입증 못 해",
+     "url": "https://www.chosun.com/economy/science/2026/12/07/GI3TCYJWMMZGINLBHA3GCM3BHE/",
+     "published": "12/7 17:47"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "코오롱티슈진 TG-C, 美 임상 3상 두번째도 1차 지표 미충족",
+     "url": "https://www.yna.co.kr/view/AKR20261207152700017",
+     "published": "12/7 18:04"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "코오롱생명과학, 애프터마켓서 10%대 급등",
+     "url": "https://www.yna.co.kr/view/AKR20261207148500008",
+     "published": "12/7 17:52"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자, 학력 누락 및 비하 논란 사과",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 과거 싱가포르인 비하 발언과 학력 누락에 대해 공식 사과했음을 로이터를 인용해 보도하며, 이번 사건이 이재명 내각의 인사 검증 부실 사례로 지적받고 있다고 전했다. 또한 조종 훈련생 시험 합격 여부에 대한 말이 달라지는 등 논란이 이어지자 후보자 측이 1차 필기 합격 후 포기했다고 해명한 사실을 덧붙였다. 중앙일보는 한 후보자가 학력 부풀리기와 비하 논란을 사과했으나 사퇴 여부 질문에는 답하지 않았다고 보도했다. 한겨레는 한 후보자가 \"학벌로 평가하는 사회서 자유롭지 못했다\"며 학력 누락을 사과한 내용을 전하는 동시에, 국민의힘이 의원직 사퇴를 요구하며 \"여의도 전청조\"라는 표현으로 강력히 비판하고 있다고 전했다. 야권의 맹공 속에 후보자의 자질 논란이 지속되고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "로이터 “한준호 사과... 이재명 내각의 과거 행실 논란 후보자”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/07/YRZOMYXHQJDYNMIC6SIIWE32KI/",
+     "published": "12/7 18:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한준호, 계속 나오는 거짓 논란... ‘조종훈련생 합격’도 말 바꾸기",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/07/BMBRU77GS5CJXPGGA4EOM2IZTU/",
+     "published": "12/7 11:53"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한준호, 학력 부풀리기·싱가포르 비하 논란 공개 사과…사퇴 질문엔 묵묵부답",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGbGdxbUtHaUZPNEJSNVlEOTN4c0JRZUthc1ZneEYwTUxQeGo3aVNSemlmX0llMWVzRjA3VzlEVWJsYllWRmdrYXFPZUxBNHZoVk9Id2NR?oc=5",
+     "published": "12/7 10:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 “학벌로 평가하는 사회서 자유롭지 못했다”…학력 누락 사과",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CeUtsUWJreERSMmxVYUNGMlJUa2U2Z3NtMDVkMVNlQ1o2NVR6LUpkUnhOWkluNHh3ek1EeVlydThWdEVDTWl1VEJuZ1Buc0xBNE1YUklxVHFnQnNRZkw1VHBPN2l3aW9meUE?oc=5",
+     "published": "12/7 10:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국힘 “한준호, 의원직 내려놔야” 맹공…“여의도 전청조” 표현도",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzdzEwNnlGbUVyR2pEck5Qa2lncXQxNm9MdjBnY01sZkVLZm5FRE9ZQnZFTll4UzB1VXBxcXZrekkxcEV6Y0pmWlQwUDNTcE4teE90MlU1eExjS0pORk9CeEFaNmF0NjF3VTdRQ2FMRHB4NnYy?oc=5",
+     "published": "12/7 17:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 “학벌 사회서 자유롭지 못했다”…당·청 청문회 강행 기류 속 여당 내 “얼마나 공감하겠나”",
+     "url": "https://www.khan.co.kr/article/202612071706001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 17:06"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "한준호, 공개 사과에도 새 의혹 잇따라…청문회 앞두고 논란 일파만파",
+     "url": "https://www.hankyung.com/article/2026120750177",
+     "published": "12/7 18:15"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호, '학력' 등 논란에 \"송구...학벌사회서 자유롭지 못해\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVWFPdExaNEFtc0I2ejFiNVdheTFKejA3cEhENVMtNHFHanR6d29icUdZb2szc3pTcVMzWnh5dDduR1ZMbU5uTXRCQmp2Z2J2YzZFQzBQOEgzdjNlY2c?oc=5",
+     "published": "12/7 11:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "법원, 조희대 대법원장 탄핵 추진에 강력 반발",
+   "summary": "조선일보는 서울중앙지법 단독판사들이 민주당의 조희대 대법원장 탄핵 추진에 대해 재판의 독립을 흔드는 부당한 정치적 시도라며 공식 반대 입장을 냈다고 보도했다. 98명 중 68명이 참석해 과반이 동의했으며 이는 전국법관대표회의의 반대 기조와 일치한다고 덧붙였다. 중앙일보는 여당이 8일 의원총회에서 탄핵안을 논의한 뒤 9일 본회의에 보고할 예정이라고 전했으며, 서울중앙지법 단독판사들의 부당 탄핵 반대 소식도 함께 다뤘다. 한겨레 역시 서울중앙지법 단독판사회의가 개최되어 조희대 대법원장 탄핵 대응을 논의했으며, 회의 결과 탄핵에 반대한다는 입장을 정리했다고 보도했다. 단독판사들은 \"재판 독립 뿌리째 흔드는 부당한 탄핵 반대\"라며 정치권의 탄핵 추진을 비판했고 향후 부장판사회의 개최 가능성도 제시되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "전국 최대 서울중앙지법 판사들 “부당 탄핵, 정치적 시도 반대”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/07/AUPTLBPKHRFCJMA77R6PURA3JU/",
+     "published": "12/7 13:23"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與, 8일 의원총회서 조희대 탄핵안 논의…9일 본회의 보고할듯",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQVC1oaWdXd2ItQmZBRGdIX2o3cnJmOXlITDFUUTJmbVFlVEM2SExtMmdUX3BqWXNMR2lYYnFpRXNmNW55djJvM1BoVkN3UnFmTFNvZE53?oc=5",
+     "published": "12/7 15:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "중앙지법 단독판사 “재판 독립 뿌리째 흔드는 부당한 탄핵 반대”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBienhoNjlINThvZzdFWWxMZ0Y5TUV2Vk5XdkpNS2Z0dWFfVVFYWXoyU1BQMkpWR3NzdTg3clQteC1ta2thRFF0X0JMRXVRM3ZacjlHTkpB?oc=5",
+     "published": "12/7 15:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울중앙지법 단독판사회의 시작…‘조희대 탄핵’ 대응 논의",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tQ3MxWnJkVHkybnVKTmJrYnVWczFXTmJRdkRJODVQbTdFSDI1dXJSenJpQXRfSVBjWGV0UjY1bE5veHhYU0dsUDA2WFdNT0tKS0JuZWlhanJBYmFoZjJnajVhNXVVVlcxVXZEZFhDdm1udw?oc=5",
+     "published": "12/7 13:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울중앙지법 단독판사회의 “탄핵 반대…재판독립 흔드는 정치적 시도”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1MFlMbXpMM1FjbjA2U1BBY1JOdTA0N0Q3SDBwY1ZyUlhnNm9NeU9LQjdnc0F3Q1FicTl6WXBGUmMycnI2b0pfdkQySW5FV1FxN3k2TFI3S21xT1ZrMEROdWFzQnF6SFJ0STFUVVRhZ1dPQQ?oc=5",
+     "published": "12/7 14:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "민주, 조희대 탄핵안 처리 초읽기…9일 본회의 전 발의 목표",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yRmIyNjE5QUptV29LMTNGMHJKVUl6UFF0R1AwYTVkWjZIcWZsUGZ1ZEVUdTNiaGtmMXQ5aTMyT2ZucXpRcnhPMC1heUNyVHZQM1o2a1J4LUR4ZmtlUE4xanBuSEltZEdyYjVxTzU5Z3oyMHZq?oc=5",
+     "published": "12/7 18:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘조희대 탄핵’ 논의조차 안 한 부산고법 판사회의···“외부 의견 표명 안건 없었다”",
+     "url": "https://www.khan.co.kr/article/202612071808001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 18:08"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "與, 8일 의원총회서 曺탄핵안 논의…9일 본회의 보고 가능성(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207106351001",
+     "published": "12/7 18:08"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "정부, 학교 안전 강화 방안 및 공공기관 채용 검사 발표",
+   "summary": "경향신문은 정부가 세종시 중학교 흉기 피습 사건을 계기로 2030년까지 모든 학교에 전문 안전관리 인력을 1명 이상 배치하고 지능형 CCTV와 사전방문예약제를 도입하는 '학교 안전 강화 방안'을 발표했다고 보도했다. 스토킹 등 관계성 범죄 가해자의 접근 차단 및 징계 시 통보 조치도 포함되었다. 한편 경향신문은 재정경제부가 AI와 스마트기기를 활용한 채용 부정행위를 막기 위해 공공기관 시험장 입실 시 금속·전파탐지기를 동원하는 가이드라인을 즉시 적용했다고 전했다. 한겨레는 학교 내 경찰 출동 비상벨 설치 대책을 짧게 언급했다. 최은옥 차관은 \"학교보안관이 무력을 사용할 수 있는 권한이 없다\"며 전문인력 충원의 필요성을 설명했고, 예산 확보를 통해 안전 체계를 강화할 방침이다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "학교에 경찰 출동 ‘비상벨’ 설치된다",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0eUc3ckh3ZFZlVy1oaWpyUndYZXlTT1pINTI3bU02cGRiR3J4X3NuTEtsakgwU2lFQ3hFRWRWMmpjLUtvcklOM2RnNXFQb1UyNzNRdWhvSzV5RUVsclQ3b0ZpZjRfZlpyM3R0eHBNVXN0UQ?oc=5",
+     "published": "12/7 14:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[사설]학교 안전 강화 대책, 다시 소 잃고 외양간 고치는 일 없어야",
+     "url": "https://www.khan.co.kr/article/202612071815001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 18:15"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "공공기관 채용시험에 금속·전파탐지기 동원…AI 부정행위 막는다",
+     "url": "https://www.khan.co.kr/article/202612071704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 17:04"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "2030년까지 모든 학교에 보안 전문인력 1명 이상…스토킹 가해자 학교 접근 차단 강화",
+     "url": "https://www.khan.co.kr/article/202612071558001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 15:58"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "K리그 대상, 이동경 MVP 2연패 및 각 부문 시상 진행",
+   "summary": "조선일보는 2026 K리그 대상 시상식에서 이동경이 사상 두 번째로 MVP 2연패를 달성했고, FC서울을 우승으로 이끈 김기동 감독이 감독상을, 손정범이 영플레이어상을 수상했다고 보도했다. K리그2에서는 에울레르가 MVP, 이정효 감독이 감독상을 받았다. 연합뉴스는 수원 삼성을 K리그2 우승과 승격으로 이끈 이정효 감독의 소감을 전하며, 영플레이어상을 받은 고종현이 국가대표와 해외 무대로 진출하기를 바란다는 당부를 보도했다. 이 감독은 \"2년 정도 지나 축구나 멘털이 더 단단해진다면 해외 진출도 가능하다\"며 성장 가능성을 높이 평가했다. 울산 HD의 이동경은 비우승팀 최초로 2년 연속 MVP를 차지한 후 내년 우승과 함께 다시 이 자리에 서겠다는 포부를 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[K리그 대상]'미친 왼발' 이동경, 사상 두번째 'MVP 2연패' 영예! '서울 10년만의 우승' 김기동→감독상 수상+영플레이어상 손정범...K리그2 MVP는 에울레르(종합)",
+     "url": "https://www.chosun.com/sports/football/2026/12/07/MMZTGYJUMIZTENZXMU4TAMBWME/",
+     "published": "12/7 17:59"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"해외에서도 손정범 이야기 나온다\" 김기동의 솔직한 고백...\"지금 나가는 것보다 1~2년 더 하면 정말 무서운 선수 될 것\" [현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/07/MRSDQNDBGM2WGMBVGFTGGNZQHA/",
+     "published": "12/7 17:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"2년 더 단단해지면 해외 진출 가능하다\" 이정효가 내다본 20세 고종현의 미래...\"우선 A대표팀부터 가야\" [현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/07/HBSWIZBSGMYGCZDEMJRTMY3CMQ/",
+     "published": "12/7 17:34"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이정효 수원 감독 \"영플레이어상 고종현, 더 성장해 해외 가길\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207153600007",
+     "published": "12/7 18:17"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "MVP 2연패 울산 이동경 \"내년엔 우승하고 이 자리 다시 서겠다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207151800007",
+     "published": "12/7 17:54"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "이스라엘 아이젠코트, 새 정부 구성 통보로 네타냐후 퇴진 임박",
+   "summary": "경향신문과 중앙일보는 이스라엘 야권 지도자 가디 아이젠코트 야샤르당 대표가 연정 구성 마감 직전 47석 소수정부 구성을 완료하여 이츠하크 헤르초그 대통령에게 통보했다고 보도했다. 아랍계 정당이 신임 투표에서 찬성표를 던지면 과반을 확보해 베냐민 네타냐후 총리의 장기집권이 막을 내리게 된다. 아이젠코트 대표는 \"현 정부의 임기를 종료하고 새로운 정부로 교체하는 것부터 시작해야 한다\"고 강조했다. 경향신문은 차기 정부가 가자지구 평화구상에 협력하되 팔레스타인 독립국가 수립에는 반대할 것으로 전망했으며, 미국 내 친이스라엘 단체 중 제이스트리트는 네타냐후 퇴진을 환영한 반면 AIPAC은 신중한 입장을 보였다고 전했다. 한국경제도 이스라엘의 새 정부 구성 소식을 함께 다뤘다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "네타냐후 30년 정치 인생 막 내리나…아이젠코트, 새 정부 구성 발표",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Pbld1VWpNLTRJdDZ6UU45d2luUlQ3NHFUbndMRkdiLUN0bXZLOGtxTlZCeDJiQ0tidGhqVVM4dURzUFFNbW1kRS0ta0JvSDRJTEtSYm9B?oc=5",
+     "published": "12/7 15:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "승부수 던진 아이젠코트의 47석 소수정부···‘최장수 총리’ 네타냐후 시대 막내리나",
+     "url": "https://www.khan.co.kr/article/202612071620001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 16:20"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이스라엘 아이젠코트 체제, 네타냐후 집권 때와 무엇이 달라질까",
+     "url": "https://www.khan.co.kr/article/202612071618001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 16:18"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "네타냐후 퇴진 목전서 엇갈린 친이스라엘 단체 표정",
+     "url": "https://www.khan.co.kr/article/202612071534001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/7 15:34"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "네타냐후 19년 집권 막내린다…이스라엘, 새 정부 구성",
+     "url": "https://www.hankyung.com/article/2026120749381",
+     "published": "12/7 18:11"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 '아이젠코트 시대' 눈앞…중동 전쟁 판도 바뀔까",
+     "url": "https://www.yna.co.kr/view/AKR20261207123600079",
+     "published": "12/7 17:23"
+    },
+    {
+     "outlet": "YTN",
+     "title": "네타냐후 장기 집권 마침표 '눈앞'...\"새 정부 구성 완료\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15RVJZb1pIaVZGdG0wQXVsbTNvZFZCOG5hWVZ5d1dKdEczeG83MkxSVUZBM3IycVdycDFaMXl1d01tWmpaR0JHTHBVY1h2LXhHTHBtdl8wdng2ZEJmT1E?oc=5",
+     "published": "12/7 06:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "아이젠코트, 새 정부 구성 선언...네타냐후 이후 이스라엘은 어디로?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1INDlNelJnWURJXzdiVkpFTDlIZmVBd1ZhNTNwMXBzLTJFVTFsdTBjUWpaeUE2Mk8tMU5ZNnZlaG9sSmtJVmlXY19CbGF0N1NMeXY4QUlxWGM2emhpZ3NKV01GaXFhT1pNS3RKZUlFVQ?oc=5",
+     "published": "12/7 10:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Senate Scrutiny and Defense Over Nvidia Allegations",
+   "summary": "CNN reported that lawmakers are continuing to cast doubts over Nvidia, though Blanche maintained there is no evidence indicating that Jensen Huang or the company violated any laws. In related coverage, CNN highlighted that Republican senators have called Howard Lutnick into question concerning the Nvidia scandal. Since the provided text offers only article headlines, specific details regarding the nature of the allegations remain limited to these confirmed media reports.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
+     "published": "Dec 6, 4:33 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "GOP senators call Lutnick into question over Nvidia scandal | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb1U1eUJheEo0dmxfdkhWeDNmNVlkNGlZUTlSRzkwYnZObVZBRjMwQmQ0cE90WnJCdnhVaXlFazdRT19DOGNoaklhTEYtREJNYUg1cXF6VXlzdTFMZlpOT3VyRzVhb1B0c3QtVEVrSmdNUl9DczUwc3ZiME43N01NclpUVHhrLUtQLXFhVm96YkpvX1NjWWZwbk9ESjFOcnhHbU1KOFZ6bWpoUTgyQTVSeDJ2VTUtQkNjTFcwZFBEdlZwWWN6bGl3?oc=5",
+     "published": "Dec 6, 3:58 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 의혹에 대한 상원의 검증과 방어",
+   "summary_ko": "CNN은 의원들이 엔비디아에 대한 의구심을 계속 제기하고 있지만, 블랜치는 젠슨 황이나 엔비디아가 법을 위반했다는 증거가 없다고 주장했다고 보도했습니다. 관련 보도에서 CNN은 공화당 상원의원들이 엔비디아 스캔들과 관련해 하워드 러트닉에게 의문을 제기했다고 조명했습니다. 제공된 텍스트에는 기사 제목 정보만 포함되어 있으므로 의혹의 구체적인 성격에 대한 자세한 내용은 확인된 언론 보도로 제한됩니다."
+  },
+  {
+   "section": "경제",
+   "title": "White House Allocates TikTok Settlement Funds for D.C. Projects",
+   "summary": "CNN reported that the White House is utilizing funds obtained from a TikTok settlement to finance construction projects associated with Donald Trump in Washington, D.C. Because the provided excerpt consists solely of an article headline, detailed information regarding the specific construction plans, the exact settlement amount, or further administrative context is not available in the given source text. Only article headlines were confirmed for this issue.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "White House is using TikTok settlement money to pay for Trump’s DC construction projects",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaVg5ZjMzeThENGNuYXlCdG9FNzFtRWp5amxvbXZ1WkdXUjJ6UmZpanhQc1BISVZkTFpNdjhFdWhNdnRYYTBiU3FtM3dmMDVZWC1HM3Jra2Y2SlVwalo3Y0pWN0psc2p4QWRPWDRHLUxCQ1gzc20xMGdPNjd1cU5qcjN1X29aSC1UZlVRbU1ZYk1ZRXlaSUNPSVpKbw?oc=5",
+     "published": "Dec 6, 10:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "백악관, D.C. 건설 프로젝트에 틱톡 합의금 배정",
+   "summary_ko": "CNN은 백악관이 틱톡 합의금을 워싱턴 D.C.에서 추진되는 도널드 트럼프의 건설 프로젝트 자금으로 사용하고 있다고 보도했습니다. 제공된 발췌문이 기사 제목으로만 구성되어 있기 때문에 구체적인 건설 계획, 정확한 합의금 액수 또는 추가적인 행정적 맥락에 대한 자세한 정보는 제시된 출처 텍스트에서 확인할 수 없습니다. 이 이슈에 대해서는 기사 제목만 확인되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Generative AI Emerges to Help Replay Human Dreams",
+   "summary": "CNN reported on the emerging role of generative artificial intelligence in helping individuals replay their own human dreams. According to the article title, advancing generative AI technology offers new possibilities for visually recreating or reviewing personal dream experiences. Because only headline information was provided in the source excerpt, specific technical details, methods, or expert commentary regarding this AI development remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Want to replay your own dreams? Generative AI can help",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFFJdXBYOEFYaTdxOGQxeDhEMUZIQkhCdHFRMmNtZVBXQkhRQzl5S241MDQzbENCZ25XYmVPOGNjMDNyV0h0ZVIwNlV2VWRpa1VFVW8xTUdZQXA0QmwzZGpHVkQ2YzJOLVdmUTRnNnllWFhDaElaSXRkZU5DbXJRVXd5c052eE1OdE9KeWpzbw?oc=5",
+     "published": "Dec 7, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "인간의 꿈 재현을 돕는 생성형 AI의 등장",
+   "summary_ko": "CNN은 개인의 인간 꿈을 다시 재생하는 데 도움을 주는 생성형 인공지능의 새롭게 떠오르는 역할에 대해 보도했습니다. 기사 제목에 따르면 발전하는 생성형 AI 기술은 개인의 꿈 경험을 시각적으로 재현하거나 되돌아볼 수 있는 새로운 가능성을 제공합니다. 출처 발췌문에는 헤드라인 정보만 제공되었기 때문에 이 AI 개발과 관련된 구체적인 기술적 세부 사항, 방법 또는 전문가 의견은 확인되지 않은 상태로 남아 있습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Appoints New White House Press Secretary",
+   "summary": "CNN reported that the newly appointed White House press secretary stated President Donald Trump desires a \"fighter\" representing his administration in the press briefing room. The report reflects the press secretary's description of the expectations set for official communications. Because the source text provides only headline details, comprehensive information about the press secretary's identity or upcoming strategies is limited to these reported statements.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "New White House press secretary says Trump wants a ‘fighter’ in the briefing room | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZHZBbllaamM0a01ZbDhjSDlOUV94LThIR1ZCMjhHbFdLLXJNZXZoUzlSYUtrX3RGbXc5X0Vuc09fZHYtTy1aaDVXSHRwTzh5QWZHdWlxY1BVdTMwZm5VamI5Zm1YTXJpNWhvMEpzMUE0ZHQtd1NLajVqY09YWThfRkdzbXo4OVNYU0VDY1FXMUNVNUlZTlVuZFlYLTcxbXQxVElnRXFiUHBEMGR4YTZlX0JjcXI3cmh6Qk5kQXVKbWFmZEtwX2k2WGMzSEtEZWRoUW9vWG5lQks?oc=5",
+     "published": "Dec 6, 10:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 신임 백악관 대변인 임명",
+   "summary_ko": "CNN은 신임 백악관 대변인이 도널드 트럼프 대통령이 브리핑룸에서 자신의 정부를 대변할 \"싸움꾼\"을 원한다고 밝혔다고 보도했습니다. 이 보도는 공식 소통에 설정된 기대치에 대한 대변인의 설명을 반영합니다. 출처 텍스트에는 헤드라인 세부 정보만 제공되므로 대변인의 신원이나 향후 전략에 대한 포괄적인 정보는 보도된 진술로 제한됩니다."
+  },
+  {
+   "section": "정치",
+   "title": "Schumer Move Pushes AOC Toward 2028 Decision",
+   "summary": "CNN reported that a recent political move by Senator Chuck Schumer has pressured Representative Alexandria Ocasio-Cortez toward making a decision regarding the 2028 elections. The reporting highlights the strategic impact of Schumer's actions on AOC's political future and potential presidential or Senate ambitions. Because only headline information was confirmed from the provided excerpt, further context surrounding Schumer's specific actions remains unspecified.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Schumer’s move pushes AOC into 2028 choice",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vMmZtZVFxMXJXenBLVjhUazhDN2Q2eTZTUEhfQjhsRVdGckVPMEtyYzdTZ0ZjWGhyLXRNWDJBMXdWU0VmMWVtc2VmNEozcWZSQ0Y5ZDNlQXhhaU5ySFJpU1dydnBlX0xJclhXeWZZVUVaNS1DaTR6N2MwZw?oc=5",
+     "published": "Dec 7, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "슈머의 행보, AOC의 2028년 결단을 압박하다",
+   "summary_ko": "CNN은 척 슈머 상원의원의 최근 정치적 행보가 알렉산드리아 오카시오코르테스 하원의원으로 하여금 2028년 선거와 관련된 결정을 내리도록 압박했다고 보도했습니다. 이 보도는 슈머의 행동이 오카시오코르테스의 정치적 미래와 잠재적 대선 또는 상원 진출 야망에 미치는 전략적 영향을 조명합니다. 제공된 발췌문에서는 헤드라인 정보만 확인되었으므로 슈머의 구체적인 행보를 둘러싼 추가 맥락은 명시되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Outrage and Calls for Justice After Fatal Brooklyn Subway Attack",
+   "summary": "NBC News and CNN reported on widespread demands for justice following a fatal subway assault in Brooklyn, New York. NBC News detailed that thousands marched across the Brooklyn Bridge for Jie Cai Liang, an immigrant chef who died about a week after a brutal beating. CNN reported community calls for accountability and noted that a family lawyer described them as \"'grieving with the world.'\" Both news outlets highlighted public outrage and legal advocacy following the attack.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "New calls for justice after deadly New York City subway attack",
+     "url": "https://www.nbcnews.com/nightly-news/video/new-calls-for-justice-after-deadly-new-york-city-subway-attack-274749509659",
+     "published": "Dec 6, 7:01 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzVYWTlhcGZ2VVZKOTd0V1VadUdfZjEtVXUtTnM3TU53TF9QNXMtS3Q1Y1lJUDI0RXV0Y0dveEtvdmFGWkxIRW9KcERhb0FlVk52blVwdzl4ai1OYW91YW1nUFZYMHlZaDRaYzdySHl4eTgy?oc=5",
+     "published": "Dec 7, 3:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Grieving with the world’: Family lawyer speaks after fatal Brooklyn attack",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3FreWdUeERaQnVOdmZLWnRkTzNSS0FyaUo5NVE0Y056Zy1CTE5PdHpfbWxGZVh5ZjhZMmdlYWFzMUlmbUlpckpqV1EtenFIU19GOVBhWTVHSGRxMEVEMkNaV3lIOTZUc1huSHJvdXd2OGZxTnNtSEYydHpGQU1RNW5paVhCNllZZlpBdGZmUlNMdnRkeTBKMDktTC1GdjRFeksxZWRZRHA5OUQzNU9ldXpGdEVwaXBvR1FjOGVCa0Y2dw?oc=5",
+     "published": "Dec 7, 3:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "치명적인 브루클린 지하철 폭행 사건 이후의 분노와 정의 요구",
+   "summary_ko": "NBC 뉴스와 CNN은 뉴욕 브루클린에서 발생한 치명적인 지하철 폭행 사건 이후 정의를 요구하는 광범위한 목소리에 대해 보도했습니다. NBC 뉴스는 가혹한 폭행을 당한 지 일주일 남짓 만에 사망한 이민자 셰프 량지에차이를 위해 수천 명의 뉴욕 시민들이 브루클린 다리를 건너며 행진했다고 상세히 전했습니다. CNN은 책임 규명을 요구하는 지역 사회의 목소리를 보도했으며 유족 측 변호사가 이들이 \"'온 세상과 함께 슬퍼하고 있다'\"고 묘사했다고 전했습니다. 두 언론 모두 공격 이후의 대중적 분노와 법적 옹호를 조명했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "College Football Playoff Field Officially Set",
+   "summary": "CNN reported on the official establishment of the college football playoff field, noting the ongoing debates and disagreements surrounding the team selections. The coverage emphasizes that despite the field being finalized, fans and analysts remain divided over the outcome. Because the provided excerpt contains only headline text, specific team rankings, match match-ups, and detailed commentary were not included in the confirmed news source.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "The college football playoff is set. Can’t we all just agree? Thankfully not.",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qSGRDb1E2eng0TnpYT3FHZk5QNFJ3Qm9jQmtCTDk2MDRWLS1NLXY0YWxDcE94U1pfczNGZnNjTGtTWEh2VTBPcEpXdmcyYjVYSmltREpTaTloQ2RDbDR3aXVwR1JFSlNGQU9fd1VfaUVCZWlhZUtHbEpwWQ?oc=5",
+     "published": "Dec 6, 4:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The college football playoff is set. Can’t we all just agree? Thankfully not.",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUFfM3RqU3ZwVy01MDR6MmdVVXhnQndOMGtEM1lOSllnMTgwUTRqLURjSFdEdks0dEkxTDdXQ2tUd21tSDlvZjJQSmhEd1p0aUVkVDJaaTdPNDljUld0TWVhWHVXYnJvSWVTakRoUWo5TlNDNV9sU1hsS1NaRWFzUA?oc=5",
+     "published": "Dec 6, 4:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대학 축구 플레이오프 대진표 공식 확정",
+   "summary_ko": "CNN은 대학 축구 플레이오프 대진표가 공식 확정되었다고 보도하며 팀 선정을 둘러싼 계속되는 논쟁과 이견을 언급했습니다. 보도는 대진표가 최종 확정되었음에도 불구하고 팬들과 분석가들이 결과에 대해 여전히 의견이 갈려 있음을 강조합니다. 제공된 발췌문에는 기사 제목 텍스트만 포함되어 있으므로 구체적인 팀 순위, 경기 대진, 상세한 해설은 확인된 뉴스 출처에 포함되지 않았습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israeli Opposition Leader Forms New Government",
+   "summary": "NBC News, CNN, and ABC News reported that Israeli opposition leader Gadi Eisenkot has announced the formation of a new government following negotiations. NBC News noted the former military chief will seek parliamentary approval, bringing him closer to replacing long-serving Prime Minister Benjamin Netanyahu. ABC News described Eisenkot as a centrist leader, while CNN examined how he could end the Netanyahu era. All outlets focused on this potential leadership transition.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Netanyahu on course to be ousted from power in Israel",
+     "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-on-course-to-be-ousted-from-power-in-israel-274748485731",
+     "published": "Dec 6, 6:42 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Gadi Eisenkot announces new government",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmRxWjdJSGdOQnJ1QmpDcDZheGt6WXh1V0NZclc1anp6QjN2REZpUXVxUVNZRmNVVHBKXzdxUU1rNVNva2J5SDhpdnNZNHAzNG4zWGQtQVpCRW1ITUo4T3JTUWNzWExqNkRGdjZqZUxKRVFVcW45MzFhTDE0eEhGcGtmV3BVMlJSMFVPaHhtRk9Ic2M0cDVxTm9DUWNMYy1ZdEo4?oc=5",
+     "published": "Dec 6, 6:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Gadi Eisenkot announces new government",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0M2ZHBtYmY3RHIyTURNQ2cxOGJXVGVqLWlTdnpWcXMyWWhnZnluYm1ZdnI4RFkwZ2VZY0V2R1J3bE5DOEpRb1p3aWdnOGZKNWQtamFuV1NhcUZ3Z3V6UFFXWTE2WFJLc0FuQlBsUnRsRHJrc2FzSWJaLTFxR29fY3lQTnhBLUFEdk5HWGFpYTNDOUJLZFZMVi1fYWJQbUxVRkZ6cA?oc=5",
+     "published": "Dec 6, 6:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVmw3VTZKdGMtX3E3RjEwdGlGdTRzc1BxUzB4MnpwRWNGYzJseVQ3V01qeHNTcGVLY25TQm1BUmRFdVhLTVlLLVl6eEhhY08yTXk5MjMxQ0JJV014MXF5SndoMF9naS00cEVJVUFlNjF6ZjZsQWdONjJWdlBQdWdaSzlGbUZkS0VqT3FDbQ?oc=5",
+     "published": "Dec 7, 4:10 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Israel's opposition leader seeking to oust Netanyahu says he formed new government",
+     "url": "https://abcnews.com/International/israels-centrist-opposition-leader-seeking-oust-netanyahu-formed/story?id=138707745",
+     "published": "Dec 6, 6:45 PM ET"
+    }
+   ],
+   "title_ko": "이스라엘 야당 지도자, 새 정부 구성",
+   "summary_ko": "NBC 뉴스, CNN, ABC 뉴스는 이스라엘 야당 지도자 가디 아이젠코트가 협상 끝에 새 정부 구성을 발표했다고 보도했습니다. NBC 뉴스는 이 전 군 총사령관이 의회의 승인을 요청할 예정이며, 이는 장기 집권 중인 벤야민 네타냐후 총리를 대체하는 데 한 걸음 더 다가서게 하는 조치라고 전했습니다. ABC 뉴스는 아이젠코트를 중도파 지도자로 묘사했고, CNN은 그가 어떻게 네타냐후 시대를 끝낼 수 있는지 살폈습니다. 모든 언론은 이러한 잠재적 권력 교체에 주목했습니다."
+  }
+ ]
+}
