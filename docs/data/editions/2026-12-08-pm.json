@@ -1,0 +1,584 @@
+{
+ "id": "2026-12-08-pm",
+ "date": "2026-12-08",
+ "slot": "pm",
+ "collected_at": "2026-12-08 18:08 KST",
+ "window": "12/08 05:54 ~ 12/08 18:08 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "기업 및 금융 인프라 대상 연쇄 사이버 공격과 보안 강화 과제",
+   "summary": "조선일보는 한국거래소와 금융투자협회에 이어 한국예탁결제원까지 해킹되어 증권대행 홈페이지 접속을 차단하는 보안 조치에 나섰다고 보도했다. 한국경제는 증권업계 연쇄 해킹과 한국과학영재학교 서버 해킹, 공소청 임직원 개인정보 유출 사실을 전하며 LG CNS가 계열사 임직원의 클라우드 접속을 차단했다고 밝혔다. 한겨레와 YTN은 해킹 피해를 입었던 LG에너지솔루션의 전 세계 공장 13곳이 가동을 재개해 정상화 수순에 들어갔으나 매출 차질은 피하기 어렵다고 전했다. 경향신문은 대기업의 생산라인 중단 사태로 기업들의 인공지능 전환(AX) 행보에 경고등이 켜졌다고 분석했다. 아울러 곽 교수의 \"시스템 도입 전부터 모든 단계에서 발생할 수 있는 위험을 미리 점검해 보안 관련 대응을 심어놓는 보안 내재화가 중요하다\"는 지적과 함께, IT 인력 대비 정보보호 전담 비율이 낮고 정부의 제조 AI 특화 보안 기준도 미비하다고 짚었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한국거래소·금투협에 이어 결제 인프라 담당하는 한국예탁결제원마저 뚫렸다",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/08/QZ6A425NGZFURPNGMZXF3BD57Q/",
+     "published": "12/8 17:08"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "해킹당한 LG엔솔 공장 13곳 생산재개…내일 전체 정상화 전망",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYWkxSzBRWUZsMEMyNks3MmprTmZxYVJKZnh6UndVZU1QbW1BcUxGSlM1bGxBUVZIR2NaZV9FeUROMEpvOGxialg4dGFCdzhwLUlEYWVlVUpFOUtaT0ljenF4N2ZkWmpRbUE?oc=5",
+     "published": "12/8 09:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "LG ‘셧다운’에 기업 AX 경고등?…정부 ‘제조 AI’ 보안 기준도 미비",
+     "url": "https://www.khan.co.kr/article/202612081709001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:09"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
+     "url": "https://www.hankyung.com/article/202612087076i",
+     "published": "12/8 16:38"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'사이버공격' LG 엔솔 간신히 정상화 수순...매출 차질은 불가피",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HQWhDZVJTcVpZUl94dlVYdXRxNzl1QWpNbG14SktURWE2RTk1ZXhBYkJ2bXItcEZqc1FDdHoyYVlja0EtMDh0Z1g4bUJWY1N0bVNkNkp4SVBzQTVtSmZIZW84ZU9CODFWUmRYMlR0cw?oc=5",
+     "published": "12/8 16:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한국예탁결제원도 해킹...\"일부 주주 유출 정황\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZVE1bFFjb0ZJLTJKUWRLeHhpVWgzT29NUVg4Skk0Z1M5QnAtbG9zUkF4cWlMZlpqenJZOVpfTWxpZzVkZlM0UkVzdjBycDY3ZDhHRUV4aHpCWXZ5bWFhdW5uZjlDaFo4VDV0VURMSHhfUHVCR3c?oc=5",
+     "published": "12/8 16:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'사이버 공격' LG엔솔 정상화 수순...정부 현장 조사",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xdnYzUFptU3E5S1dna1FHMUpKekVpcDY3ZzR0aFJlVHRDREdCYTVVRjdnN0I2Vm9tbnVqNWt0Y1JKQ0hZcXU3OUtKNnpkQk5rdW5weHJNY0ZTOEZIN2RhNXJURElETGFnMUpZdXV2Yw?oc=5",
+     "published": "12/8 14:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국발 악재 극복하고 2%대 반등 마감한 코스피",
+   "summary": "중앙일보와 YTN은 코스피 지수가 반등에 성공하며 2% 상승한 5328선으로 장을 마감했다고 보도했다. 경향신문은 미국 리서치업체 번스타인의 목표주가 하향 등 미국발 메모리 정점론으로 인해 장 초반 반도체주를 중심으로 지수가 밀렸으나, 삼성전자와 SK하이닉스가 상승 전환하며 5300선을 되찾았다고 전했다. 또한 외국인과 개인이 순매도한 반면 기관이 순매수했으며, 이번 주 예정된 미국 연방준비제도의 기준금리 결정이 시장의 주요 변수가 될 것이라고 덧붙였다. 한국경제는 기타법인과 기관의 동반 매수세에 힘입어 이차전지와 철강 등 주요 업종이 강세를 보이며 번스타인 쇼크를 이겨내고 급등 마감했다고 설명했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 코스피, 반등 성공해 2% 오른 5328…코스닥도 3%대↑",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjOHY5NFdzeDF3ZTZqalFHem1SMzlmZk9xLXk1Ul9yclUwdmYxcElZcURFNURjS2NETnlQWndwTmNXbldWcFZ6ZkJRcV9hdGZhM0NLNHFR?oc=5",
+     "published": "12/8 15:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘메모리 정점론’에도 코스피 5300선 회복…이번 주 FOMC가 변수",
+     "url": "https://www.khan.co.kr/article/202612081631001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 16:31"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[마감시황] \"번스타인 쇼크도 이겼다\"...기타법인 순매수에 코스피 2% 반등",
+     "url": "https://www.hankyung.com/article/202612087149i",
+     "published": "12/8 17:05"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 코스피 2% 상승 마감...3거래일 만에 반등",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpdG9nR2R3RHd3Mk9ob2g2UWduYnluV3JmNl9OMW9LZVd3YmE3S09Kd1MtcGd6OGtjWlI3WDZ2U1dfclhDV2k3QXVHNEg1ODM3dktWdW9TdEtwVVl5RENBYVREczJZbW05WkptLTczYw?oc=5",
+     "published": "12/8 15:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 1%대 오름세...반도체 대장주 상승 전환",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zb0w5c19mRl8zUm1CdVZlNjdYSXB3OHNYLWF6OVNTTWVMUm9vMEhjckZJSEZDUk0zbWtGUk5xSXJHV05qRWRWMkV3RWdJR1B2NGgyQmxCRkRvM2U2LVdCQVNqOUdHYm5US21RWEt3NG5IYjBwUWc?oc=5",
+     "published": "12/8 14:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 오전 장중 상승 전환...반도체주 낙폭 둔화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWQWlkZEN4T19sSTRROUlaQXplOWd6SUc4SXI5cDQxcHFjME10MERwV0ptaDcxd3ZaNDFudVl6NVpsNzB1bFNnbEtnSWZkZ3RFeEJVdGtUMWI0MXlfWkE?oc=5",
+     "published": "12/8 11:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피 2% 상승 마감...3거래일 만에 반등",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Z3lIOTNhNWwyVmF3S1kxMS13ak5WVWNXS0s1ajllWWFYbWJ0RUt5SFNMdm5iaGVkUDJhWnZ5cWkxV2xWeU9ndm9saDA3NGZSbFZFT051S1ZWYlhrcHg1U1MwN0lILWR0Q09OTGVGcUY2Nm1VUHc?oc=5",
+     "published": "12/8 15:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "소비자물가지수 개편…마라탕·AI 구독료 신규 포함",
+   "summary": "조선일보와 연합뉴스는 정부가 소비자물가지수 기준연도를 2020년에서 2025년으로 변경하고 가계 소비 패턴 변화를 반영해 조사 품목을 개편했다고 보도했다. 이에 따라 생성형 AI 및 소프트웨어 구독료, 스마트워치, 마라탕, 전기차 충전료 등이 새로 포함된 반면, 지출 비중이 줄어든 고사리와 부탄가스, 유치원 납입금 등은 제외됐다. 경향신문은 국가데이터처가 국가통계위원회에 개편 결과를 보고했으며 주택 임차료 조사 방식을 대면 조사에서 국토교통부의 주택임대차계약 신고자료 활용으로 전환해 정확도를 높이기로 했다고 전했다. 한성숙 국무총리의 \"AI 시대의 국가통계는 국민의 삶의 현장을 세밀히 담아내고, 삶의 변화를 정확히 읽는 눈으로서, 미래 예측을 돕는 국가 지식 인프라가 되어야 한다\"는 발언도 소개했다. 한국경제는 주택 임차료 개편 등으로 전·월세 관련 물가 통계 불만이 줄어들 것으로 예상했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "챗GPT 구독료·마라탕 소비자물가 지수에 포함... 고사리·부탄가스는 제외",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/08/46UHFNNKXVDXBPIXZJSQTUZ6QY/",
+     "published": "12/8 17:09"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "물가 계산에 AI 구독료·마라탕 넣고 고사리·유치원비 뺀다",
+     "url": "https://www.khan.co.kr/article/202612081740001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:40"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "전·월세 치솟는데 소비자물가 2%?…이런 불만 사그라든다",
+     "url": "https://www.hankyung.com/article/202612087237i",
+     "published": "12/8 17:02"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "소비자물가에 마라탕·온라인 구독료 추가…땅콩·유치원비 제외",
+     "url": "https://www.yna.co.kr/view/AKR20261208164900002",
+     "published": "12/8 17:33"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "더불어민주당, 조희대 대법원장 탄핵소추안 발의 추진",
+   "summary": "한겨레와 경향신문은 더불어민주당이 12·3 비상계엄 당시 행적과 이재명 대통령 공직선거법 사건 파기환송심 등 6가지 사유를 들어 조희대 대법원장 탄핵소추안을 9일 발의한다고 전했다. 중앙일보는 민주당이 260쪽 분량의 탄핵안을 공개하며 탄핵이 유일한 통제 수단임을 강조했다고 보도했다. 경향신문은 양부남 추진단장의 \"돌아온 것은 불출석과 증언 거부, 잘못에 대한 인정 없는 자기정당화였다\"는 발언을 전하며 법사위 회부 여부에 따라 표결 시점이 달라질 것이라고 분석했다. 이에 대해 국민의힘 장동혁 대표는 처음부터 끝까지 궤변만 늘어놓았다고 비판하며 대여 총공세에 나섰고, 정점식 원내대표는 헌정 질서를 유린하는 정치 보복이라며 강하게 반발했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "與, 260쪽 ‘조희대 탄핵안’ 공개…“탄핵이 유일한 실효적 통제 수단”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FTREtCQ05lOUtTQk54TFpnN2ZnejlFY080eGdfZTBOUWY0b0JQR1B4TDJSbk0wbjduN2J1ZC1MaV9ua2JERWt2UlVCWnZqWF84a3B3?oc=5",
+     "published": "12/8 15:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "민주, 내일 오전 조희대 대법원장 탄핵안 발의한다",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VE1yV0RjTDRYRFpoOTRDYVU2UjVMYWhHVmVERl9XQjFwNXRHVEd3RHIzbkJuRlY4UVBWdDdJemdDdWNFblFGWVg5b09qN1hKZGJFUXJHd0VrbldjTE1CSWt3b0tJdzRVVVFNbUFfSF90a0Zh?oc=5",
+     "published": "12/8 15:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“돌아온 것은 잘못 인정 없는 자기 정당화” 민주당 ‘조희대 탄핵안’ 9일 발의한다…쟁점은 표결 시점",
+     "url": "https://www.khan.co.kr/article/202612081752001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“대통령이 장동혁 도와준다” vs “지지층 결집”…‘조희대 탄핵안 발의’에 엇갈린 국민의힘 속내",
+     "url": "https://www.khan.co.kr/article/202612081701001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:01"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 민주당, ‘조희대 대법원장 탄핵안’ 9일 오전 발의하기로",
+     "url": "https://www.khan.co.kr/article/202612081545001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 15:45"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 與조희대 탄핵안 공개에 \"모두 궤변…민심의 회초리가 답\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261208082751001",
+     "published": "12/8 17:58"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한동훈, 민주 '조희대 탄핵안' 공개에 \"KGB 공소장 같아\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Nc0xma250VkdSakZpNDlMT3dHTF95MWpsd1d6NmF6MUhXVnhIcFlhVnRCbzY1TVNsa2l0Q0huaUxod1RlSGMwcUtVWUlzVU1wNWx2SUFka0g5empOOHc?oc=5",
+     "published": "12/8 17:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "민주, 의총서 조희대 탄핵 소추안 공개...내일 오전 발의",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKekhZQ3FmTVJBd2RzQ29Od0t2LTl1by1qakw5RzNPMGotc1FtVGNtdHJVNm4tZ3hBMXpyZDlWaXVvUVFlUm5oVG5nenh2WHdUeGlUaFJ5SDNJTjBFT0E?oc=5",
+     "published": "12/8 16:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 검증 논란 및 청와대 책임론",
+   "summary": "중앙일보와 한겨레는 한준호 행정안전부 장관 후보자가 주장한 '전북체전 투포환 1등' 수상 이력에 대해 기록이 없다는 지적이 나오는 등 학력과 경력 부풀리기 및 거짓 의혹이 제기됐다고 보도했다. 중앙일보는 이에 따라 국정원·경찰·청와대의 3중 검증망이 뚫렸다고 지적하며 국민의힘이 청문회에 주진우 의원을 투입했다고 전했다. 경향신문은 용혜인·김승원 후보자 낙마 사태에 이어 한 후보자의 검증 논란이 이어짐에 따라 청와대의 부실한 인사 검증 시스템에 대한 책임론과 파장이 불가피해졌다고 평가했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“한준호 성공 신화 무너지고 있다”…국힘, 청문회에 주진우 투입",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yOUZyNENHUnF5NjNzaGZuWHpfcThRNkNiaC05TkJwRko3R0xKT2dVZ1VOcXJYd01rN2s1c09aNTd3LS1jUWV3Q3QtVzUzQjBHa0hSTmhB?oc=5",
+     "published": "12/8 11:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘한준호 거짓말’에 국정원·경찰·靑 ‘3중 검증망’ 모두 뻥 뚫렸다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DQzVIekZSLWdMY0xvcnp4YXZMRmxVNkItalMxM0RPcG5ReElNN3BTYURWeWR1Qi00SmxldVpkRDJfVTB4NC1KdnNfaHVlZTV1bTdYdEtB?oc=5",
+     "published": "12/8 16:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한준호 “전북체전 투포환 1등”…진종오 “수상 이력 어디에도 없어”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WQjV3V2ppMDdlVFl3bm1IQmNEOXJqX3RQMG0ySGtYQ1ZmYk1FdFNrbkFzejlpYnBQY1ZlZkczVVkwMnJ2a1pXNnBYdFFoekpJUEs0aDhn?oc=5",
+     "published": "12/8 11:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 “전북체전 투포환 1등” 또 거짓 의혹…국힘 “기록 없어”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JZ3Vhc2xVRTVTV2JtYlM2VGdxeVdMWHRsTkcwQUFZUWR5bUtQUkxYM2UzYl9nSHRpM201c2JBMjlPczFoWmxsbWVobzExdDlBYmNla0Y3elE4ZFQ1ZF9rS2s5TG41eGZLOGc?oc=5",
+     "published": "12/8 14:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "만찬서 “한준호의 ‘한’도 안 나왔다”지만…‘청와대 인사시스템 검증 부실’ 책임 피하기 어려워져",
+     "url": "https://www.khan.co.kr/article/202612081647001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 16:47"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "한준호 학력 논란에 '오세훈 편입' 소환…서울시 \"물타기 중단하라\"",
+     "url": "https://www.hankyung.com/article/2026120871917",
+     "published": "12/8 17:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한준호, 행안장관 후보자 지명 후에도 버스전용차로 위반",
+     "url": "https://www.yna.co.kr/view/AKR20261208170100530",
+     "published": "12/8 17:55"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호 공개 사과에도 ‘추가 의혹' ..“경시대회 수상 이력도”",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZlJMa1UyeWZya252NXZPclpMWnNvTkdISE9GQllsUUZTbDhlU0VpM1d6WkNOZFZqaUxWME9vNGJ1bXZpYVM4OWFIenN5VXc0YzV5MXdsS1hBQzloY3c?oc=5",
+     "published": "12/8 13:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "정부, 촉법소년 기준 연령 만 13세 미만으로 하향 추진",
+   "summary": "중앙일보와 한겨레는 법무부가 촉법소년 기준 연령을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 형법 및 소년법 개정을 추진한다고 보도했다. 경향신문은 갈수록 흉포해지는 소년범죄 증가와 여론의 높은 지지가 연령 하향의 주요 배경이라고 전했다. 국무회의에서 서정민 법무부 차관이 전 범죄 대상 연령 하향안을 보고하자 이재명 대통령은 \"일단은 그렇게 시행해 보는 게 좋겠다\"며 개정 추진에 힘을 실었다. 다만 경향신문은 연령을 낮추는 것이 범죄 감소로 이어진다는 실증적 근거가 부족하고 실질적인 예방 대책이 뒷전으로 밀릴 수 있다는 전문가들의 우려도 함께 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 법무부 “촉법소년 연령 13세로 하향…형법·소년법 신속 개정”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1aHJOSEF2dUY0bjRmZjNGYk41eWRzU3pkWG5RYzFsUWZhbF9fWXhFZGRwcE41ZkE5MEFXVFh6ZG1mMmp4eEJ1cExROG54T1hDQnp2N2ln?oc=5",
+     "published": "12/8 10:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "촉법소년 13살로 ‘한 살’ 낮춘다…모든 범죄 적용",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wZTRoc2o1NV9Jb2tMd1FPdDhhODhTaTlPM2w0VHFTLXVpOWRUNHVGNFdCTzlweXNYN1kwbkVsMk1ncU1DM2s2YnpncWtaS01UVl9DTzZGYmhHbWNrUDh1Q1lDdVN4RFdfZS1n?oc=5",
+     "published": "12/8 10:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "흉포해지는 소년범죄, 높은 여론 지지도…촉법소년 연령 하향 배경",
+     "url": "https://www.khan.co.kr/article/202612081720001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:20"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "촉법소년 연령 한 살 낮추면 범죄 줄어드나…실증적 근거도, 숙의 결과도 뒷전",
+     "url": "https://www.khan.co.kr/article/202612081702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 17:02"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "촉법소년 연령 13세로 낮춘다…법무부, 형법·소년법 개정 추진",
+     "url": "https://www.khan.co.kr/article/202612081601001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 16:01"
+    },
+    {
+     "outlet": "YTN",
+     "title": "정부, 촉법소년 14세→13세 하향...\"일단 시행 후 추가 조치\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFWHBBMGNIMDhfRXNDb2FyZnE4QTBSdTRmZFF6QlhpUmNsQVFTMkRJR183YWkxTmtZX3lneUNpc29zUVVySmhVNUVLeG9lTXZWcjhVUG82dloxT2RFSnNsaTNEYTBMMVNQOFlRR2ZUTQ?oc=5",
+     "published": "12/8 11:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "촉법소년 연령 만 13세로 낮추기로...\"국민 불안감 고려\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ud0lWQnRCamhhbEd0MEdDYUpoNm5KVzQ2YkxlSUljRENuWGhVY25oeHMtNTNOZ0MzeGRsWTdweFZXYXNFam5fbE1QVUZFN2dIUzlDWUdCU2xYVlg5Mnh3MUI1aW9mRWlOVDhKTnJ4LTRoZ2w2R1E?oc=5",
+     "published": "12/8 16:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "정부, 촉법소년 만 13세로 하향...\"국민 불안감 고려\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80aTd4aXIzSUFldFJHYjJ5SHA3eVhtNHg1VUl6eHJud0FIS0xLTzNBXzdWR25vMHpCSF9tMU1fdkFRdTZqTWlWVFlkaFVUU21zUzhxazl2MWFoYUtCRUFCWk03OXNVMUtfUkVGRW1Uaw?oc=5",
+     "published": "12/8 14:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "2026 KBO 골든글러브 시상식 개최 및 수상자 발표",
+   "summary": "조선일보는 2026 KBO 골든글러브 시상식에서 LG 트윈스 오스틴 딘이 94.1%의 지지를 받아 1루수 부문 골든글러브를 수상하며 통산 3번째 황금장갑을 차지했다고 전했다. 투수 부문에서는 두산 베어스 곽빈이 국내 투수로서 4년 만에 수상자로 선정되었고, KT 위즈 이강철 감독은 팀을 정규시즌 우승으로 이끈 공로를 인정받아 감독상을 받았다. 한겨레는 200안타 타자들과 타격왕 등이 경쟁하는 외야수 부문 수상 결과에 주목하는 보도를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "KBO 대표 1루수는 LG 외인이다...오스틴 1루수 골든글러브, 4년간 3번째 수상 '외국인 최다 수상 타이' [GG]",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/08/HE2WGMZQGBTDONRTMEYTQOJWGM/",
+     "published": "12/8 17:58"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘ML 주목’ 160km 에이스 국내 무대 평정! 투수 황금장갑 거머쥐다…안우진 이후 4년 만에 토종 GG 탄생 \"국내 투수 자부심 갖겠다\" [GG]",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/08/MYYDOMRUG5TDSZDBGY2TKY3CMQ/",
+     "published": "12/8 17:44"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"89년 입단해 타이틀이 없었는데, 환갑이 돼서 받았다\"...'87% 지지' 이강철 감독, KBO 감독상 수상",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/08/HBSGMZTBMMYGMZJTGBRWGMJQMY/",
+     "published": "12/8 17:39"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "200안타 두 명에 타격왕·타점왕까지…외야 황금장갑 3개는 누구 손에?",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsbnY3NkgwNG9DNy1mR0tISGt1Q2YwWUhOdHk1Z1hpc1M1aDJvWUthNEV1d1JPaFl6eDh4ODdjY3dnbVV4QnRGUWoyZ1ZYc2w5VndRNWZxelpNQmpoSFV4b2Jlb0NnSGs?oc=5",
+     "published": "12/8 07:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프, 미 정부 셧다운 시 해외 지원 차단 및 미군 철수 경고",
+   "summary": "제공된 기사 발췌 정보가 매우 적어 대표 제목과 주요 발언만 확인된 이슈이다. 중앙일보는 도널드 트럼프 전 대통령이 미국 정부가 셧다운될 경우 한국, 우크라이나, 일본에 지원할 자금이 없을 것이라고 경고했음을 짧게 보도했다. YTN은 트럼프 전 대통령이 셧다운이 강행될 경우 아시아 주둔 미군을 철수하겠다는 뜻을 밝혔다고 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 “정부 셧다운시 한국·우크라·일본에 줄 돈 없을 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NMkhHMlRHRWYtSkpNNGlvbEJ6NVNWaUVVcFZQckUtbUZEM1VQaVRDM3hCOXgwVmxfLW1SWlhWa3RDbFR3cTBtS1BrX3lrYy1PbkN4cHJR?oc=5",
+     "published": "12/8 09:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"셧다운 강행하면 아시아 미군 철수\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Qby15Z0c5dVlqUXEtSU9xbk5FNnI2V21neDNDMnliaDdYcE9pU3ZsdVJnTUtsLWtLcF9nMnBXZTFZUlQzdFB4WGpXamt2SzNUUHMzSnlVRy1mdXVXaXc?oc=5",
+     "published": "12/8 09:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Nvidia Huang Congressional Probe and Smuggling Allegations",
+   "summary": "NBC News reports that Nvidia general counsel Tim Teter told House lawmakers in closed-door testimony he could not explain why CEO Jensen Huang brought personal devices to China, stating he did not \"know what Jensen was thinking.\" Meanwhile, CNN coverage focuses on headlines highlighting five ways Teter questioned Huang's testimony and describing Huang as the firm's ultimate policymaker. CNN also reports on an alleged Nvidia chip smuggling scheme involving a hair dryer, alongside reports that the FBI and Department of Justice are currently investigating Alice Huang and Megaspeed.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+     "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
+     "published": "Dec 7, 4:28 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "5 ways Nvidia’s top lawyer called Jensen Huang’s testimony into question",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFB1dHF3cnB5WFhyT2wtSEJLS0g4cDlXbUk5Wm5FM3dkSU96Mm1CVEF4OEZ5UWdVeU9CRzhCYjRweGJMbEoxTVFDbUhmLTNCa2FkVjRWYUNsMElzT1ZpdkF2cUhvZ3B1MFgzS3BvUEg1RkFhaWg1OE9CN25NQWJrNC1n?oc=5",
+     "published": "Dec 7, 7:38 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How a hair dryer was key to an alleged Nvidia chip smuggling plot",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhIOTZNVTBneUFRLUZ4SC04RmNYdDE1QTVUOGZ0cnh0RWxuNkREcTlqRlZXWmQ5cFdBaVFCU0VueTVFb3RXakNaRW1kRnZ5Z2lDNVZMVDhaLTV3WFF1ZlRiRmRqZXpTZUJVTVpkS2JRQjlBQ3YtTWdBOFNrLXhER2ZCTGJxSWVZckR5ZjdoSVpLazlwRlJobl9sR0hUc0ltTzBOQ2dzb19BV1NfQW1R?oc=5",
+     "published": "Dec 7, 7:46 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nvidia lawyer: Huang ‘ultimate policymaker’ for company",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEt0TjJWbTlVS3BoTlY0SHFHWjJid0Vtd0M2X2Q5X2xEWEhYSUo5b0pFSlR4T3I2bnhRbENfVHRfSHRKdWhhOWxhTjgtTnFtMXoyS0lnb1oyR1o1NEtDaXJodWZQdUUtSGJta2MzMGZfOUVjd0s3ZDRiMmRFVldwaWhfb0xhRDZRa1BoNjRlSWxDWnlOdlowMjFNR0FPbElWY1pBUA?oc=5",
+     "published": "Dec 7, 11:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "FBI, DOJ investigating Alice Huang and Megaspeed, sources confirm",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFh0bzY1SDVRTDdudFNHRENacXJGR214M0U3QUJYdUtfLWp2bXdJR21zeDZKUjVwbVpmX2FKSFF2VnBXaUxicmlUQTRtNUZKcDByeldkM3F3QW5VclBkOVk0ejFtM0YwNTdNb3Z4OUVEOFhLYzVWQkQwcEE3eWFOSEp2Tnhxcjh2YzFEM2FFZmM4OUZIOElrS3lZd2VDbjhaMFRsdTU0c183ZS1PMXdLdTR3VDlBNDA?oc=5",
+     "published": "Dec 7, 6:16 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Vance says he told Huang he wasn’t under investigation prior to CEO reinstatement",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTFOM0hTMWR0SjVRRkw1ZWFoeFY5Q3RqSmg3MXhXZFhXUHB4c1BuLVNVZGFCNDRzTDZGVUJmdks1TXJwTVlzR2gtdV9CcFhRUWJGc1UtZXhhSzJMYkFBWkFWNGhUaVIzeTlsaldrdnBsRkVWU0lOZTcyTVFfQjdtNFRtRFZrb1RRR24xdzJmNjE0UVduT0JsbWNvVndRZw?oc=5",
+     "published": "Dec 7, 6:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "GOP Rep. Mike Turner rejects Ted Cruz’s plea to stop questioning Jensen Huang",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPelViM1NXSXZ4OTMyVnhMZVU0dTZsSGdmVlhUWkhJVWZzaXdLRzlCQ2tfbnRqYm1fWVI1bXhqYjBoYmtvdzdZOVhrRzM5UGd4SVJBZFIyQUgtSWFsWE1sLTVZNkd1dEtQRTRlQXo4N25FV2piSHlOc0h5d1FaTDdXZDhwVlJFOWczRlcyWXE0cWxreF81bnNkZy1pLU1hZlR3ZTRvNFRuVDlWSTdHNWZMQXZZSmticEFsZFhRSWpkbnIzRzA4UFNFMlI1aDRydw?oc=5",
+     "published": "Dec 8, 1:11 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 황 CEO 의회 조사 및 칩 밀수 의혹",
+   "summary_ko": "NBC 뉴스에 따르면 젠슨 황 엔비디아 최고경영자(CEO)가 개인 기기를 중국에 들고 간 것에 대해 팀 테터 자문변호사는 의회 비공개 청문회에서 \"젠슨이 무슨 생각을 하고 있었는지 모르겠다\"고 진술했습니다. 한편 CNN은 테터 변호사가 황 CEO의 증언에 의문을 제기한 5가지 이유와 황 CEO를 회사의 최종 정책 결정자로 묘사한 헤드라인 보도를 전했습니다. 또한 CNN은 헤어드라이어가 연루된 칩 밀수 의혹과 함께 미국 연방수사국(FBI) 및 법무부가 앨리스 황과 메가스피드를 조사하고 있다는 소식을 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "China Record Trade Surplus and Global Trade Tensions",
+   "summary": "Based on headline reporting from CNN, China is projected to record a trade surplus at unprecedented levels for a second straight year. This continuous expansion of trade imbalances is expected to worsen diplomatic and commercial friction with its foreign trading partners. As only headline information is available in the provided text, specific economic data, exact financial metrics, or detailed partner responses cannot be detailed beyond this headline confirmation.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
+     "published": "Dec 7, 9:52 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "중국의 역대 최대 무역 흑자와 글로벌 무역 갈등",
+   "summary_ko": "CNN의 헤드라인 보도에 따르면, 중국은 2년 연속으로 전례 없는 수준의 무역 흑자를 기록할 것으로 예상됩니다. 이러한 지속적인 무역 불균형 확대는 해외 무역 파트너들과의 경제적·외교적 갈등을 한층 심화시킬 것으로 전망됩니다. 발췌문에는 헤드라인 정보만 제공되어 있으므로, 구체적인 경제 지표나 거래 금액, 무역 상대국의 세부 대응책 등은 헤드라인으로 확인된 내용 외에 추가로 확인할 수 없습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Vietnam Trump Tower and US Trade Negotiations",
+   "summary": "According to headline reporting from CNN, Vietnam has officially unveiled plans for a new Trump Tower project. This development takes place against the backdrop of ongoing, high-stakes trade negotiations between Vietnam and the United States. Because only headline text is available in the provided excerpt, specific details regarding the project's developers, financial scope, location, or direct influence on trade discussions remain unconfirmed beyond the headline report.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTnhNc0lfLW5QS1JzOWNGbUptQ1p5c1J2N0Q2UTRUUWVhZWw5aGNJeFNudDlUZjF6VEhXRDd0c1B6bkdoVGxyRDhUVVFhRVlQRTRNYk03X29IbXZtWUJYXzYxaUEyQWctOTctWGt1c3J4X3hpQkJ6R2taUTJGeFk?oc=5",
+     "published": "Dec 8, 2:40 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "베트남 트럼프 타워 건설 계획과 대미 무역 협상",
+   "summary_ko": "CNN의 헤드라인 보도에 따르면, 베트남은 새로운 트럼프 타워 건립 계획을 공식 발표했습니다. 이번 발표는 베트남과 미국 간의 걸려 있는 주된 무역 협상이 진행되는 가운데 이루어졌습니다. 제공된 발췌문에는 제목 정보만 포함되어 있으므로, 프로젝트 개발사, 투자 규모, 위치 및 무역 협상에 미칠 직접적인 영향 등 세부적인 내용은 헤드라인 확인 외에 구체적으로 파악하기 어렵습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Senate Democratic Succession and Schumer Exit",
+   "summary": "Following Senator Chuck Schumer's announcement that he will not seek reelection in 2028, NBC News reports that succession battles have begun for both his New York seat and top Democratic Senate leadership. NBC also notes Schumer outlined a legislative agenda while expressing skepticism that Trump would cooperate. ABC News reports Representative Alexandria Ocasio-Cortez is widely seen as the front-runner to replace him, noting her past statement that \"anything is possible\" as well as support from Senators Elizabeth Warren and Chris Van Hollen.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Chuck Schumer lays out legislative agenda for Senate Democrats",
+     "url": "https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427",
+     "published": "Dec 7, 9:31 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Schumer succession jockeying begins: From the Politics Desk",
+     "url": "https://www.nbcnews.com/politics/politics-news/schumer-succession-jockeying-begins-politics-desk-rcna613411",
+     "published": "Dec 7, 6:00 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Schumer's exit sparks Senate succession battle as AOC and others weigh bids",
+     "url": "https://abcnews.com/Politics/schumers-exit-sparks-senate-succession-battle-aoc-weigh/story?id=138734099",
+     "published": "Dec 7, 5:03 PM ET"
+    }
+   ],
+   "title_ko": "척 슈머 용퇴와 상원 민주당 후임 경합",
+   "summary_ko": "척 슈머 상원의원이 2028년 재선에 출마하지 않겠다고 발표함에 따라, NBC 뉴스는 그의 뉴욕주 상원 의석과 상원 민주당 지도부 자리를 둘러싼 후임 경쟁이 시작되었다고 보도했습니다. NBC는 또한 슈머 의원이 도널드 트럼프의 협조 가능성에 회의적인 시각을 보이며 과도한 공약을 경계하는 입법 과제를 제시했다고 전했습니다. ABC 뉴스는 알렉산드리아 오카시오코르테스 하원의원이 강력한 후임 후보로 거론되고 있으며, 그녀가 이전에 \"무엇이든 가능하다\"고 언급한 점과 엘리자베스 워런, 크리스 반 홀런 상원의원의 지지를 받고 있다고 덧붙였습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Dispute Over Trump TikTok Settlement Funds Use",
+   "summary": "Based on headline coverage from CNN, Donald Trump insists he is entitled to utilize funds from a TikTok legal settlement for personal memorials. In related coverage, Vice President J.D. Vance has defended using these settlement funds to finance urban beautification projects in Washington, D.C. Because the provided source material is limited to news headlines, additional specifics regarding the legal authority, total settlement amount, or political reactions remain unconfirmed beyond these headline reports.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘Entitled’ Trump insists he can use TikTok settlement for his personal memorials",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUNaeWh4c21zc2hvdFpMTXdyODdPQmJQLXJtZkpVcDdQYnppQVNqcDl4MmlFOUZJbkdIcEhONjAtZGhnU0NFc0QyMVpPTENnM0t2bHQ4ZlYtamNjNlR5ZlE4VXlaNWwzcjVQQ3BORVZZQUc5SHdIS214REFZbFlQVHJ3RGh6WmZRVjdn?oc=5",
+     "published": "Dec 8, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Vance defends use of TikTok settlement funds for Trump’s DC beautification projects",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVZ4dzBnM1ViR1ZFU2RzbUQzTTdpUlp5VjNwSmhhYW5ZV0ZkM0F3RUJuZHFFcHNoU0F4Tld4QjRkQ2x4MjBUelk5YjQ4a2dvTzZBbm15NkkycDlXTkN3b095bXRLZTB1dk1jUzBTd1l4Qm5RTDEtRF91ajdhdDl4RG85UDFBN185Wm1LQVJGLWpMTkw4VXFCWmhLdXlRWER1WGwyWjRUaFJlQXI2dWZ2OFFfcmxYWlMzWW1WTUh1Q04yYjA?oc=5",
+     "published": "Dec 7, 5:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프의 틱톡 합의금 사용에 관한 논란",
+   "summary_ko": "CNN의 헤드라인 보도에 따르면 도널드 트럼프는 틱톡 합의금을 자신의 개인 기념관 조성에 사용할 자격이 있다고 주장하고 있습니다. 이와 관련해 제이디 밴스 부통령은 틱톡 합의금을 워싱턴 D.C. 도시 정비 사업에 사용하는 것을 옹호했습니다. 제공된 자료가 뉴스 헤드라인에 국한되어 있어, 합의금의 법적 권한, 총 금액, 세부적인 정치적 반응 등 추가적인 사실 관계는 헤드라인으로 확인된 내용 이외에는 파악되지 않습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Murder Charges in Fatal NYC Subway Assault",
+   "summary": "NBC News reports that prosecutors upgraded charges against a 17-year-old and a 13-year-old involved in the fatal subway beating of New York City chef Liang Jie Cai, with the younger teen facing two counts of second-degree murder. CNN headlines confirm the murder charges against the two teenagers following the Brooklyn immigrant chef's death. CNN also reports that Andrew Yang spoke out against anti-Asian hate crimes, expressing \"pain & anguish\" over the violent attack.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Charges against teens accused in subway attack of NYC chef upgraded to murder",
+     "url": "https://www.nbcnews.com/now/video/charges-against-teens-accused-in-subway-attack-of-nyc-chef-upgraded-to-murder-274829381585",
+     "published": "Dec 7, 11:33 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "'Pain & anguish': Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVmxDWjNHRlNTQkFzaTZhN1dKaTcxS2QtMUUzQ29INF9GU0N2WmhwM1MyU3ZxRFBpZFpzSHdHYkYzeXRSZ1duSVVMSlpKVWxIRmpGVm9aSnRuOVBpS21vSi1CZnJ2VUh2Vy1NTGpDOU00RjdCeW1wZlVMSlVkZXB1cmhNd0xRaHVSdWhiZUktZzJLRE5uTjBpNk1hVGNYMWxUcFNUV1kybkxBREp1aGo5dVZMR1NQcFp4RG41c3lMTjRkdVd5SlpuX3E2bTdVdkdGak8tSHJZY1k3cUhxNW54MmU3TUJrem5YWWxXMFM2SXNIZEY2Ykhv?oc=5",
+     "published": "Dec 7, 11:52 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Two teens in connection to death of Brooklyn immigrant chef face murder charges",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmFVWUdHQmlJa0dqZnJQZDBBNWthclh3UWlvUXdmWTlJQzNlX1pnei1obUVxSFp1N1piQl9TMmdLZXdfN09HQUszdjZEdW42VUhHVlpTbkNmNTg5dXAyMFlBTFlCY2tNQWgwbkxtNW1TNzJGV1gxQnhoeGRpbjVsX3VEamtRa2lwUlZMakF5TzBnQTFBb0d4LUlMYw?oc=5",
+     "published": "Dec 7, 7:09 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 치사 폭행 사건 피의 청소년 살인 혐의 적용",
+   "summary_ko": "NBC 뉴스는 뉴욕시 셰프 리앙지에 차이의 치명적인 지하철 폭행 사건에 가담한 17세와 13세 청소년 2명에 대한 혐의가 살인 혐의로 상향 조정되었으며, 특히 13세 청소년은 2건의 2급 살인 혐의를 받고 있다고 보도했습니다. CNN 역시 캡션을 통해 브루클린의 이민자 셰프 사망과 관련해 두 청소년이 살인 혐의에 처했음을 확인했습니다. 또한 CNN은 앤드루 양이 이번 폭행 사건에 대해 \"고통과 분노\"를 표명하며 아시아계 대상 혐오 범죄를 규탄했다고 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "College Football Playoff Bracket Controversy",
+   "summary": "NBC News reports renewed controversy surrounding the selection of the College Football Playoff bracket. Despite the tournament expanding to 24 teams next season to prevent disputes, dissatisfaction remains high. Specifically, Indiana Hoosiers head coach Curt Cignetti voiced strong frustration after the Big Ten champion was not assigned a home game in the first round. Cignetti publicly criticized the selection process, calling the final postseason outcome \"corrupted and rigged\" during his comments.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The College Football Playoff bracket is set. And once again there’s controversy.",
+     "url": "https://www.nbcnews.com/sports/college-football/college-football-playoff-bracket-curt-cignetti-indiana-hoosiers-rcna613333",
+     "published": "Dec 7, 5:09 PM ET"
+    }
+   ],
+   "title_ko": "대학 축구 플레이오프 대진표를 둘러싼 재논란",
+   "summary_ko": "NBC 뉴스는 대학 축구 플레이오프 대진표 확정을 둘러싸고 논란이 다시 불거졌다고 보도했습니다. 다음 시즌부터 참가 팀을 24개로 확대함에도 불구하고 자격 불만은 계속되고 있습니다. 특히 인디애나 후지어스의 커트 시그네티 감독은 빅텐 챔피언팀이 1라운드 홈경기조차 배정받지 못하자 강하게 반발했습니다. 시그네티 감독은 이번 포스트시즌 대진 결과를 두고 \"부패하고 조작되었다\"고 공개적으로 비판했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "UK Cruise Missile Package for Ukraine",
+   "summary": "NBC News reports that British Prime Minister Andy Burnham announced a major military aid plan during Ukrainian President Volodymyr Zelenskyy's visit to London. Starting next month, Britain will supply Kyiv with a \"significant package\" of long-range cruise missiles. The meeting demonstrated United Kingdom support as Ukraine faces intense air attacks from Russia and stalled peace talks brokered by the United States, with Zelenskyy urging stronger anti-Russian sanctions and increased air defense assistance.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+     "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+     "published": "Dec 7, 6:09 PM ET"
+    }
+   ],
+   "title_ko": "영국의 우크라이나 장거리 크루즈 미사일 지원",
+   "summary_ko": "NBC 뉴스는 볼로디미르 젤렌스키 우크라이나 대통령의 런던 방문 중 앤디 번햄 영국 총리가 주요 군사 지원 계획을 발표했다고 보도했습니다. 영국은 다음 달부터 키이우에 장거리 크루즈 미사일을 포함한 \"중대한 패키지\"를 제공할 예정입니다. 이번 회담은 우크라이나가 러시아의 격렬한 공습을 받고 미국 중재 평화 회담이 난항을 겪는 상황에서 영국의 확고한 지지를 보여주었으며, 젤렌스키 대통령은 대러시아 제재 강화와 공중 방어 지원을 요청했습니다."
+  }
+ ]
+}
