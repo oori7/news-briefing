@@ -1,0 +1,678 @@
+{
+ "id": "2026-12-09-am",
+ "date": "2026-12-09",
+ "slot": "am",
+ "collected_at": "2026-12-09 05:54 KST",
+ "window": "12/08 18:08 ~ 12/09 05:54 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "NHN페이코 및 현대카드 대규모 해킹·개인정보 유출 사태",
+   "summary": "한겨레는 NHN페이코에서 606만 명의 개인정보가 유출되었으며, 현대카드에서도 가맹점주 80만 명의 이름, 계좌번호, 자택주소가 해킹으로 유출됐다고 전했다. 경향신문은 NHN페이코의 해킹 피해 규모가 개인회원 약 570만 명과 가맹점회원 약 36만 명에 달하며, 비인가 접근과 악성코드 설치를 통해 유출 사고가 발생했다고 보도했다. 한편 중앙일보는 금융사 해킹에 대해 매출의 3%까지 과징금을 부과하는 법 개정안이 국회에서 다시 막혔다는 기사 제목을 전했으나 구체적인 본문 내용은 확인되지 않았다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "무심코 클릭, 그러다 된통 당했다…대해킹 자초한 세 가지 관성",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sdXFoSlZVQ01paE82Y3l1Y3ZaMG5MZzNnV0Q5aDQ5Snk2Tm1mV1M2ZnY3MUdGUExQYzJhbGtsZ2JsV0RpOUhzZHkwRnEtTzM1WnBpSlhn?oc=5",
+     "published": "12/9 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "금융사 해킹에 ‘매출 3% 과징금’ 개정안…국회서 또 막혔다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaM05tRkRYUHBmYnZmbk53UG14SFNuMkNWaFdkeWdMY3pfZ0xpQmZuZTdSRXBVaW0tNUZQMXpIUnVOMDdhRzVoaUdDS2d0ekdFMGJMNmpB?oc=5",
+     "published": "12/8 18:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Ny03Nk9DMGhybWJWbDVSMDYwQVV3dkRZMHpsYXpTQzJnOWhsd0ZHSGM0bXZESEFpa3NjT0d4SlF5cXhLVFUwc3hSd1JGT2Z3a1VrNXRkcTBySzBrNWR6bg?oc=5",
+     "published": "12/9 00:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sVnk4RWxhUG90VGtOcENEaTRVQ01pNG45cFF1dVhvWFUxZjF0RXlkS2JlMHd3SVB6OEY3OTBiQjdyRVBrVS0tWHJOY3ZWUXIyemU0VTlVbGlJWXMyMl80ME9tWW8ybU0?oc=5",
+     "published": "12/8 20:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "제조 현장은 ‘초연결화’ 급속 재편 중인데…기업은 보안 인력 부족, 정부 대책도 ‘늑장’",
+     "url": "https://www.khan.co.kr/article/202612082115015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:15"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
+     "url": "https://www.hankyung.com/article/2026120875877",
+     "published": "12/8 18:39"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "페이코 600만명 정보 유출…신분증 사본·주민번호 털려",
+     "url": "https://www.hankyung.com/article/2026120875021",
+     "published": "12/8 18:28"
+    },
+    {
+     "outlet": "YTN",
+     "title": "NHN페이코 해킹 피해...회원 570만 명 정보 '줄줄'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SOTM0X01OSlk5Ylc3WlZ4RFRMdzc0TjkzRDhfMTNPM0JfRlRHdjFDdkVTUnNvdXlVc09oVmZoalNYdnIwNkswSEc0ZFluY3NpWVhENzJtX09QbXBicTRiTHlOVGVERWZVWU1DblpkWQ?oc=5",
+     "published": "12/8 18:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "젠틀몬스터·삼성전자·구글 협업 AI 스마트 안경 공개",
+   "summary": "조선일보는 삼성전자, 구글, 젠틀몬스터가 협력해 개발한 AI 안경 '인텔리전트 아이웨어'가 10일 출시되며, 제미나이를 탑재해 실시간 통역과 검색 등을 지원하지만 사생활 보호를 위해 안면 인식은 제한된다고 전했다. 경향신문은 70만 원 상당인 이 제품이 삼성전자의 하드웨어, 젠틀몬스터의 40g 안팎 디자인, 구글의 음성 기반 제미나이 기술을 결합했다고 보도했다. 1회 충전 시 9시간 사용 가능하며 70여 개 언어 실시간 통역과 사진 속 정보 안내를 지원하지만, 제품 가격을 잘못 읽거나 보안 정책상 착용자의 상세 위치를 말해주지 못하는 한계도 보였다고 설명했다. 한국경제는 실시간 통역부터 레시피 제안과 일정 등록까지 가능하다는 내용을 제목 등으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“한국어로 부탁해”… 눈앞 영어 요리책 바로 설명",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/09/N2KSS5B5IFCS7HZWGTBDK5Q3MY/",
+     "published": "12/9 00:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠몬 갔다 깜짝…스페인어 술술 알아듣게 한 그 안경 정체",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WS0RfdzhKeGVpbzNZSHBXLW05SXlZUXdHMkc0UGdvOEtfbVRtdXloZE5RZDA4TFdDZVZibnZ6a0xBLXJMX2FCTy1aZmlmZHNTa2hFTUpn?oc=5",
+     "published": "12/9 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "통역도 제품 비교도 ‘척척’ 근데 박보검은 못 알아본다?···70만원짜리 젠틀몬스터 AI 안경 써보니",
+     "url": "https://www.khan.co.kr/article/202612090000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 00:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"한국어로 통역해줘\" 안경에 말 걸었더니…삼성·구글 일냈다",
+     "url": "https://www.hankyung.com/article/2026120877711",
+     "published": "12/9 00:08"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "쓰기만 하면 척척…AI 심은 '70만원 안경' 동날 만하네 [현장+]",
+     "url": "https://www.hankyung.com/article/202612087055g",
+     "published": "12/9 00:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "통역사·도슨트 역할 척척…출시 D-1 젠틀몬스터 AI 안경 써보니",
+     "url": "https://www.yna.co.kr/view/AKR20261208156600030",
+     "published": "12/9 00:00"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "EU, 아마존과 MS 클라우드 '게이트키퍼' 지정 및 규제 강화",
+   "summary": "연합뉴스는 유럽연합(EU)이 디지털시장법(DMA)에 따라 시장지배적 사업자인 '게이트키퍼'로 아마존웹서비스(AWS)와 MS 애저를 지정했다고 보도했다. EU 집행위원회는 양사가 유럽 내 핵심 인프라를 사실상 독점해 온 만큼 공정한 경쟁 환경을 위해 엄격한 규제를 적용할 방침이며, 이에 대해 아마존은 법적 대응을 예고했고 MS는 시장 왜곡 우려를 표했다고 전했다. 한국경제는 EU가 6개월 내 추가 규제 준수를 요구했으며, 이를 반복 위반할 경우 글로벌 매출의 최대 20%에 달하는 과징금을 부과할 수 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "세계 1·2위 클라우드에 칼 빼든 EU…아마존과 MS '게이트키퍼' 지정",
+     "url": "https://www.hankyung.com/article/202612087645i",
+     "published": "12/8 20:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "EU, 아마존·MS 클라우드 서비스 규제 강화…'게이트키퍼' 지정",
+     "url": "https://www.yna.co.kr/view/AKR20261209001600098",
+     "published": "12/9 01:15"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "민주당, 조희대 대법원장 탄핵소추안 발의 및 이번 주 처리 추진",
+   "summary": "조선일보는 더불어민주당이 조희대 대법원장 탄핵소추안 처리를 추진하자 국민의힘이 사법부 탄압이라며 반발하고 있으며, 법조계의 비판과 함께 유엔 특별보고관이 사법부 독립성을 심각하게 위협할 수 있다는 우려 성명을 발표했다고 전했다. 중앙일보와 한겨레는 여당이 탄핵안을 법제사법위원회에 회부하지 않고 본회의에 보고해 이번 주 내로 처리하기로 방침을 세웠다는 사실을 제목 등을 통해 전했으나, 추가적인 상세 내용은 기사 제목 수준에서만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "與, 6가지 탄핵 사유 공개… 유엔 특별보고관 “사법부 독립 위협”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/09/TLM4EOZ57VHD3NOMGUVF7KW2JU/",
+     "published": "12/9 00:52"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與 “조희대 탄핵안 금주 처리”…법사위 회부 않고 본회의 보고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zNkJDeFhLWkRWYmI3d3I5YzhWSFMyMGFSWjVOU09EbVVVdG5vWjlPWlRSNk1panR2Tzg0eldXYlpZUDVVeFE5cVlITGtrVUxESnRzRm1B?oc=5",
+     "published": "12/8 20:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "유엔 특별보고관 “조희대 탄핵 추진, 사법부 독립·법치주의 위협”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zN2NFcUk5ZmhjVDRYNllCMFVpbmxiTGdwQWptaC1QZGVqb1JyUFU3YjdQaVpvTzY2ZUtEWkt5VUJ1VjRmc2JKMzgxa3Jwa3NWMW9GNTJR?oc=5",
+     "published": "12/8 21:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與, 조희대 탄핵안 9일 발의…초유의 대법원장 탄핵심판 초읽기",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82aHFHRTR4dE5wUmUxQ1pqNWR1dlFRRldsSHZCREVHdV8tQWdqaHhiYWthcm0yaXpMc1lkaXNIZFJQR293YWJuZUEzbTFYS1YyNHJLckN3?oc=5",
+     "published": "12/8 18:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 민주 “조희대 탄핵소추안 이번주 처리” 법사위 회부 않기로",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zUHBjNXUzRmVhSnRRVHFzNHViRGQtUWYxdHVOTEd4azNJTzRwR1dKQjF0V1lvODdzZGthNHpDdWFzX1BTV3lTeWh2MkZ5N1FOX21CZ2pTRUtVZldVbGhsbVdCS1l6Z0dvZkNrVktRbm5MYmM0?oc=5",
+     "published": "12/8 21:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국힘 “민주 160명 전원, 헌정 파괴 공동정범”…국회 전면 보이콧 검토",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53R3BaRF9EQllwT0lKcTljMVJkRXBsU1F2c3FERWllNEpBSEFlM3dRTDljeFJsTlRFSWZKVm1OQjRYMXQ4RnRxVmRzMTdTUDgwVWwwSVJZTzZ6TFdwOVAzQWt5akVmMHMwa1JkQ1FCUDhaVERm?oc=5",
+     "published": "12/8 23:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵소추안…민주 “이번주 처리”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FOVpzTFBvbzdOdXVoN0xIaGpEMmZ2S19KMXE0eXRRUHVDYTh1R2hNTHB6UkFtbzF4Und0MnRmUXc2QVQzVFZ4VUZYMDZSbVBYNS1NXzNSaGRVcjdsZnp3d2Z0X1owa1dDZFJWWHZJazgwOWNU?oc=5",
+     "published": "12/8 22:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "유엔 특별보고관 “조희대 대법원장 탄핵 추진, 사법부 독립과 법치주의 위협”",
+     "url": "https://www.khan.co.kr/article/202612082230001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 22:30"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행정안전부 장관 후보자 허위 이력 및 자격 논란 확산",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 내세운 FTA 협상 참여나 재난 취재 등 주요 이력이 사실과 다르다는 의혹이 제기되며 공정성 논란과 청년층의 박탈감으로 이어지고 있다고 보도했다. 중앙일보와 한겨레는 한 후보자가 육아휴직 중 홀로 해외연수를 다녀왔다는 논란과 전국체전 투포환 1등 기록이 없다는 의혹 등을 전했으나, 구체적인 세부 정황은 기사 제목을 통해서만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "정직한 보통사람들, 한준호에 들끓는다",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/09/MRONYTMHTVHNDHYQ3ZONWMXL4U/",
+     "published": "12/9 00:56"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "虚偽経歴疑惑のハン・ジュンホ長官候補、若者「正直者をばかに」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/09/QFMCTNCNNJANPJ44YKAGPN3LII/",
+     "published": "12/9 00:56"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[사설] 인터넷 검색만 해봤어도…안 한 것만도 못한 한준호 검증",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kMnNCc0pTRXpZcXF0TkRfY3RmN1AxRzVfdGNvaTg1WWRaMUxrd255MmtjNTlVV3FNbjVnSHNPNW9ZNjdFVWplbl9QR05wc2xYcE9WYWdR?oc=5",
+     "published": "12/9 00:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "육아휴직 내고 싱가포르 유학…또 터진 한준호, 또 사과했다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SYkV3dnIzb2Z5M1IwNVZOXzcxb0dZZ1NMd09kT2pHMlpaajMwb0NfbmhqUmdXNlgwNWI5VXpVem1pMzlBMzNKVVhZekpZVmhQOWVCM2h3?oc=5",
+     "published": "12/8 20:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한 ‘투포환 체전 1등’ 한 기록 없고 육아휴직중 홀로 해외연수도 논란",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Qc19xWEZ3Rjk1QjdrZWtCbWNpczBUX1FETTNHUXd2OGppeXBOa1MxNWFhT2ZaRGtKUkczcnRIeEtRUngyQ0dEUHlqSHVyTWtId3Z2OWpnQVBscmlvSWtET3d0R0xkcXlzLVE?oc=5",
+     "published": "12/8 19:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호, 장관 지명 뒤에도 버스전용차로 위반…5년간 교통법규 위반 14건",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WeFoxQXVnVWt4RTktNlkzRUtXNHpheWxQQi1rNER3djFtck9UX2lWUjFPQTBEMllLaXlNazQxdmlIX1dzUHlTTnhzV0Y2ZXE3Wmd0Qkg4SnJGNE5OdmxWZzNPbTlLMDVJX2c?oc=5",
+     "published": "12/8 19:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호, 민주당 제출 서류에도 ‘연세대 서울’ 기재",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43RGt6bFhDVjBYandHSldJcmlCZTBhaE50MUlZV0h6WktXenNSdzZvbGc1dm5fLXVjLUpINmU2dXVfamVyRk1TU2hQWGtPT0s2SEp2ZjViblFzb1BCd2dTOUFBWlFtSS1tWEE?oc=5",
+     "published": "12/8 22:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호, 육아휴직 중 유학·대학원 중복 입학 등 끝없는 의혹",
+     "url": "https://www.khan.co.kr/article/202612082150005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:50"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "정부, 촉법소년 상한 연령 만 14세에서 13세 미만으로 하향 추진",
+   "summary": "경향신문은 정부가 형사미성년자 기준 연령을 현행 만 14세 미만에서 13세 미만으로 낮추는 형법·소년법 개정을 추진한다고 전했다. 법무부는 촉법소년 범죄의 60% 이상이 13세에 집중된 점 등을 근거로 들었으며, 이재명 대통령은 일률적 하향을 우선 시행하고 향후 추가 조치를 판단하자고 밝혔다. 반면 민변과 참여연대 등 시민단체는 재범률 상승과 낙인 효과를 이유로 들며 철회를 촉구했다. 조선일보는 처벌 공백을 악용하는 범죄에 대응하기 위한 조치라며 소년법상 보호처분 강화를 병행해야 한다고 전했고, 한겨레와 YTN은 73년 만의 변화라는 점을 제목으로 알렸다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“우린 죄 지어도 감옥 안 가”… 중학교 1·2학년생 더 이상 안 통한다",
+     "url": "https://www.chosun.com/national/court_law/2026/12/09/2MF3LTPAYZGI7P5QGTWAMJ4ATM/",
+     "published": "12/9 00:46"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "촉법소년 ‘13살 미만으로’ 73년 만에 낮춘다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ma0dkcHV4aUxIa1ZaYVdOellEbXNjUWo0algtVzRfYWw4SS1EcXZqdVhDRmd1Y3RKdDM4UUZmR1l2aENkREI5blIzOGVYV0tmUXVjVlJMTl83RjBrMmVhd29zVFkyN0lvWWs0?oc=5",
+     "published": "12/9 00:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "촉법소년 연령 하향 방침에 비판 잇따라…“국가 책임을 아동에게 전가”",
+     "url": "https://www.khan.co.kr/article/202612082124001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:24"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "촉법소년 기준 ‘13세’로 일괄 하향",
+     "url": "https://www.khan.co.kr/article/202612082114005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:14"
+    },
+    {
+     "outlet": "YTN",
+     "title": "잇단 '촉법' 범죄에...73년 만의 대변화 어떻게?",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tSWZoRXVmWjFVdzNNc2JKMFc2ZDFiRFcyNGwzS3pIdE1RbmRjQ1VRdHlGZ1R2Z1NFMy1CS2xGQUY2SzJZSnJHTjh6UndIdFltU0k3eGhwTWdRVW5YU0E?oc=5",
+     "published": "12/8 22:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "2026 KBO 골든글러브 시상식 결과 및 반응",
+   "summary": "조선일보는 2026 KBO 골든글러브 시상식에서 NC 다이노스의 박민우가 89.6%의 득표율로 6년 만에 2루수 부문을 수상했고, 유격수 부문을 받은 박성한은 내년 포지션을 바꾸는 김도영과의 경쟁을 기대했다고 전했다. 또한 지명타자 부문 강백호와 포수 허인서가 동시에 수상하면서 한화 이글스가 20년 만에 2명의 수상자를 배출했다고 보도했다. 한겨레는 허인서가 올스타전 MVP와 신인왕에 이어 골든글러브까지 차지했다는 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "6년 만에 찾은 골든글러브. 박민우는 외로웠다 → \"NC 동료들아, 내년엔 같이 받자!\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/09/MNRDKZDDMU2GIYRUMU3TEYLCMM/",
+     "published": "12/9 02:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "생태계 파괴자가 유격수로! 내년엔 김도영과 정면충돌 → \"안정감은 제가 괜찮지 않을까. 도영이 어떨지 너무 궁금합니다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/09/MRRTEZBQGJSDQZTEHA3TSNTEHE/",
+     "published": "12/9 01:13"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ハンファ、20年ぶりゴールデングラブ2人輩出…5年ぶり受賞のカン・ベクホ「来年は3、4人」",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/09/DR6FHE5MGJHRZFIXGLGBS5SXBI/",
+     "published": "12/9 01:10"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'무려 20년 만이다' 한화, GG 2명 동시 배출…5년 만에 상 받은 강백호 \"내년에는 3명, 4명 나오는 시즌 됐으면\" [GG]",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/09/G43WCNDCMY4TCZJTHE2WIYJTHE/",
+     "published": "12/9 01:10"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "올스타전 MVP에 신인왕·골든글러브까지…‘상복’ 터진 허인서",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0bkkzNTZYVkgyQ3MxaW9CVW5HWXhkbWlVTUdnNUVLaTBmS2Z5UnVkUkJYTEtCV0lNeURtbVpNVTRIb0pUSWstVHhlNWtKNFBKQUFtZjU3dDA2T0JnY0tJYmVDc1ROSXM?oc=5",
+     "published": "12/8 18:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "프로야구 삼성, 12년 만의 우승에도 골든글러브는 ‘빈손’",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGQ0lzcEYyYnNnSlE1QnVhOENtZFZuVnVXeW9Va3EzN3JUMG9CZnBub0s4MlRwUklldm5DSUVGdWdoRDF5Y0wtVFZGYm84ZFBPbkcxbHNxZjZoLXkzVkFITW1zU005NWs?oc=5",
+     "published": "12/8 18:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "독일 극우 독일대안당(AfD), 전후 80년 만에 첫 주정부 집권",
+   "summary": "경향신문과 연합뉴스는 독일대안당(AfD)의 울리히 지크문트 원내대표가 작센안할트 주의회 2차 투표에서 과반인 44표를 얻어 2차 세계대전 이후 극우 정당 최초로 주총리에 선출됐다고 전했다. AfD의 의석은 39석에 불과해 기성 정당의 '방화벽'을 깬 이탈표가 발생한 것으로 나타났다. 지크문트는 \"우리는 역사를 썼다\"며 방화벽은 환상에 불과하다고 밝혔으나, 기성 정당 간의 책임 공방과 함께 연정 붕괴 위기, AfD에 대한 정당해산 청구 추진 등 거센 후폭풍이 일고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "독일 극우당, 전후 첫 주정부 집권",
+     "url": "https://www.khan.co.kr/article/202612082149005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "독일 극우 정당, 전후 첫 주정부 집권···타 정당 이탈표로 과반 확보",
+     "url": "https://www.khan.co.kr/article/202612082114001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/8 21:14"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "獨 극우, 州정부 집권…2차대전 이후 80년만",
+     "url": "https://www.hankyung.com/article/2026120877431",
+     "published": "12/8 22:54"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "독일 주정부 장악한 극우당…후폭풍에 정당해산 논의 본격화",
+     "url": "https://www.yna.co.kr/view/AKR20261209004600082",
+     "published": "12/9 04:09"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261208186452082",
+     "published": "12/9 01:08"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "독일 '극우 방화벽' 무너져…AfD, 나치 이후 첫 주정부 집권(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261208186451082",
+     "published": "12/8 22:18"
+    },
+    {
+     "outlet": "YTN",
+     "title": "독일 극우당 AfD, 나치 이후 첫 주정부 집권...'방화벽' 붕괴",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iOWcyMEs4LXVPUWkzcDJQYXRrTjJyM21HYzdkeHY5LUtYQm11SEdEeHdvREN3bmlpVXotU0VtV0tOdmpFZGJwMmlRa1luSkJTb296Yk5aS3cyMUFpaWc?oc=5",
+     "published": "12/9 05:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "독일 극우당 AfD, 나치 이후 첫 주정부 집권",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sUWVKWm15WGlfQXlhb1FPUllNQnBTVHl4dmVXcDlVdDlXbWFsdnJOcUI5QXh0VTQ4YjJPUm9FZVRFSVFlUC04TmNabHg3SnBUZlc5UE1oa0FQWmwyTFZ6VHBRb0VnQmVkSFVJMlRPdVF2MjhGZHc?oc=5",
+     "published": "12/8 22:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "DOJ Indicts Trio Over Smuggling Nvidia AI Chips to China",
+   "summary": "NBC News and ABC News reported that federal prosecutors charged three men with export control violations for allegedly conspiring to funnel servers with Nvidia technology to China for Megaspeed. ABC News noted the indictment names Shuwei Shao and two associates, adding that Nvidia is cooperating with investigators while Beijing rejected related accusations. Meanwhile, CNN headlines similarly focused on an executive who allegedly operated on behalf of Megaspeed to deliver Nvidia-powered servers to China.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Justice Department accuses three people of conspiring to smuggle AI chips to China",
+     "url": "https://www.nbcnews.com/now/video/justice-department-accuses-three-people-of-conspiring-to-smuggle-ai-chips-to-china-274872901640",
+     "published": "Dec 8, 12:18 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Executive ‘worked on behalf’ of Megaspeed to funnel servers with Nvidia chips to China, indictment says",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHlRMWZqNXF0Z19sUktuRjgzLXRxeXNDT1ZFd0Exa1R3MFYwNHVtTnQ5cms4TlU0V1RhYTlOeVlRb3VveDNDUDlMbkxPQndscmhYU0cwSllmUlhRWHVCak1idHhHWUN2bkRpS1ZPQlIxMFpIWkYybklURUVCbjZPVGxOZENTUQ?oc=5",
+     "published": "Dec 8, 11:39 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "DOJ indictment: Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NeWVENGdjc1B6TXQ5SzhxQ1VCRXVIRDRPd1NiakpHeWtwcWFiMGt2aUJRT3FSWDlWQ1V6dXhUQ1J4a1JES21vTEFZc3Y4MERKaDliSjBONDZpeXNyTVBFQmlYcXVndXpLdEJwcUdjZDJHTW4yc3ZUb2RB?oc=5",
+     "published": "Dec 8, 12:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "3 charged for allegedly diverting servers containing Nvidia tech for Megaspeed",
+     "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
+     "published": "Dec 8, 2:34 PM ET"
+    }
+   ],
+   "title_ko": "미 법무부, 엔비디아 AI 칩 중국 밀반출 혐의로 3명 기소",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 연방 검찰이 메가스피드를 위해 엔비디아 기술이 탑재된 서버를 중국으로 밀반출하려 모의한 혐의로 3명을 수출 통제법 위반으로 기소했다고 보도했습니다. ABC 뉴스는 기소장에 슈웨이 샤오와 공범 2명이 명시되어 있으며, 엔비디아는 수사에 협조 중인 반면 중국 정부는 관련 혐의를 부인했다고 덧붙였습니다. 한편 CNN은 헤드라인을 통해 해당 임원이 메가스피드를 대신해 엔비디아 칩이 든 서버를 중국에 넘긴 혐의를 집중 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Microsoft Calls for Urgent Regulations on Advanced AI",
+   "summary": "NBC News reported that Microsoft President Brad Smith called for strict government safety testing and legal restrictions on advanced artificial intelligence, comparing the required oversight to regulations on nuclear technology. Smith warned that intense industry competition makes self-policing difficult for tech firms. Meanwhile, CNN reported on Microsoft’s urgent appeal through headlines, emphasizing the company's push for legal boundaries to prevent a crisis.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+     "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
+     "published": "Dec 8, 10:13 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlOG14aVlmMmt0WENXNmV4SlNzamV2SXhmQlJUN1hGY1RtWVh5S0V4dXBwRkpPeXhNTkRjOGUyS2l6QTBVWGFZcm5XbFJuMVRYZlRiV2Q1alVNQkJiWjlpbXJn?oc=5",
+     "published": "Dec 8, 8:24 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마이크로소프트, 첨단 AI에 대한 긴급 규제 촉구",
+   "summary_ko": "NBC 뉴스는 브래드 스미스 마이크로소프트 사장이 첨단 인공지능에 대한 정부의 의무적인 안전 테스트와 법적 규제를 촉구하며 이를 원자력 기술 규제에 비유했다고 전했습니다. 스미스는 치열한 업계 경쟁으로 인해 기업들이 자체적으로 규제하기 어렵다고 경고했습니다. 한편 CNN은 헤드라인을 통해 마이크로소프트가 위기를 막기 위해 법적 규제를 마련할 것을 긴급히 요구했다고 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Nvidia Volatility and Fed Policy Weigh on Stock Markets",
+   "summary": "Only a headline was confirmed for this issue. CNN reported that Nvidia placed stock markets on shaky ground, noting that upcoming policy moves from the Federal Reserve could intensify pressure on equities.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5",
+     "published": "Dec 8, 2:05 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 변동성과 연준 정책, 주식 시장에 부담 가중",
+   "summary_ko": "이 이슈는 기사 제목만 확인되었습니다. CNN은 엔비디아가 주식 시장을 불안정한 상태로 몰아넣었으며, 미 연방준비제도의 향후 정책이 시장 압박을 더 키울 수 있다고 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Government Shutdown Threat and Trump's Foreign Aid Warnings",
+   "summary": "NBC News reported that House Republicans released a stopgap funding bill through mid-March to avert an impending shutdown. NBC and CNN both covered Donald Trump's threats to halt aid to Ukraine and pull American troops stationed overseas if lawmakers permit a shutdown. CNN additionally published analysis on practical flaws in Trump’s warning and reported through multiple headlines that Republican leaders are on a collision course over the looming deadline.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "House releases short-term bill to avert a holiday shutdown",
+     "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+     "published": "Dec 8, 1:31 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+     "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+     "published": "Dec 8, 6:31 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "GOP leaders on collision course with government shutdown looming",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT081MW1naFc3YXdScXVrbjB1RmlIZEcwSkdmOXAtWWk3Vnk3VmVoT19JRU9ONmVZVHEtSTExTW5kWUN4U0ZjVW9qVFBWdlRWSllVZnEtSW9uaV9FNWQ4VTBZZ2dZbXlGZm8tQ0ZtN1FxWVpZdTNVRmQxT2h4bXc?oc=5",
+     "published": "Dec 8, 1:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Analysis: Trump’s Ukraine threat to Congress has practical flaws. But it’s the messaging that will do the most damage",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0FiYmpMMEZoU3hRa2lycDdiM3pvdXdhdkhLQVFXdFZKeDlqUE1PaXlUSUlzOUtMYzV1MTFsTUdZelVXd3pVLWozMmRGQmFMQm1TdkpTNi1hRUY5NGxkV1NGeEpZQWczYnd1c21yZGZoVHJJeTcyb2VMTDlQellVZUEtUQ?oc=5",
+     "published": "Dec 8, 8:46 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says no aid for Ukraine if Congress fails to pass spending bill",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGZhZEk0MExZMjJZdFhzNXktN05uOWVQMzV1WFRLSlA1ZVZmdEJEZWU5LXJSNmE4N2UwQnlDZGpDbEFxaTR6aFBSSlF6UVYtOFJ3QXFwTTBJN0VScUNwdEdBTkVsa2h2SzVJVC1nenJzc2lIanV3R3FtVDU2RE1vX0llTy0ybHhGT09rcjFhQ1hRbHFPODBwLVdzdmprcUNkc1h5VmlR?oc=5",
+     "published": "Dec 8, 4:38 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "As Kyiv freezes, Trump threatens to cut US support",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHUtVndMZk03bkx1Q1FKd29pejRIZHFSMkV0dm5KTDVuMHdDOXNVcGdGQkZodEJZd2J4dk8zZzR3a3JSc2pSakdKLVlyM0U4elNMUUdSeElqNUNabDV5NnJrT0stWjRQd1B4UTFfVW1INlRaQURuV2xmTVc5ekZxNndIYXk4b3hleEZpcXpfYnBJQURnSzg0?oc=5",
+     "published": "Dec 8, 10:37 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump threatens removal of US troops from around the world if government shuts down",
+     "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+     "published": "Dec 8, 5:57 AM ET"
+    }
+   ],
+   "title_ko": "정부 셧다운 위기와 트럼프의 대외 원조 중단 경고",
+   "summary_ko": "NBC 뉴스는 공화당 하원의원들이 셧다운을 피하기 위해 3월 중순까지의 단기 지출 법안을 발의했다고 보도했습니다. NBC와 CNN은 의회가 셧다운을 방치할 경우 도널드 트럼프가 우크라이나 지원을 중단하고 해외 주둔 미군을 철수하겠다고 위협한 소식을 다뤘습니다. 또한 CNN은 트럼프의 경고가 지닌 현실적 결함에 대한 분석을 내놓았으며, 셧다운 마감 시한을 앞두고 공화당 지도부가 충돌 직전에 놓였다는 여러 헤드라인을 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Alexandria Ocasio-Cortez Launches 2028 Senate Bid",
+   "summary": "NBC News reported that Representative Alexandria Ocasio-Cortez officially launched a 2028 Senate bid to succeed retiring Democratic leader Chuck Schumer, deciding against a run for the White House. The outlet analyzed how her decision alters the upcoming presidential landscape. CNN covered the announcement through several headlines, similarly emphasizing her pursuit of Schumer’s seat and pointing out the major implications for prospective presidential contenders.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+     "url": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
+     "published": "Dec 8, 10:28 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+     "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297",
+     "published": "Dec 8, 8:19 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1dvN3FzZ2NoOGM0Um5GX0Ryckc4eU9RX0ZzSlpOa3NKU1J4SEU3QVlUMTNuZ3h4cjFaMUtkb2NkZ0ZSTmxQMVN1T01jWXRmZ3JOWUpCa3dDd2N1U09EWVpMdjBzWTl0eDJrbElFbG9wNUFBOEVlNWV6WkQyNEFQc3lBSlY4bWJsMEU3Sy1R?oc=5",
+     "published": "Dec 8, 8:17 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Alexandria Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkxEQ0xFOFU3SDYwWm1yV3VsRnlVc3pzX2FrdzZYMWpOdGJudkdnOFRPa2RrQmViakVQWmdIMjdZNXc2MGN2ZEpSeEJac1ZCZmEwVGxveHhlSk9FYWcxdXg5MUxIM210NUJqRWpGLUVHMzVrQUoyQV9Mc0J5dmxGM1F1UmdfZjU1?oc=5",
+     "published": "Dec 8, 8:55 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "AOC’s Senate bid has major implications for presidential hopefuls",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5",
+     "published": "Dec 8, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "오카시오-코르테스 의원, 2028년 상원의원 출마 선언",
+   "summary_ko": "NBC 뉴스는 알렉산드리아 오카시오-코르테스 하원의원이 대선 출마를 포기하고 은퇴를 발표한 척 슈머 민주당 원내대표의 뒤를 잇기 위해 2028년 상원의원 선거에 출마한다고 보도했습니다. 해당 매체는 이번 결정이 차기 대선 판도에 미칠 영향을 분석했습니다. CNN 역시 헤드라인을 통해 그녀의 상원의원 출마 소식을 알리며, 이것이 다른 잠재적 대선 주자들에게 미칠 중대한 영향을 집중 조명했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Murder Charges in Deadly NYC Subway Beating of Chef",
+   "summary": "NBC News and ABC News reported that two teenage suspects face upgraded murder charges in the fatal subway beating of New York chef Jie Cai Liang. NBC News detailed that a 13-year-old defendant faces a maximum of 18 months because of age limits, while a third youth faces misdemeanors. ABC News highlighted Donald Trump joining public calls for justice, while CNN headlines noted that China demanded justice and stressed that the teens could face very different legal fates.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+     "url": "https://www.today.com/video/2-teens-face-upgraded-murder-charges-for-deadly-subway-attack-274848325917",
+     "published": "Dec 8, 7:27 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sdDZ3TFJGdmJGTmF1eFNFT3F5b1BnZXRtM19yN001VVR6QjdkQ0F0YktCNm0zRy1Pc0U1dzdXam1nODdJYi1kWVd6dERpek5iUjNtVWY0bUFaVzlfei16QnJPTGtIY3FSdU1RUmgzbUhYeWRSbDdv?oc=5",
+     "published": "Dec 8, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Two teens charged with murder in deadly assault of Brooklyn chef on NYC subway",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVV9jTHAtbFZabFFwbEE0clUxUFh5SmpqWFlIRllwZEhRVG9OS2FwX2R0NF93bVBmOG5jQmY5TWNMa0dWTDJySTlPcUV0cnNWOW5pQU8zNUhkVl9ra2hmOFppU0ROWk0yUWdZa0FUYUtiOWpTZDZRYjNHVGJVS2F1dEVrSU9nRkREYjlPbEd6djRqZWFNN2U3SzZHZ2o?oc=5",
+     "published": "Dec 8, 8:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "China demands justice after fatal attack on NYC chef",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHFIX05tS0hnY3FCUm4zbUZKYVI1amxpUGFERFJ5Z3FRUGNwZG5LWmRBcFB3cm9wSjBHdkVTM29yQlc1M2RyNlI4UlhpOGQ2UXdmeEtqUFhnRm1EN1pjUlVsWXJQMkhEVTJWOHNpc3pvTVJJcVo5bXotdnlKa1o3aXE4a2pxZHFRVGVJTjNSRWdTWExjMUhzVk8tVEM4eXhldHJN?oc=5",
+     "published": "Dec 8, 6:27 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+     "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700",
+     "published": "Dec 8, 2:48 PM ET"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 요리사 폭행 사망 사건에 살인 혐의 적용",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 뉴욕 지하철에서 요리사 량제차이를 집단 구타해 숨지게 한 혐의를 받는 10대 용의자 2명에게 살인 혐의가 추가 적용되었다고 보도했습니다. NBC 뉴스는 나이 제한으로 인해 13세 피의자가 최대 18개월형만 받을 수 있으며 세 번째 10대는 경범죄 혐의를 받는다고 전했습니다. ABC 뉴스는 도널드 트럼프가 정의를 촉구하는 여론에 동참했다고 전했고, CNN은 헤드라인을 통해 중국이 정의를 요구한 점과 10대들의 처벌 수위가 크게 갈릴 수 있음을 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Declan Rice on His Ambitions with Arsenal",
+   "summary": "Only article headlines were confirmed for this issue. CNN published an exclusive interview highlighting Declan Rice discussing his unfinished business at Arsenal, alongside a piece exploring how the midfielder established himself as a modern-day legend for the club.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "How Declan Rice became a modern-day Arsenal legend",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMURmbEZqRkkxR2REVTJ0bERxZlp0akhmZHJpYW1RVktCaDRQUFN5V0FFNGJGX1NITlNNTDl0VlBKVzA3ZXljbmZJM0xwQ3NrR192NE9zYi1oQmthTW9lXzBaU2lDRkY1MFlPNFA1ZV9nbzZWaFVUSDZHZy1yVFFXbzNKMjNTOFFla0E?oc=5",
+     "published": "Dec 8, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "CNN Exclusive: Declan Rice on his unfinished business at Arsenal",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXlKZkQ1TTMwOWJ6SkFPeGtSTC1EaFMwdWl0Ry04TkV3UkMxejNHMmNyUDNWQ2s2MmVLd0NpTExjNjF3YmdjZWV1R1BJLUp4YkpFVDlCRlE5a2FzZ0FzUFZFb3RuRlJZZVd5VENfcEdyS25mRHFla3ZIVVY2ckt1SWxMc1JqNmpEVlc4TGR1Q3lMcU9SckNqeE5YYkRwREktNktwQQ?oc=5",
+     "published": "Dec 8, 6:03 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "데클런 라이스가 밝힌 아스널에서의 포부",
+   "summary_ko": "이 이슈는 기사 제목만 확인되었습니다. CNN은 데클런 라이스가 아스널에서 이루지 못한 과업을 언급한 단독 인터뷰와 함께, 그가 구단의 현대적 전설로 자리매김한 과정을 다룬 기사의 헤드라인을 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Far-Right AfD Wins Leadership of German State",
+   "summary": "NBC News reported that a far-right politician from the Alternative for Germany party was elected to lead Saxony-Anhalt, marking the first time a far-right government has taken power in a German state since World War II. The network noted the party's official designation as an extremist group. CNN addressed the historic development across several headlines, characterizing the vote as a broken post-war taboo in Europe that could foreshadow further political shifts.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Far right takes power in a German state for first time since World War II",
+     "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
+     "published": "Dec 8, 5:57 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+     "url": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
+     "published": "Dec 8, 7:55 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "AfD: Far-right politician elected to lead German state for first time since World War II",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHlfalVhMGVWNmd3aTFJTTJESFFRNThsUXBtcjJIYjFnc0NvOVZZYnN2bXpweWd4WnEwcEpNUWR4cXJyQ19mU2RuYjV5ejg0MlJuZzRDTWFCYl9mekc5MDUzWUJReW45WXl1bDhBdTc2Y2JURW1IWE9iY1ZqUGY2aUtTTE5TaTJVMkE?oc=5",
+     "published": "Dec 8, 6:36 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Another far-right taboo in Europe has just been broken. It won’t be the last.",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczJySl8wdzdvbFBkbkt0YlJPZHF1MnVnOG9EeV9WeU5XbjItcGF3T0FHMDlvZWRlQ1oyd1Nxa081cjNMMU95V1A1TFpsaGVRWENJb0xMaGp1NlVmZ3ZGdEhHSlJQMU9sZ05pY2FDcjYtSkl5MUFDQlpEVXJuZC1DNnVn?oc=5",
+     "published": "Dec 8, 12:38 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Far-right politician elected to lead German state for first time since World War II",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1ZEY0xQdjg1amdiZlpIXzNFRlJmT1laajh4Rkxxa3RRNmlSdUJadVFlSDFHWno0SmU3cDgxaTF4eEZMbWFGYl9CM2pXeUpyZmV6WmlaX0NzWGZOOHJ3YjJoYTBWM1ZqQ1FoWmVGWWU3NXNQWVRSQlRiMUVLc1FMMGRSRmFQNXJr?oc=5",
+     "published": "Dec 8, 6:36 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "극우 정당 독일대안당, 2차 대전 후 처음으로 독일 주 총리 배출",
+   "summary_ko": "NBC 뉴스는 극우 정당인 '독일을 위한 대안(AfD)' 소속 정치인이 작센안할트주 총리로 선출되면서 제2차 세계대전 이후 처음으로 극우 정부가 독일의 한 주를 이끌게 되었다고 보도했습니다. 방송은 해당 정당이 정보당국에 의해 극우 극단주의 단체로 지정되어 있다고 덧붙였습니다. CNN은 여러 헤드라인을 통해 이번 사태를 전후 유럽의 금기가 깨진 사건으로 규정하며 향후 추가적인 정치적 변화의 신호탄이 될 수 있다고 지적했습니다."
+  }
+ ]
+}
