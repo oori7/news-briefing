@@ -1,0 +1,589 @@
+{
+ "id": "2026-12-09-pm",
+ "date": "2026-12-09",
+ "slot": "pm",
+ "collected_at": "2026-12-09 18:56 KST",
+ "window": "12/09 05:54 ~ 12/09 18:56 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "삼성전자, 미 데이터센터 냉각기업 모덱서스 19조원 인수",
+   "summary": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각업체 모덱서스를 약 19조 원(145억 달러)에 인수했다. 중앙일보는 이번 거래를 하만 인수 이후 10년 만에 성사된 최대 규모의 빅딜로 평가하며, 냉각 사업이 DX 부문의 실적을 개선할 수 있을지에 주목했으나 대부분의 구체적 내용은 제목만 확인된 기사라고 전했다. 한겨레 역시 삼성전자가 데이터센터 냉각 시장에 빠르게 진입하기 위해 대규모 인수를 단행했다고 보도했으나 본문 없이 제목만 확인된 기사로 전해졌다. 한편 경향신문은 삼성전자가 역대 최대 규모의 인수합병을 공식 발표했음에도 불구하고, 당일 국내 코스피 지수가 1%대 하락세를 보였다고 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uQ1BkTUZtUTB0aVFLWkktZlFCTHpnOExIdzhoNzVnd1YxV0JPRzV1eDhsQ0w5S21JZUZLTkxGQ2U4dXBwZ2JLVmZndXZrUGdwbnBWSW13?oc=5",
+     "published": "12/9 07:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "하만 인수 10년 만에 최대 빅딜…삼성의 냉각 사업, DX 부문 적자 메울까",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SZlZIZ2hFNl85S213LU5jc3NpOEFKMGcxbVNFN0VxMWxCUVpYWXNuRkRNUy1vcTZXUW9lNWtNamFGM0hxczdCNThLRXJGZ041Q1lISnpB?oc=5",
+     "published": "12/9 11:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "삼성전자, 미 AI 데이터센터 냉각기업 모덱서스 145억달러에 인수",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xeTBIOG9sN2JBaGk2bWRIbzNwZjU0NGNMWGRuODVfc1hFa1hJSFVYRHNsWVdoRkV3MXQxMGptRUlaOG5yRjc1aHJxQzd5dzFtT2t3cGRyR2s1SHhSNGlTTU5lS2xHWlJPbWc?oc=5",
+     "published": "12/9 11:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "삼성전자, 데이터센터 냉각 시장 ‘빠른 진입’…모덱서스 19조원에 인수",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rU093RkhtczBvT0JndlIzWGdqUFVLMDQ4NnpxUnJ3UWV3MTk1dGhaNXF0d2xZUHFTb0xyOXNqT2tsa2FlXzR2b1pXeE1VNWc5ZmMwMWFBdjZOVDVqdlptMUVzdnVlbWtoLUE?oc=5",
+     "published": "12/9 18:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘산타랠리’ 국내 증시에도 올까…‘19조 빅딜’에도 코스피 1%대 하락",
+     "url": "https://www.khan.co.kr/article/202612091650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 16:50"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부, 전남 고흥에 재사용 발사체 '제2우주센터' 건립 확정",
+   "summary": "정부가 전남 고흥을 제2우주센터 최종 건립지로 확정했다. 조선일보는 정부가 2034년까지 1조 원을 투입해 재사용 로켓 발사 시설을 구축하고, 2035년까지 연 20회 이상 발사를 달성해 위성 발사 비용을 낮출 계획이라고 전했다. 경향신문은 우주항공청이 국가우주위원회 심의를 거쳐 고흥을 대상지로 결정했으며, 2028년 착공해 826만㎡ 규모로 조성된다고 보도했다. 나로우주센터와의 인접성과 지자체의 전담 지원 계획이 강점으로 꼽혔으며, 스페이스X처럼 로켓을 지상이나 배 위로 유도해 재사용하는 시설이 들어서 발사 비용이 대폭 절감될 것으로 전망됐다. 아울러 경향신문은 고흥군이 '한국형 스타베이스' 비전을 실현하겠다며 일제히 환영했다고 전했다. 한편 중앙일보와 한국경제는 각각 민간 발사대 신설 및 민관 우주수송 거점 구축에 관한 기사를 냈으나 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "제2우주센터, 고흥에 짓는다... 스페이스X처럼 로켓 회수 목표",
+     "url": "https://www.chosun.com/economy/science/2026/12/09/CODAEKVM4BEEJEOSYIKFVZJC4U/",
+     "published": "12/9 17:24"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "제2우주센터 고흥 확정… 나로우주센터 옆에 민간 발사대 7곳 깐다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3M1E1eHlYaHpDYkJpTllfQ2dsSGZzUG5ybXF0SW9iRVVmd2hDak5HNmxGLUFKNnhuMkF5aW15TncwYjYxaGUxUGhYbTNFQmVTbmNQUWRB?oc=5",
+     "published": "12/9 17:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "제2우주센터 고흥 확정에 지역사회 일제히 환영···“기업과 인재 모이는 우주도시로”",
+     "url": "https://www.khan.co.kr/article/202612091759011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 17:59"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘재사용 발사체’ 뜨고 내리는 제2우주센터, 고흥에 들어선다",
+     "url": "https://www.khan.co.kr/article/202612091720001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 17:20"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "고흥에 '민관 우주수송 거점' 짓는다",
+     "url": "https://www.hankyung.com/article/2026120900291",
+     "published": "12/9 18:02"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "제2우주센터 유치 고흥, 한국형 스타베이스 도약 발판",
+     "url": "https://www.yna.co.kr/view/AKR20261209151000054",
+     "published": "12/9 17:40"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'제2우주센터' 고흥 봉래면 토지거래허가구역 지정",
+     "url": "https://www.yna.co.kr/view/AKR20261209165100054",
+     "published": "12/9 17:37"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 제2우주센터 건립지 전남광주 고흥 확정",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15RlFVUERudHlKMlJFWjlUNDc4NS00cXQ4OGV6d3NyY1YweVJKSXhVT0pwcXNERzBZOFVhbkduQ0dUa0RYdXZ1TWtNQ2tJLVJ1c0N1V3AyV2ZhRmlTank3NG1JNEdfdlRQVjJPLVQ2RQ?oc=5",
+     "published": "12/9 17:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "뷰티 입점 방해 논란…무신사·올리브영 정면충돌",
+   "summary": "무신사와 CJ올리브영이 오프라인 매장 브랜드 입점을 둘러싸고 날 선 공방을 벌이고 있다. 조선일보는 무신사가 올리브영의 입점 방해 압박에 대해 증거를 확보했다고 주장하며 내용증명을 보낸 반면, 올리브영은 악의적인 여론몰이라며 반박해 갈등이 격화됐다고 전했다. 한국경제는 무신사가 홍대에 대형 뷰티 매장을 열자 올리브영이 인근에 맞불 매장을 내면서 입지 및 브랜드 선점 경쟁이 심화했다고 분석했다. 연합뉴스에 따르면 무신사는 과거 올리브영의 공정위 제재 이력을 거론하며 납품 브랜드들이 불이익을 우려해 입점을 철회하는 사태가 반복되고 있다고 재반박했다. 이에 대해 올리브영은 브랜드의 자율적 선택과 시장 경쟁 결과를 왜곡하고 있다며 단호한 대응을 예고해 양측의 대립이 한층 가열되고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“입점 방해” vs “여론 몰이”… 무신사·올리브영 공방 격화(종합)",
+     "url": "https://www.chosun.com/economy/market_trend/2026/12/09/GM2GKNLDGJRGMMTDGNRTGZBYGY/",
+     "published": "12/9 18:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“올리브영이 뷰티 입점 방해”... 무신사·올리브영 정면충돌",
+     "url": "https://www.chosun.com/economy/market_trend/2026/12/09/OZD2RMAZWZGZNBMDJODANXMGGY/",
+     "published": "12/9 11:57"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "홍대서 나란히 핑크빛 매장 열더니…올영·무신사 '정면충돌'",
+     "url": "https://www.hankyung.com/article/2026120900411",
+     "published": "12/9 18:08"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "무신사, 올리브영에 재반박…\"브랜드 불이익 우려 되풀이\"",
+     "url": "https://www.yna.co.kr/view/AKR20261209163700030",
+     "published": "12/9 17:35"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "범여권 조희대 대법원장 탄핵안 발의와 법원 내부 반발",
+   "summary": "범여권이 조희대 대법원장에 대한 탄핵소추안을 국회에 제출하면서 사법부 안팎의 파장이 커지고 있다. 중앙일보는 범여권 5당이 조희대 대법원장 탄핵소추안을 발의했으며 국회 통과 시 직무가 정지된다는 소식과 조 대법원장이 침묵 속에 출근했다는 내용을 전했으나, 이는 제목만 확인된 기사다. 조선일보는 민주당 원내지도부가 10일 본회의를 열어 신속히 표결할 것을 국회의장에게 요청했다고 전했다. 아울러 조선일보는 여당 내부에서 곽상언 의원이 \"曺 탄핵 찬성 의원, 정치적 책임져야\"라며 당론 추진에 이의를 제기했다고 전하는 한편, 서울고법과 서울중앙지법 판사들이 재판 독립 침해에 대응해 오는 14일 전체판사회의를 열기로 하는 등 법원 내부의 반발이 번지고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "곽상언, 與 단체방에 “曺 탄핵 찬성 의원, 정치적 책임져야”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/09/FUZ5WAPZ7BHZFKZZONRI2663FU/",
+     "published": "12/9 18:09"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "서울고법, 14일 전체판사회의 연다",
+     "url": "https://www.chosun.com/national/court_law/2026/12/09/ZE4D7JTL4JAD3DDFIX7LRTLMRA/",
+     "published": "12/9 18:27"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "與, 국회의장 찾아 본회의 개의 요청…“조희대 탄핵안 10일 표결해야”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/09/GUYGGZRWHAZTQZJUGU2WMMDCGM/",
+     "published": "12/9 18:16"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "범여권 5당 ‘조희대 탄핵안’ 발의…국회 통과 땐 직무 정지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FX0NhV19ncFkyN3Fmb19NaW5Dd2wtdTBLZ3lERGdPU0h5TC1KaWJSc1NlNnVmNTB3cU1uZGQ0WUtoSE5nZjZvVlozYjNiaVV4VlpQTjJB?oc=5",
+     "published": "12/9 11:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 대법원장, 민주당 탄핵소추안 발의 앞두고 침묵 출근",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRERMV0N1M3N4ejVCdzNOb3Rld1dkTEkzVmlDWWx5RV9nc3dBTUdwbHBIdHlVY2Nva1VnUjZlZXRtU2daVVZRanpKVHhsM2hVNFVqaTN3?oc=5",
+     "published": "12/9 09:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵안, 내일 본회의 처리 유력…통과되면 즉시 직무정지",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45R1kzM1NzUm5mcXNQZ2swZzVTajVMTXdCZ1UyN0JnR09vSHROUlJYRnpqQXBubWg2TzdFU0ZKSmF6Q1VabnpZT08wa1BqdmtDSmI4N3FMMUVCRnZyNWZ0YlJ1a21BQmh4VXc?oc=5",
+     "published": "12/9 18:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]서울고법도 14일 ‘재판독립 관련 현안’ 판사회의",
+     "url": "https://www.khan.co.kr/article/202612091825001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 18:25"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "與, 내일 탄핵 표결 추진…헌정사 첫 대법원장 탄핵 심판 초읽기(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261209081852001",
+     "published": "12/9 18:50"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "북한, 평양서 동해상으로 단거리 탄도미사일 발사",
+   "summary": "북한이 39일 만에 동해상으로 탄도미사일을 발사했다. 한겨레는 합참을 인용해 북한이 동해상으로 단거리 탄도미사일을 발사했다고 전했으나 본문 없이 제목만 확인된 기사다. 경향신문은 북한이 9일 오후 4시 30분경 평양 일대에서 2발을 발사했으며 800km 이상 비행한 KN-23 기종으로 추정된다고 보도했다. 또한 일본 방위성이 연속 발사를 확인했고 우리 국가안보실이 긴급 점검회의를 소집했다고 덧붙였다. 연합뉴스는 이번 도발이 트럼프 미국 대통령이 김정은 위원장에게 거듭 대화 의사를 밝힌 직후이자, 한미 핵협의그룹(NCG) 회의 및 주요 국제 다자외교 일정을 앞둔 시점에 감행됐다고 전했다. 연합뉴스에 따르면 국가안보실은 북한의 미사일 발사가 유엔 안보리 결의 위반임을 분명히 하며 도발 행위를 즉각 중단할 것을 촉구했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "합참 “북, 동해상으로 단거리 탄도미사일 발사”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkUzZVVFc0NkNvZVltb045ZXJROWd0YU9vMzVEVzk3X3RTanU2Q1I5a2pDSjBHZEFobzRWSHhNZHhHd25EcHk2RU5qMWZiWFkwMTQyRXQtdVRZdHdJbE42TGRydGlzbmZE?oc=5",
+     "published": "12/9 16:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 북한, 평양 일대서 동해상으로 단거리 탄도미사일 2발 발사",
+     "url": "https://www.khan.co.kr/article/202612091638011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 16:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프는 김정은에 '만나자'했지만…北, 39일만 탄도미사일 도발(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261209152252504",
+     "published": "12/9 18:45"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "안보실 \"北탄도미사일, 안보리 결의 위반\"…긴급 안보회의 개최",
+     "url": "https://www.yna.co.kr/view/AKR20261209168400001",
+     "published": "12/9 18:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] \"北 발사 탄도미사일, 800㎞ 이상 비행…정밀분석중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261209169100504",
+     "published": "12/9 17:56"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프는 \"김정은 만나겠다\"는데…北, 39일만의 탄도미사일 도발(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261209152251504",
+     "published": "12/9 17:41"
+    },
+    {
+     "outlet": "YTN",
+     "title": "합참 \"북, 동해 상으로 미상 발사체 발사\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wc25ZQ1RXaVM3RkZqRmwyLURaTm9GeXlsWllNTURtTVZjVWVfYWtyTHJQVXlPVF9RTnFHclhVeUIyalRQd1UxeEhueVpSbFhER3lsTHZ4WEtRYzNOVjA0bTNqMm5rTDRmOC1WNWVCdWZVcjk1OUE?oc=5",
+     "published": "12/9 16:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"북, 동해 상으로 단거리 탄도미사일 여러 발 발사\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1SEVtenFLOEEtX2hPV3VxSkEzSGhTYnhuVlZqTVRqMGdRMlpOQ0F3aFZmUXNaWWpEVHlXMFpyR0xud28xeW9FWnRnSVFaZ1NldGQyeHlkakdpM2lnNU45U3RJRy1KRnhZZ1FnampxUDlIdWtmbWc?oc=5",
+     "published": "12/9 17:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "철도노조 총파업 예고…정부·코레일 비상수송대책 돌입",
+   "summary": "전국철도노동조합이 10일 총파업을 예고하면서 교통 혼잡 우려가 커지고 있다. 조선일보는 파업이 시작되면 KTX 운행률이 77%, 수도권 전철 운행률이 75% 수준으로 낮아질 것으로 보여 대체 인력 투입 등 비상수송체제가 가동됐다고 전했다. 경향신문은 노사가 인력 충원과 승진 차별 해소, 숙소 개선 등의 쟁점을 두고 실무교섭을 벌였으나 합의점을 찾지 못했다고 보도했다. 아울러 지난 9월 코레일과 에스알(SR)이 통합된 이후 첫 파업이어서 고속철도 수송 공백이 커질 수 있으며, 평시 대비 수도권 전철은 75.4%, KTX는 77.1%로 감축 운행될 예정이라고 전했다. 정부와 지자체는 버스 집중 배차와 지하철 증편 등의 대책을 수립했다. 한편 YTN은 숙소와 휴게시설 등 핵심 쟁점에서 노사 간 이견이 좁혀지지 않았다는 제목만 확인된 기사를 내보냈다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "내일 철도노조 총파업 땐 KTX 77%·수도권 전철 75%만 운행",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/09/GNSGGMDBMNTDOMJRGY3DMODCMQ/",
+     "published": "12/9 18:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "鉄道労組、あすゼネストならKTX77％・首都圏電鉄75％のみ運行",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/09/J4HMH26SWVB6BFK7GZCNWHGE2E/",
+     "published": "12/9 18:05"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "철도 파업 초읽기···협상 결렬 땐 수도권전철 운행률 75%, KTX 77%로 줄듯",
+     "url": "https://www.khan.co.kr/article/202612091721001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 17:21"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "철도 파업 D-1, 노사 평행선…정부 비상수송대책 마련",
+     "url": "https://www.khan.co.kr/article/202612091636001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 16:36"
+    },
+    {
+     "outlet": "YTN",
+     "title": "철도 파업 D-1...숙소·휴게시설 개선 등 쟁점 이견",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUFMyaGFKb29DenJNemJLWTVBZTNtMXdGdFFlTVloMU1OTV8tdUdXM0t5SXlySWZSVFB1cm9UTGlHanZReDRsYThKTk5qTnZUV3ozUFdzLVdqd3cxb2IyQUthY1dPbGpVYWpUaFhkNA?oc=5",
+     "published": "12/9 09:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "총파업 하루 앞두고 철도노사 실무교섭 재개",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWFgyT1p0Wl85SmppN2lWNmxBRkIzVzJTc0tOTFl4MGhiR25mRm00aXdwZTNfYm1RZGNvNnRXUHV2ZGU3X05URjFyQmJfd1RZaUU2cTFKWWN0OFJXSWZfWDdibXJkZ0hfSnEzMm9ldE5aM0dsZXc?oc=5",
+     "published": "12/9 17:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국토부, 관계기관과 철도 파업 비상수송 대책 점검",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOGswRVZEYjNpU210YUFYaUxOV01MUGhpZjZJb19wd1kyWjZ0dHFWUl85U2JETXczZlRPbEIxY0dHLVJEdG5TSVRxVF94NTJDaUdQN2Q4UVdLdDJvSEhQN2Z1Umc5MkxDRHhIazlabk42TFEtYnc?oc=5",
+     "published": "12/9 17:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "철도노사 오후 3시부터 실무교섭 진행...\"이견 여전\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JR1d0NW1CRGljRlFjZWZmOUwxQmc4SFZRZjJSRFpJRjhYZ2dhUDEySlNYQjcwX05vbkZ5VWF3dWtUMGlBZGdVdkNzTnRGUm1LSkpkeF9ER0JtWGZ0ZTJpNTNFeURFUGMtM3NLN3M3OURaRXdNVXc?oc=5",
+     "published": "12/9 16:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "바이에른 뮌헨 5실점 충격패와 수비진 혹평",
+   "summary": "바이에른 뮌헨이 유럽 챔피언스리그 경기에서 대량 실점하며 패배했다. 조선일보는 뮌헨이 슬라비아 프라하를 상대로 3-5 충격패를 당했으며, 수비 조직력이 무너진 가운데 풀타임을 소화한 김민재가 2실점에 직접적 원인을 제공했다는 비판과 함께 팀 내 최하위권인 평점 3점을 받았다고 전했다. 아울러 콤파니 감독의 전술 역시 거센 비판에 직면했다고 덧붙였다. 한편 중앙일보는 뮌헨이 안방에서 프라하에 5실점을 내주며 패했다는 소식을 전했으나, 이는 세부 본문 없이 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"끔찍한 밤이었다\" 김민재 충격 평점 3점, 뮌헨 매체 잔인한 혹평 쏟아냈다 \"KIM 2실점에 직접 책임 있다!\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/09/HEYDIMRZGNTGEMBVMY2TIMDGMM/",
+     "published": "12/9 18:20"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「ひどい夜」キム・ミンジェ衝撃の3点、2失点に直接責任",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/09/MYWWYXHSNNAG7KNWKLREBM4QQA/",
+     "published": "12/9 18:20"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "'김민재 풀타임' 뮌헨, 안방서 프라하에 5실점...3-5 충격패",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wTGJyem14UHJYVTlTQnZraVFvSzJ2SEFiNmRpZ0pCX093eWRhWVpTS190elNDNllGNERDQUE2dXhZWFhjdjc3Ri00NHJSM2FxNFZOYS1R?oc=5",
+     "published": "12/9 09:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "일본·홍콩 공항 여객 시스템 장애로 대규모 결항 및 지연",
+   "summary": "일본과 홍콩 주요 공항에서 시스템 장애가 발생해 항공편 운항이 큰 차질을 빚었다. 연합뉴스에 따르면 일본 하네다 공항을 포함한 전역에서 보안 검색 및 탑승구 시스템에 오류가 발생해 체크인 업무가 수작업으로 진행됐으며, 일본항공에서만 116편이 결항하고 다수 항공편이 지연됐다. 전일본공수와 기타 항공사들도 수하물 위탁 등에 장애를 겪었으나 사이버 공격은 아닌 여객관리 시스템 업체의 변경 오류로 파악됐다. 홍콩에서도 등록 시스템 문제로 캐세이퍼시픽 등 일부 항공편에 지연이 발생했다가 순차 복구됐다. 한편 조선일보는 방송인 강수정이 기체 정비 문제로 인천공항에서 6시간 동안 발이 묶였다는 개인적 불편 사례를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘금융인♥’ 강수정, 홍콩 가야하는데 발 동동..공항에 6시간 묶였다 “얼른 고쳐주세요”",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/09/GNRDOYZSMZTGMNZSMY4DEOJXGA/",
+     "published": "12/9 17:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "カン・スジョン、香港行き航空便で6時間足止め「早く直して」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/09/BRZITXX2LZHAXMPKKKVXL5QSFE/",
+     "published": "12/9 17:55"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "일본·홍콩서 공항 시스템 장애 발생…항공편 수백편 결항·지연(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261209128551073",
+     "published": "12/9 17:52"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "DOJ Indicts Chinese Executive for Smuggling Nvidia AI Chips",
+   "summary": "The Department of Justice filed charges against a Chinese CEO accused of smuggling Nvidia microchips into China. NBC News reported that the indictment linked the operation to a business formerly headed by Alice Huang, an individual Jensen Huang acknowledged having an affair with. Meanwhile, CNN headlines confirmed the executive carried out the smuggling on behalf of Megaspeed, while also highlighting allegations of contacts between Megaspeed leaders and Chinese intelligence and presenting Scott Jennings urging people to have \"a little patience here.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Chinese CEO charged with smuggling Nvidia chips",
+     "url": "https://www.nbcnews.com/nightly-news/video/chinese-ceo-charged-with-smuggling-nvidia-chips-274907205741",
+     "published": "Dec 8, 6:57 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Scott Jennings on Nvidia scandal: Have ‘a little patience here’",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUZFQmRYd2NBTkZ5YUpsSHFETEN3b3hoWVZKdVdDV0hhLXpfQWtCaHg1Tm9fQVFMa2VTTWN0SmhrVHdfY3doaGZSTC1KXy1vdS1tMF9lamttNW5lRnBpdU9uVWNrSVVWNnN0U2ZDekxpTk0yQ2xrbE8tNk1aLVF4MF83WjJLOTRZb1hDNHNVd1pudktJZmI3SzNKVjRQMnltaUxkVWlFQVdLdw?oc=5",
+     "published": "Dec 8, 10:35 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Report: Megaspeed Executives Were in Touch With China’s Spy Agency",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalUydWtIdE9iZVc1TU9iYXFZOHVEUU1Jcy1tbEI4cXFVTUZrcFNOcERIRm5ucElWcmJxQ1ZPMkJKOVh6YW53UldLdmdkZ0Zudy1EVDExQXBnY2h2bG1IMGw2OHkwbnZiTkFNakFzVVpuUUNUOUJld1BkQ3JHNUNYWEZFOXlGR2J0ZEMxU1hSYXBkeTJZZXlFWjV4eU1VTmJBR09JY2k3bw?oc=5",
+     "published": "Dec 8, 9:38 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Indictment: Chinese Exec Smuggled Nvidia Chips on Behalf of Megaspeed",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN1BMbWd6ZmtGeDVKenczbHRsSEZ3WElHeXFHeWZ5LXpJZi1zTVNvaEJCR2JBVjFXT0hLekM5Tk93V0hfTmhma1E5Z0JHTGtPRnJ6aFJrTnJaam5BQUFGZl9udmw4V3kzQnE4OG5kbGFOUkdzbVVSZjZSTGl1U3F3NHdJRVlIM29mc2hPQldEWGMxa21CTTJhMjlEblNaeFRfemJVbw?oc=5",
+     "published": "Dec 8, 8:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Indictment reveals details of alleged scheme to funnel Nvidia’s chips to China | CNN Business",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVmdzTUxOYWRfOGc3WUtKMl9xbTQtVERJbGVBdGRDcnZaa182MXExeGJwckZXeFdpcHJ1b0VhWmtMeVZUYUY2NFZMU0xNeExwNFRfcjVET09PZE0wbmtlX1dZdHAxaVAtTW1jUG0wZ055TDNDUlhHM0JsR1hqM3hBaVJtRGpqeWJCbUtLZ3RrYjBPcDZEWU80OGJzeTVaZU9ieTJFemdFbTNOb3hPODdnMkVYamg0SmlIQUdXTTg5M01wODc0?oc=5",
+     "published": "Dec 8, 5:12 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 법무부, 엔비디아 AI 칩 밀반출 혐의로 중국계 경영진 기소",
+   "summary_ko": "미 법무부는 엔비디아 반도체 칩을 중국으로 밀반출한 혐의로 한 중국인 최고경영자(CEO)를 기소했습니다. NBC 뉴스는 이번 기소 내용이 젠슨 황이 불륜을 인정한 여성인 앨리스 황이 과거 운영했던 기업과 연관되어 있다고 보도했습니다. 한편 CNN은 해당 임원이 메가스피드를 대신해 밀수를 저질렀다는 기소 내용과 함께 메가스피드 경영진이 중국 정보기관과 접촉했다는 의혹을 전했으며, 스콧 제닝스가 \"조금만 인내심을 가져달라\"고 언급한 헤드라인 등을 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Federal Reserve Rate Decisions Under Pressure from Trump Administration",
+   "summary": "NBC News reported that the Federal Reserve is preparing to raise interest rates for the second time in 2026, marking another hike under Chairman Kevin Warsh as the central bank works to manage inflation. This expected decision directly counters President Donald Trump's push for a massive rate reduction, with economists projecting the Fed will likely disappoint him. CNN's coverage confirmed through its headline that an aide to Trump sent an email to the Federal Reserve's board demanding lower borrowing costs.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
+     "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
+     "published": "Dec 8, 7:00 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump aide emailed Fed’s board urging lower rates",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
+     "published": "Dec 8, 11:48 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프 행정부의 압박 속 연방준비제도의 금리 결정 전망",
+   "summary_ko": "NBC 뉴스는 연방준비제도(Fed)가 인플레이션을 억제하기 위해 금리 인상을 단행할 태세를 갖추고 있으며, 이는 케빈 워시 신임 의장 체제에서 올해 두 번째 인상이 될 것이라고 보도했습니다. 경제학자들은 연준이 금리를 올릴 수밖에 없다고 보아 도널드 트럼프 대통령의 대폭적인 금리 인하 요구가 받아들여지지 않을 것으로 전망했습니다. 아울러 CNN은 트럼프 대통령의 측근이 연준 이사회에 금리 인하를 촉구하는 이메일을 보냈다는 소식을 헤드라인을 통해 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Microsoft Issues Urgent Warning and Stricter Regulatory Calls for AI",
+   "summary": "CNN reported via headlines that Microsoft released a serious new warning stating that artificial intelligence is \"veering off course.\" In addition, the network confirmed through another headline that the tech company has called for the most extreme AI regulations proposed to date. Because the provided excerpt includes only these two headlines from CNN without additional body text or reporting from other outlets, further factual details regarding Microsoft's specific regulatory proposals or concerns remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Microsoft says AI is ‘veering off course’ in urgent new warning",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3BkWlJwaUR4eFhXM3A0SkRTWGU2VVB3TUh4RnQwV2xSY3o1ZnVoN1ZZV1RDR2dTZjJjYUNTNWNNY0RjdUlJSWZDblZ3djF1MHd6cXZOTThLdHNITVEzVURyR0JBcWZTTlRPUnVsQ3RiTVUtN3FnNUN0NUN1MUFER3ZLdHMwc0xDQ1JnQV9zeU96TWJ3M2RQT25YRVBUdlhhbDBBYnMwcDVBWm0w?oc=5",
+     "published": "Dec 9, 12:27 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Microsoft calls for most extreme AI regulations yet",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNelltV0hrSFdtOEFGOUNlZUZfaEZVbkVHY3hFR1ZPQVV5YUVzOGFONUd2bjh5X0xmY052YTJoMzY0RU9SdXFiQ1JBYWQyS2xMSnUxU2cxRjNMd3loUkxnX2ZpUFhPYWtxRVN4RG05VHZLTDdlZVhLcnNEQklPMGE0emh2b1JldjktM3NVekRkYTdrb0lLSkxXaDBGci0?oc=5",
+     "published": "Dec 8, 5:12 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마이크로소프트, AI 위험에 대한 긴급 경고 및 규제 촉구",
+   "summary_ko": "CNN은 헤드라인 보도를 통해 마이크로소프트가 인공지능이 \"항로를 이탈하고 있다\"는 내용의 긴급 경고를 내놓았다고 전했습니다. 아울러 해당 기업이 지금까지 제기된 것 중 가장 강력한 수준의 AI 규제를 촉구했다는 사실도 별도 헤드라인으로 보도했습니다. 제공된 발췌본에는 다른 언론사 내용 없이 CNN의 두 제목만 확인되므로, 구체적인 규제 제안이나 세부 사항은 추가로 확인되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Lawmakers Push Funding Measure to Prevent Federal Government Shutdown",
+   "summary": "Lawmakers are facing a Friday deadline to secure an agreement and avert a federal shutdown. ABC News reported that House GOP leadership introduced a short-term bipartisan funding plan lasting through March 19 to keep operations running, which includes full-year budgets for the legislative branch, military construction, and Veterans Affairs. Speaker Mike Johnson advocated for the stopgap bill, urging colleagues to \"take the bullet out of the gun\" before the weekend, while NBC News noted the ongoing legislative scramble.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Lawmakers scramble to avoid federal government shutdown",
+     "url": "https://www.nbcnews.com/nightly-news/video/lawmakers-scramble-to-avoid-federal-government-shutdown-274906693561",
+     "published": "Dec 8, 6:48 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "'Take the bullet out of the gun': Johnson backs bipartisan effort to avert shutdown",
+     "url": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127",
+     "published": "Dec 8, 5:08 PM ET"
+    }
+   ],
+   "title_ko": "연방정부 셧다운을 막기 위한 의회의 초당적 자금 법안 추진",
+   "summary_ko": "의원들은 연방정부 셧다운을 피하기 위해 금요일 밤까지 합의를 도출해야 하는 상황에 직면했습니다. ABC 뉴스는 하원 공화당 지도부가 정부 운영을 유지하기 위해 3월 19일까지 유효한 초당적 단기 지출 법안을 공개했으며, 이 안에는 입법부와 군사 건설 및 보훈처에 대한 1년 치 예산도 포함되었다고 전했습니다. 마이크 존슨 하원의장은 주말 전 위기를 넘기기 위해 \"총에서 총알을 빼내자\"며 법안 처리를 촉구했고, NBC 뉴스 역시 의원들의 긴박한 셧다운 방지 노력을 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Alexandria Ocasio-Cortez Chooses Senate Run Over 2028 Presidential Bid",
+   "summary": "Representative Alexandria Ocasio-Cortez announced plans to launch a bid for the U.S. Senate rather than running in the 2028 presidential election. ABC News reported that her choice to skip the presidential contest leaves the Democratic Party's progressive primary field wide open and may contribute to a predominantly male presidential lineup. CNN addressed the move across multiple headlines examining her background, her strategic reasoning, Senate leader Chuck Schumer's reaction, and the broader fallout for 2028.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Why AOC chose the Senate instead of a 2028 presidential campaign",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDU5bTExTFRlSnBDVEhUZHI4V3RVempmUEM3X0VELW02UVVkYzdlT1JIRVpXYVRVZFhGOGFDQWtJRnNBS09KaEc5VEYwU0hSUUNJaWlCZzJsTkF0ZjVMZlh1ZEsxRHN2WXdxMnZ4T2hmS1FSVnFtcjFjcGNjeUR6dHJHUFZVcXZaemc?oc=5",
+     "published": "Dec 8, 4:16 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How AOC went from party disruptor to Senate hopeful",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDVWZkRacFRIOFNqQ2JMWldrM2lNTU9peUVKbTNxb1c1cUJwZk0tNjBWVy1Md29WNDB3TFVKZEo0ZG5fUXU2UjJ4dDQ3eThkV01QZVA0REFWcW5OcENTZUlyaEJEVWwyS3ZqcDFqRkhITV9CMTVsMmNUeVBSV3A3MW9hUkZhWkIwZldxSWRGR2JJT0l2U014ZlN3?oc=5",
+     "published": "Dec 8, 6:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "What Does AOC’s Senate Bid Mean for the 2028 Field? - The Arena with Kasie Hunt - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVkE0NHZzc2E3UURvRW0yVHlGeUppVzBQWFhROG9yT0ZhRXBRUVlfVnlfMkh3aU5xcmxRU2dRS2ZCWDBHSUJ2RDBvVjJjbTNxZ1pQRWg3NVh6RDJDTS1WVzNoQ2FqTG1BTldpRWRKWDl3eDk3ZFRTY25zemdlMFFjd3BQX056TFdScEhydzRfSWNmeUdDOUhZZjZxUFJoVDU2ZFg3bHdqUUZsTTdGZVZV?oc=5",
+     "published": "Dec 8, 8:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Schumer reacts to AOC’s Senate bid to replace him",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdJTHRTeVRzRUZ2cjFkVUsyamo1WWRYVlVOMUd5VkxmSjg0Z1o0RDdYbEpiVWNzQ3Ruckk5MmdJanJDck5DRnVhNm1zUlFfcVVBZnI3eVMySWxiN0Z2SWNnMTdxWlZZeDYtSXNTY1hudEZsVjdqdkFZWDVYUkF4ZE5VSHZURTFYTm1xS05CdHhkeThNRXl6MXN2YzJ1cW9lS1RjZWQtQXhVQQ?oc=5",
+     "published": "Dec 8, 4:54 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "As women like AOC pass on presidential runs, 2028 field may be overwhelmingly male",
+     "url": "https://abcnews.com/Politics/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776788",
+     "published": "Dec 9, 2:36 AM ET"
+    }
+   ],
+   "title_ko": "오카시오코르테스 의원, 2028 대선 대신 상원 출마 결정",
+   "summary_ko": "알렉산드리아 오카시오코르테스 하원의원이 2028년 대선 출마 대신 연방 상원의원 선거에 출마하기로 결정했습니다. ABC 뉴스는 그녀가 대선 도전을 포기함에 따라 민주당 대선 경선의 진보 진영 자리가 활짝 열렸으며, 그 결과 대선 후보군이 압도적으로 남성 중심이 될 수 있다고 보도했습니다. CNN은 오카시오코르테스의 정치적 행보, 상원 출마 배경, 척 슈머 원내대표의 반응 및 차기 대선 구도에 미칠 파장을 여러 헤드라인 기사로 다루었습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Two Girls Fatally Shot Following Altercation Near Ohio Elementary School",
+   "summary": "NBC News reported that two young girls were fatally shot on Tuesday afternoon near an elementary school located in Columbus, Ohio. Investigators and municipal authorities indicated that three girls had initially engaged in a physical fight. An adult woman who held a \"familial connection\" to one of the minors involved in the altercation subsequently opened fire, resulting in the deaths of two participants. The incident drew immediate investigation from local police forces and the city's mayor.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Deadly shooting outside Ohio elementary school",
+     "url": "https://www.nbcnews.com/nightly-news/video/deadly-shooting-outside-ohio-elementary-school-274916933658",
+     "published": "Dec 8, 8:40 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+     "url": "https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605",
+     "published": "Dec 8, 8:03 PM ET"
+    }
+   ],
+   "title_ko": "오하이오주 초등학교 인근 싸움 중 발생한 총격으로 여학생 2명 사망",
+   "summary_ko": "NBC 뉴스는 화요일 오후 오하이오주 콜럼버스의 한 초등학교 인근에서 발생한 총격 사건으로 여학생 2명이 숨졌다고 보도했습니다. 수사관들과 시 당국에 따르면 세 명의 여학생 사이에 주먹다짐이 벌어졌으며, 싸움에 연루된 학생 중 한 명과 가족 관계가 있는 성인 여성이 총격을 가해 두 명이 목숨을 잃었습니다. 이번 사건에 대해 현지 경찰과 시장이 즉각적인 조사에 착수했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Musician James Taylor's Residence Damaged in Fire Incident",
+   "summary": "CNN published a headline confirming that the residence of musician James Taylor sustained \"catastrophic damage\" as the result of a fire. The available news excerpt does not provide any further body text or supplementary information from other media organizations beyond this single headline and a brief video listing from NBC News noting the fire. Consequently, specific facts concerning the cause, location, timing, or full extent of the structural destruction remain completely unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Musician James Taylor’s home suffers ‘catastrophic damage’ in fire",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlhDMHJGVjRZNC1fQzJ4dVRSZGJMZ3JNUE5JT2ZHbjZ1QWpWcFpwSUpELWgzV2xxUlZTckhfcmM5MGtzWkVFX2RVMGNtV21lM0Q0X04wSTFzTnFTSnN4Z1ZlLXI4VUJTMERaM28xcEJraHRuYkxOODRra1cyUUU0a1hlUDNUbTV4bklXb3Vpb3pvZ3NQME5YdGE2UHFBbEhadk9fMThzcHZCMU1IWW5TdDJRelF1VnE2WXNQeVdteHhmMDgxSmExanRR?oc=5",
+     "published": "Dec 8, 6:11 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "음악가 제임스 테일러의 자택 화재 피해 발생",
+   "summary_ko": "CNN은 헤드라인 보도를 통해 음악가 제임스 테일러의 자택이 화재로 인해 막대한 피해를 입었다고 확인했습니다. 제공된 기사 발췌문에는 이 단일 제목과 화재 발생을 언급한 NBC 뉴스의 영상 목록 외에 구체적인 본문 내용이나 타 언론사의 추가 정보가 전혀 없습니다. 따라서 화재의 발생 원인이나 위치, 시간대, 정확한 피해 규모 등 세부적인 사실관계는 확인되지 않은 상태입니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Suspected Houthi Attack Damages Kingdom Tower in Saudi Arabia",
+   "summary": "A projectile reportedly launched by Yemen's Houthi militia struck an iconic skyscraper in Riyadh, Saudi Arabia. ABC News reported that the strike on the tower resulted in physical destruction and injured at least 13 individuals according to Saudi Civil Defense officials. CNN also reported the story through multiple headlines, identifying the damaged structure as the famous Kingdom Tower and characterizing the incident as a suspected Houthi assault that targeted the heart of the Saudi Arabian capital.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
+     "published": "Dec 8, 8:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHkxTGpqVU5wcEI4elBReWZjTEM1eWFaZzFiYmM3MXJWVnRUWHFGS0t6UWEwY3hmNTk4SFlURkJmWnNkbGdCSnFJNjhsSzh4Q19QTnVCaGZMOTRoNU1NWmFudTQxbG1WQVZ5NmNpdFl6OV9sYzZLcUpnYkJMT3Z4X0pkck94MkpSbDhfSWZRRDhHWUFjN3c?oc=5",
+     "published": "Dec 8, 8:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: 13 injured after Riyadh tower hit by Houthis, Saudis say",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+     "published": "Dec 9, 3:37 AM ET"
+    }
+   ],
+   "title_ko": "후티 반군의 공격 추정으로 사우디아라비아 킹덤 타워 피해",
+   "summary_ko": "예멘의 후티 반군이 발사한 것으로 추정되는 발사체가 사우디아라비아 리야드의 대표적인 초고층 빌딩을 타격했습니다. ABC 뉴스는 사우디 민방위국 발표를 인용해 리야드의 타워가 타격을 입어 최소 13명이 다치고 물질적 피해가 발생했다고 보도했습니다. CNN 역시 헤드라인을 통해 해당 건물이 유명 랜드마크인 킹덤 타워임을 밝히며 후티 반군의 공격으로 의심되는 타격 사건이 발생했다고 보도했습니다."
+  }
+ ]
+}
