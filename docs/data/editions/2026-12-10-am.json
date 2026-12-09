@@ -1,0 +1,558 @@
+{
+ "id": "2026-12-10-am",
+ "date": "2026-12-10",
+ "slot": "am",
+ "collected_at": "2026-12-10 06:09 KST",
+ "window": "12/09 18:56 ~ 12/10 06:09 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국 연준, 기준금리 0.25%p 인상 및 내년 추가 긴축 예고",
+   "summary": "조선일보는 미국 연방준비제도(Fed)가 물가 안정을 위해 기준금리를 0.25%포인트 인상해 4.25%에 도달했으며, 내년에도 두 차례 추가 인상을 시사해 한미 금리 격차가 1%포인트로 벌어졌다고 보도했다. 경향신문은 연준이 인플레이션 확산 우려로 3개월 만에 금리를 4.00~4.25%로 올렸으며, 통화정책 성명을 통해 “인플레이션은 여전히 높은 수준에 머물러 있다”고 밝혔다고 전했다. 아울러 공개된 점도표에서 위원 18명 중 대다수가 내년 두세 차례 추가 인상을 점쳤으며 한국(3.25%)과의 금리 차가 1.00%포인트로 확대됐다고 설명했다. 한국경제는 케빈 워시 의장이 잠재성장률 상승이 단기 완화의 근거가 될 수 없으며 물가 안정과 구매력 유지가 우선이라고 강조한 발언을 전했고, 연준의 금리 인상 및 내년 추가 인상 소식을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/10/BLMCKOFURNHXRO7BVSUK6WEH5E/",
+     "published": "12/10 04:02"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美 연준, 기준금리 0.25%p 인상… 내년 두 차례 추가 인상 시사 (종합)",
+     "url": "https://www.chosun.com/international/international_general/2026/12/10/HA2WEYZRME3GEOJXGM4GEMRZGQ/",
+     "published": "12/10 05:33"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 연준, 금리 0.25%P 인상···내년 두 차례 추가인상 예고",
+     "url": "https://www.khan.co.kr/article/202612100443001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 04:43"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 케빈 워시 \"월가는 값싼 돈 원하지만, 국민에게 필요한 건 물가 안정\"",
+     "url": "https://www.hankyung.com/article/202612100489i",
+     "published": "12/10 05:08"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 Fed, 기준금리 0.25%P 인상…내년 두 차례 더 올린다 [Fed 워치]",
+     "url": "https://www.hankyung.com/article/202612100464i",
+     "published": "12/10 04:24"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망 [Fed 워치]",
+     "url": "https://www.hankyung.com/article/202612100450i",
+     "published": "12/10 04:02"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261210008700072",
+     "published": "12/10 04:38"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rTUhiX0hnM0JBQTlZLWoxcjZGWHNrdWVodjRTaERrZEJ5RlhGcEpRU1EtbkdXMFhKSy02QnFMUk9lbjYxUjg3dXo0RVdOYk55R0plZ3pPdFZaUy1BcGRBbXNNOFdxQ2VjQXZ4N18xdw?oc=5",
+     "published": "12/10 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국 국방수권법안 내 대중국 반도체 규제 및 통제 강화 추진",
+   "summary": "경향신문은 미국 의회가 2027 회계연도 국방수권법안 합의안에 매치법, AI 오버워치법, 반도체 보안법 등 대중 수출통제 3대 법안을 포함했다고 전했다. 매치법에 따라 동맹국도 상응하는 장비 수출통제를 이행해야 하지만, 삼성전자와 SK하이닉스의 기존 중국 내 생산시설은 예외 대상으로 분류됐다고 덧붙였다. 한국경제는 의회가 엔비디아 블랙웰 등 최첨단 AI 반도체의 대중 수출을 제한하는 반도체 3법과 함께 중국산 자동차 진입 금지 조항을 법안에 담아 연내 입법을 추진 중이라고 보도했다. 연합뉴스는 마코 루비오 미 국무장관이 엔비디아 반도체의 중국 밀반출 사건과 관련해 “완전하고 철저한 조사”가 진행될 것이라 밝혔으며, 국가 안보 관점에서 경쟁국의 추월을 허용하지 않겠다는 입장을 강조했다고 보도했다. YTN은 국무부의 반도체 유출 및 수출통제 위반 조사 방침을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "미 국방수권법안 ‘대중국 수출통제 3법’ 포함…삼전닉스 현지 반도체 기존 시설엔 예외 적용",
+     "url": "https://www.khan.co.kr/article/202612092118015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:18"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美, 반도체 3법으로 中 AI칩 봉쇄…삼성·SK 현지공장 예외",
+     "url": "https://www.hankyung.com/article/202612090319i",
+     "published": "12/9 21:23"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\"",
+     "url": "https://www.yna.co.kr/view/AKR20261210004800071",
+     "published": "12/10 03:22"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 국무 \"반도체 유출·수출통제 위반 철저히 조사\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad01VNnE1RFo3eHFsVzZwLTJwMDFUT2dzSWVmZzk1VW44NDJ3b1JmSmM5X094VXhEaTM5djc4SEszVjlSc1g5QWR5Sm12UU9veldQT25KMzZXWmV5RVE?oc=5",
+     "published": "12/10 03:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성전자, 19조 원 규모 미국 모덱서스 인수 발표",
+   "summary": "경향신문은 삼성전자가 AI 데이터센터 냉각 및 공조 설비업체인 미국 모덱서스 솔루션스 지분 100%를 145억 달러(약 19조 원)에 인수하기로 결의했다고 보도했다. 이는 하만 인수액을 넘어서는 역대 최대 규모로, 지난해 인수한 유럽 플랙트그룹과 함께 북미 모덱서스를 양대 축 삼아 냉난방공조(HVAC) 시장을 공략하려는 의도라고 분석했다. 연합뉴스는 전 세계 데이터센터 냉각 시장이 10년간 약 2.6배로 커질 것으로 전망되는 가운데 삼성전자가 M&A를 택했다고 전했다. 또한 이번 결정이 노태문 사장이 DX부문장에 전념한 이후 이뤄진 첫 대규모 인수합병이며, 기존 플랙트그룹과의 협력 시너지가 기대되지만 실제 실적 성장으로 이어질지가 핵심 과제로 꼽힌다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "삼전, 모덱서스 19조원 인수…AI 데이터센터 냉각 시장 ‘집중’",
+     "url": "https://www.khan.co.kr/article/202612092111005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:11"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "데이터센터 냉각시장 2.6배로…삼성은 M&A·LG는 자체기술",
+     "url": "https://www.yna.co.kr/view/AKR20261209161800003",
+     "published": "12/10 06:05"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "범여권 5당의 조희대 대법원장 탄핵소추안 발의와 후폭풍",
+   "summary": "경향신문은 더불어민주당 등 범여권 5당이 조희대 대법원장 탄핵소추안을 국회에 제출했다고 보도했다. 탄핵안이 가결될 경우 대법원장 직무가 즉시 정지돼 천대엽 대법관 권한대행 체제로 전환되며, 전원합의체 심리 지연 및 법관 정기 인사 등 사법 운영 전반에 파장이 일 수 있다고 우려했다. 조선일보는 야당의 탄핵 사유에 대해 법조계에서 근거가 빈약하고 자의적인 법 해석이라는 비판이 나온다고 전했다. 또한 해외 사례를 들어 사법부 판결 불복에 따른 대법원장 탄핵이 민주주의와 삼권분립을 흔들 수 있다고 지적했다. 한겨레는 민주당이 당당하게 탄핵을 개시하겠다고 밝히고 국민의힘이 책상을 내리치며 반발하는 등 여야가 정면충돌했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李 선거법 재판은 빨리 했다고, 한덕수 사건은 늦게 했다고 탄핵",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/10/UUBKFJ3FYRBAZNSI3CX5SB2CVU/",
+     "published": "12/10 00:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "스리랑카, 네팔, 필리핀, 헝가리… 민주주의 무너진 곳서 대법원장 탄핵",
+     "url": "https://www.chosun.com/national/court_law/2026/12/10/HDPNQDK4LNDWHMECQOWPDNPCDY/",
+     "published": "12/10 00:52"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5",
+     "published": "12/10 00:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘조희대 탄핵’ 통과되면 직무정지…내란 재판 지연·사법행정 혼란 가능성",
+     "url": "https://www.khan.co.kr/article/202612100600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 06:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌정 첫 ‘대법원장 탄핵심판’ 초읽기",
+     "url": "https://www.khan.co.kr/article/202612092117015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국힘, 책상 내리치며 팻말 시위…“모든 수단 동원해 탄핵 저지”",
+     "url": "https://www.khan.co.kr/article/202612092107005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:07"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기",
+     "url": "https://www.yna.co.kr/view/AKR20261209180500001",
+     "published": "12/10 05:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[영상] 탄핵안, 국회 보고...사상 첫 대법원장 탄핵심판 초읽기",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCRUtYdmF3QXBjS3FfN1VMc2dtN0Nudzk3N3l5Z2N5RlFob0R1cGU2YWs1aWRzbEt1aDhSMnRHOEh5ZWo4c2w5M19qYmVoZXNnazE2SnlRMk5sQUVJdktnajZ2cUxUS21lWXVSUHNqaU9rVFp4N1E?oc=5",
+     "published": "12/9 22:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 자격 논란 및 인사청문회 대립",
+   "summary": "경향신문은 한준호 행정안전부 장관 후보자의 학력·이력 부풀리기 논란 속에 임명 찬성 여론이 24.5%에 불과하고 반대가 53.9%에 달한다는 여론조사 결과를 전했다. 또한 고액 후원자 보좌진 채용 의혹이 불거졌으나 여당 지도부는 불법은 아니라는 판단 아래 10일 청문회를 예정대로 진행하겠다는 입장이라고 덧붙였다. 조선일보는 보좌진 채용 비리와 위장전입 의혹 등으로 조국혁신당과 여성계가 자진 사퇴를 요구하고 있으며 후보자는 의혹을 전면 부인하고 있다고 보도했다. 중앙일보는 혁신당의 자진 사퇴 촉구를, 한겨레는 각종 의혹 속 후보자의 자격 검증 문제를 다뤘으며, 두 매체는 제공된 기사 본문이 적어 제목 위주로 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "고액 후원자 아들 보좌진 채용… 혁신당·여성계도 “한준호 사퇴하라”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/10/QS4KG3FXMVECHBK3HWBEYCZ7HM/",
+     "published": "12/10 00:50"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "혁신당 “신뢰 무너진 한준호, 직 수행할 수 없어”…자진 사퇴 촉구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yeTVmY2JSU3VmLVNORm1BUU1SdzNCWnFicVdwbjF0LU5nUTBFamtLaGs1OVdFOUVBZmg0OGg2VlgwbzFINFFpNFhraHoyS0JMenZXNUVB?oc=5",
+     "published": "12/9 20:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 ‘신뢰도 나락’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZnNEVnc3Wklra0NaZTl3bVV3aVV3dTZIMDNmSXRMX0dBUzdQQkFxSGpQZEdaaWtlWmxHeC1USlVNZ2J4WjBHZkZTUUZIX2oybEhYVWJFZzNBb0liUUJPSEJPbkl0M3RuRkE?oc=5",
+     "published": "12/10 00:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 임명 찬성 24.5%뿐…강행 기류에 ‘싸늘한 여론’",
+     "url": "https://www.khan.co.kr/article/202612092105015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:05"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호, 고액후원자를 보좌진 채용 의혹…야 “매관매직 전형”",
+     "url": "https://www.khan.co.kr/article/202612092105005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 21:05"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구",
+     "url": "https://www.hankyung.com/article/2026120903737",
+     "published": "12/9 22:57"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "여야, 오늘 '한준호 난타전' 예고…임웅순 청문회도 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261209157900001",
+     "published": "12/10 05:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이번엔 '보좌진 매관매직' 의혹...한준호 측 \"전액 반환\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95Tm81SFRXVnFQdnhGRHNORFl3d0dSQnVYQUFPQVRTREp6RGVPaEFZY1BIUkV5VEVZNjZlNlFUSlN6al8yV2lPX0k4NEpibkdFdnR4V0NxNE8tenRkRGtiVU5NakxhRWFVOHVxeGRWVQ?oc=5",
+     "published": "12/9 21:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "철도 노사 잠정 합의 타결로 총파업 유보 및 정상 운행",
+   "summary": "경향신문은 전국철도노동조합과 한국철도공사(코레일)가 마라톤 협상 끝에 2026년도 임금·단체협약 잠정 합의를 도출했다고 보도했다. 이에 따라 10일 예고됐던 총파업이 유보되고 모든 열차가 정상 운행에 들어갔으며, 노조는 안전인력 충원과 승진제도 개선 등 핵심 쟁점에서 합의를 이뤘다고 설명했다. 한국경제 역시 파업을 9시간 앞두고 노사가 합의에 성공하면서 KTX, SRT, 수도권 전철이 정상 운행되어 교통대란 우려가 해소됐다고 전했다. 중앙일보와 한겨레는 노사의 본교섭 재개 및 최종 타결 소식을 보도했으며, 해당 기사들은 제공된 본문 내용이 제한되어 제목을 통해 사실관계가 확인됐다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] ‘총파업 D-1’ 철도 노사, 임금·단체협약 본교섭 재개키로",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjak1QTjZCb3kxYXZMQ1VlX3MwNU5saF9DUmFxZS1ESG1ydFBUblZhZUFSeFVXMi1fZ2pjUEhuYUQ3dlYwcjRHd0NBalR1OTdWRVlBQ1pR?oc=5",
+     "published": "12/9 20:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "철도 노사, 교섭 타결…오늘 열차 정상운행",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aRl96YVdMTEc5djhUTWVoQ2hSaXBUbTA0NXJrVjFsZlJ4N1hDczU0aVFiMUlCYm9NeTROdDQ2eDVEaVZZUmhHazlrX0F1Q2tfMnE1bDh0cWV4RjljcDU2X1d4aDA?oc=5",
+     "published": "12/10 00:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "철도 노사, 마라톤 협상 끝 잠정 합의…열차 정상 운행",
+     "url": "https://www.khan.co.kr/article/202612100507001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 05:07"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "철도 노사 막판 잠정합의…10일 예정 총파업 철회",
+     "url": "https://www.hankyung.com/article/2026121004161",
+     "published": "12/10 00:47"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+     "url": "https://www.hankyung.com/article/202612090409i",
+     "published": "12/9 23:59"
+    },
+    {
+     "outlet": "YTN",
+     "title": "철도 노사, 줄다리기 끝 잠정 합의...열차 정상운행",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YNmJtelpxX19xc1RZYVNGeF9LcjBCd1ByLW9mTUNzczhGNjhuOVdScW5Sclk4YzFlSW9WRDBONHRGc3ZrTFVqZ3Q2b1NQSTREc1pISi1pSjlMUVMxWXR3UVlScGtFcHVYbEpkNmF0TQ?oc=5",
+     "published": "12/10 03:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "철도 노사, 잠정 합의...파업 유보·열차 정상 운행",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUnNFQnpWTlR3TUNuV2s5dnFfWUUtYmNhSDJZLXBYS013TTVaSXV5SFdsa2FhVnhlcU9ob0E5bWlxS2tlYUxidjNOcGFDdWg5VUMxOGkzcF9QajNiSWprS3NNTmtJeU5DUl9XbkZ1Yw?oc=5",
+     "published": "12/10 00:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "철도 노사, 잠정 합의...파업 유보·열차 정상 운행",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSi12YTgxSjVWZ0VPNnBEeU9pakNfQTVvQUxYekZid3hkcjNralYxOU50Vk5fcXUtakRjTWIzaHZMb2tnSGVuaEQ1LWE1dEduQzhQTlBoQURJYmR0N1JJ?oc=5",
+     "published": "12/10 00:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "에스파 닝닝의 악플 대응 및 고인 추모 관련 보도",
+   "summary": "한국경제는 에스파 멤버 닝닝과 방탄소년단 RM이 미국 뉴욕 지하철에서 폭행으로 숨진 중국계 요리사 재키 량을 추모했다고 전했으며, 닝닝의 분노 표출에 응원이 쏟아진 배경을 함께 언급했다. 중앙일보는 닝닝이 남긴 거친 분노의 댓글과 관련한 이슈를 제목으로 다루었다. 다만 제공된 기사 발췌문에는 구체적인 댓글 작성 배경이나 세부적인 사실관계가 충분히 담겨 있지 않아 제목과 짤막한 보도 내용 중심으로만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“개소리 하시고 계세요”…에스파 닝닝 ‘분노의 댓글’ 무슨 일",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VRmZ3RXdVM0RIcVJQM2p0RG5nVFc1WjlkWDctZURhNWl2OWtQNGQxLXk5S2tRYllNb1RCd0c0akhNYTQ0amVISGV1cDhJUFVPNnRmdVZB?oc=5",
+     "published": "12/9 23:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"개소리하신다\"…에스파 닝닝 '분노'에 응원 쏟아진 이유",
+     "url": "https://www.hankyung.com/article/2026120903117",
+     "published": "12/9 20:45"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "이스라엘 초정통파 정당의 야권 연정 합류와 네타냐후 실각 위기",
+   "summary": "경향신문은 초정통파 유대교 정당인 토라유대주의연합(UTJ)이 가디 아이젠코트 야샤르당 대표가 이끄는 연립정부 구성에 전격 합의했다고 전했다. 이로써 아이젠코트 진영은 의회 내 54석을 확보해 베냐민 네타냐후 총리의 실각 가능성을 높였으나, 초정통파 병역 문제 등에 반발해 야샤르당 의원이 사임하는 등 내부 갈등도 발생했다고 설명했다. 네타냐후 총리는 연정 반대 시위에 동참하겠다고 밝혔다. 한국경제는 UTJ의 연정 합류 소식을 속보로 타전했고, YTN은 아이젠코트 대표가 연정 합의를 이루고 새 내각 표결을 앞두면서 네타냐후 총리의 축출과 실각이 초읽기에 들어갔다고 제목을 통해 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "이스라엘 초정통파 정당, 야권 아이젠코트 연정 참여···네타냐후 실각 눈앞",
+     "url": "https://www.khan.co.kr/article/202612092219001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/9 22:19"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 이스라엘 초정통파 정당 UTJ, 아이젠코트 연정 합류",
+     "url": "https://www.hankyung.com/article/2026120903597",
+     "published": "12/9 21:59"
+    },
+    {
+     "outlet": "YTN",
+     "title": "마지막 관문 넘은 아이젠코트...네타냐후 축출 '초읽기'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TZ3dtMlJTRjZoQWhtdlF0X20zM05yZmloQnM1V2dSa2kycVh4Qi1EZTdPVm00VzJTNlg1c2Vqakh3Y0pCMlo0cHZ3aGtzLUFwdlR0Yi1wVG1wVGotbEE?oc=5",
+     "published": "12/10 05:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이스라엘, 오늘 아이젠코트 새 내각 표결...네타냐후 실각 초읽기",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtQTlhWXFnUHl4bllyNHN0dWxDZ3YtMzFVdzY4Z3cwdzdLNFNXMnJFcUhvcDh3cEZxZUYxX3k4eEtNRzlPMFlGS3Q5NFNHNjI1WFdaRTk0aTc5VFk0OVE?oc=5",
+     "published": "12/10 03:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "아이젠코트, 초정통파 정당과 연정 합의...네타냐후 축출 '청신호'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzSmZSdTB5UTNLczNaWkVSckFBQVAxLTBoNVBRb2EwWlZ6Vm9vTHVmU3Q1WS0zVTNHZkI4Ym41aFdLaUE5aExxR1FKazRRekxrVzVCX0ZqR1pvS3R4cEE?oc=5",
+     "published": "12/10 00:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Federal Reserve Hikes Interest Rates Despite Political Pressure",
+   "summary": "NBC News reported that the Federal Reserve unanimously voted to raise interest rates for the second time this year, resisting President Donald Trump's demands for rate cuts amid persistent inflation. Fed Chairman Kevin Warsh described inflation as an unfair burden on Americans. ABC News detailed that policymakers lifted the benchmark rate by a quarter point to between 4% and 4.25%. ABC News also noted that officials signaled two additional increases in 2027.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Federal Reserve hikes interest rates for second time this year",
+     "url": "https://www.nbcnews.com/now/video/federal-reserve-hikes-interest-rates-for-second-time-this-year-274967109779",
+     "published": "Dec 9, 2:09 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+     "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+     "published": "Dec 9, 2:01 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+     "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+     "published": "Dec 9, 2:58 PM ET"
+    }
+   ],
+   "title_ko": "연준, 정치적 압박에도 기준금리 인상 단행",
+   "summary_ko": "NBC 뉴스는 연방준비제도가 지속되는 인플레이션 속에서 도널드 트럼프 대통령의 금리 인하 요구를 일축하고 올해 두 번째 기준금리 인상을 만장일치로 결정했다고 보도했습니다. 케빈 워시 연준 의장은 인플레이션이 미국 국민에게 불공정한 부담을 준다고 설명했습니다. ABC 뉴스는 정책 입안자들이 기준금리를 0.25%포인트 인상하여 4%에서 4.25% 사이로 올렸으며, 2027년에 두 차례의 추가 인상을 예고했다고 상세히 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Charges Chinese National Over Smuggling Nvidia AI Chips",
+   "summary": "NBC News reported that the Justice Department unsealed an indictment charging Shuwei Shao, an executive with ties to the Chinese military, with conspiring to divert Nvidia's advanced AI chips to China through Megaspeed. Nvidia CEO Jensen Huang previously testified that he did not believe a Megaspeed executive he had an affair with diverted chips. In follow-up coverage, NBC News reported that Megaspeed denied any relationship with Shao, stating he was never an employee.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "US Accuses Chinese CEO of Smuggling Nvidia AI Chips to China",
+     "url": "https://www.today.com/video/chinese-ceo-charged-in-nvidia-chip-smuggling-scheme-274934853611",
+     "published": "Dec 9, 7:13 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+     "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+     "published": "Dec 9, 9:05 AM ET"
+    }
+   ],
+   "title_ko": "미국, 엔비디아 AI 칩 밀수 혐의로 중국인 기소",
+   "summary_ko": "NBC 뉴스는 법무부가 중국 군부와 연계된 임원인 사오수웨이를 메가스피드를 통해 엔비디아의 첨단 AI 칩을 중국으로 유출하려 공모한 혐의로 기소했다고 보도했습니다. 앞서 젠슨 황 엔비디아 CEO는 자신과 불륜 관계였던 메가스피드 임원이 칩을 빼돌렸다고 믿지 않는다고 증언했습니다. 후속 보도에서 NBC 뉴스는 메가스피드가 사오와 어떠한 관련도 없다며 그가 자사 직원이거나 권한을 받은 적이 없다고 부인했음을 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Microsoft Calls for Safeguards on Advanced AI",
+   "summary": "CNN reported on this matter with the headline stating that Microsoft is calling for new limits on dangerous AI capabilities. However, because no article body was provided, only the headline has been confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Microsoft Calls for New Limits on Dangerous AI Capabilities",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZlpfc2lnby1qZ0F5NnBBdzd0SUoyWnB1bV9CUWpxV0Z3RVBvTkZlODAzbTYtT2M1VXFxYnFkSTBpX09xdTN0b2xSa2VzMDZsbWdmZXpUQmVvd3ZUYUhCVnBqR3lTTXRsT05jUDRpQ2FQbjd5UkluVWxsMFI2WHFIN3QtNHNoTzBROWJ5d1JOQU5oQjg?oc=5",
+     "published": "Dec 9, 7:24 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마이크로소프트, 위험한 AI 기능에 대한 새 제한 요구",
+   "summary_ko": "CNN은 마이크로소프트가 위험한 인공지능 기능에 대한 새로운 제한을 요구하고 있다는 제목으로 해당 사안을 보도했습니다. 다만 본문 내용이 제공되지 않아 제목만 확인된 기사입니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Races to Avert Looming Government Shutdown",
+   "summary": "NBC News reported that the House passed a bipartisan short-term funding bill to avoid a shutdown, while the Senate negotiated separate terms. ABC News noted the House approved funding into March by a 344-74 vote, but internal Republican friction arose as Senate Majority Leader John Thune prioritized a comprehensive megabill. Meanwhile, CNN published headlines highlighting looming deadlines and concerns from Southwest Airlines about potential travel disruptions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "House passes short-term funding bill to avert a government shutdown",
+     "url": "https://www.nbcnews.com/now/video/house-passes-short-term-funding-bill-to-avert-a-government-shutdown-274973253912",
+     "published": "Dec 9, 3:12 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Will the government shut down? What to know as funding deadline looms",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JzbmFPZHl2VDhSOGprUFJ6XzFJaTRaaXB6OGVrWTFPV2ZtRGdmTU56QjRHaTYySUpzdnAwNklBdWo3TFBlUFY5Ti16UTQ0aEJ5SDEwX3hKOFFzWVFENURPNnUwOEdLQWF0ZkVUR1ljOGRheEVVLWFfM3B0MHJhTkUtRkNSS3o1NHJoYg?oc=5",
+     "published": "Dec 9, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Critical’ to avoid government shutdown ahead of holiday travel rush, says Southwest Airlines CEO",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzdOYnJWdDU2OFJZUFc0aUNuaXV4ZHA4SG1RSHpEbWZ5Q0hoRXNlOEdBeThJalZ2aEFGa2dDSjlrdHdfM0ZGRVdQU2J6Q2pGejZ0cDZndTVHTENOYUdRc0FoNnBOemFaNWtIa1lrMVRHZm5oT3VzNFRSUFV0WmhFcTFWVV9oWnNyVTNwR1RzeWRpT3M?oc=5",
+     "published": "Dec 9, 10:11 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "House passes its funding bill as Republican tensions persist over potential shutdown",
+     "url": "https://abcnews.com/Politics/tensions-house-senate-republicans-push-government-shutdown/story?id=138786452",
+     "published": "Dec 9, 2:41 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "What to know about potential government shutdown as funding deadline approaches",
+     "url": "https://abcnews.com/Politics/potential-government-shutdown-funding-deadline-approaches/story?id=138774556",
+     "published": "Dec 9, 8:54 AM ET"
+    }
+   ],
+   "title_ko": "미 의회, 연방정부 셧다운 방지 법안 추진",
+   "summary_ko": "NBC 뉴스는 하원이 정부 셧다운을 막기 위해 초당적 단기 자금 지원 법안을 통과시켰고 상원은 별도 법안을 협상 중이라고 보도했습니다. ABC 뉴스는 하원이 찬성 344표 대 반대 74표로 3월까지의 예산안을 가결했으나, 존 튠 상원 원내대표가 단일 종합 법안 처리를 추진하면서 공화당 내 갈등이 발생했다고 전했습니다. 한편 CNN은 예산 마감 시한의 불확실성과 연말 여행 혼잡을 우려한 사우스웨스트 항공의 입장을 제목을 통해 다뤘습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Considers Legality of Third-Country Deportations",
+   "summary": "NBC News reported that the Supreme Court is examining the legality of a Trump administration policy that deported roughly 30,000 migrants to third countries. ABC News added that the legal challenge was filed by immigrant advocacy groups, highlighting a plaintiff legally permitted to work in the U.S. who was sent to the Central African Republic after being detained during an enforcement operation. CNN covered the legal dispute, though only its headline was confirmed.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court weighs policy that deports migrants to third-party countries",
+     "url": "https://www.nbcnews.com/video/supreme-court-hears-challenge-to-rapid-third-country-deportations-274958405887",
+     "published": "Dec 9, 12:45 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "CNN breaks down the immigration case before the Supreme Court",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWJVUWpGblVNZV9lTW9GcGdFS09odVIxVktVbDh2a0FpTmdiTDVSSlY5YXNpek9KZjBka0pQeDFMZzMxLU4xNGJLSTVLUk82NXZIcXpmRF9jejRkNEZhTWRuVk4tZmdsckpJakxmTTZsdHlUeVhIekplQ0ltd3RwZy11UmdORG5XaU1ha2J0bGEtSHlZMHFkRXVLU3dGUnZDN29DQ1B4Y1BHd1k?oc=5",
+     "published": "Dec 9, 11:08 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Supreme Court to hear arguments over Trump administration’s 3rd-country deportations",
+     "url": "https://abcnews.com/Politics/supreme-court-hear-arguments-trump-administrations-3rd-country/story?id=138726855",
+     "published": "Dec 9, 11:03 AM ET"
+    }
+   ],
+   "title_ko": "대법원, 트럼프 행정부의 제3국 추방 정책 심리",
+   "summary_ko": "NBC 뉴스는 이민자 약 3만 명을 제3국으로 이송한 트럼프 행정부 정책의 적법성을 대법원이 심리 중이라고 전했습니다. ABC 뉴스는 이민자 권익 단체들이 제기한 소송을 다루며, 미국 내 취업 허가를 받았음에도 단속 작전 중 체포되어 중앙아프리카공화국으로 추방된 한 원고의 사례를 조명했습니다. CNN 또한 대법원에 회부된 이번 이민 소송을 보도했으나 본문 없이 기사 제목만 확인되었습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Pediatricians Advise Early Measles Vaccines for Infants",
+   "summary": "NBC News reported that the American Academy of Pediatrics recommended that parents consider giving an early measles vaccine dose to infants aged 6 to 11 months prior to domestic travel, citing ongoing outbreaks in the country. CNN also addressed the story, though only the headline was confirmed, indicating that the pediatricians' group recommended early MMR doses for additional infants as cases rise across the nation.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Pediatricians recommend measles vaccine for some babies as young as 6 months",
+     "url": "https://www.nbcnews.com/health/health-news/babies-6-months-get-early-measles-shots-pediatricians-rcna613696",
+     "published": "Dec 9, 1:34 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "As measles cases rise in the US, pediatricians’ group recommends early MMR doses for more infants",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFJieXdyYzlzTEpiekhXTEVOTFJlMVBPczVpcXU5TkZLNEdKN2hOOEoydm9DQ25HeF90NjBCYkdUcDJoVWNpSldXNTJVYmFJWXF2LWwzekUxZ0RjTVpSQ2J3VXZRT0VFQ0J3T05pSmQ2RFgxVnBqQ3VZZWlrdFcwUUkwTnMyQTlFaTdNc3Zlcw?oc=5",
+     "published": "Dec 9, 11:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "소아과의사들, 영아 대상 조기 홍역 백신 권고",
+   "summary_ko": "NBC 뉴스는 미국소아과학회가 국내에서 지속되는 홍역 확산을 이유로 국내 여행 전 생후 6개월에서 11개월 된 영아에게 조기 홍역 백신 접종을 권고했다고 보도했습니다. CNN 역시 전국적인 홍역 환자 증가에 따라 소아과 단체가 더 많은 영아를 대상으로 조기 MMR 접종을 권장했다는 소식을 다루었으나, 기사 제목만 확인된 상태입니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Princess Diana's Dress Sets Historic Auction Record",
+   "summary": "CNN covered this event exclusively through headlines reporting that Princess Diana's famed 'revenge dress' shattered records to become the most expensive dress ever sold at auction, fetching $7.2 million. However, because no article body was provided, only the headlines have been confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmlWb09CR0dIYjQ2b3dMUHp5ZGY2MHdJM2FGRnNXV3BEeVYzNnBuazhwLXdrOU1HY2dCc0ktMHE3TVZwRVk0cXRSUVhWa19mSHZKbThLYTBnOUUtNkQtSTBBZzduSDFkekZJMUFaeUNwaVlDNmNoSHczdmZ5ZjByYmtWLTVCZUVUNWZqSEpBQTM1NEd6el9PQmhKX2dsUkg5TXdSLVpEbW9DT19ZcGx2VTVMLU9mVkNfTkw4QVZhajJLM1pSOVQ4Vm13ak5MUQ?oc=5",
+     "published": "Dec 9, 11:39 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The story behind Diana’s $7.2 million ‘revenge dress’",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0J4UnVyQWxQNS1neElvQjgyUG44dVRpUWdnUEZqclJ3QzdtUHNHZ0E2QnlLc2lnSFRpa0xpSHdTSGdWZXdLV0trNnpZWHFPVnlNdmFIdUhSN3RoOThmNVhNeHU3dy0tdEZzUF9tcDF0bUJWemc5YXNYb19oV21EcnUwVTh0VXJJSXQ3VVpVbWRBZ2RXcWtoUWkzNA?oc=5",
+     "published": "Dec 9, 1:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "다이애나 왕세자비의 드레스, 역대 경매 최고가 기록 경신",
+   "summary_ko": "CNN은 다이애나 왕세자비의 유명한 '복수의 드레스'가 720만 달러에 낙찰되며 역대 경매에서 가장 비싸게 팔린 드레스 기록을 갈아치웠다는 소식을 보도했습니다. 다만 본문 내용이 제공되지 않아 기사 제목들만 확인되었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "US and Ukrainian Leaders Clash Over War Objectives",
+   "summary": "NBC News reported that Secretary of State Marco Rubio criticized Ukrainian President Volodymyr Zelenskyy during a lengthy press conference, describing the leader's remarks as ungrateful. Meanwhile, CNN addressed the tension through a confirmed headline indicating that President Zelenskyy claimed the Trump administration does not want Ukraine to win the ongoing war, though no detailed text was available for that report.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
+     "url": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405",
+     "published": "Dec 9, 3:50 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Zelensky says Trump administration does not want Ukraine to win war",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcWVqQXQzckxQNFBBN2NyeUFwN3RSMk8wcWpjN3Q1U0hNd3M2UnVXZkw5MlZXMDNab0NpdVNJLXVlNm5pd1RRM0RtaGRMNmQ4U29jNm1Jbm9zTnItMHRUSXpvNGJDLTRIRHhkenBnSTFweHh0TzR1emtLZTdUT0gtNkpmWEF5NEF6a0E?oc=5",
+     "published": "Dec 9, 7:49 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국과 우크라이나 정상급 인사들, 전쟁 전략 두고 충돌",
+   "summary_ko": "NBC 뉴스는 마르코 루비오 국무장관이 장시간 진행된 기자회견에서 볼로디미르 젤렌스키 우크라이나 대통령의 발언을 배은망덕하다고 비판했다고 보도했습니다. 한편 CNN은 젤렌스키 대통령이 트럼프 행정부는 우크라이나가 전쟁에서 이기는 것을 바라지 않는다고 주장했다는 내용을 전했으나, 해당 보도는 본문 없이 기사 제목만 확인되었습니다."
+  }
+ ]
+}
