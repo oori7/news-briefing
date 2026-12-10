@@ -1,0 +1,329 @@
+{
+ "id": "2026-12-10-pm",
+ "date": "2026-12-10",
+ "slot": "pm",
+ "collected_at": "2026-12-10 19:31 KST",
+ "window": "12/10 06:09 ~ 12/10 19:31 KST",
+ "note": "해외: Gemini 사용 중단(실행당 요청 상한 16회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / 이번 시간대에 새 기사를 찾지 못한 언론사: 중앙일보 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한화갤러리아, 파이브가이즈 경영권 매각",
+   "summary": "한화갤러리아는 파이브가이즈의 운영사인 에프지코리아의 경영권을 사모펀드 H&Q코리아에 350억 원에 매각했다고 조선일보와 YTN 등이 전했다. 조선일보는 이번 매각이 전략적 사업 재편의 일환으로 본업인 백화점 경쟁력을 강화하기 위한 조치이며, 에프지코리아는 신규 투자금을 확보해 매장 확장에 집중할 계획이라고 보도했다. 한편 지분 9%는 유지되는 것으로 나타났다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한화갤러리아, 파이브가이즈 350억원에 매각... 지분 9%는 유지",
+     "url": "https://www.chosun.com/economy/market_trend/2026/12/10/3EH5NX6LAJCBTLSOVDXGMDZVZI/",
+     "published": "12/10 18:39"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ハンファギャラリア、ファイブガイズを350億ウォンで売却…持ち分9％は維持",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/10/QUC5LCXTWFCBVGKIU3AS6M6U3M/",
+     "published": "12/10 18:39"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한화갤러리아, '파이브가이즈' 운영사 350억 원에 매각",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mZEljTGxESVQ1WTVTdUE1eVdGZFJielFObVFHZkJGb2x5b18xSk01T3BtZW5HdXJBMkczUWY2U25RbGhnaTFtekNsNkVJR3pkbmNnRGtsbGUweDkyRVE?oc=5",
+     "published": "12/10 18:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "셀트리온, 생산·사무 업무 디지털 전환 추진",
+   "summary": "셀트리온이 생산 및 사무 업무의 디지털 전환을 추진하여 연간 2,700시간의 불필요한 근무 시간을 감축하고 업무 효율성을 극대화하는 혁신안을 발표했다고 조선일보가 전했다. 조선일보는 회사가 모바일 앱 기반의 현장 점검 시스템 도입과 인공지능 업무 전환 계획을 통해 전사적 디지털 역량을 강화하고 있으며, 사내 컨테스트를 통해 이러한 혁신안을 마련했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "セルトリオン、生産・事務業務のデジタル化推進",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/10/T4OHZ5SBEBGIHMSCPUO7U2K6VQ/",
+     "published": "12/10 18:46"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "셀트리온 “생산·사무 업무 디지털 전환 추진”",
+     "url": "https://www.chosun.com/economy/science/2026/12/10/GE3GMNDBMRRDMZJTME2WMNRQHA/",
+     "published": "12/10 18:46"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부, LG 계열사 해킹 사고 민관합동조사 착수",
+   "summary": "과학기술정보통신부가 LG에너지솔루션, LG전자, LG CNS 등 LG 계열사 3곳에서 발생한 사이버 침해 사고와 관련해 민관합동조사단을 구성하고 본격적인 조사에 착수했다고 경향신문과 연합뉴스 등이 보도했다. 언론사들에 따르면 이들 3개 회사에서 발생한 사고는 서로 관련성이 있는 것으로 파악되었으며, LG에너지솔루션은 랜섬웨어 추정 공격으로 글로벌 생산시설 가동이 일시 중지되기도 했다. 정부는 이번 사고를 중대한 사안으로 판단하고 철저히 조사해 결과를 투명하게 공개할 방침이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "과기정통부, 합조단 구성해 ‘LG 해킹 사고’ 조사 착수",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/10/RYACD7A6GJFU7KCITYHRTDWQ5A/",
+     "published": "12/10 18:43"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "科学技術情報通信部、官民合同調査団でLGハッキング調査着手",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/10/PSINTLDY6RBMDL72WLJEWRIP4A/",
+     "published": "12/10 18:43"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "정부, LG 계열사 3곳 해킹 ‘중대사고’ 판단…민관조사단 구성, 본격 조사 착수",
+     "url": "https://www.khan.co.kr/article/202612101928001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 19:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "정부, LG 계열사 해킹 조사 착수…민관합동조사단 구성",
+     "url": "https://www.yna.co.kr/view/AKR20261210188800017",
+     "published": "12/10 18:50"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추안 국회 통과",
+   "summary": "범야권이 주도한 조희대 대법원장 탄핵소추안이 국회 본회의에서 가결되어 헌정 사상 최초로 대법원장 직무가 정지되었다고 조선일보 등이 전했다. 조선일보는 로이터 등 외신을 인용해 비상계엄 관련 사건 및 사법행정권 남용 의혹이 이번 탄핵의 배경이라고 보도했으며, 국민의힘은 이를 삼권분립 붕괴와 사법부 독립 침해로 규정하고 강하게 반발했다. 조 대법원장은 탄핵소추안 의결에 유감을 표명하며 법원이 흔들림 없이 직무를 수행해 달라고 당부했고, 향후 헌법재판소의 심판을 통해 최종 파면 여부가 결정될 예정이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "로이터 “한국 첫 대법원장 탄핵, 군사정권 시절에도 부결”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/10/VD37EZOQAZFGHKZTH3IDAIOF5U/",
+     "published": "12/10 18:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국민의힘 “조희대 탄핵으로 민주주의 멈춰서...삼권분립 붕괴”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/10/CWQ6BBFDDJGHVA3LRSL4IJRNCQ/",
+     "published": "12/10 18:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "靑, 헌정 첫 대법원장 탄핵에 “헌법 절차 존중”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/10/UZVEA765LJF55AZOWJY3XTACVE/",
+     "published": "12/10 19:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조희대 대법원장 “탄핵소추안 의결 유감...법원 흔들림 없이 직무 수행해주길”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/10/536W5YE2VFEEDNMIW5W5B6AG6A/",
+     "published": "12/10 18:30"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조희대 탄핵안 가결, 대법원장 직무정지…찬성 169표",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/10/J3IIOY45CVFGPPTPFGYV5IYXFI/",
+     "published": "12/10 18:02"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "青瓦台、大法院長弾劾案可決に「憲法裁が厳正判断」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/10/OQ2JVG77T5BKFKKZO7SFATDI6Y/",
+     "published": "12/10 18:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "靑, 대법원장 탄핵안 가결에 “헌재, 엄정하게 판단하리라 믿어”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/10/MFRDMNJZGVTDMZBSMQ2TQOBZGY/",
+     "published": "12/10 18:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "国民の力「チョ・ヒデ大法院長弾劾で民主主義停止…三権分立崩壊」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/10/CNWNDLWH3BBMLGAC3JKSZBWUSQ/",
+     "published": "12/10 18:42"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 인사청문회 논란",
+   "summary": "행정안전부 장관 후보자 인사청문회에서 휴대전화 메신저 대화 포착으로 인한 외부 소통 의혹이 제기되었으며, 경찰 계급 순서와 재해복구 관련 용어 등에 대해 정확히 답변하지 못해 자질 논란이 일었다고 조선일보와 한겨레 등이 보도했다. 한겨레는 후보자의 과거 학적 관련 의혹 및 언론 보도 무마 청탁 의혹 등도 함께 제기되었다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“나 지금 상황이 어떤가요?” 한준호 휴대전화에 포착된 붉은 하트",
+     "url": "https://www.chosun.com/video_photo/2026/12/10/UUGRABPCXJE6FHXN7YW7IJJOFQ/",
+     "published": "12/10 18:14"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“순경 위는 경위, 경감…” 경찰 계급도 모르는 한준호",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/10/5WUOVGDY2BBUHNZOS27OBSJXAI/",
+     "published": "12/10 12:39"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "순경 다음이? “경위”…한준호, 경찰 계급 질문에 ‘오답’",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsVkRYQkNuRmx5UjFQV0FtZ0o0VTRHRmh0RTFGeF9LeGRMU1EydjdtVUVQWjAwdHdiNnNObTVnWGs0Y2NBS3MyckdfcTVvWFNHTjh1S2VaRXFYbGlSendVWVl4YlBOVHg3eWc?oc=5",
+     "published": "12/10 15:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "최강욱 “학교행사 같이 다녀”…한준호 학적에 그 초등학교 없다",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CT2pHWnUyd1N3dTJaZUZ2bHdRQ2s5Vk9jb05iYnZVQ25SRy1hQnNPQVZIYmQydC1NakhSUGxDZXp0c2dwcmZWbWN3TmlNWlpva0lsZEg5V3FkZFh4bERyTzlRVFB0a2Z4NWZBeVBNR21yM1F0?oc=5",
+     "published": "12/10 10:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "최승호 PD “한준호, 작년 뉴스타파 ‘김병기 비리 보도’ 무마 청탁”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fSGpJYzhkU3piWWFmVzk5S05vYkd4U3BkR1lrMHFTSzkybEJYSl8tV1U5a3ZpOGdITXFMdzVvdHlGb1J4Y213UjNHZE5NUXVka0xKc1dEaUZOZXF2OFRNU0t4MnAyMTJiUEE?oc=5",
+     "published": "12/10 15:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "정회 중 청와대 소통 의혹에…한준호 “답변 적절치 않아” 반복",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54aFFTNUF5M3FIZmJxZXZsWUdKUUdfNl9iX3ZoUEVFR1Vibk9hT2N0eXAxSTdpZGRuamhPbDJram56UWtOME44QmVxcVh1TVVaTGZ2a3ZwVUN0MlNVeTBhRDFsbXlZMlhxdkE?oc=5",
+     "published": "12/10 18:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "윤건영 “한준호, 충분한 삶인데 지나친 욕심이 위기 만들어”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50SU9sMENuNEJubzBMRks5SXNlaWdtd0ViVjA2Ym9aX2YyWnJ5RlZsQlBlQ3N4Z1NLaG5EN21iRUREbVJvMjdqVmNVMHU0aWw3OHR2WUUwXzhiTGNLM2FLcUFKMjZrNW1uTkdraEZaVlp1Wmd1?oc=5",
+     "published": "12/10 10:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국힘, 임웅순 청문회서도 조희대 탄핵·한준호 싱가포르 발언 놓고 맹공",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsVm1iYW5oSUdaQ3RYc2JFRHZPVTBIeTBISzZNU3JRYUZCcXR3SUxWeHVPbV9HUzhqYnN4bnRpbU1KbXF2UXNTMFJjX2xMYjhsek8xOFRYb3BiakstcDBTeTE2Z29ONUNsZ3NuNUxNOTczaGhO?oc=5",
+     "published": "12/10 12:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "강원 산간 지역 폭설 피해 잇따라",
+   "summary": "강원 산간 지역에 사흘 동안 내린 기록적인 폭설로 향로봉에 86.8cm의 눈이 쌓이는 등 눈폭탄이 쏟아져 도내 곳곳에서 도목과 정전 등 피해가 잇따라 발생했다고 조선일보와 YTN 등이 보도했다. 강원도는 재난안전대책본부 1단계를 가동하고 비상근무에 돌입해 제설 및 안전 조치를 시행하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "나무 쓰러지고, 향로봉 86.8㎝ 폭설…강원도 피해 잇따라",
+     "url": "https://www.chosun.com/national/regional/2026/12/10/K7TUS3TMOZG7FOASURI4K5CTZI/",
+     "published": "12/10 18:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "香炉峰86.8センチの大雪…江原道で倒木被害相次ぐ",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/10/7Z7IU75QFNBILMZJLCA7VQW35Q/",
+     "published": "12/10 18:52"
+    },
+    {
+     "outlet": "YTN",
+     "title": "강원 산지 사흘째 폭설...80cm '눈폭탄'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FandaRFJNeTJUMmNZYWhsVWRHYmpkcWExWW9seVBRSk94ZnlOdEdfek1HdnJvWVNDZmU1elJLTWNSY3lWUlZlVVpxTVNDNzlfa0lTMnczRk9BeHJwSTYwczNCRDlPY0dNb2FrcUZxTQ?oc=5",
+     "published": "12/10 12:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "강원 산지 사흘째 함박눈 '펑펑'...80cm 폭설",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNy1UWHhvTFJvck5VSGcxSkwyYmk4UlptRzVNOF83N1llbERHQWZSc1hEcGtfX0E4VHoxUWh4ZzU3V1VwNWx6WEt6azBUSjMtNUFzVGd5QlJ3R0lKNzlyaWR4dW9mcVNCN25ndjY3SQ?oc=5",
+     "published": "12/10 14:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "홍창기, KIA 타이거즈와 100억 원 FA 계약",
+   "summary": "FA 외야수 홍창기가 4년 최대 100억 원(계약금 40억 원, 연봉 40억 원, 옵션 20억 원)에 KIA 타이거즈로 이적했다고 경향신문과 조선일보 등이 전했다. 언론사들은 홍창기가 뛰어난 출루율과 볼넷 생산 능력을 갖춘 타자로서, 타선 보강을 노리던 KIA의 상위 타순 고민을 해결해 줄 것으로 평가했으며, LG에서 함께 뛰었던 오스틴 딘이 SNS를 통해 작별 인사를 건네기도 했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "「一緒に優勝できて幸せ」オースティン、100億ウォンでKIA移籍のホン・チャンギに別れ",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/10/MM3B6FX5PFGJLCB2ADOQNRXEDY/",
+     "published": "12/10 18:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"함께 우승할 수 있어서 행복했어\" 우승 복덩이 오스틴, '100억 KIA행' 홍창기에 작별 인사 \"앞으로도 응원할게, 친구야\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/10/GE3DSNRWGUZGCNBSG4ZDKZTCHA/",
+     "published": "12/10 18:42"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘출루왕’ 홍창기, LG 떠나 KIA로…4년 최대 100억원",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSVHpHODJLd1ZDSmdwRXF1Z041R3dTeENyY2FCUVRYSERYNzI0ZXhhYWhRbHV1S0xzWmVxU0dJNW1LaS13VEVLa1hFNl9lYWlUcW80X215a3ZXaXN2NU9kenFVMjI4QXc?oc=5",
+     "published": "12/10 19:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘마침내 김도영 앞에 출루머신’···홍창기 품은 KIA, 5년 만에 100억을 푸는 이유",
+     "url": "https://www.khan.co.kr/article/202612101742001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 17:42"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "에콰도르 범죄 조직 시설서 악어 발견",
+   "summary": "에콰도르 군 당국이 범죄 조직 라스 아길라스의 시설을 급습하여 고문 및 시신 처리용으로 의심되는 악어 10마리를 압수했다고 조선일보가 전했다. 조선일보는 이번 사건이 마약 밀매를 둘러싼 조직 간 다툼이 격화되는 에콰도르의 치안 부재와 잔혹해진 범죄 수법을 보여준다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "에콰도르 갱단 소굴에... 왜 악어가 필요했을까",
+     "url": "https://www.chosun.com/international/mideast-africa-latin/2026/12/10/W3SFOX3DURAWDLOC33LRANIXKY/",
+     "published": "12/10 12:43"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+   "summary": "Huang's previous testimony on the Hill was widely criticized by both parties.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
+     "published": "Dec 10, 5:11 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Is it still the party of Trump? Republican leadership challenge tests his hold on GOP",
+   "summary": "Is it still the party of Trump? Republican leadership challenge tests his hold on GOP CNN",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Is it still the party of Trump? Republican leadership challenge tests his hold on GOP",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFZSkFHcjZUb1VhWXI2dGd4Z3loQ0htZ3Z6ZU5pWnNkQk9TQ0libDhac3lzNWs2Z1hEWjhrcVlZajdnaDFlVmtNbThRVXo5c2U5cG1yVzZfaWc4VlNYSnhBak5fT2dEZ28yZGlFbmZ5LXZOTTloQW15c3Y3SFd4OXZR?oc=5",
+     "published": "Dec 10, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "‘The woman who beat Trump’: Nobel winner Navi Pillay defends global courts",
+   "summary": "Nobel Peace Prize winner Navi Pillay said Wednesday that the international legal order established after World War II, to which she has made significant contributions, will survive the serious challenges it faces today.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘The woman who beat Trump’: Nobel winner Navi Pillay defends global courts",
+     "url": "https://www.nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856",
+     "published": "Dec 10, 4:57 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  }
+ ]
+}
