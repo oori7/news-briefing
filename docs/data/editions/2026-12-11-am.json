@@ -1,0 +1,611 @@
+{
+ "id": "2026-12-11-am",
+ "date": "2026-12-11",
+ "slot": "am",
+ "collected_at": "2026-12-11 06:13 KST",
+ "window": "12/10 19:31 ~ 12/11 06:13 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국 물가 불안 지속과 증시 차별화 장세",
+   "summary": "한국경제는 미국의 11월 소비자물가지수(CPI)가 전년 대비 3.7% 상승해 예상치에 부합했으나, 근원 CPI 불안 및 AI 투자와 에너지·운송비 상승이 새로운 인플레이션 요인으로 떠올라 추가 금리 인상 가능성이 지속되고 있다고 보도했다. 이로 인해 인공지능 인프라 투자 위축과 연방준비제도의 고금리 장기화 우려가 겹치며 다우지수가 1400포인트 급락하고 기술주·금융주가 타격을 입었다고 전했다. 반면 반도체 기업들의 호실적에 힘입어 브로드컴과 마이크론이 강세를 보이며 나스닥지수는 상승 전환하는 등 업종별 차별화 흐름도 나타났다. 한편 휘발유 가격 하락으로 근원 CPI 상승세가 4개월 만에 둔화세를 보였으나 시장 반응은 미미했으며, 물가 추세 확인을 위해서는 추가 지표를 지켜봐야 한다는 분석도 함께 전했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "AI 투자 제동에 고금리까지…다우 1400P 급락 전환 [월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612113170i",
+     "published": "12/11 04:50"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환",
+     "url": "https://www.hankyung.com/article/202612113125i",
+     "published": "12/11 00:10"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "휘발유값이 끌어내린 美 소비자물가…시장은 '덤덤'",
+     "url": "https://www.hankyung.com/article/202612103092i",
+     "published": "12/10 23:30"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로",
+     "url": "https://www.hankyung.com/article/202612103107i",
+     "published": "12/10 23:29"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 美 11월 소비자물가 전년 대비 3.7%↑…예상치 부합",
+     "url": "https://www.hankyung.com/article/2026121030937",
+     "published": "12/10 22:36"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 美 11월 CPI 0.1% 하락…연율 3.7%상승",
+     "url": "https://www.hankyung.com/article/202612103087i",
+     "published": "12/10 22:33"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+     "url": "https://www.yna.co.kr/view/AKR20261211009200072",
+     "published": "12/11 06:03"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락",
+     "url": "https://www.yna.co.kr/view/AKR20261211006300072",
+     "published": "12/11 04:41"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "엔비디아 젠슨 황 중국 스캔들 파장과 AI 칩 통제 개편",
+   "summary": "연합뉴스는 엔비디아 젠슨 황 최고경영자가 중국 스파이 의혹을 받는 인물과의 불륜에 대해 \"심각한 개인적 실수였으며 안보상의 판단 착오를 보여준 일\"이라며 의회 청문회에서 사과했다고 전했다. 황 CEO는 자사 칩의 대중국 우회 유출을 막기 위해 서버 업체에 GPU를 판매하는 대신 소유권을 유지하고 사용권만 넘기는 '종단 간 규정 준수 사업 모델'을 차세대 플랫폼인 베라 루빈부터 도입하겠다고 밝혔다. 상원 정보위원회와 하워드 러트닉 상무장관 청문회가 예고된 가운데, 도널드 트럼프 미국 대통령도 사태를 예의 주시하고 있다고 덧붙였다. 한국경제는 황 CEO의 스캔들 여파로 엔비디아의 신용보증이 지연되면서 데이터센터 건설 중단 및 앤스로픽의 자금 조달에 차질이 빚어지는 등 비상이 걸렸다고 전했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "트럼프 엔비디아 투자 논란…미 고위직 주식매수 전면금지",
+     "url": "https://www.hankyung.com/article/2026121030157",
+     "published": "12/10 21:17"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"60조 투자 날아갈 판\"…젠슨 황 스캔들 불똥 튀더니 '비상'",
+     "url": "https://www.hankyung.com/article/202612102967i",
+     "published": "12/10 19:44"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "엔비디아, 해외 데이터센터 AI칩 공급 개편…소유권 갖고 통제",
+     "url": "https://www.yna.co.kr/view/AKR20261211006900091",
+     "published": "12/11 05:51"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "열흘새 세번 의회 불려나온 젠슨 황…\"불륜은 안보상 판단착오\"",
+     "url": "https://www.yna.co.kr/view/AKR20261211006600071",
+     "published": "12/11 05:20"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "앤트로픽 사장 \"우린 中간첩 불륜없어…추문보다 칩통제가 본질\"",
+     "url": "https://www.yna.co.kr/view/AKR20261211004600091",
+     "published": "12/11 04:57"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "이재명 대통령의 주식시장 조정 국면 진단",
+   "summary": "경향신문은 이재명 대통령이 유튜브 방송 '대통령의 Y'에 출연해 최근 국내 주식시장 상황에 대해 \"산이 높으면 골이 깊다고 이제 조정 국면인 것\"이라고 평가했다고 전했다. 이 대통령은 임기 말 코스피 5000 돌파를 예상했으나 주가가 너무 급격히 상승해 불안감도 느꼈다고 털어놓으며, 한국 증시가 여전히 저평가 상태라고 진단했다. 또한 지배주주의 경영권 남용, 시장 불투명성, 정부 무능, 지정학적 리스크 등을 코리아 디스카운트 요인으로 짚으며 시장 선진화가 목표라고 밝혔다. 중앙일보와 한국경제도 이 대통령이 주가가 너무 빠르게 올랐으며 현재는 조정 국면에 접어들었다고 발언한 사실을 제목 및 관련 기사를 통해 확인해 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 “주식시장 너무 급격하게 많이 올라…이제 조정 국면”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wR3hkVXIxMHoteHp6WkJDYVM0WU9OSHFPUE1Da0hnYWRWOVZLSW9NcVlPcTkwYUpwdTVMUkVMSkJhclBteEV0VHJYRFExbTNWdUF6ZHFB?oc=5",
+     "published": "12/10 20:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 ‘대통령의 Y’ 증시 질문에 \"가슴이 콱 막힌다···산 높으면 골이 깊어, 이제 조정국면인 것”",
+     "url": "https://www.khan.co.kr/article/202612102259001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 22:59"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "李대통령 \"코스피 너무 빨리 올라 불안했다…이제 조정 국면\"",
+     "url": "https://www.hankyung.com/article/2026121030377",
+     "published": "12/10 21:22"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "헌정사 최초 조희대 대법원장 탄핵소추안 가결",
+   "summary": "조선일보는 더불어민주당이 조희대 대법원장에 대한 탄핵소추안을 국회에서 가결 처리해 직무가 정지됐으며, 천대엽 대법관이 권한대행을 맡고 헌법재판소가 탄핵심판을 개시했다고 보도했다. 국민의힘은 이를 이재명 대통령 관련 보복성 방탄 탄핵이라며 거세게 반발했고, 조 대법원장은 계엄사 요청에 응하지 말라고 지시했다는 내용의 반박문을 통해 사법부 독립 침해를 우려했다고 전했다. 중앙일보는 78년 헌정사상 처음으로 대법원장 직무 정지가 이뤄진 국회 현장이 극심한 갈등을 빚었으며, 외신에서도 민주당과 사법부 사이의 갈등 고조를 집중 조명했다고 전했다. 단, 중앙일보 기사 상당수는 발췌문상 제목 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "靑만찬 사흘 뒤 국회 가결… “이재명에 의한, 이재명을 위한 탄핵”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/11/XWDVNU2JF5FW7NL5ETOXVEA22A/",
+     "published": "12/11 00:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조희대 2000자 반박문… “계엄사 요청 일체 응하지 말라 지시했다”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/11/WPQYKJUPNBCOHIKFJDYYFS63Z4/",
+     "published": "12/11 00:52"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與 161명 얼굴 땅바닥에 깔렸다…전쟁터 같던 ‘曺 탄핵의 날’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YelBWVHpaemdvSUhFQy1ldTJQNk9XdXljSXpJNm9kMWlGT2FPaTNEUXNjR0VZRmloYkJsTHZLd0NfNnZPRXFuUk5OQnVNT1FtNDlwMkh3?oc=5",
+     "published": "12/10 19:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“이재명의 민주당과 사법부 갈등 고조”…외신이 짚은 조희대 탄핵",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WcWh5alhEeFdBaVQ3QjRsRkh5TFZmSkc1TndieFQ5RDlETlRuVkpDczVxZlRTTmNLZi0yUXpBVGxjaEhxVWoteV9uT21WWlkxT21aYWNR?oc=5",
+     "published": "12/10 22:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 탄핵안 국회 통과…78년 헌정사 첫 대법원장 직무정지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GekxaWlRuUGNJS2JlQTR2UHp3c1lVdUtmeGdkc0dvbUhtNGpUNEVLWlk1VHpvVXlHVWowYi1yd0ZHLTFad3dfN3ZYZWNBTmg3LTJSQ1pR?oc=5",
+     "published": "12/10 19:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 헌재, 曺대법원장 탄핵 소추의결서 접수…심판 개시",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LMkx6SjVmbFlqSGwyci1IZHlRV2FuNU1rYS1qYlZBSEMtcTViWnh6dVdFZnNSTjdFM2lOclRTa3ZZWExxZVlOLVBrR1U3YkdnbERIN2hR?oc=5",
+     "published": "12/10 19:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 조희대 대법원장 탄핵 사건 접수…사건번호 ‘2026헌나1’",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6c0tEMkZ4TXFHZElhT1BwNEp3VUJxS3RLbXJUWGVXWlY4ZmN6bk1xQWxLWjIzajM2SmxzWUVrMXJKTi1VekFlNnFIV2RRcThpZFJYZC1POVc1RTFSTUt1bGdncXJQVjBUeURPRzZwYXBLdw?oc=5",
+     "published": "12/10 19:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0MXduR0pmTi1vdE43aDVqa3FPQTBCQm01OHkzSE9RVENnZXFVdXJSSHRNWWNnLUlMaWltNzJUQjd6OW5OcGFJYjF5SEtIVk9OaWJPTXRqSFp2RkxVT09aVDBKaGtXalh4N184NEhyYzdxVjJR?oc=5",
+     "published": "12/10 23:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행정안전부 장관 후보자 청문회 둘러싼 논란",
+   "summary": "한겨레는 한준호 행정안전부 장관 후보자가 인사청문회에서 김병기 관련 보도 무마를 시도했다는 의혹과 골수 기증 관련 허위 논란 등이 불거져 논란이 가중되었다고 제목을 통해 전했다. 중앙일보는 청문회 당일 한 후보자가 보낸 문자 메시지가 포착되며 정치권에서 진영 대결 논란으로 번졌고, 뉴스타파 PD의 보도 무마 청탁 폭로 및 온라인상에서 후보자의 발언을 풍자하는 밈이 확산되고 있다고 보도했다. 다만 이번 이슈에 제공된 기사 발췌문은 전반적으로 본문 내용이 거의 없이 기사 제목 위주로만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“나 지금 상황 어떤가요?”…청문회 날 포착된 한준호 ❤ 메시지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NVGRWVXVvOEVOQ0hIak44T0NkN3QyTW4wek16VUZwM0YwVndjR1ZhZHliYUJTMzJtdW1yaHJtYmQ3Ykg5ZXcxRXJWMDJneWtJa24tcS1B?oc=5",
+     "published": "12/10 20:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "정춘생, ‘한준호 ❤문자’ 진영대결 거론하며 “나도 반명이냐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHb1dPNzZDLXFoRU5mOXZVYmhlTmhQM3RWb2xleXBZMWNzcjhQaHdRRHQ4Z3VfMjR0UkRxX3RSZGFpQmgzZWt0QlQyU0ZRNm1idUJmNktB?oc=5",
+     "published": "12/10 22:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“한준호, 김병기 비리 보도 무마 청탁” 뉴스타파 PD 폭로",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BZVRiRERkamFtSWtWbVl0ckJBUzMtVFdrZnhydHRrQ1JHUGMwUHZ5QWIzT3lUcFgzRTNaSkkwSzRqZGI0d0Vab2FycGstVmt4STlCTFRB?oc=5",
+     "published": "12/11 00:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“난 도로교통 선진화 전문가” “난 수중세라믹 기술자”…한준호 밈 유행",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94dVJQYzVOMmtwZVhuTWJxN3VWRjBrQTlxZFJGZnpGTVRWZnVwdGdhVzZrWHNuSzVLMlBNbU1id2k3Rll1ZDdVNk1aZEk2QWtDUGU3b2RB?oc=5",
+     "published": "12/11 00:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "의혹만 더한 한준호…‘김병기 보도’ 무마 시도에 골수 기증도 거짓",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QajFTVTVadEJ0bEFFU1FYU1ZPTWxHMEtXbDdjTDlOd2Rta1lEbUNuRlRDZmUzNGdYRDNTN1BCY01sMi1RaFZiOC1IOVNVWjQ0SFEwLW04R1EyRE05MEYyTE5rUzVla1phOHc?oc=5",
+     "published": "12/10 22:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "골수 기증했다더니…한준호 “성분 헌혈이었다” 사과",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YbGstWERqZ01pcDQtekFITEtfOFAwRjBJa2JJWTkwU1RiMjRFM2lyaUNEa2tJNThFdnNZQUNlUXR2LXdXWi1NUmo5YXlsUEhNZTNqSUdxQmtnX0tMUGhoTGxTSnZlNG4zNWRLY2dmaTVQbjhF?oc=5",
+     "published": "12/10 22:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 “뉴스타파 청탁 없었다” 해명에…최승호 PD “보도되면 타격 클 거라 해” 정면 반박",
+     "url": "https://www.khan.co.kr/article/202612102148001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 21:48"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 “나 지금 상황 어떤가요”···“잘하고 계셔요❤️” 청와대 관계자와 문자",
+     "url": "https://www.khan.co.kr/article/202612102140001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 21:40"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "양경수 민주노총 위원장 사상 첫 3선 달성",
+   "summary": "경향신문은 전국민주노동조합총연맹 제12기 임원 선거 결선투표에서 양경수 후보가 당선되며 창립 이래 최초로 3선 위원장이 됐다고 보도했다. 사회적 대화 찬성파이자 NL 전국회의 지지를 받는 양 당선자는 러닝메이트인 정재범 수석부위원장, 엄미경 사무총장과 함께 내년 1월부터 3년간 민주노총을 이끌 예정이다. 양 당선자는 투쟁과 사회적 교섭을 병행해 정년 연장, 노동시간 단축 등의 요구를 관철할 방침이며 온라인 대의원대회를 소집해 경사노위 복귀 여부를 결정하겠다고 공약했다. 한국경제는 양 후보의 3연임에 반대하는 결선 상대 엄길용 후보 측의 움직임과 선거 과정의 금권 선거 논란 등을 전하며 향후 사회적 대화 복귀 가능성에 주목했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55c0RUR2hTQ1VIVzNvbzM2NTl0Smlwb1htRDlZZzgwc0hoVWZYZmJfbnZ6dy1mekhTV2pEeUZxR3lqbUtoVHF2MDU3dXJMdkpPODVGeFRB?oc=5",
+     "published": "12/10 21:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "양경수 민주노총 위원장 ‘3선’ 당선",
+     "url": "https://www.khan.co.kr/article/202612102151005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 21:51"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "양경수 민주노총 위원장 당선…사회적 대화 재추진",
+     "url": "https://www.khan.co.kr/article/202612102122001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/10 21:22"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "양경수, 민노총 첫 3선 위원장 사회적 대화 복귀 탄력 받나",
+     "url": "https://www.hankyung.com/article/2026121030841",
+     "published": "12/10 22:58"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "민주노총 위원장에 양경수…창립 이래 첫 3선 위원장 탄생",
+     "url": "https://www.hankyung.com/article/202612103029i",
+     "published": "12/10 21:07"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
+     "url": "https://www.hankyung.com/article/2026121030347",
+     "published": "12/10 21:05"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "프로야구 대형 FA 및 다년 계약 체결 잇따라",
+   "summary": "조선일보는 프로야구 외야수 홍창기가 원소속팀 LG 트윈스를 떠나 KIA 타이거즈와 4년 총액 100억 원에 FA 계약을 맺었다고 보도했다. 홍창기는 SNS 손편지를 통해 LG 팬들에게 감사와 작별 인사를 남겼다. 또한 시장 내 A급 선수들의 몸값 폭등세로 인해 과거 한화 이글스가 체결한 노시환의 307억 원, 강백호의 100억 원 장기 계약이 구자욱(308억)과 홍창기(100억)의 사례와 비교되며 가성비 높은 계약으로 재평가받고 있다고 분석했다. 아울러 키움 히어로즈 투수 하영민이 지난 7월 체결한 8년 80억 원의 비FA 다년계약 소식과 함께 3년 열애 끝에 치르는 결혼 발표 소식을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“사실 저도 ‘창기트윈스’라는 말을 참 좋아했다” 수백 번 썼다 지운 ‘100억 FA→KIA 이적’ 홍창기의 손편지…“LG에서 야구할 수 있어 정말 행복했다”",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/11/HE2TSYRTMZRGINBVGBRTON3DGA/",
+     "published": "12/11 06:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘이럴 수가’ 한화의 선견지명이었나, 구자욱 308억-홍창기 100억 보니 노시환 307억-강백호 100억 ‘탁월한 계약’이었네",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/11/MQYWMOJVGA4GMODFGAZWIYZXMQ/",
+     "published": "12/11 05:12"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ハンファに先見の明、ノ・シファン307億・カン・ベクホ100億は卓越した契約",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/11/EP7DAXBZHVFN3J3AXCZVF7DYZI/",
+     "published": "12/11 05:12"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "80억 초대형 계약 성사! 이 남자 누가 데려가나 했더니→3년 연애 끝 결혼 발표 “아내 덕에 야구 더 잘할 수 있었다”",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/11/GA3TCYRZGMZTAOJXME2TSNZVMQ/",
+     "published": "12/11 04:09"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「80億ウォンの男」ハ・ヨンミン、3年交際経て結婚…「妻のおかげで野球も上達」",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/11/XEHDBHJP6JHP7BY7YCSZD66ZLA/",
+     "published": "12/11 04:09"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "이스라엘 아이젠코트 연정 출범과 네타냐후 실각",
+   "summary": "연합뉴스는 군 참모총장 출신 가디 아이젠코트 야샤르당 대표가 이끄는 새 연립정부가 의회 신임 투표를 통과해 제15대 총리로 공식 취임했다고 보도했다. 이로써 1948년 건국 후 78년 만에 첫 미즈라히 출신 총리가 탄생했으며, 19년간 집권한 베냐민 네타냐후는 야당으로 밀려났다. 새 정부는 5개 정당이 참여한 소수 연정으로 아랍계 정당의 지지에 의존하는 태생적 한계 탓에 과거 단명했던 '무지개 연정'의 전철을 밟을 수 있다는 우려도 나온다. 아이젠코트 총리는 사법 무력화 입법 폐기와 10월 7일 참사 조사위 설치를 약속했다. 조선일보와 중앙일보 역시 아이젠코트의 총리 선출과 네타냐후의 실각 소식을 확인해 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이스라엘 신임 총리에 아이젠코트... 네타냐후 실각",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/VVDOGF2FOZB6NOUH6FYYQWIQDY/",
+     "published": "12/11 05:22"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 이스라엘 아이젠코트 연정, 신임투표 통과…네타냐후 실각",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFWVVxRDJhTHRGR1dGdjJSTHhkRXFaQlFwazhyVG1OeDV6eTgyclpqMW1jWmU5UFNSdXJFdnRyWHEtUkRpQ09wOGxERkRUU05pRy1TY1d3?oc=5",
+     "published": "12/11 05:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261211007351079",
+     "published": "12/11 06:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 '모자이크 연정' 곳곳 암초…'1년 천하' 무지개 연정 닮은꼴",
+     "url": "https://www.yna.co.kr/view/AKR20261210193400079",
+     "published": "12/11 05:42"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 '아이젠코트호' 출범…전쟁출구 찾기 시험대",
+     "url": "https://www.yna.co.kr/view/AKR20261209186400079",
+     "published": "12/11 05:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261211007300079",
+     "published": "12/11 05:35"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'19년 최장기 총리' 내려오는 네타냐후…'불사조 신화' 막내리나",
+     "url": "https://www.yna.co.kr/view/AKR20261210203300099",
+     "published": "12/11 05:29"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 이스라엘 의회, 아이젠코트 연정 인준...네타냐후 실각",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKdGxDdDVZX0V0Vzlza2NQU25Db3E0WlpFclhGMHRQdHlHc2Vhb2FzRWxKbWdQWGJQRkRId0FRWkpfdzJXVGxQQjh1SWdVZU95M2k3ZzNobzlHTWxmTFE?oc=5",
+     "published": "12/11 05:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Wall Street Stumbles After Federal Reserve Interest Rate Increase",
+   "summary": "NBC News reported that technology stocks and the broad S&P 500 slumped after the Federal Reserve delivered a quarter-point rate increase and signaled additional hikes ahead, sending the Nasdaq 100 down over 3% with Nvidia suffering heavy losses. Meanwhile, CNN headlines indicated that market declines reflected a collision of rate hike realities with artificial intelligence concerns, while Donald Trump voiced disappointment over Kevin Warsh supporting higher Federal Reserve rates.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Stocks sink after Fed hikes rates and signals more are on the way",
+     "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+     "published": "Dec 10, 1:29 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Stocks slide as rate hike reality collides with AI worries",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR?oc=5",
+     "published": "Dec 10, 12:46 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump ‘disappointed’ with Warsh’s support for hiking Fed interest rate",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTlaLU5QU3A4czZhTE1sY1ZlZndoaHItLTZoSFpldno4UUVxRjEyT20tTzJ6R2Q1Y3NfWjZreUdRNnZFZWthVmxWV0QxRGVVSHJ0QXRCQXdvaWNFdXRSMF9yRGNlYXlvNmVhQk01MkMtX05pS1locU93QlB5eElreUU5aGhuaFBy?oc=5",
+     "published": "Dec 10, 9:59 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연준의 기준금리 인상 여파로 미 증시 급락",
+   "summary_ko": "NBC 뉴스는 연방준비제도가 기준금리를 0.25%포인트 인상하고 추가 인상을 예고함에 따라 기술주와 S&P 500 지수가 급락했으며, 엔비디아가 큰 타격을 입으면서 나스닥 100 지수가 3% 넘게 하락했다고 보도했습니다. 한편 제목만 확인된 CNN 기사에 따르면, 주가 하락은 금리 인상의 현실과 인공지능 관련 우려가 맞물린 결과로 전해졌으며, 도널드 트럼프는 케빈 워시가 연준의 금리 인상을 지지한 것에 실망감을 표명했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Nvidia CEO Jensen Huang Faces Renewed Scrutiny on Capitol Hill",
+   "summary": "Based exclusively on confirmed CNN headlines, Nvidia CEO Jensen Huang returned to Capitol Hill for another congressional hearing amid heightened political and public scrutiny. In a closed-door interview, Huang adopted a markedly different tone, characterizing something as a \"serious personal mistake.\" In parallel, Donald Trump is reportedly monitoring the reactions to Huang closely, while another headline framed the executive's situation around hubris. No further article details were provided in the text.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Huang strikes a different tone in closed-door interview: ‘Serious personal mistake’",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEdfTUFmeXZZYmlFMmM2MUNQNG9ZVlpHN0pjYUh0OXZJRWlNVVVvTm12TFUwZVJkV0dKdDdnTlVIWGdYQXV4RkJ5Zzg1c2F6YjJ5ZmhQcUM1M29ob1B1OXFPWGlIaXg0ci1qbHdVUG4wUEZyR2JOLV96UQ?oc=5",
+     "published": "Dec 10, 1:45 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump keeping close tabs on reaction to Huang as CEO returns to Capitol Hill for another hearing",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KR2RUWENhWXZuNDhqNDBfYk5XdmpoWjIxNlpTdHVFODJwZ3Y0cHpsU2xNcGxQRUYza0ZOTDctQ0pSN0JXZ013MWMxRHpPNmFNaWRNNi0zN2p5NVVkb1ZjeFdxLXUwVlVPN1pQV2ZaLVhNTVIxNFdR?oc=5",
+     "published": "Dec 10, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The Odds: Huang’s Hubris",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRV8tcFNBRmo1OXhmd3NYVTBkeHNwc1RUZVlpMFFfbzR0cU5NcUdYbkJhVTRmYmZ3c1llaGlpSGIyMWdfNmowNmRNUGMxNWR5WExXQTBoMGpudGtfWnNJYVEyd3R4SENyS3A3UE9sZnhhTk1DUnp4WXA3bWx0aWEyUnBIRnRUZw?oc=5",
+     "published": "Dec 10, 9:58 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "의회에 다시 출석한 엔비디아 CEO 젠슨 황을 둘러싼 집중 검증",
+   "summary_ko": "확인된 CNN 기사 제목에 따르면, 엔비디아 CEO 젠슨 황은 높아진 정치적·대중적 검증 속에서 또 다른 청문회를 위해 의회에 다시 출석했습니다. 비공개 면담에서 황은 이전과 눈에 띄게 다른 어조를 취하며 어떤 사안을 '심각한 개인적 실수'로 규정했습니다. 동시에 도널드 트럼프는 황에 대한 반응을 면밀히 주시하고 있는 것으로 보도되었으며, 다른 제목은 경영진의 오만을 조명했습니다. 본문에는 추가 상세 정보가 포함되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Consumer Prices Decline in November While Inflation Lingers",
+   "summary": "According to confirmed headlines from CNN, United States consumer prices decreased in November, marking the first decline in five months. The network noted that tumbling gasoline prices drove this downward shift in the index. However, a related headline emphasized that despite this monthly drop, broader inflationary pressures are not dissipating. Because only headline coverage was available in the provided excerpts, no additional data or economic specifics regarding the price trends were reported.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Consumer prices fell in November for first time in five months, but inflation isn’t going away",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmdyRUMteF9IcTFDTnh0eWNXcDFNRU1lbWJ5bWhDRjMzTWFSNzA2dHJ3MnRyWnpSMGlLZTVQNWpuLWVwdGxUY0RocXFBWUl3bTAtRXBZams1bkNRY00zYkpCd0xHVi15Rk1VUjc0SFpBUlBwMkpobFlpYl9PdjgzeGFtRHZvTnM?oc=5",
+     "published": "Dec 10, 8:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Consumer prices fell in November for first time in five months as gas prices tumbled",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVXV3UHQxM1pGYnJleUJVT0E2SFJPSUVSdDJnNFpYX0ZmeXFxb0ZEZzR5QjNrNnBmV0N1bEY2eEJNd25TOXpQWnJmTDZqLUZCSTV1clppb3hBdDhBTEZxWmR5QkhlZkJtWlpNdUNOU0RPYVgxTHBBZ0pTdlVPb2hHMWNyQTJJWW9sc3BNTg?oc=5",
+     "published": "Dec 10, 8:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 11월 소비자물가 5개월 만에 하락, 지속되는 인플레이션 우려",
+   "summary_ko": "확인된 CNN 기사 제목에 따르면, 미국의 11월 소비자물가가 5개월 만에 처음으로 하락세를 나타냈습니다. 해당 방송은 휘발유 가격 급락이 이번 물가 지표 하락을 견인했다고 전했습니다. 그러나 또 다른 관련 기사 제목은 이러한 월간 하락세에도 불구하고 전반적인 인플레이션 압력이 사라지지 않고 있다고 강조했습니다. 제공된 발췌문에서는 제목만 확인되었기 때문에 가격 추이에 관한 추가 수치나 경제적 세부 사항은 보도되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Senate Advances Measures to Prevent Impending Government Shutdown",
+   "summary": "ABC News reported that Senate Majority Leader John Thune moved to avert a looming government shutdown by planning to advance a bipartisan House-passed stopgap funding bill to President Trump. Thune abandoned his broader \"megabill\" package after it stalled in the Senate, remarking, \"we play the hand we're dealt, and we're going to keep the government open.\" ABC also addressed common shutdown questions. In a confirmed headline, CNN noted the Senate prepared to vote as broader compromises languished.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Senate expected to vote to avert government shutdown as broader compromise with Democrats languishes",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LSDZQaGIySEZKQWdRVEJPcXFfaWZ5cFlCVE5xMFhNcU5jeHRxTVA4U1g4TXZwMno0NUxQOWRma2M5cXlNTk1iMDlydHdwS3dOVUhhRFBsTWpFWV84RU9aRzlDbGdsbjk5dE9tY1c2akp0V1ltb2xYdjl4dw?oc=5",
+     "published": "Dec 10, 12:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+     "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+     "published": "Dec 10, 1:33 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Top questions about looming government shutdown answered",
+     "url": "https://abcnews.com/video/138819778/",
+     "published": "Dec 10, 12:00 PM ET"
+    }
+   ],
+   "title_ko": "미 상원, 셧다운 회피를 위한 임시예산안 처리 착수",
+   "summary_ko": "ABC 뉴스는 존 튠 상원 원내대표가 하원을 통과한 초당적 임시예산안을 트럼프 대통령에게 전달할 계획을 세우며 임박한 연방정부 셧다운을 피하기 위해 움직였다고 보도했습니다. 튠 대표는 대규모 종합예산안 패키지가 상원에서 좌초되자 이를 포기하며 \"우리는 주어진 카드로 게임을 해야 하고, 정부를 계속 운영할 것\"이라고 밝혔습니다. ABC는 또한 주요 셧다운 관련 질의를 다뤘으며, CNN은 제목을 통해 폭넓은 합의가 지연되는 가운데 상원이 표결을 앞두고 있다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Controversy Surrounds Trump's Reallocation of TikTok Settlement Funds",
+   "summary": "Based entirely on confirmed headlines from CNN, the Trump administration faced sharp criticism for directing TikTok settlement money toward projects in Washington, D.C. Senator Lisa Murkowski strongly denounced the administration's financial allocation. Additionally, coverage highlighted intense emotional pushback from affected families, including a mother who lost a child and called the administration's decision \"painful.\" Beyond these reported headlines, no further factual details were provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Sen. Murkowski tears into Trump’s use of TikTok settlement funds for DC projects",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWtfOU9WcVBHcHFKSDVKdTRTQnBoWDd4V0lYM2MyUFRYdzJtSm9zck5DM0hFSFZxRTZybTBuMklIOTlMOWNDSnhpTEtEdnp4V3g5TTBpSFFKSUVxV3pUZVBGbWFSc1hobFYyUlVDTmFnY3lKRnIzZmRReUx5eWVIZU5zcUVQWjJuQzhkZUQ3cXk1bVFZalJYeDFBVEoyUGxtVjBRXzdOWnl2Z3BxdEJJQjVYWHJIT0dQZmFjQg?oc=5",
+     "published": "Dec 10, 3:02 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Parent who lost child reacts to Trump’s use of TikTok settlement money",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG4wRkhoSGtzS3Q2WWxqNWFJWmdiQl94eXI4WXp3TWZ0ZjZvamxJNEU4TjVOeXpVNXFmSENPcGN6Z21LUDNXY1lyZ21YYnpVTXlUOENZU00wMk1QRng0dVdQWVdPMy1EMmxYN2I0Skg3YWVFVHI2MlRwdmpDSkl4WTE0akJrYlNneXJMalJucDAwRU9vdUtsSGdQVGZPMFJSS3ZxZA?oc=5",
+     "published": "Dec 10, 1:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "\"That's painful\": Mother responds to Trump administration's move to fund DC projects with TikTok settlement money",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNzI4bVc5TnJzVmIyZW1oVVRDT2VnRTNhbGlLU2VRR2owMUJoWUxCdkhBY0lOTkZHTTFXV1gxYUR1Z1NBTzRoZXlYRGp1RXFDaF82bTlwZUxNc0FKRGNTeWF0RTJNRi1nWV90VkVfS29xTkdKRHY5eGszT1Y3Um1pdHZjeXhLaDR1VHg2WUxwV1NQdWNHVmNDR081cWRKNGd1NU9tcWc1MmFxOFNaaDNrdEFHMkJkTnQ2eDA3VFlyNEtLVTZIOVdwNUwtaUsxZnBBTU9maThYMmVEd2RQZk94RQ?oc=5",
+     "published": "Dec 10, 1:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "틱톡 합의금의 워싱턴 프로젝트 전용 논란과 거센 반발",
+   "summary_ko": "확인된 CNN 기사 제목에 따르면, 트럼프 행정부가 틱톡 합의금을 워싱턴 D.C. 프로젝트에 투입하기로 결정하면서 강한 비판에 직면했습니다. 리사 머코스키 상원의원은 행정부의 이러한 자금 배정을 맹비난했습니다. 아울러 아이를 잃은 유가족들의 격한 감정적 반발도 부각되었으며, 한 어머니는 행정부의 결정을 '고통스럽다'고 표현했습니다. 기사 제목 외에 추가적인 구체적 사실관계는 제공되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Luigi Mangione Ruled to Face State Murder Trial in New York",
+   "summary": "NBC News reported that a New York judge rejected Luigi Mangione's double jeopardy defense, allowing him to be prosecuted on state murder and weapons charges for the killing of UnitedHealthcare CEO Brian Thompson. His attorneys had contended that an earlier federal stalking plea barred a state trial. In an exclusive report, NBC News also revealed that Mangione was placed in a Brooklyn detention center's special housing unit after attempting to smuggle a USB flash drive from a visitor.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+     "url": "https://www.nbcnews.com/video/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopardy-argument-275028037972",
+     "published": "Dec 10, 10:18 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione placed in special housing unit after attempting to smuggle flash drive, sources say",
+     "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950",
+     "published": "Dec 10, 3:24 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+     "url": "https://www.nbcnews.com/news/us-news/judge-rejects-luigi-mangiones-bid-dismiss-state-murder-weapons-case-rcna613713",
+     "published": "Dec 10, 9:42 AM ET"
+    }
+   ],
+   "title_ko": "뉴욕 법원, 루이지 만조네 주 살인 혐의 재판 회부 결정",
+   "summary_ko": "NBC 뉴스는 뉴욕 법원 판사가 루이지 만조네 측의 이중처벌금지 주장을 기각함으로써, 유나이티드헬스케어 CEO 브라이언 톰슨 살해 사건과 관련해 주 법원에서 살인 및 무기 소지 혐의로 기소될 수 있다고 판결했다고 보도했습니다. 변호인단은 연방 스토킹 혐의에 대한 유죄 인정으로 인해 주 재판이 제한된다고 주장했습니다. 또한 NBC 뉴스는 단독 보도를 통해 만조네가 면회객으로부터 USB 메모리를 밀반입하려다 브루클린 구치소의 독방(특별수용동)으로 이송되었다고 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Federal Grand Jury Indicts Former UFC Fighters in Fight-Fixing Scheme",
+   "summary": "NBC News reported that a federal grand jury indicted several former UFC fighters and coaches, including James Krause, Darrick Minner, Jeffrey Molina, and Isaac Dulgarian, alongside two alleged illegal gambling operators. Prosecutors accused the group of rigging bouts to place fraudulent bets for profit. In a confirmed headline, CNN similarly reported that the Justice Department charged UFC fighters with accepting bribes to rig their matches.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Former UFC fighters and coach charged in fight fixing case",
+     "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
+     "published": "Dec 10, 1:42 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Justice Department charges UFC fighters with agreeing to rig their fights for bribes",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUl9BNjZQM29aV2xYeUhIMFExWmd2QzEzb1BaeTFDTkxyeWJneDFEcDJiYll1SHlvTVN6aEpnOHVBRTNYdVF4X2MxTXF5ZGwxVDB3c084LVJGVE0yTVhsZzNmQTdlZjVMM2RxOTlPODZwcXVQREVRUmhwYzdNVmNxNlZ6ZjlySWVpcVNUSExfNA?oc=5",
+     "published": "Dec 10, 2:19 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "전직 UFC 선수 및 코치진, 경기 조작 및 뇌물 수수 혐의로 기소",
+   "summary_ko": "NBC 뉴스는 연방 대배심이 제임스 크라우스, 데릭 미너, 제프리 몰리나, 아이작 둘가리안 등 전직 UFC 선수와 코치, 그리고 불법 도박 운영자 혐의를 받는 2명을 기소했다고 보도했습니다. 검찰은 이들이 부당 이득을 취하기 위해 승부를 조작하고 사기성 베팅을 한 혐의가 있다고 밝혔습니다. 확인된 기사 제목을 통해 CNN 역시 법무부가 뇌물을 받고 경기 조작에 가담한 혐의로 UFC 선수들을 기소했다고 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Gadi Eisenkot Confirmed as Prime Minister of Israel, Ending Netanyahu Era",
+   "summary": "ABC News and NBC News reported that former military chief Gadi Eisenkot, head of the Yashar party, became Israel's prime minister after the Knesset approved his coalition in a 58-50 vote, ending Benjamin Netanyahu's longtime tenure. ABC News added that crowds celebrated in Tel Aviv's Habima Square following the decision. Meanwhile, a confirmed CNN headline reported that a lawmaker heckled Eisenkot during a speech delivered prior to the decisive parliamentary confirmation vote.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote",
+     "url": "https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519",
+     "published": "Dec 10, 3:43 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Lawmaker heckles during Eisenkot's speech ahead of crucial vote on Israel's new government",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmRFY2JzdlBBZm9qeGUxQ0YzOEpMNkMxYjk5ODJMV25CZU5zMEtzRjFCSUIySWJzZlE2U3A1bjNtOTJReW9WRm55QktSWXlCRmEwaHBHOWRrR0tVU0t3QVhlZDJLUW9xbEJkYzhWY3o2ZFJaWTNGMVVVUktBenNMWEJoOGZzMlhnUnY1Q3Q2MklFNTNL?oc=5",
+     "published": "Dec 10, 10:54 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+     "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+     "published": "Dec 10, 3:56 PM ET"
+    }
+   ],
+   "title_ko": "가디 아이젠코트, 이스라엘 신임 총리 취임 및 네타냐후 퇴진",
+   "summary_ko": "ABC 뉴스와 NBC 뉴스는 야샤르당을 이끄는 전 군 참모총장 가디 아이젠코트가 크네세트에서 58대 50으로 연립정부 승인을 받으며 이스라엘의 신임 총리가 되었고, 베냐민 네타냐후의 오랜 집권을 끝냈다고 보도했습니다. ABC 뉴스는 이 결정 이후 텔아비브 하비마 광장에서 군중들이 축하 행사를 벌였다고 덧붙였습니다. 한편 제목만 확인된 CNN 보도에서는 결정적인 의회 인준 표결을 앞두고 연설하던 아이젠코트에게 한 의원이 야유를 보냈다고 전했습니다."
+  }
+ ]
+}
