@@ -1,0 +1,509 @@
+{
+ "id": "2026-12-12-am",
+ "date": "2026-12-12",
+ "slot": "am",
+ "collected_at": "2026-12-12 06:06 KST",
+ "window": "12/11 18:51 ~ 12/12 06:06 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국 무역대표의 한국 ‘중국 부품 원산지 세탁’ 비판과 표적 관세 정당화",
+   "summary": "경향신문은 제이미슨 그리어 미국 무역대표부(USTR) 대표가 기고를 통해 한국 기업들이 중국산 부품의 원산지를 세탁해 미국 경제에 피해를 준다고 비판했다고 전했다. 보도에 따르면 그리어 대표는 한국 자동차 업체들이 중국산 부품을 들여와 제품을 만든 뒤 미국으로 수출하면서 미국의 대중국 수입 통제 효과를 낮추고 자국 노동자와 기업에 손해를 끼치고 있다고 주장했다. 아울러 도널드 트럼프 대통령이 주요 교역국을 상대로 제안한 표적 관세의 정당성을 강조했으며, 미국 USTR이 최근 한국에 대한 무역법 301조 조사에서 기존 15% 관세 상한을 유지하면서도 25%까지 올릴 가능성을 열어뒀다고 설명했다. 한편 중앙일보와 YTN은 그리어 대표가 한국의 중국 부품 세탁을 지적하며 표적 관세 필요성을 제기했다는 취지로 보도했으나 구체적인 본문 없이 제목만 확인된 기사로 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "그리어 美무역대표 “한국, ‘中 부품 세탁’…美 기업에 피해 줘”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tS1BLZXo5TjZmbHZXcFVETXlsUUxVdHFNTnBkdk12cmRYLXZiNFZxSGxWV3NxTUdXaFlfRF9vd0lZTWJHOEwzWENyWW05WXh1TXotaTR3?oc=5",
+     "published": "12/11 23:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+     "url": "https://www.khan.co.kr/article/202612112136001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 21:36"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SnM4ZmVOTFZqS3BIRkMyLVdfWE83Q1Ywb0xRRS04c1l0OGVvSUZEQ1R6cmIwLUd5ejJUOVkxSkRqNlNVdTh5SEMzMFE3UHZSZW9GOU1oSHhwenZweVE?oc=5",
+     "published": "12/12 05:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "EU·중국 정상, 무역 갈등 격화 속 마이애미 회동 추진",
+   "summary": "연합뉴스는 우르줄라 폰데어라이엔 유럽연합(EU) 집행위원장과 안토니우 코스타 정상회의 상임의장이 주요 20개국 정상회의를 계기로 13일 미국 마이애미에서 시진핑 중국 국가주석과 만난다고 전했다. 연합뉴스에 따르면 이번 회동은 EU가 중국을 상대로 한 막대한 무역 적자를 바로잡기 위해 방어 대책을 발표한 직후 성사된 자리로, 무역 불균형 해소 문제가 집중 논의될 예정이다. EU는 하이브리드 차량 수입 감축 합의에 이어 화학 및 기계 등으로 수입 억제 조치를 넓히려 하고 있으나 중국은 이에 맞대응을 경고하며 갈등이 깊어지는 상황이다. 또한 EU가 러시아의 전쟁 수행을 돕는 물자 지원을 중단하라고 요구해 온 만큼 우크라이나 전쟁 관련 논의도 테이블에 오를 것으로 내다봤다. 한편 YTN은 EU와 중국 정상이 무역 갈등 속에서 13일 미국에서 회동한다는 사실을 다루었으나 본문 없이 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "EU·중국 정상, 무역 갈등 고조 속 13일 마이애미서 만난다",
+     "url": "https://www.yna.co.kr/view/AKR20261211179800098",
+     "published": "12/11 23:27"
+    },
+    {
+     "outlet": "YTN",
+     "title": "EU·중국 정상, 무역 갈등 속 13일 미국서 회동",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BQ0tfNktqdlpsdURsbjVyVG5jYnVFQ2h0dzRkbUhDZ0d4RFhFUGtQVWdKWE5vdlFBWmI1QXVpUzVKcjhvakZOVzRqNmp0NlljdG9HTm1yT1BSMGpmX09nQkJqeUJXRUk2MFlHcG04VjB5VkVGbEE?oc=5",
+     "published": "12/12 00:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "조원태 한진그룹 회장, 지분 추가 매입으로 한진칼 최대주주 탈환",
+   "summary": "경향신문은 조원태 한진그룹 회장이 지주사 한진칼 보통주 32만 5천 주를 370억 5천만 원에 추가 매입해 최대주주 지위를 되찾았다고 보도했다. 이에 따라 조 회장 측 지분율은 21.07%로 늘어 호반건설 측(20.71%)을 0.36%포인트 앞서게 되었으며, 이는 호반건설에 최대주주 자리를 내준 지 한 달 만의 역전이라고 설명했다. 경향신문은 호반건설이 단순 투자를 명분으로 내세우면서도 공정위에 기업결합을 신고하는 등 경영 참여 가능성이 제기되는 상태라고 전했다. 다만 한진그룹 측은 델타항공과 산업은행 등 우호 세력이 각각 14.90%, 10.58%의 지분을 들고 있어 경영권 안정에는 문제가 없다는 입장이라고 덧붙였다. 한편 한국경제는 조원태 회장이 한진칼 최대주주 자리를 다시 확보했다는 내용을 보도했으나 상세 내용 없이 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "조원태, 한진칼 최대주주 탈환…호반에 0.36%p 앞서",
+     "url": "https://www.khan.co.kr/article/202612111931001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 19:31"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "조원태 한진그룹 회장, 한진칼 최대주주 되찾아",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05RWFjLUVjUmQ1dWhxTVg2S1NEX2hXZ0xIY0JCQVZmUXd3SXFzb2Jjd2RKMHZQQjhuZlFZdFNPNFFrTXZUUkZNR0hsWExhWVdDeUVwWkVqYWxBZw?oc=5",
+     "published": "12/11 19:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추안 가결 이후 대립 및 파장 확산",
+   "summary": "조선일보는 국회의 조희대 대법원장 탄핵소추안 가결로 사상 초유의 대법원장 직무 정지와 함께 권한대행 체제가 가동됐다고 전했다. 조선일보에 따르면 국제법률가위원회 등 국제 단체들은 사법부 독립 훼손이라며 강하게 비판했고 법조계와 대학가에서도 거센 반발이 이어졌다. 또한 여당 의원들이 공천 등을 고려해 당론에 휩쓸렸다는 지적과 함께 변호사들의 가처분 신청 등 법적 공방이 벌어지고 있다고 덧붙였다. 국민의힘은 이에 반발해 국회 상임위 일정을 전면 보이콧하고 외신을 상대로 여론전을 펼치는 등 강경 대응에 나섰다. 한편 한겨레는 헌법재판소가 탄핵심판 주심을 지정하고 신속히 심리할 예정이라는 소식을 전했으나 구체적인 내용 없이 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한국, 사법부 탄압하는 ‘민주주의 후진국’으로 추락",
+     "url": "https://www.chosun.com/international/us/2026/12/12/LN7QKDWBVNHFDORTYKTOQVBMMA/",
+     "published": "12/12 00:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "與의원들의 민낯… 차기 공천 챙기려 사법독립 걷어찼다",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/12/NCF3P2VOZVEVXJHKAH2LP33SVA/",
+     "published": "12/12 00:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“군사정권 때도 없던 일” 번지는 탄핵 분노",
+     "url": "https://www.chosun.com/national/court_law/2026/12/12/7QWQ7L3UJNA7RJQXC53JUICCEM/",
+     "published": "12/12 00:56"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국힘, 모든 국회 상임위 일정 거부하기로… 외신기자들 만나 국제 여론전",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/12/IDUDHBC2FBHGFH6I62DPTAKJ54/",
+     "published": "12/12 00:53"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 조희대 탄핵심판 주심 지정…“신속하게 심리할 예정”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZVkxtZmQ3U3dVaUp0WEtVVnFVcEtzYS00LThIWTFHVlRqTXBkVEl1MXV5WVNwVEhvbE9oRHFHWGVWU2VOWGdzalZhM0xFaU5mLVlDUDdkd0J4NE5kelRQbVh1dWlUcV9nTC1yWTVVMjdBdw?oc=5",
+     "published": "12/11 19:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "충남대·충북대 총학 \"보복탄핵 중단해야 \" 공동 시국선언",
+     "url": "https://www.yna.co.kr/view/AKR20261211176000063",
+     "published": "12/11 21:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국민의힘, 오늘 울산서 '대법원장 탄핵 규탄대회'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16WTcxeUtXc25sVnRtbWZQZTFoc0FpZ3R3bm5CWDhPenBLQ0NMVGtXbXJHdVd5cHNvV0RFOEJRSU1kTmlzYUlsMFlyMDZCQkhLN2dhak1Fbk9KLTViV2c?oc=5",
+     "published": "12/12 00:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45Y2FYZjBfUUZ6NjFobEtZNEI1WnJJUDZwZkVLanZwOUpqaC0tdi01UlJ2ZGRwNHBYSVBEZDE5MGNSNkw1U2x0eThjbzhSb0lpTDIyZXVXdEJsZWhBaVE?oc=5",
+     "published": "12/11 20:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 후보자 거취 논란과 국정 지지율 하락",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 거짓말 논란에 휩싸이면서 범여권 내부에서도 자진 사퇴를 촉구하는 목소리가 커지고 있다고 전했다. 또한 한국갤럽 여론조사 결과 대통령 국정 지지율이 취임 후 최저치인 35%로 떨어지고 더불어민주당 지지율도 34%로 동반 하락했다고 보도했다. 조선일보는 이 같은 지지율 하락의 배경으로 대법원장 탄핵소추 사태와 함께 한 후보자의 이력 논란 등 인사 검증에 대한 부정적 여론이 반영된 결과라고 설명했다. 한편 한겨레는 부정적 여론에도 청와대 내부에 인선 강행 기류가 있다는 내용을, YTN은 대통령 지지율 최저치와 청문회 의혹 등을 다룬 보도를 전했으나 두 언론사의 발췌문은 모두 본문 세부 내용 없이 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“임명 땐 李지지율 ‘2’자 추락”… 범여권, 한준호 사퇴 목소리 커져",
+     "url": "https://www.chosun.com/politics/blue_house/2026/12/12/2UVED6KCYRCDNKMHYVSRCKCIMU/",
+     "published": "12/12 00:50"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "李대통령 지지율 35%, 취임 후 최저",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/12/BYCNJFYHA5B6TGCFDOWKIXTEQQ/",
+     "published": "12/12 00:55"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5",
+     "published": "12/11 22:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령 지지율 최저치...한준호에 대법원장 사태까지 부담 '가중'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92a0M4eDhoa0dvR0liUW9pZkZfcHI5aEFkZFpGYUk4b3pFZU96NHpkVnhYV0lxczJwNUo2Z1NNNjFJYVpRRDNpTXViTXE3d296QlZtVDJ2NG9SWGNZdEE?oc=5",
+     "published": "12/11 21:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[영상] 의혹 털지 못한 한준호 청문회...임명? 낙마?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95U1kxdVlEYkxFTEozNkpXMTNwaXFDMXRUNzVXVUd6RlVuZUJRSzRNaVJkZXZsbFlaTklncm02UEV5Qk84NUxlWkt0OVExT0x3M1lZYldLRHlsYmVqN1d6OElZRW01VlZ4SnRraUJNdVJTT0lYcmc?oc=5",
+     "published": "12/11 22:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호, 당 의원들에 사과 문자...범여권마저 \"사퇴\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXazN3WjJCakxsU0JTY2FtSUh0SW13dGpBUzVrMzF0U0cwbWtrT0dOU0dTcWY0bUNoTFVjQnVaMzcyZHoxM1cxaVM3aG5kRGhvZnA4TFN5MndaMFFKbUJiQzczMHFqbXk0d2lvaXhSWQ?oc=5",
+     "published": "12/11 21:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "가습기 살균제 사건 SK케미칼·애경 전 대표 파기환송심 무죄 선고",
+   "summary": "중앙일보와 한겨레는 가습기 살균제 참사와 관련해 기소된 SK케미칼과 애경의 전 대표들이 파기환송심 재판에서 무죄를 선고받았다고 전했다. 다만 제공된 발췌문에는 판결의 구체적인 이유나 재판부의 판단 근거 등 세부적인 사건 경과가 포함되어 있지 않으며 두 언론사 모두 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "‘가습기 살균제’ SK케미칼·애경 前대표 파기환송심서 무죄",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45V2FuamNIN25naFB4LTExMEx0QkIzZ2dscGU1VjhEckFuaUJrRHJKZ3plZ1JVSW9pQXAwMHFkd3RIRVN4TzJFQ1U2NmpVMTNGSDIxTXB3?oc=5",
+     "published": "12/11 18:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘가습기 살균제 참사’ SK케미칼·애경 전 대표, 파기환송심서 무죄",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZVJ2OVFEcE9nWlRwLUp4SG1NSzJtZ2RqMngtSTJSazdzR2xZOGhlTEd6Ni1tTWhSNlFHWndWYU91d3BnVUN2NFFyaGRtTWdWR0ZZVTRzcDN4NnF2LTRQNDIxNzF0ZWFUa0xxVmpOZHRhdw?oc=5",
+     "published": "12/11 19:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "투모로우바이투게더, 유엔총회서 아동·청소년 마음건강 지원 촉구",
+   "summary": "연합뉴스는 그룹 투모로우바이투게더(TXT)가 미국 뉴욕 유엔본부에서 열린 유니세프 80주년 기념식에 참석해 연설을 진행했다고 전했다. 연합뉴스에 따르면 멤버 수빈은 아동 지원 감소와 청소년의 정신적 부담 증가를 지적하며 기성세대가 아이들의 목소리에 행동으로 화답해야 한다고 역설했다. 이어 멤버 연준은 “세상을 바꾸기 위해 어른이 될 때까지 기다릴 필요는 없다”며 주변에 도움을 요청하는 것은 나약함이 아닌 용기라고 강조하고 지도자들의 관심을 당부했다. 이들은 특파원 간담회에서도 상호 연대와 위로의 필요성을 언급했다. 한편 조선일보는 아동의 목소리 경청과 마음건강 지원을 촉구한 연설 내용을 보도했으며 동일한 취지의 일본어 기사도 함께 게재했으나 상세한 보도 분량은 제한적이었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "유엔총회장 선 투모로우바이투게더 “세상을 바꾸기 위해 어른이 될 때까지 기다릴 필요는 없습니다”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/12/GX4HVMBA2VGTNBHH3Y6OCHHPYU/",
+     "published": "12/12 02:50"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "トゥモロー・バイ・トゥギャザー、国連で演説「世界を変えるために大人になるまで待つ必要ない」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/12/SW65OYH64RGTJLLKKW34AXKW5M/",
+     "published": "12/12 02:50"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\"",
+     "url": "https://www.yna.co.kr/view/AKR20261212005000072",
+     "published": "12/12 03:30"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프·푸틴, 연말연초 우크라이나전 한시적 휴전 합의 추진",
+   "summary": "연합뉴스는 도널드 트럼프 미국 대통령이 블라디미르 푸틴 러시아 대통령과의 통화를 통해 연말연초 두 차례 우크라이나 전쟁 휴전에 합의했다고 발표한 내용을 전했다. 합의된 기간은 12월 31일부터 1월 2일까지, 1월 6일부터 8일까지이며 각각 1,702명씩 총 3,404명의 포로를 교환하기로 했다고 설명했다. 크렘린궁 역시 트럼프 대통령의 인도주의 협력 관심에 호응해 푸틴 대통령이 휴전을 제안한 것이라 확인했다. 그러나 트럼프 대통령의 발표에 우크라이나의 공식 동의 여부는 담겨 있지 않아 실제 성사 여부는 불분명하다고 연합뉴스는 짚었다. 한편 YTN은 트럼프 대통령과 푸틴 대통령의 통화 및 휴전 합의 소식을 보도했으나 세부 본문이 없는 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261212003952071",
+     "published": "12/12 03:42"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"푸틴, 연말 연초 두차례 우크라전 휴전에 동의\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212003951071",
+     "published": "12/12 02:42"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"푸틴과 연말연초 두 차례 우크라전 휴전 합의\"",
+     "url": "https://www.yna.co.kr/view/AKR20261212003900071",
+     "published": "12/12 02:15"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"푸틴, 연말 연초 두차례 휴전 동의\"...크렘린 \"푸틴 제안\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkOWFtbC03aHpqOXM3WWVqSUVDaDU2WUhKNGw2OGF0UVpYNWJ0UXYyUTVlNV9KOWJuNFlDeTEwYmtucEVlVnJHLUZFdlVNS09yUExleE5vcHNrZWhXdmc?oc=5",
+     "published": "12/12 05:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"푸틴과 통화...러시아·우크라이나 연말 연초 연휴 휴전 합의\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5S092X3lZa0wyQ05VU0hiRldRZk5KT2x6NDllczRTZk94ZnloVzY2SHFiZjEwNkFuQWxZMmRGSGdlSUs1WG56Y3dOQVdEZnc3dkxRQlZ3a3ZvUFJKWUE?oc=5",
+     "published": "12/12 02:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Global Tech Sell-Off Amid Nvidia Scandal and AI Worries",
+   "summary": "NBC News reported that stocks dropped due to inflation, interest rate increases, and an escalating espionage controversy surrounding Nvidia. Following CEO Jensen Huang's closed-door testimony before the House Intelligence Committee, lawmakers voiced bipartisan frustration. CNN highlighted that rising interest rates triggered a worldwide tech sell-off, prompting markets to divide AI winners from losers. Furthermore, CNN covered Republican Senator Rand Paul urging a ban on congressional stock trading after purchasing Nvidia shares, while a House panel member noted, \"We don't feel better,\" regarding Huang's private testimony.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Stocks Tumble Amid Inflation, Interest Rate Hike, Nvidia Scandal",
+     "url": "https://www.today.com/video/scrutiny-into-embattled-nvidia-ceo-jensen-huang-intensifies-275092549556",
+     "published": "Dec 11, 7:21 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
+     "published": "Dec 11, 6:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
+     "published": "Dec 11, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "'We don't feel better': GOP House Intel member tells CNN about Jensen Huang's closed-door interview",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDdXQ3BBQmtBZk1GTVlwTnpiaE1fV0w5dm0xT2JQTHhvWUxQcFBtYmlXWlRfdWpYbXgyWDk0Ulh2d0ViYlpaMV9ZMk5yOEY0WG8zN212VFdJbDVsUGRtM3pEWE1qYTVRbUxZbjZiUHlFVkc4MG9xVjJ2NGhyRm1OOUpUTThIV1d6bXY5SUVuXzdkalhwMWZ1dlM2dXQ1Smc?oc=5",
+     "published": "Dec 11, 7:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The market is starting to separate the AI winners from the losers",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR?oc=5",
+     "published": "Dec 11, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Stock market sell-off extends globally as AI fears mount",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50QjY4eGR3amxNMFVnSzMwZ1F3QU9udGNJcXI5RFJycGd0RHhWbDNEeFN2WnJzTWRFWGNtdzVKVjdQYU81b0R6alNNZjdGOHZhUV9PUlFCWnVtemxMVmE0aTlsZ01xUDBjR29OeUhCaFZmRGRJ?oc=5",
+     "published": "Dec 11, 6:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jeffries vows Dems will ‘get to the bottom’ of Lutnick’s role in Nvidia scandal | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VTXViZjNsOE9rQ0plaE14Wm9DNGxFNnE4U2Fzai1LN0huRTBzT3ZlOEhta1hhVVo5WUJ2dnZJZElEWmpNbUNqMDlLN1BSTHhFY1BJLXpGVkkzeFoxLXhKeUNaVkJ1aXlHaGNJTFYtYmR0eG5iZnFOVQ?oc=5",
+     "published": "Dec 11, 12:09 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 스캔들과 AI 우려 속 글로벌 기술주 폭락",
+   "summary_ko": "NBC 뉴스는 인플레이션, 금리 인상, 그리고 엔비디아를 둘러싼 스파이 스캔들 확산으로 인해 주가가 급락했다고 보도했습니다. 젠슨 황 CEO가 하원 정보위원회 비공개 청문회에 출석한 이후 여야 의원들은 큰 불만을 표명했습니다. CNN은 금리 인상이 전 세계적인 기술주 투매를 촉발했으며 시장에서 AI 수혜주와 피해주의 구분이 시작되었다고 전했습니다. 아울러 CNN은 랜드 폴 공화당 상원의원이 스캔들 와중에 엔비디아 주식을 사들인 뒤 주식 거래 금지를 촉구한 사실과 함께 황 CEO의 증언에 대해 \"기분이 나아지지 않았다\"고 밝힌 하원 의원의 반응을 다뤘습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Massive Nutribullet Recall Over Burn and Cut Hazards",
+   "summary": "NBC News and ABC News reported the voluntary recall of more than 31 million Nutribullet 600 and 900 series blenders due to laceration and burn risks. According to ABC News, parent firm Capital Brands issued the recall through the Consumer Product Safety Commission following over 1,350 incident reports since 2012. Among these, 330 caused cuts or first- and second-degree burns to users' hands, arms, face, and body. The blenders were distributed via major retail stores across the United States and Canada, with instructions provided to identify affected units.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Millions of this popular blender were just recalled — find out if you have one",
+     "url": "https://www.nbcnews.com/select/shopping/nutribullet-recall-2026-rcna614068",
+     "published": "Dec 11, 10:35 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "More than 31 million Nutribullet blenders voluntarily recalled",
+     "url": "https://abcnews.com/GMA/Food/31-million-nutribullet-blenders-voluntarily-recalled-potential-laceration/story?id=138843010",
+     "published": "Dec 11, 10:49 AM ET"
+    }
+   ],
+   "title_ko": "화상 및 열상 위험에 따른 대규모 뉴트리불렛 리콜",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 열상 및 화상 위험으로 인해 3,100만 대 이상의 뉴트리불렛 600 및 900 시리즈 블렌더가 자발적 리콜에 들어갔다고 보도했습니다. ABC 뉴스에 따르면 모회사 캐피털 브랜즈는 2012년 이후 1,350건 이상의 사고가 접수되자 미국 소비자제품안전위원회를 통해 리콜을 발표했습니다. 이 중 330건은 소비자의 손, 팔, 얼굴, 신체에 상처나 1~2도 화상을 입힌 것으로 나타났습니다. 해당 기기는 미국과 캐나다 전역의 주요 소매점에서 판매되었으며 영향받는 제품 확인 방법도 안내되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Federal Hemp Ban Triggers Industry and Consumer Concerns",
+   "summary": "NBC News reported on a new federal ban targeting unregulated hemp and THC substances, cautioning that the move could jeopardize access for Americans who use CBD therapies for pain relief. CNN published headlines confirming that the nationwide hemp THC ban took effect and covered the severe distress of business operators, citing a hemp enterprise owner who lamented, \"We’ve about run out of hope.\" Other aspects of the policy from CNN were identified by article headlines alone, underscoring growing disruption across the industry.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Federal crackdown on hemp could threaten access to CBD products",
+     "url": "https://www.nbcnews.com/video/federal-crackdown-on-hemp-could-threaten-access-to-cbd-products-275110469831",
+     "published": "Dec 11, 11:19 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘We’ve about run out of hope’: Hemp company owner reacts to new ban",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHRtdXdIbzdaUW9iVmNraUlaNjN0NXU1WXcyUHoxQXpjb1ExeFgwVXFsdjQ1blhHYWJDNEQwenV2Z19FdlhVRl9FYVVrQ1lsU0lnV2ZKcVQyMUJSYk94UVV0WURQeUpycW9aQl9uXzd3V2NkVEY5cmpUYnNnaWRzR3dyVEhNRHh2V2RMZTdwMzhLM1ROaHNhY04xNmQyMzN6dTJfakZ3?oc=5",
+     "published": "Dec 11, 9:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nationwide hemp THC ban goes into effect",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGNGRDFqMWhIY2w2SUVoSTNpUkd1Q0FON0F4U1p4SDltME16d3FrY3ZLdWluQll2NXpXemhEVmtoTUhWOWJnMDNvYU1MWEF2RW9EaUVFRlE2Y2VFTlN3eHlDVEdoWGlnbTNYdzhZd2hYWS0tUDQxdzhVQ21sSXRDNnA0c3NGZnY3b2F0dU9tQQ?oc=5",
+     "published": "Dec 11, 11:30 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연방 정부의 햄프 규제에 따른 업계 및 소비자 우려",
+   "summary_ko": "NBC 뉴스는 규제받지 않은 햄프 및 THC 제품을 겨냥한 새로운 연방 금지 조치가 통증 완화를 위해 CBD 요법을 사용하는 미국인들의 접근성을 위협할 수 있다고 보도했습니다. CNN은 전국적인 햄프 THC 금지령이 발효되었음을 확인하는 헤드라인을 실었으며, \"희망이 거의 바닥났다\"고 한탄한 한 햄프 업체 대표의 반응을 전하며 큰 타격을 입은 업계의 목소리를 다뤘습니다. CNN의 기타 보도 내용은 제목으로만 확인되었으나 업계 전반의 불안을 보여줍니다."
+  },
+  {
+   "section": "정치",
+   "title": "Senate Advances Stopgap Measure to Avoid Shutdown",
+   "summary": "NBC News and ABC News reported that the Senate advanced a short-term spending bill to avert a looming midnight government shutdown, keeping agencies funded until March 19. According to ABC News, senators backed the procedural hurdle with a bipartisan 85-14 vote, preparing to send the House-approved measure to President Donald Trump. While the procedural motion cleared easily, scheduling the final vote required unanimous consent before the deadline. CNN also confirmed via headline that the Senate took this key step toward preventing a midnight closure.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Senate advances a short-term funding bill to avert a shutdown this weekend",
+     "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+     "published": "Dec 11, 1:04 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Senate takes key step toward averting a midnight government shutdown",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
+     "published": "Dec 11, 12:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Senate easily advances government funding in key test vote",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+     "published": "Dec 11, 2:24 PM ET"
+    }
+   ],
+   "title_ko": "미 상원, 셧다운 방지 단기 예산안 가결 절차 돌입",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 미 상원이 자정 정부 셧다운을 피하고 3월 19일까지 운영을 유지하기 위한 단기 지출 법안의 절차적 표결을 통과시켰다고 보도했습니다. ABC 뉴스에 따르면 상원의원들은 초당적인 85대 14의 표결로 하원을 통과한 법안을 진전시켰으며, 도널드 트럼프 대통령의 서명을 받기 위한 단계를 밟고 있습니다. 절차 투표는 무난히 통과되었으나 자정 마감 전에 최종 투표를 진행하려면 전원 합의가 필요한 상황입니다. CNN 역시 상원이 셧다운 방지를 위한 핵심 조치를 밟았다고 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Appeals Court Halts Pentagon Retaliation Against Sen. Mark Kelly",
+   "summary": "NBC News reported that a federal appeals court upheld an injunction barring Defense Secretary Pete Hegseth from punishing Senator Mark Kelly for advising service members to reject illegal commands. In a 2-1 decision, the court concluded that the government's argument for penalizing the Arizona Democrat was \"legally and factually unsupportable.\" CNN also covered the legal development, confirming through its report that the appellate bench ruled Hegseth cannot discipline the senator over remarks in a video with fellow retired military veterans.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
+     "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075",
+     "published": "Dec 11, 11:57 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnFwb0VNRDhoelNUVk9JcFpsUkRIeFZwaWJqY05ZSU9Ld0h5WGZKNS1RQm1LX1pXZTFMRjAtdW1uMEZiQk1pVnhvRDlmcXRIam9UZ2tUbVRQbmtfZWFQekpKcHk5WHQ2dHBRNUU3cWpLMXlQMkZhOFVJVG5EOFlBN0phNGU0alJtM1E?oc=5",
+     "published": "Dec 11, 10:58 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "항소법원, 마크 켈리 상원의원에 대한 국방부 징계 제동",
+   "summary_ko": "NBC 뉴스는 연방 항소법원이 장병들에게 불법적 명령에 불복종할 것을 촉구한 마크 켈리 상원의원에 대해 피트 헤그세스 국방장관이 보복 징계를 내리지 못하도록 한 판결을 지지했다고 보도했습니다. 항소법원은 2대 1 판결을 통해 애리조나주 민주당 상원의원을 징계하려는 정부의 입장이 \"법적·사실적으로 뒷받침될 수 없다\"고 판단했습니다. CNN 또한 군 복무 은퇴자들과 함께 촬영한 영상 발언을 이유로 헤그세스 장관이 켈리 의원을 처벌할 수 없다는 항소법원의 판결을 확인하여 전했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Deadly Shooting Reported at Milwaukee Islamic Center",
+   "summary": "ABC News reported that a shooting took place at the Milwaukee Islamic Dawah Center, leaving one individual dead and another wounded. Authorities stated that a second deceased person at the scene is believed to be the shooter, while the motive remains under investigation. The FBI Milwaukee Field Office and the ATF joined local police to assist the response. CNN confirmed the emergency operation through headlines noting police responded to potential multiple victims, with additional details verified through ABC News’s rolling live coverage.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXN5N1RhWjkzSzRhV2trcE5aNENWMkZaVThpSFdZdmhYNVdiTHZSU0JkYWRSZVZEaDlRVXBZS1BQZFg0YVctRU1HaW5ITWlLaFFRV1R3SVR3Z1pNb1U5bVlCTzlJOGxBZnM5Z1RFRWJsNVRZQS0xcG93MEZfZDJ1X0trMm56Wml6?oc=5",
+     "published": "Dec 11, 3:05 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG1aeExhZ0h4eGZWc084OFc2ZkFOSENQWklCY2MzVWRScFE3aE5relZfTldFOWhOUTM2Y2tDN2MzaG55RHdPbXpFMFBfLTJaVVBHOHlWM0JJUElUUGtwZE1nZzVsMWozekhrbV9EVlA0N25kMlI2SVB3ejg1WnJicEpkb2hxa253aXNqYmJB?oc=5",
+     "published": "Dec 11, 3:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "LIVE: Deadly shooting at Milwaukee Islamic center, mayor says",
+     "url": "https://abcnews.com/video/41463246/",
+     "published": "Dec 11, 3:59 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "1 dead, 1 hurt in Islamic center shooting, gunman also believed to be dead: Officials",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+     "published": "Dec 11, 3:45 PM ET"
+    }
+   ],
+   "title_ko": "밀워키 이슬람 센터에서 치명적인 총격 사건 발생",
+   "summary_ko": "ABC 뉴스는 밀워키 이슬람 다와 센터에서 총격 사건이 발생해 1명이 사망하고 다른 1명이 부상을 입었다고 보도했습니다. 당국은 현장에서 숨진 또 다른 인물이 총격범으로 추정된다고 밝혔으며 구체적인 범행 동기는 여전히 조사 중입니다. FBI 밀워키 지부와 주류·담배·총기류 단속국(ATF)이 현지 경찰 지원에 나섰습니다. CNN 또한 다수의 피해자가 발생했을 가능성에 대응하는 경찰 상황을 제목으로 확인 보도했으며 추가 세부 사항은 ABC 뉴스를 통해 확인되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Group Draw Revealed for 2027 FIFA Women's World Cup",
+   "summary": "NBC News reported that FIFA conducted a live broadcast from Brazil to stage the draw establishing the tournament groups for the 2027 Women's World Cup. The results placed the United States in the same group alongside Sweden, Ireland, and the Philippines. CNN confirmed the match assignments with an article headline announcing the entire tournament draw and reiterating that the American team would contend against Sweden, Ireland, and the Philippines, though additional reporting details beyond the official matchups were limited.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. to face Sweden, Ireland and the Philippines at Women’s World Cup",
+     "url": "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998",
+     "published": "Dec 11, 12:42 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US to face Sweden, Ireland and the Philippines: 2027 Women’s World Cup full draw revealed",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzJVS2o0REZtbG5tbHhBVGlnc2NIcUtyTElDa2NqZUNEZXotLTNMR2E5WVFhNDZBZUgwN0x1TFNTR1QwNUJ6NDhJbUMtbEZLNFBLUEc1TGJfM0t6Z2dVOXdjTm5aOW5ZMEJXd1h6RC10aHJUNFV3WGtkLVYxNzZuSQ?oc=5",
+     "published": "Dec 11, 12:41 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "2027 FIFA 여자 월드컵 조 추첨 결과 공개",
+   "summary_ko": "NBC 뉴스는 FIFA가 2027 여자 월드컵 본선 조를 결정하기 위해 브라질 현지에서 생중계 추첨을 진행했다고 보도했습니다. 추첨 결과 미국 대표팀은 스웨덴, 아일랜드, 필리핀과 함께 같은 조에 편성되었습니다. CNN 역시 전체 추첨 결과를 알리며 미국이 스웨덴, 아일랜드, 필리핀과 맞붙는다는 내용의 기사 제목을 확인했으나, 경기 대진 외에 제공된 추가적인 세부 정보는 제목 수준으로 제한적이었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Trump Announces Putin Agrees to Holiday Ceasefires",
+   "summary": "NBC News reported that President Donald Trump announced Russian President Vladimir Putin agreed to two brief ceasefires in Ukraine over the upcoming holiday season following a telephone discussion between the two leaders. The report observed that Putin has consistently opposed a permanent cessation of fighting as the conflict nears five full years since Russia's invasion. CNN corroborated the announcement through its headline stating that Trump said Putin agreed to two temporary holiday ceasefires, with further coverage confined to the title.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+     "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+     "published": "Dec 11, 1:23 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5",
+     "published": "Dec 11, 12:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 푸틴의 우크라이나 휴일 휴전 합의 발표",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 블라디미르 푸틴 러시아 대통령과의 통화 후, 러시아 측이 연말연시 기간 우크라이나에서 두 차례의 단기 휴전에 동의했다고 발표한 내용을 보도했습니다. 해당 보도는 러시아의 전면 침공 이후 전쟁이 5년 가까이 지속되는 동안 푸틴이 영구 휴전 요구를 거부해 왔음을 덧붙였습니다. CNN도 푸틴이 두 차례의 임시 휴전에 합의했다는 트럼프의 발언을 제목을 통해 확인했으나 추가 정보는 확인되지 않았습니다."
+  }
+ ]
+}
