@@ -1,0 +1,620 @@
+{
+ "id": "2026-12-11-pm",
+ "date": "2026-12-11",
+ "slot": "pm",
+ "collected_at": "2026-12-11 18:51 KST",
+ "window": "12/11 06:13 ~ 12/11 18:51 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "AI 자금난 우려 및 외국인 순매도에 코스피 5% 급락과 사이드카 발동",
+   "summary": "중앙일보는 긴축 우려와 AI 자금난이 겹치면서 코스피가 5.4% 급락해 5064로 마감했으며 매도 사이드카가 발동되었다고 보도했다. 경향신문은 11일 코스피가 전 거래일보다 286.78포인트 내린 5064.31에 마감했고 개장 직후 코스피200 선물이 급락해 매도 사이드카가 발동됐다고 전했다. 하락 원인에 대해 경향신문은 영국 AI 기업 엔스케일의 미국 데이터센터 공사 중단 소식 등으로 외국인이 7거래일 연속 매도세를 이어가며 하루 동안 약 2조 6900억 원을 순매도했기 때문이라고 설명했다. 이에 따라 삼성전자가 5.89%, SK하이닉스가 8.12% 떨어지는 등 반도체주가 큰 타격을 입었으며 코스닥 지수도 3.53% 내린 707.88로 거래를 마쳤다. 한편 한국경제는 외국인이 3조 원 넘게 매도하면서 5000선이 위태로워졌다는 소식을 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 코스피 급락에 매도 사이드카 발동",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yb3VCMDRWZGdqVUJZZlVZR0Z1M3VIMDNVQnE0V0xpcFVpTlh5NkY2NGpqbGU0ZVd5bi1FLUgzSWhqd1lNVzQwSkZMeTFmUnNtY2VsQnp3?oc=5",
+     "published": "12/11 09:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "긴축 우려에 AI 자금난 겹쳐…코스피 5% 급락, 5000선 위태",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1menc5SE43RElnMU05QmFjZlJKS2FPUlRwemp6eVltTmZfSFZldS1MUXBJVDVIZVlqUXZIQzZBcHI4RHlQb0prcUtDdFZvTFN3a3BwVDF3?oc=5",
+     "published": "12/11 16:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 또 ‘검은 금요일’…코스피, 5.4% 급락한 5064 마감",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UU2VZbGYzUDJyN2tyUmxEa1g1ZkdVbFRqdmVlbmFIMGxyaW9mZlZPU2NTYzliTnViWmZmRTV5clU2cDNjR2lTS2JqWkRwbDNhckFyZFd3?oc=5",
+     "published": "12/11 15:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "코스피 ‘검은 금요일’···5% 급락해 5000선 ‘위태’",
+     "url": "https://www.khan.co.kr/article/202612111547001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 15:47"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "3조 넘게 던진 외국인…5천피 또 위태",
+     "url": "https://www.hankyung.com/article/2026121151051",
+     "published": "12/11 17:41"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 장중 매도 사이드카...반도체주 급락세",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DalVka2RWX3ZTLTIwaUVneFdvT2tBWHNvZFJkeU4xS3otN0thYmZoOVkzNWhqeWxrY1VfRTR4dmJ6RjdhclcybE9LS3NjN2RROFdQeXhUR3lhcURrb0ZGR1pxZDdWMlg1UUtTYUs2cw?oc=5",
+     "published": "12/11 09:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피 5.4% 급락에 5,100선 붕괴...외국인 2.6조 매도",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TGRocmdkUWNtazVBSGpnTGt3VmJwajlOUTI4LU5aQnIxRTVQMG9PcFBrczJlUXpFcDBwaGw0NmlfdExQX2ZXTms2bWs3MUQzWS01UDVBN1hNWEtEQVE?oc=5",
+     "published": "12/11 16:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGbGVMOEI2aEt5SVhGTlg5bkUtSlZDTDg1SjNEQ25lX2JMTV9sMy1YaXFJVmxidDRLR3FSLVdlU2RTd1dfUC0wN1NIbEsxdGhKem5xeDBOQXNUWmdmR1E?oc=5",
+     "published": "12/11 18:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부, 국제유가·환율 하락 반영해 석유 최고가격 L당 60원 인하",
+   "summary": "조선일보는 산업통상자원부가 12일부터 휘발유, 경유, 등유의 최고가격을 리터당 60원씩 인하하여 휘발유 1724원, 경유 1713원, 등유 1320원으로 가격 상한을 설정했다고 전했다. 조선일보는 이번 조치가 취약계층의 유류비와 난방비 부담 완화를 목적으로 하며 적용 기간을 2주로 단축하고 수출 허용 한도를 확대했다고 보도했다. 경향신문은 약 6개월 만에 시행된 이번 인하가 국제유가 및 원·달러 환율 하락을 반영한 것으로 지난 3월 제도 시행 당시 가격으로 돌아간 것이라고 전했다. 경향신문은 또한 중동 상황 등에 대응하기 위해 적용 기간을 기존 4주에서 2주로 단축했고, 휘발유 수출 허용 한도는 110%, 경유는 120%로 확대됐다고 덧붙였다. 더불어 유가 하락기에 국내 가격 반영을 늦춘다는 제도적 비판도 함께 소개했다. 한국경제는 12일부터 기름값이 싸진다는 소식을 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "석유 최고가격 6개월 만에 인하… 휘발유·경유·등유 L당 60원씩",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/11/R5AMMHIE4RAZTBFGTOATEPVXGY/",
+     "published": "12/11 18:06"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "石油最高価格、6カ月ぶり引き下げ…3油種1リットル60ウォン下げ",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/11/ZYTZBBSCQNCOVA4FDPY3URKUIU/",
+     "published": "12/11 18:06"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "석유 최고가격 60원 인하… 휘발유 1724원·경유 1713원",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/11/GMYDQYZVGU2DOM3BMQ4TANRZHE/",
+     "published": "12/11 18:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "석유 최고가격 6개월 만에 인하…휘발유·경유·등유 ℓ당 60원씩",
+     "url": "https://www.khan.co.kr/article/202612111800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 18:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "12일부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
+     "url": "https://www.hankyung.com/article/2026121151981",
+     "published": "12/11 18:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[사설] 비상상황 아닌데도 또 연장한 석유 최고가격제",
+     "url": "https://www.hankyung.com/article/2026121151491",
+     "published": "12/11 17:44"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+     "url": "https://www.yna.co.kr/view/AKR20261211137100003",
+     "published": "12/11 18:00"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "조원태 한진그룹 회장, 지분 추가 매입으로 한진칼 최대주주 복귀",
+   "summary": "조선일보는 조원태 한진그룹 회장이 장외 매수를 통해 한진칼 지분을 추가로 사들이며 지분율을 21.07%로 올려 최대주주 자리를 탈환했다고 보도했다. 조선일보에 따르면 조 회장은 호반그룹에 최대주주 자리를 넘겨준 지 약 한 달 만에 지위를 되찾았으며, 호반그룹과의 지분율 격차는 0.3%포인트이지만 우호 지분 합계가 46%를 넘기 때문에 경영권 변동 가능성은 낮은 상황이다. 연합뉴스 역시 조원태 회장이 그룹 지주사인 한진칼 지분을 추가로 확보하면서 호반 측을 0.36%포인트 차이로 제치고 다시 최대주주 지위를 회복했다고 전했다. 이번 지분 추가 확보는 조 회장이 호반그룹에 잠시 내주었던 지주사 최대주주 자리를 되찾으며 경영권을 강력하게 방어하겠다는 의지를 보인 조치로 평가받고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/11/GNRTKNBTGYZWKYTGGEYGEMDEMY/",
+     "published": "12/11 18:04"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "チョ・ウォンテ韓進会長、韓進KAL最大株主に復帰",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/11/SYY2VVWOCVDRBMJPIZBUI27FCQ/",
+     "published": "12/11 18:04"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조원태 회장, 한진칼 최대주주로 복귀",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/11/ERWPQX73TZDLLI76G7CQQNLO4U/",
+     "published": "12/11 17:50"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "チョ・ウォンテ会長、韓進KAL最大株主に復帰…1カ月ぶり",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/11/WPUCRBYCJ5BJTGIFGYLTYGF544/",
+     "published": "12/11 17:50"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+     "url": "https://www.yna.co.kr/view/AKR20261211163900003",
+     "published": "12/11 18:19"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추 가결에 대학가 비판 및 법원 반응",
+   "summary": "조선일보는 조희대 대법원장에 대한 국회의 탄핵소추안 가결 이후 대학가와 법원 내부에서 큰 파장이 일어나고 있다고 보도했다. 조선일보에 따르면 고려대학교 학생들을 비롯한 주요 대학가에서는 삼권분립 훼손과 사법부 독립성 저해를 우려하는 대자보와 규탄 성명이 잇따르고 있다. 정치권에서는 한동훈 의원이 이를 재판 불복에 따른 보복성 탄핵이라고 비판한 반면, 김형연 의원은 선거 개입 의혹을 제시하며 맞섰다. 법원 내부에서는 미국 출장 중이던 노경필 법원행정처장이 급히 귀국해 대법 권한대행 체제 수습에 나섰으며, 전국법관대표회의는 오는 21일 임시회의를 열어 탄핵소추에 관한 공식 유감 표명과 대응책을 논의할 계획이라고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "고려대 학생들 ‘대법원장 탄핵 비판’ 대자보 10여장…손글씨 반성문까지",
+     "url": "https://www.chosun.com/national/national_general/2026/12/11/RPA6U7OBJRFMHHLCFSL6MAS5WI/",
+     "published": "12/11 18:26"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "김형연 “민주당, 李 무죄면 조희대 탄핵 안했을 것”…한동훈 “그게 본질”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/11/CV5X5LIGR5A7LDAUEEKZXDRYQA/",
+     "published": "12/11 18:25"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "전국법관대표회의, 21일 임시회의...曺 탄핵소추 유감 표명할 듯",
+     "url": "https://www.chosun.com/national/court_law/2026/12/11/AZKANJQIGZG4VHF7VFHDBZKAUI/",
+     "published": "12/11 18:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "대학가 ‘曺 탄핵’ 규탄 성명 잇따라... “법관에 목줄, 삼권분립 붕괴”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/11/53AJYIRMHRHHXN43YK4W6GUKNQ/",
+     "published": "12/11 11:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "급귀국한 노경필 법원행정처장...‘헌법 넥타이' 매고 출근",
+     "url": "https://www.chosun.com/national/court_law/2026/12/11/LHQGQEKMM5CQBIVWYX4TUH4QJE/",
+     "published": "12/11 09:59"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 탄핵심판 주심은 누가…헌재소장 출근길 묵묵부답",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42MWdlSWNnQkNtT2FPN2dVOEF4QnB3anFOdVp1bERGS1dYQ0dBMFFzTmlISllQLUI1R2tSUFBra3hiU25lUGtRQ0tRd05wdUloaVBkTnpB?oc=5",
+     "published": "12/11 09:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, ‘2026헌나1’ 조희대 탄핵심판 개시",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1eWtaa2NEVE94MEFPazNrazhQbk5FMVFhSF95MUJ6NFluekZLMVlHVjd4Z3c1MWROMFRNRU9LQUxKa3hUcG9aTU9ZcGYwUmw1T0kyVWkwdVBramxXdXNVNWlqZlFFbTBiMXo4eWYxdmt1QQ?oc=5",
+     "published": "12/11 16:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]전국법관대표회의 21일 임시회의 추가 소집…조희대 탄핵 가결 입장 논의",
+     "url": "https://www.khan.co.kr/article/202612111805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 18:05"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "학력·이력 논란 한준호 행안부 장관 후보자, 여권·시민단체 사퇴 압박",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 학력 및 이력 논란에 대해 더불어민주당 의원들에게 사과 문자를 발송하며 책임 있게 소명하겠다는 뜻을 밝히고 정면 돌파 의지를 나타냈다고 전했다. 그러나 중앙일보는 인사청문회 이후 청와대의 고민이 깊어진 가운데 갤럽 조사에서 후보자 부적합 의견이 적합의 3배에 달했으며 범여권과 시민단체인 참여연대까지 사퇴를 촉구하고 있다고 보도했다. 한겨레는 조국혁신당과 진보당 등 범여권 정당들이 \"이재명 정부에 부담주지 말고 사퇴하라\"는 공식 입장을 내놓는 등 신뢰 상실을 이유로 한 후보자의 자진 사퇴를 강하게 요구하고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한준호, 與의원들에 사과 문자... “책임있게 소명” 정면돌파 의지",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/11/7H3C7AQZTZBIZFDMBFI7CW4KGQ/",
+     "published": "12/11 17:24"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李지지율 35% 취임 후 최저…한준호 ‘부적합’, ‘적합’의 3배 [갤럽]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xU0hVNC1meEdub3d5Z0t4bW1FVkl2a1dmMTl6bU1NNl9DTTVYX1hvVjhoeWY1S1JYVkRzZzc0bkFfWDUzcGRNenlyWG5OLUFFalkxZi1R?oc=5",
+     "published": "12/11 10:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한준호 청문회 뒤 고민 커진 靑…범여권·참여연대도 사퇴 촉구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GQzYxSGlrMlR5NlVzTmc3bEQtMzJ2RWVOVmVLZGNlS1hhWmMxcm9pbjkzSDQ5b1JVZUk5T0tMYjhna1VheVE1eGZ2UTRiTXBKb3JXcWRR?oc=5",
+     "published": "12/11 14:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "범여권도 한준호 사퇴 요구…혁신당 이어 진보당 “신뢰 상실”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fRHNrdE5TVkw0aGFpWjVGUDR0eGFHNldkcVRZQk1jX1BsU2xmS1ljSVJpZzZjQ1ZFcXNLTFRkLW1PMWVaOGFuSFNqdlV3OWRabVVMY3BUOE9veXZaYlVPSGo1MGVER2Rsc21xR2RkNTVoQTk0?oc=5",
+     "published": "12/11 11:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "혁신당 “한준호, 이재명 정부에 부담주지 말고 사퇴하라” 공식입장",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wTm4xNjF5dUUwUG9IZENMbzUtMTVLWE9mNGgyc1R6cHhleTlxdmU4a0ZNYVVuNUF3cE9HRzBtY3lSLUlkSzJDMXdRcWRydV9QTmppRmtWM3B2WVRkdzEzTkNkM1Q3RUV0RnQzbkxGb2VUeTJf?oc=5",
+     "published": "12/11 16:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호, 돌파 의지?…민주 의원들에 “책임 있게 소명” 문자",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWi13NHpxMmtMSlc3TzZxbkVST2ZXc01vT1FybVMxajZuNkNiUWFlaTJYWWVtS2VPVnpIS29BYVIyVVptSTVlb1BSclJ6VjY2UHFpbkxQTVhKRFQ5WFR5T2QxUlJlNHF4amJJS21sSWV3NVQ4?oc=5",
+     "published": "12/11 17:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "경실련 “한준호, 스스로 거취 정리해야…청탁 의혹엔 조사 임해야”",
+     "url": "https://www.khan.co.kr/article/202612111653001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 16:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "혁신당·진보당 ‘한준호 자진사퇴’ 공식 촉구…청문보고서 채택 고민 깊어진 민주당",
+     "url": "https://www.khan.co.kr/article/202612111612001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 16:12"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울 약수역 사거리 승용차 인도 돌진 사고…2명 사망·1명 부상",
+   "summary": "조선일보는 서울 중구 약수역 인근에서 60대 남성이 운전하던 승용차가 인도로 돌진해 보행자 2명이 숨지고 1명이 다쳤으며, 운전자는 음주 상태가 아니었고 급발진을 주장하고 있다고 보도했다. 경향신문은 11일 오후 2시 20분경 약수역 3번 출구 인근에서 60대 운전자 A씨의 차량이 급가속하며 70대 여성에게 골절상을 입힌 뒤, 인도에 있던 50대 남성과 60대 여성을 잇따라 치어 2명이 사망했다고 상세히 전했다. 차량은 이후 도로로 나와 승용차 및 화물차와 연속 충돌한 뒤 멈춰 섰다. 중앙일보와 한겨레, YTN 역시 차량 돌진으로 2명이 사망했으며 60대 운전자가 급발진을 주장하고 있다는 소식을 전했다. 경찰은 A씨를 치사 혐의로 입건해 조사 중이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울 약수역 사거리서 車 인도 돌진... 4차례 충돌, 보행자 2명 숨져",
+     "url": "https://www.chosun.com/national/national_general/2026/12/11/MTO3UTH36FBN3MAK7ABXMQCKD4/",
+     "published": "12/11 16:26"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "약수역 사거리서 차량 돌진, 2명 사망…60대 운전자 “급발진” 주장",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sakxDMHkyT2FocWF3MF9LZDM2R09OcktQRmtyRjc5amc3UkFqcERjSUZ6NXVScmFPV19Gd1RIMTZXTUN3VWEtamdEX1BPblBhLUM1WEFn?oc=5",
+     "published": "12/11 16:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "약수역서 승용차 돌진해 2명 사망…60대 운전자는 급발진 주장",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNDdmdUhtUUlxX1dFZTJ2ekVQa2tGQzlSTWp0Rk1EYm9KVElCQW4zVm1uR2pzTDliOGRPVXRYTWh2aVZRbGl2RVdKNkE2UVAwdVY4TEpTWUtPV1JaUjVqX2tNQTlKczhXemk5cVk3eDdiZw?oc=5",
+     "published": "12/11 17:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "서울 약수역사거리서 승용차 돌진…50·60대 보행자 2명 사망",
+     "url": "https://www.khan.co.kr/article/202612111610001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 16:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 약수역 사거리 승용차 돌진...보행자 2명 심정지",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55bm04NU54dlBPbk5DdU1XUFowMlFmeG5zNTRBSTlEYTNyalQ1SkpYWk5jQzRGeGVpWWNQSWFZRlc2cDZ0UXJ2R3lRQXIxOEM0SVVkM3dCV04ydVJnZFE?oc=5",
+     "published": "12/11 15:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 약수역 사거리 승용차 돌진...보행자 1명 사망·1명 심정지",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhcFhrUmMxRGdMRVlqR1RmbHFYSzQwZXhLbTFCOWl4X3BQUGtoWmtXRWVwVkdlU0oyTkhlSUhtS001V1RkbjdXNTFZNEtMWTlBMTR5X1BPNS00S2FTUXc?oc=5",
+     "published": "12/11 15:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "약수역 사거리 승용차 돌진...2명 사망·1명 골절상",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aEoxWkI1WXl4YWJzYkkxY2JkMGJiUTJoN3J3ZGlHOUFrMTh3aU1uTmJVa2F1a2k4Z2ZFMEFmNHZXVnhkTWFOV2t6a2ViSkRKTlZYTnJISTRwcjRiNnhZTm1JLWdIT2NqazA0SWg1Yw?oc=5",
+     "published": "12/11 16:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "약수역 사거리 돌진 사고로 3명 사상...급발진 주장",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VLVhodFV1NFpGa19iQ0txd1JyTnNVTm9jLTBfS1pDSGw1VFUtV1BLSGtMN2hYS09CLTBSXzdoRUJvU3k4cmNJZHNudlIwdjZUWmxtSW5kNVU2MGNCc0E?oc=5",
+     "published": "12/11 18:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "'아메리칸 파이'·'빈센트' 부른 미국 싱어송라이터 돈 맥클린 별세",
+   "summary": "조선일보는 '아메리칸 파이'와 '빈센트'로 유명한 싱어송라이터 돈 맥클린이 81세의 나이로 캘리포니아에서 심장질환 합병증으로 사망했다고 보도했다. 경향신문은 고인이 1971년 발표한 대표곡 '아메리칸 파이'가 빌보드 차트 1위를 차지하는 등 오랜 기간 사랑받았으며 2023년 윤석열 전 대통령이 미국 백악관 방문 당시 직접 부른 곡으로도 유명하다고 설명했다. 또한 경향신문은 고인이 생전 AP통신과의 인터뷰에서 \"나는 밥 딜런 같은 천재가 아니라 발명가\"라고 언급했던 발언과 함께 매니저 커트 웹스터의 추모 성명을 전했다. 중앙일보와 한겨레 역시 세계적인 명곡을 남긴 돈 맥클린의 별세 소식을 비중 있게 다루며 추모 뜻을 함께 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘빈센트’ 돈 맥클린 별세… 반 고흐 곁으로 떠나다",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/11/G5TDSZRSMU3TMMZXGJSTMNRYME/",
+     "published": "12/11 07:30"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘아메리칸 파이’ 싱어송라이터 돈 매클레인 별세…81세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uR2NwejRCSXJ2OGpxOEcwb2pqVm9MWDdaRVZ2RGJVYWxMRkZrZGdZVGRtVUR1T2N2Yklib2dVcGJMY1Y5RTF1YkFLQ21BY1FMMk9jcVZR?oc=5",
+     "published": "12/11 10:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "윤석열이 바이든 앞에서 열창한 ‘아메리칸 파이’…원곡자 돈 매클린 별세",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Bd3UzZ3A3YTMxZ0FaZWdVQzBoZzJIWjZKSlNRZXZ5dG5sWW5zWXZiR1lRVy1CNnlUNzdkSGsxUUlpODRaQ2VQZ05jU1hJUFRxZUlTa2NJZlgyLVdERDNNLXBrVUQ?oc=5",
+     "published": "12/11 16:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘스타리 스타리 나이트~’의 돈 매클레인 별세···향년 81세",
+     "url": "https://www.khan.co.kr/article/202612111537001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 15:37"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "이스라엘 네타냐후 19년 집권 종식…아이젠코트 신임 총리 취임",
+   "summary": "한겨레는 가디 아이젠코트가 이스라엘의 새 총리로 취임하면서 19년간 집권했던 베냐민 네타냐후 전 총리의 시대가 막을 내렸으며 국제사회가 네타냐후의 퇴진을 환영하고 있다고 보도했다. 경향신문은 10일 야샤르당 대표인 아이젠코트 총리가 취임 연설에서 잘못된 것을 바로잡고 상처를 치유하는 국정 쇄신과 통합을 최우선 과제로 꼽았다고 전했다. 경향신문은 새 정부가 미국과의 전략적 동맹 강화 및 아랍 이웃국들과의 관계 개선 등 외교적 변화를 모색할 것으로 보이지만 이념이 다른 정당들이 모인 연립정부 특성상 내분이 발생할 수 있다고 분석했다. YTN 또한 아이젠코트 연립정부가 출범함에 따라 네타냐후가 실각했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "이스라엘 새 총리 아이젠코트…네타냐후 19년 집권 막내려",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc3UzMmpCSU5hN2wybF9oLTZGX2RGbElWeldJMHM2ckM1SFZYVTJpeFVOblpMTzNKMHdXVng0VEh2RUtwM1NZSGI4eW00SVJ6NmNoZ0tXY2drWW9Ec19SQUVYZjNUWGZXNUN1a3k5cnJucUk?oc=5",
+     "published": "12/11 16:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“‘가자의 도살자’가 물러났다” 네타냐후 퇴진에 국제사회 일제히 환영",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWFVfSnZoUWtmSTN2U3dwMnU5aS1JV3I2aGFzU29qdW9DbHpfQzJSVGJBQ180RklQRmw5SnVHcDFON1JudWlQd3JpaklUN1BOZ0ZOV0RYN3AtMG15Z0htR1FLdURBV2w5XzNHMm9NTV9QcnpRenJkOUZWRkJvU1AyVDNB?oc=5",
+     "published": "12/11 14:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘19년 최장기 총리’ 네타냐후 실각 후 ‘아이젠코트호’의 과제는···“이스라엘 복구”",
+     "url": "https://www.khan.co.kr/article/202612111545011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/11 15:45"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이스라엘, 아이젠코트 연립정부 출범...네타냐후 실각",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zSFNncDdmZ3dVZllzazBmMjJpbjA5SUR1aEtROEEybXBGX2xVQTFWVTZ2Vy1ncnZKRUtFNWFVUFVIbXJqNnp5X0dnZEVXMEV6ZWN6QUoxTHc1aE1nTXc?oc=5",
+     "published": "12/11 08:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Nvidia CEO Jensen Huang Faces Scrutiny from Lawmakers",
+   "summary": "Following closed-door testimony before the House Intelligence Committee, Nvidia CEO Jensen Huang faced bipartisan backlash, with lawmakers characterizing the fallout as a counterintelligence catastrophe. Representative Jason Crow stated, \"The more we dig into and look into this, the more questions there are.\" CNN reported that one Democratic lawmaker accused the Trump administration of ignoring the scandal. Furthermore, a Republican representative called for Huang's removal, while Nvidia's stock fell as President Trump hedged his support.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘Counterintelligence catastrophe’: Jensen Huang criticized by lawmakers after latest testimony",
+     "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005",
+     "published": "Dec 10, 10:19 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Dem who questioned Jensen Huang: Trump admin is not taking Nvidia scandal seriously",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOEN1aTJHcU5xbHlNRE9yWF9wNWlaZXBINWlhY3hleEZ5NVcwaDVSX3FuUmx5NHZPcmxKNHM4VDBCWWRtSjBUX2pVSW9mdWJYSG5WQnI4SmdTRXRvUDZkdzdVR3NQRXR1YUdYRU5CZlJhODI4eUJxMzYzc0JGWnZCazBaTlJBbGp0eDlGZmdNTHMtdDZKbDBZWXpYWkpTOUdJOU81b0NMNWlPZXpXMTB5bFItV3ByRVlsQU1zN1gwbmc0d0lDRC1PRS1qZzlkdFJjci11N1djZzM4MDZoNHFaU2RzUQ?oc=5",
+     "published": "Dec 10, 5:55 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "GOP Rep Wants Huang Out; Trump Hedges on Support; Nvidia Shares Fall",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU9VX08xRVBYaFhYZE95R3lrNG1fZjZQT3BCdk1ESW1Dd3dDckMzRHdTRF9VdWhQcTViNzk4SjlKLWZFNjZNUzJ2WlIwZzZjTkd0Mk8xM014UHJwZXZjTzA1dmJPelliTXJnclhWd3BtRjU1aVFreFNBd0NvZi1BQkRIN1UxTS1kUnQxcHZJaEVweWhNT0daeDRoMFlYOW1rZUxJSw?oc=5",
+     "published": "Dec 10, 8:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Lawmaker Who Grilled Huang: “Nothing in There Made Me Feel Better”",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM3hNd3dzNDdFVktBVkZlczBJUnZ3ZVo0MVhNZk4wYU1rSG1xUnREWXl3Ykl4bHczdjQ5WDQ2alJuaTFMM281RWpmSXBsRGlTUU5uLUdVTGFSQWNkUENBdWJWUVBwNUlYSGdXeE9KakZvaXZXRllTQnIwQ19kenZKVG1LY3VDMXIybUg3aDdhT2JZSFRfRUZWblFhVFcxTTlfMWhkdHFNQQ?oc=5",
+     "published": "Dec 10, 9:36 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 CEO 젠슨 황, 의회의 강도 높은 조사에 직면",
+   "summary_ko": "하원 정보위원회 비공개 청문회 증언 이후, 젠슨 황 엔비디아 CEO는 의원들로부터 여야를 막론한 거센 비판을 받았으며 의원들은 이 사태를 방첩 파국이라 표현했습니다. 제이슨 크로우 의원은 \"이 사안을 더 파헤치고 들여다볼수록 의문만 더 늘어나고 있다\"고 밝혔습니다. CNN은 한 민주당 의원이 트럼프 행정부가 엔비디아 스캔들을 경시하고 있다고 지적했다고 보도했습니다. 또한 한 공화당 의원이 황 CEO의 사퇴를 요구하는 가운데, 트럼프 대통령이 지지 여부를 유보하면서 엔비디아 주가가 하락했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Federal Hemp THC Ban Threatens Industry and Small Businesses",
+   "summary": "Coverage from CNN highlights the severe disruption facing small businesses due to a new federal hemp THC ban. Only headlines were available for this issue. According to CNN's reports, business owners express deep alarm that the federal prohibition could lead to an extinction-level event for the entire industry. The reporting also illustrates how small business operators feel suddenly criminalized under the federal ban, describing the regulatory shift as turning legitimate business owners into felons overnight.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Business owners worry new hemp ban is ‘extinction level event’ for their industry",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTVzZ3dtN2JlSGtORGhmU01Wek5ndmZCaHg1d0c2MURuaWlDbWhLbHFPenZ2Rnl4YUJVT2lYd3IzUTZjdFNBc3JkOGVQNGNJb2lUWUd0aTJoYm95aWh4NlRDcEV5ZDBNdE1yOUFkZnhLQTlJT0N5SjZYTFlpa0I2Y2ttUE1YMHdfSmRWSEp6dllZZHg5RzhCWFpuc3dlcy1RTmlLdVRndF9qcFlmVmhsRTQzWHRsTlZmS29nOGxjWlpVVjc0X2RDQzd6anBYNDNGV3YzcnY3RQ?oc=5",
+     "published": "Dec 10, 7:07 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Overnight, you’re a felon.’ Federal hemp THC ban upends small businesses",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTBoUzV6Qk1OTkFMejJHYWM3T3R1dVZtbU1FYkxEbTJyUkxEWGRKa0R3VWs4YUlNbWtEd1ZJRXV6SnNGVEVuNUZQVENTY21EZG9rYkx0ZVRQbDR5SDV6VkozeUR0d1VWMXRqazJiX0dzNm5Oek5GTWNkTUR0UEtZeFNB?oc=5",
+     "published": "Dec 10, 6:10 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연방 햄프 THC 금지법, 관련 산업 및 소상공인 위협",
+   "summary_ko": "CNN 보도에 따르면 새로운 연방 햄프 THC 금지 조치로 인해 소상공인들이 심각한 혼란에 직면해 있습니다. 해당 이슈는 기사 제목만 확인된 상태입니다. 보도에 따르면 사업주들은 연방 금지령이 업계 전체에 사멸 수준의 위기를 불러올 수 있다며 깊은 우려를 표명하고 있습니다. 또한 이번 규제 변화로 인해 정당한 사업주들이 하루아침에 범죄자로 몰리게 되었다며 소상공인들이 겪는 커다란 충격을 다루고 있습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Congress and Tech Leaders Push for AI Oversight",
+   "summary": "Tech executives and government officials recently gathered to discuss strategies for keeping artificial intelligence under human control, according to ABC News. Former White House cyber official and Atalanta CEO Anjana Rajan discussed the key outcomes of these talks and outlined future steps for AI regulation. Meanwhile, CNN reported on legislative efforts in Congress, highlighting Representative Lori Trahan's push for her AI liability bill and her call for lawmakers to \"get off the sidelines\" to establish proper oversight.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Rep. Trahan on her AI liability legislation: Congress needs to ‘get off the sidelines’",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBubHBKTEYxcFJmdW5iNXJvTTJxVUEyNEdFS1Q2M0U1aGpscFJsVDBkT2d6cF8yQ0tjZUVfOWkyUUdBMTFYM3NMTnp1TUFFVi0zaGg3THk3QnlXY2pYODVESzJPYkstNEFuS0s1SmUzVlU?oc=5",
+     "published": "Dec 10, 9:11 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Tech and government leaders meet on keeping AI under human control",
+     "url": "https://abcnews.com/video/138828893/",
+     "published": "Dec 10, 7:01 PM ET"
+    }
+   ],
+   "title_ko": "미 의회와 테크 리더들, AI 감독 강화 추진",
+   "summary_ko": "ABC 뉴스에 따르면 인공지능을 인간의 통제 하에 두기 위한 방안을 논의하고자 기술 기업 및 정부 지도자들이 모였습니다. 전 백악관 사이버 담당 공무원이자 아탈란타 CEO인 안자나 라잔은 이번 논의의 결과와 향후 AI 감독을 위한 다음 단계 조치를 공유했습니다. 한편 CNN은 하원의 입법 노력을 보도하며, 로리 트라한 의원이 자신의 AI 책임 법안을 추진하면서 적절한 감독 체계를 구축하기 위해 의회가 \"방관자 자세에서 벗어나야 한다\"고 촉구했다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "House Votes to Rebuke Trump Over Military Action in Iran",
+   "summary": "CNN reports that the House of Representatives voted to rebuke President Donald Trump's military actions in Iran, with four Republican lawmakers joining Democrats in supporting the measure. Although Trump and Democratic leaders managed to temporarily postpone a broader confrontation regarding both the war in Iran and a potential government shutdown, news reports emphasize that a full political reckoning remains inevitable. Information for this issue is drawn primarily from news headlines.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump and Democrats put off a reckoning over the Iran war and a government shutdown, but it’s still coming",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmxNbDZqYVlwa0IyY1BCZVl6ZG5tbTZuWVNWUzNGRjd6T3hoYlZ5LW9OZ0dFaFIxWUVQNkVfMFJac2Rfb2dLYkxvZVRQYkk2UjdRX2d5WkxlbFZkOF9Gd3pJaEwzQmU3VGZMWWF4a2pQN19Ea0ZNeUc5R3g2OGxITkxfUzFXWHo4?oc=5",
+     "published": "Dec 11, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ?oc=5",
+     "published": "Dec 10, 6:09 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 하원, 트럼프의 이란 군사 행동 규탄안 의결",
+   "summary_ko": "CNN 보도에 따르면 미국 하원은 도널드 트럼프 대통령의 이란 내 군사 행동을 비판하는 안건을 의결했으며, 4명의 공화당 의원이 민주당에 가세하여 찬성표를 던졌습니다. 비록 트럼프 대통령과 민주당 지도부가 이란 전쟁 및 정부 셧다운을 둘러싼 정면충돌을 임시로 미루었으나, 정치적 정산은 여전히 피할 수 없다고 언론은 강조하고 있습니다. 본 이슈는 주로 기사 제목을 바탕으로 작성되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Early Positioning Begins for Future Presidential Contenders",
+   "summary": "NBC News reports that the 2028 Democratic presidential primary may feature prominent male governors, including Josh Shapiro, Wes Moore, and JB Pritzker, who are striving to shape the party's agenda. On the Republican side, ABC News reports that Secretary of State Marco Rubio is positioning for a potential 2027 presidential campaign. Although Rubio publicly denies plans to step down, sources reveal staff are rescheduling diplomatic trips and preparing high-profile speeches highlighting his foreign policy record.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The 2028 Democratic field could be dominated by men: From the Politics Desk",
+     "url": "https://www.nbcnews.com/politics/politics-news/2028-democratic-field-dominated-men-politics-desk-rcna613946",
+     "published": "Dec 10, 5:00 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources",
+     "url": "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341",
+     "published": "Dec 10, 8:04 PM ET"
+    }
+   ],
+   "title_ko": "차기 대선 주자들의 초기 정치적 움직임 본격화",
+   "summary_ko": "NBC 뉴스는 2028년 민주당 대선 경선이 당의 아젠다를 주도하려는 조쉬 샤피로, 웨스 무어, JB 프리츠커 등 남성 주지사들에 의해 주도될 수 있다고 보도했습니다. 공화당 측에서는 마르코 루비오 국무장관이 2027년 대선 출마를 염두에 두고 움직이고 있다고 ABC 뉴스가 전했습니다. 루비오 장관은 사임 계획을 공개적으로 부인하고 있으나, 관계자들에 따르면 참모들이 외교 일정 조율과 성과를 강조하는 대형 연설을 준비 중인 것으로 알려졌습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Cyberattacks Disrupt State Unemployment Websites",
+   "summary": "NBC News reports that widespread cyberattacks have targeted state unemployment websites, preventing Americans from filing benefits claims just before the holiday season. Reporter Brian Cheung stated that thousands of individuals are feared to have had their sensitive personal information compromised in the breaches. The report also highlights that additional network intrusions were recently uncovered at the Department of Defense and corporate giant Nestle, pointing to broader digital security concerns across sectors.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "State unemployment sites hacked",
+     "url": "https://www.nbcnews.com/nightly-news/video/state-unemployment-sites-hacked-275069509997",
+     "published": "Dec 10, 7:10 PM ET"
+    }
+   ],
+   "title_ko": "사이버 공격으로 주 정부 실업수당 웹사이트 마비",
+   "summary_ko": "NBC 뉴스에 따르면 광범위한 사이버 공격이 주 정부 실업수당 웹사이트를 타격하여 연휴 직전 미국인들의 수당 신청을 막고 있습니다. 브라이언 청 기자는 이번 해킹으로 수천 명의 민감한 개인정보가 유출되었을 가능성이 우려된다고 전했습니다. 아울러 국방부와 글로벌 기업 네슬레에서도 추가적인 시스템 침입 정황이 새로 드러나 여러 분야에 걸친 디지털 보안 우려가 커지고 있다고 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "'American Pie' Singer Don McLean Dies at 81",
+   "summary": "Both NBC News and CNN report the death of iconic singer-songwriter Don McLean at the age of 81. NBC News correspondent Anne Thompson highlighted his legacy, noting that his hit song \"American Pie\" was cherished by generations of music fans worldwide. The coverage also highlighted his induction into the Songwriters Hall of Fame, recognizing his enduring contribution to American music history. Only concise details and headlines were provided regarding his passing.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Singer-songwriter Don McLean dies at 81",
+     "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
+     "published": "Dec 10, 8:15 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘American Pie’ singer Don McLean has died at 81",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VZG1SMHVHbjg1bllwMHNoREdiT3pfTzAyYl9SZ1kwMEdxb2VWMVlMRzBGVWM2eWFkRHFEUzhsVldhMS02QkJGZ1pTTF9TYi1Cc2N2aVYtdTFMTzluUXZmWm9KQ01CRlNPeWxkU3V3?oc=5",
+     "published": "Dec 10, 4:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "'아메리칸 파이' 가수 돈 맥클린, 향년 81세로 별세",
+   "summary_ko": "NBC 뉴스와 CNN은 상징적인 싱어송라이터 돈 맥클린이 향년 81세로 사망했다고 보도했습니다. NBC 뉴스의 앤 톰슨 기자는 그의 대표곡 \"American Pie\"가 수세대 음악 팬들의 사랑을 받았다고 밝히며 그의 업적을 조명했습니다. 또한 보도는 미국 음악사에 기여한 공로로 그가 송라이터 명예의 전당에 헌액되었음을 지적했습니다. 그의 타계에 대해서는 간략한 세부사항과 제목 정보가 확인되었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Benjamin Netanyahu Ousted as Israeli Prime Minister",
+   "summary": "NBC News and CNN report that Israel's longest-serving prime minister, Benjamin Netanyahu, has been voted out of office and ousted from power. Former military general Gadi Eisenkot has assumed leadership as Israel's new prime minister, prompting celebrations across the country. NBC's Matt Bradley covered the official transition, while CNN highlighted the global implications of Eisenkot taking power and questioned what lies ahead for Netanyahu as a new government establishes control.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Netanyahu voted out as Israel’s Prime Minister",
+     "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+     "published": "Dec 10, 7:19 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Benjamin Netanyahu: What comes next for Israel’s longest-serving leader?",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmN4M21wdVhJU0hoRFlmVTVTcXRoS2s0cGNpZlNwZ2lsOXlSNnZEUFNwbEVyYUF2Y3JheFpkSG9SMXpRcm8yZTRXVlZfeXJTdV81enVJVFZrMU14RlJHQzg4NVROR290OEVZQlpweU5MdmRFQ1ZhaEQ5M1VURW16MkdrWURBNUpiclhR?oc=5",
+     "published": "Dec 10, 7:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Gadi Eisenkot is Israel’s prime minister. Here’s what it means for the US and the world",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNemo5LXI0VGFWSURLLVNxa0FEdnhqaFRtOTkwRVZGbndrSjFWNFNkLUN4b1E4SHgzak00QWllZG5Rd2lZVmYzT3k1dURreVJuYTNZSjRSdEVodEFxdDdEZ0dlTDlfOGNUNkh3SW81Z1doRmpyUVhiemtiWjRCNEpGRE12WXRhN25fTjVZSm5tVkVtNkJhTFJ6ell4WHpTN3dBbUltaA?oc=5",
+     "published": "Dec 10, 4:49 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israelis celebrate after Eisenkot government takes power",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWVVZnFXUmVYdHZKbW8xZi1zTk14RGhGaEhUQ3huRmJUZlZKQjM1OFo5UV9wQXphRnVVb3JwV0RZTEZFemxkd1hibHRhU1ZrcGR5SFhnbllYM1dnaVZRdVQ2MWJaSTNJS3QtZXRVQWhkUnd1bjZVSGR6SkN5d19lUktiQ2VsSmFoNHRN?oc=5",
+     "published": "Dec 10, 4:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Eisenkot ousts Benjamin Netanyahu, Israel’s longest serving prime minister",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDlVdllrUEhfX3liMVJNbkpDM2piNzczTWdnU1A3ZU1HQlRnRGdmOXh6d21tSnBaTjQ4WkZSdk1NdjBuLVpEQjVPNEpYeDBfdVBod2ppX3ExVGZldDVleTNVR1ZyX005dmRkbXBBOTA2OGZnT3VKcnVMRHo0NndxX2pHTENMWXZ4TlZMUVBveklCLVZ3VWpJRV9iNkY2STNfQnZDdjEzVVZXcDdvWWdsaS12MHVFenM?oc=5",
+     "published": "Dec 10, 5:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Netanyahu ousted as Israel’s prime minister",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYl85NEY4LWVqeTAtNzZWOWIxSWdKNXAxWWpsSnNHSkZmeFVZaUJrNEMzd3BRTER2b0hzWDJ6by1zeksxMmxwX3NodTZ4djRtRUF0SWdWcURsODBXSmhVMXRIVk9scDdyWVBpSEJSTkN6TkFGZDJERTlKVW9mWjRNYw?oc=5",
+     "published": "Dec 10, 9:07 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "벤야민 네타냐후 이스라엘 총리 해임",
+   "summary_ko": "NBC 뉴스와 CNN은 이스라엘 최장수 총리인 벤야민 네타냐후가 투표를 통해 퇴출당했다고 보도했습니다. 전 군 장성 출신인 가디 아이젠코트가 이스라엘의 신임 총리로 취임하면서 이스라엘 전역에서 축하 행사가 이어졌습니다. NBC의 매트 브래들리 기자는 공식 정권 교체 소식을 전했으며, CNN은 아이젠코트 정부 출범이 미국과 세계에 미칠 영향 및 네타냐후의 향후 행보에 주목했습니다."
+  }
+ ]
+}
