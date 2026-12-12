@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-13-am",
+ "date": "2026-12-13",
+ "slot": "am",
+ "collected_at": "2026-12-13 05:59 KST",
+ "window": "12/12 18:25 ~ 12/13 05:59 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "트럼프·시진핑 G20 회동 및 미·중 무역 갈등 담판",
+   "summary": "조선일보는 도널드 트럼프 미국 대통령이 G20 정상회의 마지막 날인 15일 마이애미에서 시진핑 중국 국가주석과 만찬 회동을 하며, 무역 휴전 연장 및 AI 반도체·희토류 규제 등 핵심 현안을 논의할 가능성을 전했다. 연합뉴스는 백악관 발표를 인용해 이번 만찬이 지난 APEC 오찬에 대한 답례 성격이며, 양 정상이 상호주의적 경제 관계 기조를 설정하겠지만 \"별도의 발표가 있을 것으로 예상하고 있지는 않다\"라는 백악관의 설명을 전했다. 아울러 미 당국자를 인용해 대중 수출통제는 미국 국내 문제로 협상 대상이 아니라고 덧붙였다. YTN은 무역 장벽을 두고 두 정상이 G20에서 담판을 벌인다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "トランプ米大統領、G20最終日に習主席と夕食会…貿易休戦延長協議か",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/13/WBBJKP2H7NERFKD2SJPZOP7FMM/",
+     "published": "12/13 01:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "트럼프, G20 마지막날 시진핑과 만찬… 무역휴전 연장 논의 가능성",
+     "url": "https://www.chosun.com/international/international_general/2026/12/13/G4YGIOJSHBQWMMRUGM2WMYLBGA/",
+     "published": "12/13 01:47"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213000551071",
+     "published": "12/13 03:11"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261213000500071",
+     "published": "12/13 01:31"
+    },
+    {
+     "outlet": "YTN",
+     "title": "거꾸로 된 무역 장벽...시진핑·트럼프 G20 담판",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03QmYwVWxkMFhSTVRWcHh1WmZ3RDJSWUFEbFcyYlZ1cHItRXJRUGpUODBkclAzcmsyYlpqY2RqZ2JxMWYycHFzWmlzZ2ZBWU9xUGlsaWU4RUZ2cUxrODFHX1dSU0RpMHFTUHk0QW1qdmhEV1hvQXc?oc=5",
+     "published": "12/13 01:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한국 국민부담률 반등 및 자산 양극화 심화",
+   "summary": "연합뉴스는 지난해 한국의 국민부담률이 26.2%로 3년 만에 반등했지만 OECD 38개 회원국 중 32위로 여전히 하위권에 머물렀다고 전했다. 아울러 총조세 수입 대비 재산 관련 세수 비중은 11.5%로 3년 연속 OECD 1위를 차지했으며, 거래세와 상속·증여세 비중이 1위인 반면 부동산 보유세는 12위라고 보도했다. 한편, 자산 양극화 현상도 함께 조명했다. 부동산 가치 변화에 따라 수도권과 비수도권의 순자산 격차가 크게 벌어져, 경기의 가구 평균 순자산이 84% 이상 증가할 동안 대구는 3% 증가에 그쳤다고 지적했다. 또한 순자산 상위 20% 가구가 전체 순자산의 65.5%를 차지해 자산 쏠림이 한층 심화했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "한국 국민부담률 26.2%로 반등…OECD 38개국 중 32위",
+     "url": "https://www.yna.co.kr/view/AKR20261212045500002",
+     "published": "12/13 05:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
+     "url": "https://www.yna.co.kr/view/AKR20261212030900002",
+     "published": "12/13 05:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "부동산이 가른 자산 격차…경기 84% 뛸 때 대구는 3%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261212043300002",
+     "published": "12/13 05:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'부익부' 심화…상위 20%가 전체 순자산 65.5% 차지",
+     "url": "https://www.yna.co.kr/view/AKR20261211179500002",
+     "published": "12/13 05:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
+     "url": "https://www.yna.co.kr/view/AKR20261212042200002",
+     "published": "12/13 05:50"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "국토부 공적주택 공급 확대 및 주택 시장 안정책",
+   "summary": "연합뉴스는 홍지선 국토교통부 장관의 인터뷰를 인용해 내년 예산의 44%인 30조 5천억 원을 공적주택 공급에 배정해 역대 최대인 21만 8천 가구를 공급한다고 보도했다. 홍 장관은 최근 서울 아파트 매매가 하락에도 시장이 완전히 안정된 것은 아니라며, 전월세 불안 해소를 위해 매입임대 등 단기 공급 속도를 높이고 연내 추가 대책을 발표하겠다고 밝혔다. 또한 연말 시한이 끝나는 토지거래허가구역의 재지정 필요성을 내비쳤으며, 공공기관 2차 이전 시 교육 등 정주 여건을 개선하겠다고 덧붙였다. YTN은 토지거래허가제를 두고 전세난 가중과 집값 자극이라는 시각이 대립하는 상황을 다뤘다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
+     "url": "https://www.yna.co.kr/view/AKR20261212045100003",
+     "published": "12/13 05:31"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
+     "url": "https://www.yna.co.kr/view/AKR20261212042100003",
+     "published": "12/13 05:31"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"전세난 가중\" vs \"집값 자극\"...토허제 운명은?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zTk9BZUZQcEM4SXFHWUk1ZkdKdks3aW5JNU8yMWEwYy0zZTdBX0NLazdjWjk5dUtVLWd4YXJ3aVdSN0dqVE82NFozWWc5c1V4ek85cTMwWDA3LW9EdFMxeFNNMmlUc1VCejk0dHZsVC0yd1VlMnc?oc=5",
+     "published": "12/12 23:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 정국과 여야 충돌",
+   "summary": "조선일보는 더불어민주당이 조희대 대법원장 탄핵소추안을 발의하며 헌정사상 첫 대법원장 탄핵심판이 시작됐으나, 헌법재판소의 심리 결과에 따른 정치적 부담도 클 것이라고 보도했다. 중앙일보는 대학가 등의 탄핵 반대 시국선언에 민주당이 정당한 견제라고 반박한 소식과 함께, 탄핵 사유 기준을 두고 한동훈이 김상환 헌재소장도 탄핵 대상이라 주장했다고 전했다. 한겨레는 전국법관대표가 오는 21일 임시회의를 열어 탄핵안 추진에 대해 유감을 표명할 것으로 예상된다고 보도했다. 경향신문은 대학가 시국선언에 대한 민주당의 반박 입장을 함께 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?",
+     "url": "https://www.chosun.com/politics/2026/12/13/SQOF5CLGCZFE7LYMPVY7C42HAQ/",
+     "published": "12/13 05:00"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘曺 탄핵 반대’ 잇단 시국선언…민주당 “정당한 견제” 반박",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hS3pKQndwN3kzMmJRYng5bXczWmNXQ1F6Z0pvZUNJbk5PNWdzcF9YNWYzcXA1TDExdlpucVVtV3J4UmxORE1icTdfcHRlSkwwT1VOVkNn?oc=5",
+     "published": "12/12 19:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한동훈 “조희대 탄핵사유 기준이면 김상환 헌재소장도 탄핵해야”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtY2VuTmgyZTVWeXdiSGd4ZGxUdGV0TGFVd2tmam1OVEtISFFQZFluNDJVUlNYbGxBaDBibF9rOWF0OVFVZkFvbkFucUlKc3ZCTWx4Z3Bn?oc=5",
+     "published": "12/12 19:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "전국법관대표, 21일 임시회의…‘조희대 탄핵’ 유감 표명할 듯",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNFoyQmVDWDFyM3dSYjVOb0l4OFN1ZElsNlMyeVNDZmlRaEhYQ0hRUHAxcUhac2NoZDlzWnd0NkdPOEhENHBCVGJiZXZlRHNSZUgxNVBMR2JPZXlDU2dhMzRxODZ6UGhsdDQtbjdGSDNUQQ?oc=5",
+     "published": "12/13 05:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "민주당, 대학가 조희대 탄핵 반대 시국선언에 “취지 부합 안 해···정당한 견제 장치”",
+     "url": "https://www.khan.co.kr/article/202612121943001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 19:43"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광란극, 내일이라도 기각해야”",
+     "url": "https://www.khan.co.kr/article/202612121937001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 19:37"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "曺탄핵에 국회 사실상 스톱…여야, 대국민 여론전에 연말대치 격화",
+     "url": "https://www.yna.co.kr/view/AKR20261212045600001",
+     "published": "12/13 05:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "민주 \"사법부 독립, 방탄복 아냐\"...국민의힘 \"12·10 탄핵 내란\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6RXo3a3Bua1Z4Yld0Uk8tSS1VR0J5THAzckZpRzc0RmgyXzFkRVNFYnVEdjNMaTQ4QWJNbXBJY1VJZTRXcVBWbFRLekVfZTIzUURXWXdsMlRRZzliQnR1dVFkbzlvNlpscy1xYzdzUQ?oc=5",
+     "published": "12/12 19:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 장관 후보자 자격 논란 및 거취 압박",
+   "summary": "조선일보는 한준호 행정안전부 장관 후보자가 인사청문회에서 각종 거짓말 의혹을 받았음에도 대통령의 강한 신임 속에 임명 강행 분위기가 이어지고 있으며, 여권 내 레임덕 우려가 커진다고 보도했다. 한국경제는 한 후보자가 내세운 중국 합작 사업 모기업의 안보 위험성 지적과 함께, 부적합 여론이 적합보다 세 배 이상 높다는 여론조사 결과를 전했다. 연합뉴스는 청문회 이후에도 학력·경력 부풀리기 논란이 꺼지지 않아 지지율 폭락을 우려하는 더불어민주당의 속앓이를 보도했다. 한겨레21은 이번 사안이 제2의 조국 사태로 번지기 전에 해결해야 함을 짚었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘靑 아바타’ 한준호, 거짓말 쏟아져도 대통령엔 ‘믿을맨’",
+     "url": "https://www.chosun.com/politics/2026/12/13/OCBDGUWE2RHE5PYME7CJE64UKM/",
+     "published": "12/13 03:00"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 장관 후보자 인사청문회, ‘제2의 조국 사태’ 되기 전에…",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPMldKcldlMlpubzBXbGNva0IxMXFWc0t2WnUzUmVjd1pmVjRzcUxKdDd2YzVRdEp1UUVwNXZHSmtjVUdhV0tSTGVQeF9iNm94a3RKOVR1bEJvQ0ZQbUFqd1VJajFqdVBZSWlEa2pnZW1Vdw?oc=5",
+     "published": "12/13 05:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"육사 후배\" 한마디에 팔 '덥석'…김병주도 속은 '한준호 비유'",
+     "url": "https://www.hankyung.com/article/2026121259647",
+     "published": "12/12 21:20"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"지지율 20%대로 떨어질라\"…與, 한준호 논란에 '속앓이'",
+     "url": "https://www.yna.co.kr/view/AKR20261212044900001",
+     "published": "12/13 05:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"韓 '성과 거론' 中합작사 모회사, 보안우려\"…韓측 \"논리 비약\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212032851001",
+     "published": "12/12 19:30"
+    },
+    {
+     "outlet": "YTN",
+     "title": "민주 내부에서도 \"한준호 결단해야\"...국힘 \"즉각 지명 철회\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJN3NxQmltblpzTzJ5VzlCUFFzOWdVUnc4Q3RDRGxvZTB5UGhEZ1RmQkY0ZUFhcHQwOFhSOURDR1FTSFhtcjBhTGtSdHp4TnJFYUsxeE9fY2Ffc2FGOGtpSUlvUHptdTlSMnBQazEySQ?oc=5",
+     "published": "12/13 01:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한준호 임명 여부 고심...정국 파장에 촉각",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ja2JtZXlwU2FtQ0c3ajVNRW94N2kwMW9YSTgzTVlFazBVRWtaSGxIVDg2MlNvOVpoWGxVeTBBOHFxX1ZzMlJfbDBVWElKUXh2OEdYbFYzLWhPS2QtRWxzWFNqZTh4bDhCRHRUeVpwZ3BfQUR2UEE?oc=5",
+     "published": "12/12 23:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "둔기 들고 모교 고등학교 침입한 졸업생 체포",
+   "summary": "중앙일보는 선생님을 만나겠다며 서울 양천구의 한 고등학교에 둔기를 들고 무단 침입한 20대 졸업생 A씨가 경찰에 체포됐다고 보도했다. 경향신문과 연합뉴스는 A씨가 등교 시간에 교사의 제지를 뿌리치고 교내에 진입했으며, 검거 당시 칼날을 가는 철제 연마봉을 소지하고 있었다고 전했다. 조사 결과 A씨는 수년 전 해당 학교를 졸업한 인물로 특정 교사를 만나기 위해 침입했으며, 이전에도 여러 차례 학교 주변을 찾았던 것으로 드러났다. 경찰은 A씨에 대해 스토킹처벌법 위반 혐의로 구속영장을 신청했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“선생님 만나겠다”…양천구 고등학교에 둔기 들고 침입한 20대 졸업생 체포",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGNUdZMWpqWFRPWjdSdlU0OG1Fd3Jia0ZGcEZhdzlTb0ExUWJKdUpHcjdtSy1PQWlUUkhfb2F6Rm1SY0Q5WDQ4Q1dDVkxRSXZVbGd1a2t3?oc=5",
+     "published": "12/12 23:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "학교에서 또···둔기 들고 “선생님 만나겠다” 모교 침입한 20대 졸업생 구속영장",
+     "url": "https://www.khan.co.kr/article/202612122146001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 21:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "양천구서 둔기 들고 고등학교 침입한 20대 체포…또 스토킹 혐의",
+     "url": "https://www.yna.co.kr/view/AKR20261212047100004",
+     "published": "12/12 21:31"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "배드민턴 이소희·백하나, 월드투어 파이널 4강 탈락",
+   "summary": "조선일보는 배드민턴 여자복식 이소희-백하나 조가 중국 항저우에서 열린 BWF 월드투어 파이널 준결승에서 라이벌 일본 조에 패하며 대회 3연패 달성에 실패했다고 보도했다. 연합뉴스는 세계랭킹 2위인 이소희-백하나 조가 세계 3위 후쿠시마 유키-마쓰모토 마유 조와의 준결승전에서 1시간 45분간의 혈투 끝에 세트 점수 1-2로 패했다고 전했다. 특히 2게임 게임포인트 상황에서 287초 동안 243회의 긴 랠리를 펼치는 등 분전했으나, 3게임에서 체력 저하와 범실이 이어지면서 결승 진출이 무산됐다고 설명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘충격의 한일전 완패’ 안세영 이어 여자복식도 우승 실패했다…믿었던 이소희-백하나 조, 라이벌 일본에 참패…월드투어 파이널 3연패 좌절",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/12/GA4TANLFHBQWGZTDGQ2TKNBTG4/",
+     "published": "12/12 23:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이소희·백하나, 배드민턴 '왕중왕전' 3연패 무산…4강서 덜미",
+     "url": "https://www.yna.co.kr/view/AKR20261212049700007",
+     "published": "12/12 23:51"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "세르비아 폭약 공장 대규모 폭발 참사",
+   "summary": "조선일보와 연합뉴스는 세르비아 바리치의 폭발물 제조 공장에서 대규모 연쇄 폭발이 발생해 최소 11명이 숨지고 1,600여 명이 다쳤다고 보도했다. 연합뉴스는 이번 폭발로 주변 주택이 붕괴하고 식수가 오염되어 주민 대피령과 음용 금지 조치가 내려졌으며, 당국이 사보타주 가능성을 염두에 두고 원인을 조사 중이라고 전했다. 한겨레 역시 최소 11명의 사망자 발생 소식과 함께 파괴공작 가능성이 배제되지 않았다고 전했으며, 한국경제는 폭발 충격으로 규모 2.8의 흔들림이 관측될 정도의 대형 참사였다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "세르비아 폭약 공장서 대규모 폭발… 11명 사망·1600여명 부상",
+     "url": "https://www.chosun.com/international/international_general/2026/12/12/GJSDQZJSG5RGMMBVHEZWKMLBGU/",
+     "published": "12/12 21:14"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…“사보타주 배제 안 해”",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5",
+     "published": "12/13 05:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "폭발 충격에 '규모 2.8' 흔들림…세르비아서 700여명 사상 [종합]",
+     "url": "https://www.hankyung.com/article/2026121259607",
+     "published": "12/12 20:48"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "세르비아 공장 폭발 11명 사망·1600명 부상…\"사보타주도 의심\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261212038952009",
+     "published": "12/13 00:20"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "세르비아 폭발물 공장서 대규모 폭발로 700여명 사상(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212038951009",
+     "published": "12/12 20:01"
+    },
+    {
+     "outlet": "YTN",
+     "title": "전쟁터 방불...세르비아 공장 대폭발 1,700여 명 사상",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wSjRTekdkVTNrc29GdzZaLTdDUk5ld1RwWGRiU1kzY0hQTTVxNzRPeUJJemNnVVpaYTdjVHg4UUtqM2Q4V1d2UW90YUpJUkYwYjJobTBwaGEtazJzc3c?oc=5",
+     "published": "12/13 04:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OdGtqTUoxSUs2MUZIQlJrb2lxQVJ1MnhJd0c4RkRoLVdmTC1Zc1UwR2pHSHJVNTdTSWc0REo0bnNoN2FkODFVbkl3NnVjQWpyZzVxNEFvUUpaRWhBTVNmUFhDOHRQY0ZTZUVRaGJDWjFvUkRjY0E?oc=5",
+     "published": "12/12 22:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBENUUyT2dBa0N1NW9yZ0ZkUV93WlZ3b3dHUnRPazNma1F0dklreGN2UHVuQUZnb3lMUTI1TW5kSUFRSGpHUU02NjhRak1ESEx0czd0YlVtM1BTU3RreHljeVpZWjZRdlJFdHd1eXpwZnRvVld2bnc?oc=5",
+     "published": "12/12 21:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Airlines Report Major Data Breach Affecting 500,000 Customers",
+   "summary": "Based on a report from CNN where only the headline is confirmed, airlines stated that data belonging to more than half a million customers has been compromised. The provided excerpt does not contain additional information regarding the affected carriers, the nature of the breach, or specific timelines.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Airlines say data from over half a million customers has been compromised",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5",
+     "published": "Dec 12, 8:38 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "항공사들, 50만 명 이상의 고객 데이터 유출 피해 보고",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 항공사들은 50만 명이 넘는 고객의 데이터가 유출되었다고 밝혔다. 제공된 발췌문에는 피해를 입은 항공사, 침해의 성격 또는 구체적인 일정과 관련된 추가 정보가 포함되어 있지 않다."
+  },
+  {
+   "section": "경제",
+   "title": "TikTok Explores Luxury Goods Livestreaming for Gen Z",
+   "summary": "Based on CNN coverage where only headlines are confirmed, TikTok asserts that livestreaming can successfully sell luxury products like vintage Chanel items and diamonds to Gen Z shoppers. No further reporting details or expanded body text were provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVlMxZ29xWkd1cHFNRXowUk9pcllGZjhWOU0zMjVfOFRpbGtNNGlIY3ZVem02a0F2dDhtd3hveTZSd0Y5TWpxNnZkQ20tcy1iWkh6MEVVN3VWREdnaFU3alZxZnI3bEVV?oc=5",
+     "published": "Dec 12, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Can TikTok streams sell Gen Z on vintage Chanel and diamonds? The company says yes | CNN Business",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMUNYMUtGb0NYQVJkOXJYd2FNalU1M2NFQ1l0OGl0cjdvWk1jTk5RNllCeVh4Zks4bmdZand5VUFkdU1YY09FLUFOS005SlNMSFBOTmNyc2JxSExhNXN0WUZKc0puY0hfVmNOWlVsTFdsU3lmU3dlNlN6b0VYUmNyNlp2R3dCZDl3ZGFaZUJOZXRMd3pzX2NF?oc=5",
+     "published": "Dec 12, 12:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "틱톡, Z세대를 겨냥한 명품 라이브커머스 확장",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 틱톡은 라이브 스트리밍을 통해 빈티지 샤넬 제품과 다이아몬드 같은 명품을 Z세대에게 성공적으로 판매할 수 있다고 주장한다. 발췌문에는 추가적인 취재 세부사항이나 확장된 본문 내용이 제공되지 않았다."
+  },
+  {
+   "section": "경제",
+   "title": "Struggling Families Turn to Seasonal Work Amid Economic Challenges",
+   "summary": "In reports where only the headline is confirmed, CNN highlighted an economic struggle facing families, noting that one household left behind by the economy represents thousands turning to seasonal employment. The provided excerpts offer no additional narrative details.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "The economy left this family behind. They’re one of thousands turning to seasonal work",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2xlQzhvQ3R1dERZcnl1MUxIRFpPQmd1UnMzbjBhQWRRSDJSaWRTSjh0MDlfSWEyZWxzNkhydjU2T1RSSnJ3c1VMZ2hYOWs3ak9WaEhpZzFyT0hjd202OUJqX1RuMFdvbnBYVnVqWTR5SURTNTZ3bUt0YzdaOU04QnJTdWx5OUdjVWt4VWVyMEU?oc=5",
+     "published": "Dec 12, 11:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The economy left this family behind. They’re one of thousands turning to seasonal work",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEhOb2t2Y29QdE5Ya1pHUWstRDZzRDRoQVRFZU9MMDFaX2FMb2VoYW5oRDkzTFBsZHYtY3d1RExoTExTLVNBMS1ZWF96Q1JhWVVtVnJVMkFTNnBmazRiT25xVnN3b0NZNlc4ZWRFNFg3bllkOTUwbVo0dkZ5NDRtN0V2SW1ZdTB5Y3VQZkVBZ1VTdw?oc=5",
+     "published": "Dec 12, 11:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "경제적 어려움 속 계절직 일자리로 향하는 가족들",
+   "summary_ko": "제목만 확인된 보도에서 CNN은 경제에서 소외된 한 가정이 계절직 일자리로 눈을 돌리는 수천 명 중 하나라는 점을 언급하며 가족들이 겪는 경제적 어려움을 조명했다. 제공된 발췌문에는 추가적인 서사적 세부사항이 포함되어 있지 않다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Averts Government Shutdown with Funding Action",
+   "summary": "NBC News confirmed through its reporting that Congress avoided a government shutdown as of December 12, 2026. Aside from the headline and brief scheduling notes, the excerpt contains only website navigational content without further legislative details.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Congress avoids government shutdown",
+     "url": "https://www.today.com/video/congress-avoids-government-shutdown-275166277894",
+     "published": "Dec 12, 9:26 AM ET"
+    }
+   ],
+   "title_ko": "의회, 자금 지원 조치로 정부 셧다운 모면",
+   "summary_ko": "NBC 뉴스는 2026년 12월 12일 기준 의회가 정부 셧다운을 피했다고 보도했다. 제목과 짤막한 편성 메모를 제외하면, 해당 발췌문에는 더 이상의 입법적 세부사항 없이 웹사이트 탐색용 내용만 담겨 있다."
+  },
+  {
+   "section": "정치",
+   "title": "Appeals Court Blocks Pete Hegseth from Punishing Senator Mark Kelly",
+   "summary": "CNN confirmed only a headline regarding Governor Mikie Sherrill directing tough words at Defense Secretary Pete Hegseth. Meanwhile, ABC News detailed that a D.C. Circuit Court of Appeals panel upheld an injunction barring Hegseth from penalizing Democratic Senator Mark Kelly. The dispute stems from a video wherein Kelly told service members they may refuse unlawful orders. The court ruled 2-1 that retaliating against Kelly is \"incompatible with the First Amendment's special protection of political speech,\" rejecting the government's stance.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Gov. Mikie Sherrill’s tough words for Pete Hegseth | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcERTWWJ4QnZFbkFzMVZ0WElUdHM2bVlpaV9RcUNtMkpvU3VpREZRUFBqV2t0aF81OVFvRXpwMHlFNF9wYXk1LXpkOVNkMVRyYm9UY21tTlg5YUQxV1RwZlc3N2dfRkswT3B2TlJNdnFqRzg1RDlDcGxGb0RHazFBTVNHbGFzaHlrbHBhVjJUbERKWG1WeVJOMmdR?oc=5",
+     "published": "Dec 12, 3:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Appeals court upholds ruling Hegseth can't punish Kelly for unlawful orders video",
+     "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147",
+     "published": "Dec 12, 9:04 AM ET"
+    }
+   ],
+   "title_ko": "항소법원, 피트 헤그세스의 마크 켈리 상원의원 징계에 제동",
+   "summary_ko": "CNN은 마이키 셰릴 주지사가 피트 헤그세스 국방장관을 향해 강한 비판을 쏟아냈다는 제목의 기사만 확인되었다. 한편 ABC 뉴스는 컬럼비아특별구 연방항소법원 재판부가 헤그세스 장관이 민주당 마크 켈리 상원의원을 징계하지 못하도록 한 가처분 결정을 유지했다고 상세히 보도했다. 이 분쟁은 켈리 의원이 군 복무자들에게 불법적인 명령을 거부할 수 있다고 밝힌 영상에서 비롯되었다. 재판부는 2대 1 판결로 켈리 의원에 대한 보복이 \"정치적 발언에 대한 수정헌법 제1조의 특별한 보호와 양립할 수 없다\"며 정부 측 주장을 기각했다."
+  },
+  {
+   "section": "사회",
+   "title": "Nationwide Rallies Seek Justice for Jacky Liang After Fatal Subway Attack",
+   "summary": "NBC News reported that thousands marched across American cities to remember Liang Jie Cai, a 42-year-old chef who died following a severe beating at a Brooklyn subway station before Thanksgiving, an incident leading to the arrest of three minors. Meanwhile, CNN presented multiple headline-confirmed reports noting nationwide rallies and vigils demanding justice for Jacky Liang, spotlighting subway safety, and detailing the Asian community's urgent calls for action against violent crime in New York.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+     "url": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+     "published": "Dec 12, 12:37 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Rallies and vigils being held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XbXVfOF9qZDEyY3dqNnRaQzJYVUNWeGlJNnlmX0ZnOVZlQzlSOUF2RlpQYWppcUdQel9sMFhiQnVmMUlfRUM3NFU4dTRoTkE1OG1BNldyNFRsd2FESUR6aUhQZDltc01ndThlbEJqcw?oc=5",
+     "published": "Dec 12, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tragedy brings spotlight to New York’s subway",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0kydWhIc2V0ZU5kVUhlNHFhb2NiQ3RkQnd5d1d6eEE3c05TbkVBV1lTU0tMbzZVV0lHcFh4U21OblF1SWdmNnBBblpwMS15ZXdGY3E4TEh4Q1Zvek0wVEw4dm9udzdrWnBZV21hdHk1TUpLc0EwT09JQl83MW5ORHNPTmdmWmNNdHRqbEQ0TnFBOXIxS0d4NDZYMDA?oc=5",
+     "published": "Dec 12, 9:06 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "NYC Asian community calls for action on violent crime",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemNUZGZaemh0cGN6TWgzbHRGNU9Wd1hESE1CdkZfOVFZYmV2NEZ2NGZ0MGg3WEhTOXdYZFhIWEI2WkZsV0k0YlVJOXEyb3JJRzNHNU5LRi1taDl0T0h6NWNLeHpDT09FSHVKLU56S3Y0Mk9INVo1bkplcEpzRTQzdHo0amNWVjRZVmtmNHFBQTk?oc=5",
+     "published": "Dec 12, 8:45 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tragedy brings spotlight to New York’s subway",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlB0d2NtTkJiSVR2OU1XNFJhSVZ1aFJEck13VHkzcEgyQ0t0MmlBNGhWRmcyQ2t2cTR2ZXp3WTdkN09xX284WHFxRGxxRjVZYU1EZ2R3b2hnUExWMUNQR0QzQzc0bWxKSHFMeHo1OHlyczlFRnRQQkp6cW96eGFzQm81aGl6STVicHljVjhrZm5CU3FqQ1VrRzhMbU84S1JNWWc?oc=5",
+     "published": "Dec 12, 6:04 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 사망 폭행 사건 이후 재키 량의 정의를 촉구하는 전국적 집회",
+   "summary_ko": "NBC 뉴스는 추수감사절 전날 브루클린 지하철역에서 폭행을 당해 사망한 42세 요리사 량제차이(재키 량)를 추모하기 위해 미국 전역의 도시에서 수천 명이 행진했으며, 미성년자 3명이 체포되었다고 보도했다. 한편 CNN은 재키 량을 위한 정의를 요구하는 전국적인 집회와 추모제, 지하철 안전에 대한 집중 조명, 그리고 뉴욕 내 폭력 범죄에 대한 아시아계 사회의 긴급한 조치 촉구를 알리는 제목만 확인된 다수의 보도를 전했다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Los Angeles Rams Fight for Playoff Survival After Preseason Hype",
+   "summary": "NBC News reported that the Los Angeles Rams, who entered the NFL season as the preseason Super Bowl favorite, are now fighting for their playoff survival with a 7-5 record. Although the team's championship hopes were built upon a roster loaded with superstars, widespread injuries have steadily stripped away essential playmakers. The report highlighted that a season-opening knee injury requiring surgery for Myles Garrett served as an early warning sign for the persistent physical setbacks challenging the squad.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
+     "url": "https://www.nbcnews.com/sports/nfl/nfl-super-bowl-favorite-los-angeles-rams-postseason-rcna613825",
+     "published": "Dec 12, 6:09 AM ET"
+    }
+   ],
+   "title_ko": "프리시즌 우승 후보였던 LA 램스, 부상 악재 속 플레이오프 생존 경쟁",
+   "summary_ko": "NBC 뉴스는 NFL 시즌 개막 전 슈퍼볼 우승 후보로 꼽혔던 로스앤젤레스 램스가 7승 5패를 기록하며 플레이오프 진출을 위한 생존 경쟁을 벌이고 있다고 전했다. 슈퍼스타들로 가득 찬 선수단을 바탕으로 우승을 자신했으나, 잇단 부상으로 핵심 전력들이 점차 이탈했다. 보도에 따르면 개막전 승리 당시 수술이 필요했던 마일스 개럿의 무릎 부상은 올 시즌 팀을 괴롭힌 지속적인 전력 손실의 불길한 전조였던 것으로 나타났다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Deadly Blasts Destroy Serbian Explosives Factory Near Belgrade",
+   "summary": "Based on multiple CNN reports where only headlines are confirmed, powerful explosions destroyed an explosives and ammunition factory near Belgrade, Serbia. One headline quoted a survivor stating the deadly blast threw workers across the room, while another compared the destruction to an atomic bomb strike. No additional details are provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘As if an atomic bomb had hit’: What we know about the blasts that destroyed a Serbian explosives factory",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQlBGbHNKLXFEQWRPalVEYkxZc05rQ1dTa3M1Rm9PRkNKQkFicjB4RUF0VU0zMnkwSzdpQ1ZYbWlTQ3BoSzdGMm1mSzQ1VHZ0V2l4UG9uOElZU0ZMQ2R4YUR5c01KTlFOc1lGNmt5V1N3VUZXd2hz?oc=5",
+     "published": "Dec 12, 10:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Threw us across the room like ragdolls’: Survivor recalls deadly blast near Belgrade",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzRlNjlzUWdzME44QXV0S1lKRjFCZjRoMWQ4RkZlWXkxUVVXUUNuZm5nMG1UZTljaUE5ckhDU2ZQTjRuRUdNem96c1N6dEtsVnI2VDN3MV83ZG5najdpWjJsdTVCYVhCOVRBSVYzdjF5YTlGVWl0Qll4eUd5R0IxZElIallleU01U0Y2d2E2d0Z1OHA5ZGc?oc=5",
+     "published": "Dec 12, 1:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Details on the deadly blast in Serbia",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWlNM05aX2g1d2t1bnZybHZDOHJuczV1R3REaW5zcVJUdjVaZXVFVFZBSTJiaVNfTW1waFE4YTlSR0hfV0NSUmRRX3JQaFhEdDZHTWwwSU0ybW5jbDhrTWVON2FHRk56V1ZJdXhpSjNoV00zaVBNS2V6Snk3bGVWczRXbU9ic3FqZUVfZUg2dFlSY1VjcHhwakJjZkU?oc=5",
+     "published": "Dec 12, 10:54 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "세르비아 베오그라드 인근 폭발물 공장에서 치명적 폭발 발생",
+   "summary_ko": "제목만 확인된 다수의 CNN 보도에 따르면, 세르비아 베오그라드 인근의 폭발물 및 탄약 공장이 강력한 폭발로 파괴되었다. 한 헤드라인은 사망자가 발생한 이번 폭발로 직원들이 방을 가로질러 내던져졌다는 생존자의 말을 인용했고, 다른 기사는 그 파괴력을 원자폭탄 피격에 비유했다. 발췌문에는 추가적인 세부사항이 제공되지 않았다."
+  }
+ ]
+}
