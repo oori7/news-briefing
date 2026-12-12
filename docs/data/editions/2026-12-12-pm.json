@@ -1,0 +1,556 @@
+{
+ "id": "2026-12-12-pm",
+ "date": "2026-12-12",
+ "slot": "pm",
+ "collected_at": "2026-12-12 18:25 KST",
+ "window": "12/12 06:06 ~ 12/12 18:25 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "풀무원 고객 57만 명 개인정보 유출 사고 발생",
+   "summary": "조선일보와 연합뉴스 등은 종합식품기업 풀무원의 쇼핑몰에서 외부 불법 접근으로 인해 57만 명에 달하는 고객 개인정보가 유출됐다고 보도했다. 경향신문에 따르면 풀무원은 공식 온라인몰 공지를 통해 지난 9일 외부 공격자가 시스템에 무단 접근한 사실을 확인했다고 밝혔다. 유출 가능 항목은 이름과 주소, 전화번호뿐 아니라 공동현관 비밀번호 등 9개에 이른다. 풀무원은 침해 경로를 즉각 차단하고 증거 보전에 나섰으며 이용자들에게 비밀번호 변경과 사칭 스미싱 주의를 당부했다. 한국경제도 일반 및 휴면회원 등 57만 명의 주소와 현관 비밀번호가 털려 주의가 필요하다고 전했으며, 한겨레는 속보 제목으로 해당 소식을 알렸다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/12/PIUSMD2GRVDYBJNQXB2ALTIRKM/",
+     "published": "12/12 15:35"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 공동현관 비번도 털려…풀무원, 57만명 개인정보 유출",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UOXhqSVVVREdKWmowc1p0YmRrSmx1a0RPSGNBOXlkQ3hLeVE3ZjJTLVZ0eW9icnpkbjFlUjFORkYzUmw5MU1QOXhiSFdWZjM3V01FVkNZZUFSWWowV1hGZg?oc=5",
+     "published": "12/12 15:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
+     "url": "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 14:58"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+     "url": "https://www.hankyung.com/article/2026121258247",
+     "published": "12/12 15:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+     "published": "12/12 14:55"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지",
+     "url": "https://www.yna.co.kr/view/AKR20261212033400030",
+     "published": "12/12 14:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "풀무원도 고객 개인정보 유출...공동현관 비밀번호까지",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WWc0R3ZTUndObW5yLXZISEYyRkVNekZOMDhqMnBVN2t2MjF2dGtkU2dzTFhNb2tkRnVoeXVfLW9JdXliM2JwMFpPbmF6bFE0dF9IMllBZnVNaUwzUE5XdzhzQk5JX1dobHA0aDJLei1lWlZCRmc?oc=5",
+     "published": "12/12 15:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "이재용 삼성전자 회장 장녀 이원주 구글 입사",
+   "summary": "조선일보는 이재용 삼성전자 회장의 장녀 이원주 씨가 미국 구글 본사에 데이터 사이언티스트로 입사해 근무 중이라고 전했다. 매체는 이씨가 시카고대를 졸업한 뒤 실리콘밸리에서 전문성을 발휘할 예정이라고 보도했다. 경향신문은 매일경제 보도를 인용해 이씨가 이번 주부터 실리콘밸리 구글 본사로 출근을 시작했다고 설명했다. 아울러 이씨가 시카고대에 재학하며 반도체 기업 퀄컴과 미국 비정부기구 등에서 인턴 활동을 거쳤다고 덧붙였다. 중앙일보와 한겨레, 한국경제 등은 이씨가 이번 주부터 구글 실리콘밸리 본사에 데이터 사이언티스트로 출근하게 되었다는 제목 위주의 단신 기사로 관련 소식을 알렸다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이재용 회장 장녀 이원주씨, 구글 입사…실리콘밸리서 근무",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/12/IT57ETOW6FCOTO43FR25HXPSCI/",
+     "published": "12/12 12:06"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "이재용 회장 장녀 구글 택했다…이번 주부터 본사 출근",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LQkZiS0R5aDgzS1dNZHltZG52WnhQSlYxM3kySmZ2YjgwaGVqVkZlTXN0Y0t1bGkyZ1VwMjR2YkstUUItU3h6Y1NTbExsMnV4MzZzVlpB?oc=5",
+     "published": "12/12 10:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이재용 딸 이원주, 구글 입사…데이터 사이언티스트로",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fN1hrcEVqMV90bzVOQUVnY2F1WVhPV0x5aFNkR0NOZWxqQWFyVHpvMlN0R2VyRjdzbF90VUxNYmVBdWQzeVhXblVjZ1FEZUxQeFE0VG9aLUZjb1RnX0ZhYk8yUmJEd0UxY2c?oc=5",
+     "published": "12/12 14:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이재용 딸 이원주, 삼성 아닌 구글에 입사했다···실리콘밸리서 근무 시작",
+     "url": "https://www.khan.co.kr/article/202612121133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 11:33"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+     "url": "https://www.hankyung.com/article/2026121257037",
+     "published": "12/12 10:58"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미 무역대표부의 한국산 중간재 관세 관련 주장",
+   "summary": "미국 무역대표부가 한국산 제품에 대한 표적 관세를 정당화하려는 주장을 제기했다. 한겨레는 미 무역대표부가 “한국이 중국산 중간재 원산지 세탁”을 하고 있다고 주장하며 표적 관세를 정당화하려는 의도를 드러냈다고 전했다. YTN 역시 트럼프 행정부 측에서 한국이 중국산 부품을 세탁하고 있다는 이유로 표적 관세 부과 필요성을 언급했다고 전했다. 제공된 기사 발췌문에는 구체적인 세부 논의 과정이나 추가 배경 사실 없이 해당 발언과 표적 관세 정당화 의도를 다룬 기사 제목 수준의 내용만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
+     "published": "12/12 12:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SXdTejFDX19kQmJ2Zm5jNlRMMzlJMWoxZF9haGg4WUtJSDFNeFdnQ3dfSURweDFwN3plLXJNVW85aVFLWVU3LU4zcEtuNkt2cm1UT01xVFdqV3N6bFE?oc=5",
+     "published": "12/12 08:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵을 둘러싼 찬반 대립",
+   "summary": "조희대 대법원장 탄핵 소추를 두고 각계의 찬반 논란이 일고 있다. 조선일보는 오세훈 서울시장이 탄핵 반대 서명운동에 동참해 더불어민주당의 정책을 비판하고 사법부의 신속한 심리를 요구했다고 전했다. 경향신문은 주말 도심에서 탄핵 촉구 단체와 반대 단체의 집회가 동시에 열렸다고 보도했다. 중앙일보와 한겨레는 계엄 반대에 나섰던 대학가에서 이번 탄핵 소추의 적절성을 규탄하거나 충분한 숙고를 촉구하는 시국선언이 이어지고 있다는 제목을 보도했다. 한겨레는 조국 대표가 법원행정처 폐지를 주장하며 조 대법원장 직무가 멈춘 지금이 사법 개혁의 적기라고 강조했다는 제목 기사도 함께 내보냈다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "오세훈, 대법원장 탄핵 반대 서명운동… “폭정이고 독재”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/12/GFSTSZBSGRSTAMJYGYZWKOJYGU/",
+     "published": "12/12 17:55"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "계엄 반대 앞장섰던 대학가, 이번엔 대법원장 탄핵 규탄",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZOC00V0gzdVdsZ1pFZjdjYVFVbWRvZXBOTHNqVnBRZXRKQ1RhZzg1dVljS29JLVJZMnBGQnRjMXhRSUpqUF9vMjhsLTJXc0Y3TjEtR2FR?oc=5",
+     "published": "12/12 13:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“조희대 탄핵 소추, 충분히 숙고했나”…대학가 시국선언 잇따라",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11TldRZG1Zb0hMTldFdUJJUzFrY1pGa1pjS2hBYVI3RTZvSUdFVW11ajFENy1YQmg4V21HeG1sV3VobFgxTzBteHlZXzFnbFpoQTVLY3VOU3pkU2IwZlQ3Ymd3MEFqMzBySW85WjBwLWMzZw?oc=5",
+     "published": "12/12 09:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조국 “법원행정처 폐지해야…조희대 직무 멈춘 지금이 골든타임”",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81UGJwUGNFeXlZMkNRaGlzN2J6NzYweDZ5TnEwQTRwSEx1M1M3NmdNVVltYzl3YTFzYkRSMFJQV3gwTmFVZDNGT3BuTkl0aDhuSWZzTmZBSUl5bG9nN1BlMw?oc=5",
+     "published": "12/12 15:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "주말 서울 도심 곳곳 조희대 대법원장 탄핵 찬반 집회···“사법부 개혁”vs“나라 망쳐”",
+     "url": "https://www.khan.co.kr/article/202612121723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 17:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국민의힘, 조희대 탄핵 두고 “새 독재의 문 열어”···민주당은 “독재란 12·3 비상계엄”",
+     "url": "https://www.khan.co.kr/article/202612121114001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 11:14"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "2년전 계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반대(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212024751004",
+     "published": "12/12 17:20"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대법원장 탄핵안 가결후 첫 주말 갈라진 도심…\"파면\"vs\"기각\"",
+     "url": "https://www.yna.co.kr/view/AKR20261212039600004",
+     "published": "12/12 17:04"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "내란 특수본, YTN 민영화 부당 개입 혐의 강경성 전 차관 소환 조사",
+   "summary": "조선일보는 내란 특별수사본부가 YTN 민영화 과정에 정부가 부당하게 개입한 혐의를 확인하고자 강경성 전 산업통상자원부 2차관을 피의자로 소환 조사했다고 전했다. 경향신문은 연합뉴스를 인용해 강 전 차관이 2023년 공기업 지분 매각 당시 한전KDN과 마사회 관계자 등에게 지분을 동시 전량 매각하도록 지시 및 요구한 혐의를 받고 있다고 보도했다. 특수본은 유진그룹으로의 매각 및 최대 주주 변경 승인 과정에서 직권남용이 있었는지 규명 중이다. 한편 YTN은 내란 특수본이 YTN 민영화 부당 개입 의혹으로 강 전 차관을 조사 중이라는 기사 제목을 확인해 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "내란 특수본, 강경성 전 산업부 2차관 소환 조사",
+     "url": "https://www.chosun.com/national/incident/2026/12/12/RBRGCBDMABHXFF6DKP56L6WSAA/",
+     "published": "12/12 14:51"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "내란특수본, ‘YTN 민영화 부당개입 의혹’ 강경성 전 차관 조사",
+     "url": "https://www.khan.co.kr/article/202612121338001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 13:38"
+    },
+    {
+     "outlet": "YTN",
+     "title": "내란 특수본, 'YTN 민영화 부당 개입 의혹' 강경성 전 산업차관 조사",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50TFBTVE1rQzFZeFI0NGg3YVRRRmlPMEYtd0ptWGttUzFVakx4dm1qNTBQZE9Uamg1V3BKclp5TFhKUUZ6cjFzWUZpTG9SUVVPejFRQzFZVVZmQy13eHdYYVZUR21NVG9FUjlUc1QtUmRnaTkzMEE?oc=5",
+     "published": "12/12 12:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "금호타이어 직원 직장 내 괴롭힘 호소 후 사망",
+   "summary": "조선일보는 금호타이어의 1년 차 직원이 회사 건물 화장실에서 숨진 채 발견돼 경찰이 수사에 착수했다고 전했다. 유족 측은 상사의 폭언과 괴롭힘이 사망 원인이라고 주장하고 있다. 경향신문은 30대 남성 직원이 지난 10일 사옥 화장실에서 쓰러진 채 발견되어 이송됐으나 이튿날 숨졌다고 연합뉴스를 인용해 보도했다. 사내 익명 게시판에도 고인이 괴롭힘을 겪었다는 글이 올라왔으며 회사 관계자는 사내에서 사실관계를 확인 중이라고 밝혔다. 중앙일보, 한국경제, YTN은 직장 내 괴롭힘을 호소하던 직원이 숨졌다는 정황을 다룬 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "금호타이어 신입 사원, 회사 화장실에서 극단적 선택",
+     "url": "https://www.chosun.com/national/incident/2026/12/12/MBN2GF7ULJCRLG7XDSMZO4BJTI/",
+     "published": "12/12 15:31"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘직내괴 호소’ 금호타이어 1년차 직원, 회사서 쓰러진 뒤 사망",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOWHEyYUY0azZ4bHF3ZXA0eERrbGV4MzJ0bzIyQm1wVk1xaEpkLXlGUnU5SzluelpYV1Ywc3BjaWtyQzRRME8xZ0FTUXFPNmUtQVFxNnN3?oc=5",
+     "published": "12/12 12:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만에 숨져",
+     "url": "https://www.khan.co.kr/article/202612121150001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 11:50"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "금호타이어 1년차 직원, 회사서 쓰러진 채 발견…결국 숨져",
+     "url": "https://www.hankyung.com/article/2026121257917",
+     "published": "12/12 14:11"
+    },
+    {
+     "outlet": "YTN",
+     "title": "금호타이어 1년 차 직원 숨져...\"인간 이하 대우 받아\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41NnlEMVNQWW0ybGZnS1EtUjFEcUV6a3duR3d6dHM4a3NTZXUzZFZfMTlKSl9WdFJnclJHQ1N0cEZLWFlkUUd0TG8weUJVRUZZR1lhenQ4aFB3cVd0blE?oc=5",
+     "published": "12/12 11:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "금호타이어 1년 차 직원 숨져...\"인간 이하 대우 받아\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5MEZnbUlfSE1CLVBIMkVHYU5CaEZuTXpubUlMSHZkWTdjMTRKdjNYcXkwa0VQbF9MUFFaV2Q4dHF2NG5oZEEtbnpfS2lqd0c5NjBwck12RG1CVFJ6MGdiVVRhTTl1Q3htemxMZEtVUk1XSVZuN2c?oc=5",
+     "published": "12/12 15:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "금호타이어 1년 차 직원 숨져...\"인간 이하 대우 받아\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93RDZSem91WUZFZzBTSnNrS0lJd05WemsweTd4SW5mUmRQMWVzMDJLUWtHWGZ0eG5xV1BHVVlXVXF1WXhUWG5WYmJLNXR4Q0oxQ25JeFRGUjNkclduSmlXRUctMkMtLVdIMmI0N3UxR3JBZGl3Qnc?oc=5",
+     "published": "12/12 12:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "광주FC, 승강 플레이오프 역전승으로 K리그1 잔류 성공",
+   "summary": "조선일보는 광주FC가 승강 플레이오프 2차전에서 서울 이랜드를 2대1로 꺾고 합계 스코어 3대2 역전승을 거두며 K리그1 잔류를 확정했다고 전했다. 광주는 정규시간 막판 상대 자책골로 균형을 맞춘 뒤 연장전에서 아이데일의 결승골을 앞세워 1부 리그 무대를 지켜냈다. 경기 후 광주 이정규 감독은 선수 등록 금지와 열악한 훈련 환경으로 고통받은 선수들을 위해 구단 차원의 전력 보강과 환경 개선을 요구했다. 반면 서울 이랜드 김도균 감독은 연장전 대비 교체 실패를 인정하며 승격 무산의 아쉬움을 표했다. 중앙일보도 광주FC가 연장 접전 끝에 잔류했다는 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"선수들이 왜 이렇게 피해를 봐야 하냐고...\" 이정규 감독, 기적의 잔류 직후 작심 발언 \"선수들과 멀리 떨어지지 않길\"[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/12/G4ZGGYRVGNTGCY3BGNRTCZRTGA/",
+     "published": "12/12 17:28"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "K리그1 최하위 광주, 극적 잔류 성공...승강PO 연장 혈투 끝 서울이랜드에 2대1 역전승",
+     "url": "https://www.chosun.com/sports/football/2026/12/12/5UKE3QLSZFBRXGRUQ6BUN3X6GE/",
+     "published": "12/12 16:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'통한의 자책골' 승격 3수 실패, 김도균 서울E 감독 \"솔직히 연장은 안 갈 거라고 생각...기대 못 미쳐 죄송하다\"[현장 인터뷰]",
+     "url": "https://www.chosun.com/sports/football/2026/12/12/MI4TQOJSGA4TQOBWGQYDANLEHA/",
+     "published": "12/12 17:11"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'28G 연속 무승' 광주, 기적처럼 살아남았다! 극장 자책골→아이데일 친정팀에 비수...'승격 3수' 이랜드 2-1 꺾고 K리그1 잔류 [오!쎈 광주]",
+     "url": "https://www.chosun.com/sports/football/2026/12/12/MRSGCYZVMRSGEYLBGBSGIM3CMY/",
+     "published": "12/12 16:37"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "프로축구 광주FC, 연장 끝 이랜드에 역전승...1부리그 잔류",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNaFJ5aUNjNlloSzQ0ek9FQnpETEtFU2h3YnRXUGotMGJrZ29TaWpMUXdyTUFwMDlvcE1EVmRfMjFJYUhwYkhtRkdMWmNrRmhIWUM3Rml3?oc=5",
+     "published": "12/12 17:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "광주, 서울 이랜드 꺾고 K리그1 잔류…감독 “광주만의 공격 축구 보여주겠다” 각오",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUGtGdXRibXNINWM1MFJnMUozQlNkSHRLblNMWUhLSmhWRF9talpqT2NBbXdIbDVQbW5uV25nLWQweWU0cDl0Yldmb3dOMldwbUpZMl9UZ3lKT3ZzWWlVR3Brdlo?oc=5",
+     "published": "12/12 17:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "광주, 창단 첫 승격 노린 서울E에 2-1 극적 역전승…K리그1 잔류",
+     "url": "https://www.yna.co.kr/view/AKR20261212039300007",
+     "published": "12/12 16:43"
+    },
+    {
+     "outlet": "YTN",
+     "title": "광주, 승강PO 극적 역전승...K리그1 잔류 확정",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ta2xlN2I0OHlnZGN6NDVyMEp2Z0tkenpRRlZLQVlBMDFHWUZZZl9DWjRXbkZ4STliZG5mSkJmeVhKOHhpZFBVZzN3UEFNUFNtR1loQVV0cXVURXJVMUE?oc=5",
+     "published": "12/12 17:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 밀워키 모스크 주차장 총격으로 2명 사망",
+   "summary": "경향신문과 연합뉴스는 11일 미국 밀워키의 이슬람 다와 센터 주차장에서 증오범죄로 추정되는 총격 사건이 발생했다고 AP통신 등을 인용해 보도했다. 용의자는 나치 스와스티카 문양이 새겨진 방탄복을 입고 사원 밖 사람들을 향해 총기를 난사했다. 이 공격으로 첫 자원봉사 경비 활동을 하던 21세 청년 데이비드 올스턴이 숨졌다. 용의자 역시 현장에 있던 무장한 시민의 대응 사격으로 제압된 뒤 병원으로 옮겨졌으나 사망했다. 경찰은 무장 시민의 용기 있는 행동이 대규모 참사를 막았다고 평가했다. YTN은 나치 문양을 한 십대의 이슬람 사원 총격 사건을 증오 범죄로 전하는 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "‘나치 방탄복’ 입고 총 쏘며 주차장 진입···미 밀워키서 무슬림 겨냥 총격, 21세 청년 사망·19세 용의자도 숨져",
+     "url": "https://www.khan.co.kr/article/202612121515001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/12 15:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美밀워키 모스크 앞에서 총기 난사로 2명 사상…증오범죄 추정",
+     "url": "https://www.yna.co.kr/view/AKR20261212033600009",
+     "published": "12/12 14:26"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'나치 문양' 십대 미국 이슬람 사원서 총격...3명 사상",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzNEZjaTVJbUFraDNtdllxZVRHdzVnMkNZWkRDcWlITHg5RlFPVW50Z2x5eUVzcGxaS0YwUTk1TFh0dHJHa0VUYl84RXJ1am1fbHAxeGNHdjQ2VVJLVHc?oc=5",
+     "published": "12/12 08:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'나치 문양' 십대 미국 이슬람 사원서 총격...\"무슬림 증오 범죄\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DQmx4WXFTZEFpUy1sSjZyUUxHUmhUeGIzUVN4aEdsVUwzUUl1bElybWVZMzlnY2tVUEdzYk8wT0pUSHp6UkFVTTZjWGVWMTVLeHNkZFNYU2pFcjZVMU85WTFIQ3B1Tmg2Y1A3eGFoQQ?oc=5",
+     "published": "12/12 12:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Lutnick Faces Scrutiny Over Nvidia Chip Shipments to China",
+   "summary": "This issue is confirmed only through headlines reported by CNN. The outlet highlights growing scrutiny surrounding Lutnick as he seeks to distance himself from the fallout over Nvidia chip sales to China. CNN reports that Lutnick has attempted to deflect blame for the advanced chips ending up in Chinese hands, specifically pointing the finger at Bessent.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5",
+     "published": "Dec 11, 5:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Scrutiny mounts as Lutnick tries to distance himself from Nvidia fallout",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVpSZmZpU2NCT1dOUW02NWRUeTY2eU9Gb3B6X2NCWmdnWlNCdkk1OHl1LXFNbnhRcHpBMGZzQ3BUNUVTeXRrSkRNQlo3YlQ3Q0NPdGhrc1FPSkwzUU40NXlkYWFvZzM1T01XQTVrdGJxVUkzNmx2WDV6V1ZfQ3hadGxFbzNCMGZFMGxqVzJKclNvM21odFJ3dVZOdlVGcHFoOFpuTA?oc=5",
+     "published": "Dec 11, 7:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러트닉, 대중국 엔비디아 칩 수출 논란 속 책임 회피 논란",
+   "summary_ko": "해당 이슈는 CNN 기사들의 제목을 통해서만 확인된 내용입니다. 보도에 따르면 엔비디아 칩의 대중국 유출 여파 속에서 러트닉을 향한 정밀 조사가 거세지고 있으며, 그는 이에 거리를 두려고 시도하고 있습니다. 또한 CNN은 러트닉이 중국으로 향한 반도체 문제의 책임을 다른 곳으로 돌리며 베센트를 지목했다고 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Netflix Secures US Broadcast Rights for Future World Cups",
+   "summary": "This issue is confirmed only through a single headline from CNN. According to the news organization, Netflix has beaten out competitor Fox to secure the United States television broadcasting rights for both the 2030 and 2034 FIFA World Cups, marking a major programming shift.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajRnRUVsUFhxY1hESFNXbUZZLVhXcERhZlFRaW9XZkxoTmIzV1h1OGlIS3VMNk9MWmNQUUl4a01ZSmw3aEtKSFIwMnN5WnlBbHhvOHlFdlRaTk40ZkNQb2xLTHFhZ1FaOXdfNmNwZEhVQjhoUEdnN3JfSVJMeHZ5OHZIWDYxVzA3aDMtVExiUDNUNHNRa2hYaw?oc=5",
+     "published": "Dec 11, 6:04 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "넷플릭스, 2030년 및 2034년 월드컵 미국 중계권 확보",
+   "summary_ko": "해당 사안은 CNN의 단일 기사 제목만으로 확인된 내용입니다. 해당 보도에 따르면 넷플릭스는 폭스를 제치고 2030년과 2034년 월드컵 대회의 미국 내 TV 중계권을 성공적으로 확보했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Cybersecurity Incident Shuts Down State Health Marketplaces",
+   "summary": "NBC News reports that an unusual cybersecurity incident prompted multiple states to take their health insurance marketplace websites offline on a Friday. The widespread disruption hit directly at the height of the healthcare enrollment season. In response, several affected states announced plans to extend their enrollment deadlines to compensate for the lost access.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+     "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+     "published": "Dec 11, 10:33 PM ET"
+    }
+   ],
+   "title_ko": "이상 사이버 활동으로 다수 주 건강보험 거래소 운영 중단",
+   "summary_ko": "NBC 뉴스에 따르면 금요일에 발생한 특이 사이버 활동 여파로 여러 주의 건강보험 거래소 웹사이트 운영이 일제히 중단되었습니다. 이번 정전 사태는 건강보험 가입 시즌이 절정에 달한 시기에 발생했습니다. 이에 따라 다수의 주 정부는 가입자들을 지원하기 위해 등록 마감 시한을 연장하겠다고 밝혔습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Considers Prosecutor Confirmations and Halts TPS Order",
+   "summary": "CNN reports that the Supreme Court will decide whether top prosecutors appointed by Donald Trump can serve without receiving Senate confirmation. Separately, ABC News reports that the high court issued an administrative stay temporarily blocking a lower court's ruling that would reinstate Temporary Protected Status for hundreds of thousands of Venezuelan immigrants. The pause preserves the status quo and is a temporary \"time out\" rather than a ruling on the merits.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court to decide if Trump’s top prosecutors can serve without Senate confirmation",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjloU2EwU2l2OGkyamRvQ3ZkTUUtQjJlMmkxQUJWQTFUVk5hNFkwOWtPYnhvWGdtREhBamYyd3JLUHZhSXJVaEZlMHQzTDRzMnVTd1BKd0swLVNKd3k1VDBRVm9kR3lSMlo3UkZtOXVNamdvVVgtall6Q0tHN2FIUVMycTZjM1l5cXNkbXQyYlg5VklXUFAtMWtqSXhmQXhkMlQxdl9Idw?oc=5",
+     "published": "Dec 11, 4:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelans",
+     "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597",
+     "published": "Dec 11, 5:35 PM ET"
+    }
+   ],
+   "title_ko": "대법원, 트럼프 임명 검사 승인 여부 심리 및 베네수엘라 TPS 복원 중지 명령",
+   "summary_ko": "CNN은 도널드 트럼프가 임명한 최고위직 검사들이 상원 인준 없이 직무를 수행할 수 있는지 대법원이 결정할 예정이라고 보도했습니다. 한편 ABC 뉴스는 수십만 명의 베네수엘라 이민자에 대한 임시보호신분(TPS)을 복원하도록 한 하급심 판결을 연방 대법원이 행정적 유예 결정을 통해 잠정 중단시켰다고 전했습니다. 이번 유예는 본안 판결이 아닌 일종의 '타임아웃' 조치로 현 상태를 유지하기 위한 목적입니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Moves on Short-Term Funding Bill and Farm Package",
+   "summary": "NBC News reports that the Senate passed a short-term funding measure just in time to avert a federal government shutdown. Meanwhile, ABC News reports that the House passed the comprehensive 2026 farm bill by a 376-43 vote. The legislation temporarily delays SNAP cuts for two years, permits year-round E15 fuel sales, and reinstates country-of-origin labeling for beef, though Senate action remains squeezed by limited time before the upcoming holiday recess.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Senate passes funding bill to avoid government shutdown",
+     "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735",
+     "published": "Dec 11, 9:13 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "House passes farm bill that delays SNAP cuts for 2 years",
+     "url": "https://abcnews.com/Politics/house-passes-farm-bill-delays-snap-cuts-2/story?id=138857397",
+     "published": "Dec 11, 6:27 PM ET"
+    }
+   ],
+   "title_ko": "의회, 셧다운 방지 임시 예산안 처리 및 농업법안 하원 통과",
+   "summary_ko": "NBC 뉴스는 연방 정부 셧다운을 막기 위해 상원이 단기 지출 법안을 최종 통과시켰다고 전했습니다. 한편 ABC 뉴스는 하원이 376대 43의 표결로 2026년 농업법안을 통과시켰다고 보도했습니다. 이 법안은 SNAP 지원 삭감을 2년 유예하고 E15 연료의 연중 판매를 승인하며 쇠고기 원산지 표시제를 재도입하는 내용을 담고 있으나, 연말 휴회를 앞두고 촉박한 일정 때문에 상원 표결에는 시간적 제약이 따르는 상황입니다."
+  },
+  {
+   "section": "사회",
+   "title": "Fatal Targeted Attack on Milwaukee Islamic Da'wa Center",
+   "summary": "NBC News reported extensively on a targeted attack at the Islamic Da’wa Center in Milwaukee that left one person dead and another wounded. The 19-year-old shooter was fatally shot by an armed individual at the scene. NBC News aired witness accounts from inside the facility who heard gunfire while praying, alongside video capturing the emergency response as police cars sped to the scene. The deceased victim was identified by family and local leaders as a volunteer security worker.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
+     "url": "https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858",
+     "published": "Dec 11, 6:58 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Video shows the moments gunshots are heard from inside Milwaukee Islamic center",
+     "url": "https://www.nbcnews.com/video/video-shows-the-moments-gunshots-are-heard-from-inside-milwaukee-islamic-center-275140165898",
+     "published": "Dec 11, 6:03 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Man who was inside Milwaukee Islamic Da’wa Center describes hearing gunshots",
+     "url": "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986",
+     "published": "Dec 11, 4:12 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Witness saw cop cars 'fly by' to respond to Milwaukee Islamic Center shooting",
+     "url": "https://www.nbcnews.com/video/witness-saw-cop-cars-fly-by-to-respond-to-milwaukee-islamic-center-shooting-275136069907",
+     "published": "Dec 11, 4:30 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Man killed in Islamic center shooting was a volunteer at the mosque",
+     "url": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172",
+     "published": "Dec 12, 12:53 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "What we know about the deadly Milwaukee Islamic Da’wa Center shooting",
+     "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+     "published": "Dec 11, 8:57 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZYTluUEJWQ0ZaaWRGS0o4djlwRkUzOWFwZlZ1dUZzSE8yLXZrRFRCeGJDZGo2RlhoaTFSbEJPTHIwc0JYMUJ6Mm9mVjREN1VHZkhON1FGd3dYcUNEN2dLc3VwV2xvMFYyeWNLTXU3QXM?oc=5",
+     "published": "Dec 12, 1:42 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Armed individual kills gunman outside Milwaukee mosque, preventing 'a lot worse' tragedy, police chief says",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmFhWXBaTGNBSVZ6a3pPMHNPTlRVRTNKV3FxUjBLTnNWcmtTZURkSlRIVmtNQ2c3ODdONHBwem1FNnpHcW9EdktHTktRb0VuNHVzNmYzZ1Q1aGdBV3VxdkhjWjNZbTVfMlRiOVhLRnBwN204X2NLc2tMdDZBNzJRZGFYamlMX0I0RjVyZkZUMzVBaVY3aGVHY1htdXI?oc=5",
+     "published": "Dec 11, 7:59 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "밀워키 이슬람 다와 센터를 겨냥한 총격으로 1명 사망",
+   "summary_ko": "NBC 뉴스는 밀워키의 이슬람 다와 센터에서 1명이 숨지고 다른 1명이 다친 표적 공격 사건을 집중 보도했습니다. 19세 총격범은 현장의 무장한 개인에 의해 사살되었습니다. 방송은 예배 도중 총성을 들은 센터 내부 목격자들의 증언과 긴급히 현장으로 질주하는 경찰차 영상 등을 전했습니다. 사망한 피해자는 당시 사원에서 보안 자원봉사를 하던 주민으로 확인되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Anthony Joshua Defeats Tyson Fury for Third World Title",
+   "summary": "This event is confirmed only through a CNN headline. According to the network, Anthony Joshua defeated his longtime rival Tyson Fury in a lackluster bout to become a three-time heavyweight champion.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDNCazhNWGZnTGpLWHp0aDZVTDIyTTBjYXVZZkxCTDJWUm9ZM1BZLWNTSHd3MEpyNkRfZExTR1loRllBZW5Vb0FHNUJsd3Y2SDBZVzltNEhBQldBMGxIdkJNaDRJVWZQYTZOZUVTNGlZRmxvYncyM25CZE5EZ1V4Zl9FR1Zmakc1VnVVbEdn?oc=5",
+     "published": "Dec 11, 10:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "앤서니 조슈아, 타이슨 퓨리 꺾고 3회 헤비급 챔피언 등극",
+   "summary_ko": "해당 소식은 CNN의 헤드라인을 통해서만 확인되었습니다. CNN은 앤서니 조슈아가 다소 따분했던 경기 끝에 라이벌 타이슨 퓨리를 꺾고 통산 세 번째 헤비급 챔피언에 올랐다고 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Deadly Blasts Strike Serbian Explosives Manufacturing Site",
+   "summary": "CNN reports that massive explosions ripped through an explosives factory in Serbia, causing widespread destruction, multiple fatalities, and hundreds of injuries. Reporting on the same disaster, ABC News notes that the incident occurred about 18 miles southwest of Belgrade in Baric. Citing local health authorities, ABC News details that up to 700 individuals may have sustained injuries, while official investigations into the cause are still pending.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Massive blasts rip through Serbian explosives factory; ‘very many injured’",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEM5QU00S0xPS0pCZFFiLW9GdGpqc3lPUXdNTzlyTjZ5Rlh5MzVIbWt5TEwyNEdJYmdqUUR3V0g4Q09ZQ1drNEZwU2xYRHRuLUFZMjl3V2RZWDdXdWJPdFRtRnNEY2dLTnNkQXFUVWNhME5UMFpHSXRMYWJjaDlOQ3NibEFETFRHbE5ic1hIN3ZodEdMblE?oc=5",
+     "published": "Dec 12, 1:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
+     "published": "Dec 12, 1:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Huge blast reported at Serbian explosives factory outside Belgrade",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932",
+     "published": "Dec 12, 4:23 AM ET"
+    }
+   ],
+   "title_ko": "세르비아 폭약 공장서 대형 폭발 발생…사상자 다수 속출",
+   "summary_ko": "CNN은 세르비아의 한 폭약 공장에서 대형 폭발이 일어나 사망자가 발생하고 수백 명이 부상을 입었다고 보도했습니다. 동일한 참사를 다룬 ABC 뉴스는 이번 폭발이 베오그라드 남서쪽 약 18마일 떨어진 바리치 지역에서 발생했다고 밝혔습니다. 또한 ABC 뉴스는 현지 보건부 발표를 인용해 부상자가 최대 700명에 달할 수 있으며, 정확한 사고 원인은 아직 밝혀지지 않았다고 전했습니다."
+  }
+ ]
+}
