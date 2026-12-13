@@ -1,0 +1,544 @@
+{
+ "id": "2026-12-13-pm",
+ "date": "2026-12-13",
+ "slot": "pm",
+ "collected_at": "2026-12-13 18:48 KST",
+ "window": "12/13 05:59 ~ 12/13 18:48 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "삼성전자, 글로벌 전략회의서 미래 신사업 및 AI 전략 논의",
+   "summary": "삼성전자가 16일부터 하반기 글로벌 전략회의를 열고 내년도 사업 계획을 점검한다. 경향신문은 완제품(DX) 부문이 16일부터 회의를 열어 원가 부담 해소와 함께 로봇, 공조, 의료기술 등 신사업 육성과 에이전틱 인공지능을 내세운 프리미엄 제품 전략을 다룬다고 전했다. 또한 23일 열리는 반도체(DS) 부문 회의에서는 6세대 고대역폭메모리 경쟁력 유지와 파운드리 확대, 미국 내 제조시설 투자 방안 등이 논의될 것으로 예상된다고 덧붙였다. 반면 중앙일보는 삼성전자가 말하지 않아도 알아서 수행하는 인공지능을 승부수로 띄웠다는 기사 제목을 전했고, 한겨레는 에이전틱 인공지능과 냉각 기술을 통해 DX 부문 반등을 노린다는 제목의 기사를 실었다. 한국경제 역시 16일 글로벌 전략회의에서 내년 사업 계획을 집중 점검한다는 제목을 보도했다. 중앙일보, 한겨레, 한국경제는 세부 본문 없이 제목만 확인된 기사로, 구체적인 회의 일정과 안건은 경향신문을 중심으로 확인됐다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "삼성 글로벌 전략회의 개막…말 안 해도 알아서 척척 AI 승부수",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WV0hJWEJSSWN2TVZjd1drakU0NUxDZFdwTGVfYXdVOXFvX2xKaGMyRWFyTHd1VHA0aE9IX25DRXBLZ0dTR1ZjcmlxMVNVVGVaMWdnMkpR?oc=5",
+     "published": "12/13 15:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "삼성전자 내년 사업전략 짠다… ‘에이전틱 AI·냉각’으로 DX 반등 모색",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0bFNTT3ZFRFRTSHVKOFNZT2FqUW03UHVhLUtsSzZOeV9wNXVyODRpSGdRUTdrS2tGRnpzVFliWTc0MkJVUlp0ZVhQY3o3b1hmbnJLQjFVbFd2ME95dXQ1MnJmdUl4dFEwS1E?oc=5",
+     "published": "12/13 11:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "삼성전자, 16일부터 글로벌 전략회의…로봇·AI로 DX 적자 돌파구 모색",
+     "url": "https://www.khan.co.kr/article/202612131638001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 16:38"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "삼성, 16일 글로벌 전략회의…내년 사업 계획 집중 점검",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LaHhyYVhxN0lyNldzRUZ1emVUMC1NX3dzTDhGOEY2X1RqdmM3Mk15OXlaYTEySzJkc252RURGYWNZb3ZfTlBscGx5akdFeVVweFhtOE4tbmhwZw?oc=5",
+     "published": "12/13 18:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성전자, SK하이닉스와의 HBM 시장 점유율 격차 축소",
+   "summary": "중앙일보는 삼성전자가 SK하이닉스를 바짝 추격하며 고대역폭메모리(HBM) 시장 점유율 격차를 1년 만에 33%포인트에서 9%포인트로 좁혔다는 제목의 기사를 전했다. 한겨레 역시 삼성전자가 SK하이닉스와의 HBM 점유율 격차를 1년 만에 한 자릿수로 줄였다는 제목을 보도했으며, 한국경제도 삼성전자가 SK하이닉스를 맹추격해 HBM 점유율을 대폭 끌어올렸다는 속보 제목을 실었다. 다만 제시된 언론사 발췌문에는 세부적인 수치 조사 기관이나 구체적인 배경 설명 등 본문 내용이 포함되어 있지 않아 기사 제목만 확인된 상태다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "삼성전자, SK하이닉스 턱밑까지 추격…HBM 점유율 격차 1년 만에 33→9%포인트",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sSFJRNGYyRHFZOWp4cWJjUXV2WlJsYjZ1OTdsVjJGVnpQNW4yRTRqX1daQ0p0LUlBNWlINWR4VVZpSmJSUjdnbExLUnFaanFmYWJWYUhR?oc=5",
+     "published": "12/13 14:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "삼성, 하이닉스와 HBM 점유율 격차 1년 만에 한자릿수로",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTWlpX2NGNjNudUZqR3JRNlk3OUpTSmlGanp2VjFEZFBRbmZCOUc3V2g4RnBWS1MtbjM4YlVZX0NhTXotLTBrZ3I4U1VWc1VaQTVlamh5T1ZScFpLdnNnUm1QQnhrODUxZEE?oc=5",
+     "published": "12/13 17:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보]삼성전자, SK하이닉스 '맹추격'...HBM 점유율 '껑충'",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5",
+     "published": "12/13 16:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "농협금융지주 회장 최종 후보군에 현직 금감원 수석부원장 포함 논란",
+   "summary": "경향신문은 농협금융지주 임원후보추천위원회가 차기 회장 최종 후보군을 3명으로 압축한 가운데, 이찬우 현 회장과 함께 이세훈 금융감독원 수석부원장이 포함됐다고 보도했다. 신문은 금융회사 검사와 감독 권한을 쥔 금감원 현직 임원이 5대 금융지주 회장 후보로 선정된 것은 이례적이며, 감독 업무의 독립성을 훼손하고 이해충돌을 야기할 수 있다는 우려가 나온다고 전했다. 또한 과거 김용환 전 수석부원장의 선임 사례가 있으나 국책은행장을 거친 뒤였다는 점을 짚었다. 아울러 농협금융의 회장 인선에 영향력을 행사하는 농협중앙회에 대해 금감원이 계열사 인사 개입 문제를 지적한 전력이 있음을 덧붙였다. 한편 한겨레는 “앞에선 지배구조 개선, 뒤로는 낙하산”이라는 문구를 포함해 금감원 임원이 농협지주 회장 후보로 포함됐다는 제목의 기사를 전했으나 세부 본문은 제공되지 않아 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "“앞에선 지배구조 개선, 뒤로는 낙하산” 금감원 임원이 농협지주 회장 후보로",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EMkRRTkJmNUFNckkzaHFnSlQySlNfYWdDNkgzZGJEUms3WFZjeWNOTHUtejRnRHdmLU9LbXZBVmQ2SEF0REFhYUl1NVMyamxDTklWOC02RFNOYl9fdUpTV1FmR1drUnc?oc=5",
+     "published": "12/13 17:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "농협금융 회장 최종 후보군에 금감원 현직 임원 포함 논란",
+     "url": "https://www.khan.co.kr/article/202612131616001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 16:16"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵안 관련 대학가 시국선언 확산 및 여당 대응",
+   "summary": "조선일보는 조희대 대법원장 탄핵 추진에 반발하는 대학가의 시국선언이 확산하자 더불어민주당이 대응 기구를 만들고 잘못 알려진 왜곡을 바로잡겠다며 적극적인 여론 설득에 나섰다고 전했다. 한편 중앙일보는 87개 대학에서 탄핵 규탄 시국선언이 이어져 실시간 지도까지 등장했으며, 여당이 민심 오판으로 흔들리고 있다는 취지의 제목들을 보도했다. 한겨레 또한 사흘 새 87곳에서 선언문이 나오는 등 실시간 지도가 등장했다는 내용과, 절제를 잃은 견제라며 국민 납득이 우선이라는 대학가의 목소리를 전하는 기사 제목을 실었다. 조선일보의 짤막한 보도를 제외하면 중앙일보와 한겨레의 보도는 상세 본문 없이 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "與, 대학가 시국선언에도...“잘못 알려진 왜곡 바로잡아야”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/13/WB7IWQ5A65ET3M4B6WDH7R4KXE/",
+     "published": "12/13 15:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "87개 대학서 “조희대 탄핵 규탄”…실시간 시국선언 지도 등장",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ETWZITElfbzFjMkNISEZXcWlBVDlReFN1TzN0blN5SWR2MUhQNzZDbHg4OE0xREtsRUlxS0lEMi1WTEdCZDBzUGFfNVp2M1ZQNnpiSGR3?oc=5",
+     "published": "12/13 09:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘曺 탄핵 규탄’ 대학가 시국선언 확산…민심 오판에 흔들리는 與",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6S2Q2MkRTQzBZWGlkZ0FCWWJma3ZyUnVKT0xuTXJqX3NOcjh6TF82eTN5a3pEWHNELUdWREdPYnFIbUxWc1JjcDlRYUpXUFVxZ1NiRUxR?oc=5",
+     "published": "12/13 17:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵에 ‘대학 시국선언’ 실시간 지도까지…사흘새 87곳 선언문",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ITjdONDBxbjhPRWtESXVpNFNpWHBIOGVacTFyTURnVE5xaTluYXRGcEM0eDVVSzJkN2wzRHFSZUV1Z01LcmZnUFEzV2dpdDREdE82aXZmcGNOdk05dVI5NE5aOExTaFNST1Jvbk11Vk1fZw?oc=5",
+     "published": "12/13 18:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“절제 잃은 견제” “국민 납득부터”…‘대법원장 탄핵’ 대학가 시국선언 이어져",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CVjNPYUQxZW1DUUlXZmhNN1J2b2lOVW4zaUZzYzJPdGxSY2d1REFBLTlaaVBPMXNHdFllRFFvdGpDcktrd2RoM1RvNmhrTWhFTlJjQS1jeDBWUEVsR2FMR052SU1ibW9PaUNJUjViQVBSUQ?oc=5",
+     "published": "12/13 18:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "로스쿨 학생 1063명 조희대 탄핵에 우려 표명…“국회, 사법권의 독립을 존중하라”",
+     "url": "https://www.khan.co.kr/article/202612131827001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 18:27"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국민의힘, 조희대 탄핵 반대 총력전…헌재 각하 시나리오도 미리 비판",
+     "url": "https://www.khan.co.kr/article/202612131645001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 16:45"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“조희대 탄핵 규탄” 대학 시국선언 지도까지 등장···일부 학교는 거리 집회 나선다",
+     "url": "https://www.khan.co.kr/article/202612131541001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 15:41"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령, G20 정상회의 참석 위해 미국·페루 순방 출국",
+   "summary": "경향신문은 이재명 대통령이 마이애미에서 열리는 G20 정상회의 참석과 페루 공식 방문을 위해 13일 6박 7일 일정으로 출국했다고 전했다. 이 신문은 회의 기간 중 도널드 트럼프 미국 대통령과의 한·미 정상회담이 성사될지에 관심이 쏠리며, 회담이 성사된다면 전시작전통제권 전환과 핵추진잠수함 건조, 대미 투자 등 주요 안보·통상 현안이 논의될 전망이라고 보도했다. 또한 이 대통령은 페루를 방문해 게이코 후지모리 대통령과 핵심광물 공급망 및 방위산업 협력을 논의할 계획이다. 다른 기사에서 경향신문은 한·미 고위급 인사들이 사전 의견 조율을 진행해 왔다고 짚었다. 한편 중앙일보, 한겨레, 한국경제는 이 대통령이 G20 참석을 위해 출국했으며 한·미 정상회담 성사 여부가 주목된다는 취지의 제목만 확인된 기사로 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "李, G20 정상회의 참석차 미국행…트럼프와 정상회담 여부 주목",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53XzFFWEx0S0Nzb21hNVp2d2pZY0wtMURYbFlWZmdtb0ZVZHN4X2N4UjVDQm95WHRINjZoSk02WkZoV05HcGt4SUw5bjBwTHFNODI3bzF3?oc=5",
+     "published": "12/13 08:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, G20 참석 위해 출국…한-미 정상회담 주목",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSnFtZkt1Ul80VFJ5cldFay1Ddi1HQW52NHBYSUJtYkRrd1c2YkpLaEhfQ0NWSV9XcHMzNHJldkx0d0NSN29tWlVRMnpHWk5jWE1kZ3drSWU1ZjJFZm9pc3B4T2pSRmFrTExZ?oc=5",
+     "published": "12/13 16:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령, G20 참석차 미국·페루 순방길…트럼프와 정상회담 열릴까?",
+     "url": "https://www.khan.co.kr/article/202612131710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 17:10"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한·미 정상, G20에서 만나 핵추진잠수함·전작권 담판볼까",
+     "url": "https://www.khan.co.kr/article/202612131709001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 17:09"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "李대통령, G20 순방 출국…한미정상회담 성사 주목",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13eHF6eUJmWFRpX2FzUXcwV09qak1lbkROWGhJN2dMT3NBZDB5anh2T3BLNW9UVlRFOWlhN3FzRndQZUV1NVI4UU5hME1qQmVKaGZaUFhuMVF5UQ?oc=5",
+     "published": "12/13 16:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261213027800001",
+     "published": "12/13 16:40"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"이재명 대통령 만날 것\"...G20 계기 미중 정상 만찬도",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WbzIyOWVZNTBqTk9ZZHktSzVPR0hiMGh4SHZNVmRJRUpKTHAxcFlnQ3JWUTVmSDc2bVdoUGJGb0pXR2JwMTY4NzN2d0tYSUVJcUhEX0tvOUE3WHByaXc?oc=5",
+     "published": "12/13 09:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, G20 참석차 미국 출국...페루도 공식 방문",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZTdmT3ltSEtlbzZPVU5TMEpYTUg0dm5wZFJfY1Y0OHRPdlVKbXBjUG5wWkVlTGQySm1ZVDBUdjlESTBVOV96YjlsdTUzdjB1SVFJRWxrS3RSbmFpVUE?oc=5",
+     "published": "12/13 17:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "약수역사거리 보행자 돌진 사고 60대 운전자 도주 우려로 구속",
+   "summary": "경향신문은 지난 11일 서울 중구 약수역사거리에서 승용차를 몰다 급가속해 보행자를 들이받아 2명을 숨지게 하고 1명을 다치게 한 60대 운전자 A씨가 13일 구속됐다고 보도했다. 법원은 “도망할 염려가 있다”며 구속영장을 발부했다. 경향신문은 A씨가 초기에는 급발진을 주장했으나 영장실질심사 출석 당시 “아닌 것 같다”며 취재진에게 사과하며 입장을 바꿨다고 전했다. 아울러 경찰 조사 결과 A씨에게 지병이나 약물 복용 정황은 없었다고 덧붙였다. 연합뉴스 역시 보행자 2명을 숨지게 한 60대 남성이 도주 우려로 구속되었다는 종합 기사를 전했다. 중앙일보와 한겨레는 운전자가 급발진이 아닌 것 같다고 사과했다는 내용과 도망할 염려로 구속영장이 발부되었다는 제목을 실었으며, 이들 매체는 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "‘3명 사상’ 약수역 돌진 60대 운전자 “급발진 아닌 듯, 죄송하다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fVnkxTlV6ZFdmTnE5bjB3YnVtS1JXd21aQjhPT1NiMkpqenN2N3A4UElMMWVaUlhYSEhSazg4UWJ6Mkc4LVBHRmktekJVeUxZNzdXZVl3?oc=5",
+     "published": "12/13 17:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "약수역 돌진해 2명 숨지게 한 60대 운전자 구속…“도주 우려”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BV0Nva0x4VnBWSGFBS20tTG5OdzE0RHNqSVZoM3o3M1MycnFDNFZEQUtOUF9VZDcyQTZZQkpwelNZdi1lcFcyZC1aREl1RnlmYWRlNnNB?oc=5",
+     "published": "12/13 17:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘2명 사망’ 약수역 돌진 사고 60대 운전자 구속…“도망할 염려”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05ZmxUb1NKS3ZZWVBMTDRKb0NwblZmZFp1YjN0Qy11dDliaWNhblFnLW5MenkyN2t4YkhzZXhXTlpHRE55UlZGNGJGOGMyWlI1WkVNNGVBSGMyTENmREVGMHZrSXB3d0xsMk00aFR3dHpfQQ?oc=5",
+     "published": "12/13 16:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]보행자 2명 사망 약수역사거리 사고 운전자 구속···“도주 우려”",
+     "url": "https://www.khan.co.kr/article/202612131637001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 16:37"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213031951004",
+     "published": "12/13 16:29"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'3명 사상' 약수역 돌진 60대 구속...\"죄송합니다\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9icWgyd1lqSXJpaGotWllROHFWb3dKd0JxckdCRmlLUXluVVhaN3FzdUkyaFVvVjF1U1ladTBZWkxjTFFmYnBTd3BiZTM5VnI3bkpqTGlIM0J4bzdVWldneFN4YTg5dTZpZ1FueVE2dw?oc=5",
+     "published": "12/13 16:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'3명 사상' 약수역 돌진 60대 구속...\"도망할 염려\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wODZ1QlRGNllfaTRJZnIyY3cwQ2RNVENsSmgwU05aWUhqeENGUzUtNVcwZmZpQVFQQS12NTltckpScEktOWlUYlJ4VTc0OFpCYUdkSnF1MlczUWdNUFNicmkzTi1icm9fOXF0WVgtQVNlblVUaXc?oc=5",
+     "published": "12/13 16:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'약수역 돌진' 운전자 오늘 구속심사...급발진 주장",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rMG1tTUFJODhmYTl1QmNnRmdvb1dOOTA0VGZ2NlBWcUdVQUhqZUxtMWYwNERKN2tuWnpObEVPTEdYR2dqQzA5VlBad1dqaHYzMHJoN3RwcExGUkgwWGIxdW82c1I1aXYweWhuanhSbkY1S0pkZHc?oc=5",
+     "published": "12/13 12:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "배우 하정우와 차정원, 비공개 결혼식 올려",
+   "summary": "조선일보는 배우 하정우와 차정원이 13일 서울 신라호텔에서 가족과 지인들이 모인 가운데 비공개로 예식을 치렀다고 전했다. 결혼식 사회는 배우 김남길과 주지훈이, 축가는 가수 성시경과 밴드 잔나비가 맡았으며 배성우 등 동료들이 하객으로 참석했다. 경향신문은 두 사람이 10여 년의 교제 끝에 결혼식을 올리게 되었으며, 각자의 소속사를 통해 팬들에게 깊은 감사의 소감을 전했다고 보도했다. 하정우는 “과분한 사랑, 평생 뜨겁게 돌려드리겠다”고 밝혔고, 차정원 역시 오늘의 행복을 간직하며 보답하겠다고 말했다. 양측은 반려자로서 좋은 모습을 보여드리겠다고 약속했다. 한편 한국경제는 열 번째 겨울에 평생을 약속하며 오늘 결혼한다는 제목만 확인된 기사를 실었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[사진]박찬욱 감독, 행복하게 잘 사세요",
+     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/MM3TAYZXGVSWKOJRMU2TGZJQGU/",
+     "published": "12/13 18:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "[사진]하정수-차정원 결혼식 찾은 배성우, 오랜만이에요",
+     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/MY2WKMZYGYZTGYLBGUYDCMBWMU/",
+     "published": "12/13 18:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "부부 된 하정우·차정원 “과분한 사랑 평생 돌려드리겠다”",
+     "url": "https://www.chosun.com/entertainments/2026/12/13/Y7VWEFJSGZBGFCRHUFCA7H6CBU/",
+     "published": "12/13 17:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "하정우·차정원 오늘 웨딩마치···주지훈·김남길이 사회 맡아",
+     "url": "https://www.khan.co.kr/article/202612131729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 17:29"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"열 번째 겨울, 평생을 약속\"…하정우·차정원 오늘 결혼",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLLUQ3ZG5JOXEzWFF1Rjl6bGVsR2VYUlhBLWpIMFpRNHNNVW03amtuV3VvbnZGWml2TmEydk1lcUhfYzQ3bUtJX0tsTEo5RUhKWWdSWlhqaU4xZw?oc=5",
+     "published": "12/13 12:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261213040700005",
+     "published": "12/13 17:11"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "세르비아 폭발물 제조 공장서 연쇄 폭발…사상자 다수 발생",
+   "summary": "경향신문과 연합뉴스에 따르면 12일 세르비아 수도 베오그라드 인근 바리치의 '프르바 이스크라' 폭발물 제조 공장에서 연쇄 폭발이 발생해 최소 11명이 사망하고 1,772명이 다쳤다. 폭발 충격으로 공장 주변 마을 주택과 건물이 파손되었으며, 당국은 추가 폭발에 대비해 주민들에게 대피령을 내렸다. 세르비아 정부는 13일부터 사흘간을 국가 애도 기간으로 선포했다. 경향신문은 공장 자동화 건조 건물에서 최초 폭발이 시작된 것으로 추정되며, 군 당국과 검찰이 사보타주(파괴 공작) 가능성을 포함해 여러 원인을 조사 중이라고 전했다. 연합뉴스도 현지 내무부와 경찰 발표를 인용해 사상자 규모와 대피 상황, 그리고 브라티슬라브 가시치 국방장관 대행이 “어떤 가능성도 배제하지 않고 있다”고 밝힌 조사 입장을 함께 종합해 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
+     "url": "https://www.khan.co.kr/article/202612131430001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 14:30"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[쇼츠] 버섯구름 치솟고 시뻘건 불길…세르비아 공장서 연쇄 폭발",
+     "url": "https://www.yna.co.kr/view/AKR20261213036000704",
+     "published": "12/13 15:25"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+     "url": "https://www.yna.co.kr/view/AKR20261213035400704",
+     "published": "12/13 15:17"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "JD Vance Champions Populism and Declares End of Globalism at G20",
+   "summary": "Vice President JD Vance made strong populist remarks during a G20 business leaders roundtable in Doral, Florida. According to NBC News, Vance called on corporate executives to invest more heavily in working-class people while continuing to embrace artificial intelligence to boost productivity and earnings, describing this populist approach as economic patriotism. During the gathering, he proclaimed that \"the era of globalism is over.\" The speech comes amid growing speculation about a potential 2028 presidential bid. CNN also confirmed the core message of the event, reporting that Vance declared the era of globalism over ahead of the G20 summit.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+     "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+     "published": "Dec 12, 7:18 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS01CY1IxeVp6Z1pIc0Z6d1BBcHRnU1ZBUFZZamotQlhnSWUzX3RkTVNCRlJoWGR2TjBYZ2tyUnczSktKckw0MEtpcV9seDcwalhSZTh2UkpkcUQ1Q3R1b2NRcEVuY0RrcU93TW9qRE5FWXd5bXVCOW9ienp1Q0JTREtCWUd2bVRXMkQwaFlXOEg3a3FoZWhVNVVPMmI0eUFo?oc=5",
+     "published": "Dec 12, 7:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "JD 밴스, G20에서 포퓰리즘 강조 및 세계화 종말 선언",
+   "summary_ko": "JD 밴스 부통령은 플로리다주 도럴에서 열린 G20 글로벌 비즈니스 리더스 라운드테이블에서 강한 포퓰리즘적 발언을 내놓았습니다. NBC 뉴스에 따르면 밴스 부통령은 기업 임원들에게 인공지능을 수용해 생산성과 이윤을 높이면서도 노동자 계층에 대한 투자를 확대할 것을 촉구했으며, 이러한 포퓰리즘 기조를 '경제적 애국주의'로 제시했습니다. 또한 그는 행사에서 \"세계화의 시대는 끝났다\"고 선언했습니다. 이번 연설은 그의 2028년 대선 출마 가능성에 대한 추측이 커지는 가운데 나왔습니다. CNN 역시 기사 제목을 통해 밴스 부통령이 G20 정상회의를 앞두고 세계화의 시대가 끝났음을 선언했다고 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Global Surge in Cyberattacks and AI Threats",
+   "summary": "This topic contains very limited reporting, with only a single headline confirmed from CNN. The network reported that devastating cyberattacks are currently ravaging organizations and systems across the globe. Additionally, the coverage pointed out that the threats posed by artificial intelligence in the cybersecurity landscape are only just beginning to take shape. Due to the lack of further article details in the provided excerpt, no other factual findings or background information could be established.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
+     "published": "Dec 13, 12:50 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "전 세계적 사이버 공격 급증과 AI 위협 대두",
+   "summary_ko": "이 이슈는 제공된 발췌문에서 CNN의 기사 제목 하나만 확인된 매우 제한적인 정보입니다. CNN은 파괴적인 사이버 공격이 전 세계를 휩쓸고 있으며, 인공지능이 사이버 보안 영역에서 불러올 위협은 이제 막 시작 단계에 불과하다고 보도했습니다. 발췌문에 추가 세부 내용이 포함되어 있지 않아 그 이상의 사실이나 배경은 확인할 수 없습니다."
+  },
+  {
+   "section": "경제",
+   "title": "SSA Cuts State Connections Amid Cyberattacks",
+   "summary": "Details on this development remain extremely limited, as only a headline from CNN was provided. According to the network's reporting, the Social Security Administration severed several of its computer connections with state authorities in response to ongoing cyberattacks. The available excerpt contains no further information regarding the scope of the disruption, specific states impacted, or the full extent of the security threat.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUs2eEVEeVBGOUNiV0h2c0hyNWxSNHVMU0VvWlk5c0taanJkS09Tc2E1YmJTVXJQcjFJbGVEZTNMcVZrMVJDUWJpVm1SZUhzUDFOVWNDMTI5UVJfVFFxUWFDb1pyMlNzbkgxMmxyaTNteG53ak5yZVhYQVpudTlnN2drSUdJeHhzTUtFaGJSMmpUVG83QXpkNUtHNG5RM2FT?oc=5",
+     "published": "Dec 12, 6:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "사이버 공격 속 미 사회보장국, 일부 주 컴퓨터 연결 차단",
+   "summary_ko": "이 사안 역시 발췌문상으로 CNN의 기사 제목만 확인되어 세부 정보가 극히 제한적입니다. CNN 보도에 따르면 미국 사회보장국(SSA)은 사이버 공격이 이어지는 가운데 주 정부들과 연결된 일부 컴퓨터 통신망을 차단했습니다. 차단 조치의 구체적인 범위나 피해를 입은 주, 보안 위협의 전모에 대한 추가 정보는 발췌문에 포함되어 있지 않습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Republicans Win Louisiana House Runoffs",
+   "summary": "Republicans captured two Louisiana House runoffs, closing the final contests of the 2026 midterms. NBC News projected that Republican candidates Gabe Firment and Blake Miguez won the 5th and 6th Congressional Districts, respectively, finalizing the balance of power in Congress and flipping a redrawn district back to the GOP. ABC News similarly cited Associated Press projections confirming Miguez's victory in the 6th District and state Representative Firment's win in the 5th District. While these wins prevented further GOP losses, ABC News noted that Democrats will still maintain their largest House majority in decades with 260 seats.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+     "url": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
+     "published": "Dec 12, 11:16 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Republicans win two House runoffs in Louisiana",
+     "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+     "published": "Dec 12, 9:53 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races: AP projects",
+     "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+     "published": "Dec 13, 12:14 AM ET"
+    }
+   ],
+   "title_ko": "공화당, 루이지애나 하원 결선투표 승리",
+   "summary_ko": "공화당이 루이지애나주 하원 결선투표 두 곳에서 승리하며 2026년 중간선거의 마지막 레이스를 마무리지었습니다. NBC 뉴스는 공화당 후보 게이브 퍼먼트와 블레이크 미게즈가 각각 제5 및 제6 선거구에서 승리할 것으로 예측하며 의회 권력 균형이 최종 확정되었다고 전했습니다. 아울러 선거구 재조정된 의석을 탈환해 추가 패배를 막았다고 보도했습니다. ABC 뉴스도 AP통신의 예측을 인용해 미게즈가 민주당 의석이던 제6 선거구를 뒤집었고, 퍼먼트 주 하원의원이 제5 선거구에서 당선되었다고 전했습니다. 다만 ABC 뉴스는 공화당의 이번 방어에도 불구하고 민주당이 260석을 확보해 수십 년 만에 최대 하원 다수당 지위를 유지하게 되었다고 덧붙였습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Federal Judge Blocks Trump D.C. Golf Course Renovation",
+   "summary": "A federal judge in Washington issued a ruling that indefinitely blocks President Donald Trump's plans to renovate East Potomac Park and its golf courses, as reported by NBC News. The decision mandates that the public facility stay open, halting the administration's intentions to rapidly transform the property into a championship-grade golf layout. While the Trump administration contended that the park needed to be shut down solely for safety reasons unrelated to renovation plans, the ruling keeps it accessible. CNN also reported the story, noting in its headline that the judge blocked the project in the latest setback for Trump's Washington revamp efforts.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+     "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+     "published": "Dec 13, 12:09 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSV9SaFhnbWJ3UTIwX2xNTHk4eWtqdFh1TkxyZndCcHA3dGRBbTA1U0pJSVZqWmtUOUxySTZRY3ZjNXJPWFplRHJLQXVvcmJnc2EwSHpFX2xmcU1ic1VkZGFlWUNtMVZnWVNXaTd2czFUR2YxTW95VzhBZXNlcE8yVEdlSEJjZ3VxUGJhMVVUWkpKblpxa0xobVlmcw?oc=5",
+     "published": "Dec 13, 12:40 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연방 판사, 트럼프의 워싱턴 D.C. 골프장 개조 계획 제동",
+   "summary_ko": "NBC 뉴스에 따르면 워싱턴의 한 연방 판사는 이스트 포토맥 공원과 골프장을 무기한 개방 상태로 유지하도록 명령하는 판결을 내려, 해당 부지를 챔피언십급 골프장으로 신속히 개조하려던 도널드 트럼프 대통령의 계획에 제동을 걸었습니다. 트럼프 행정부는 개조 계획과 무관한 안전상의 이유로 공원을 폐쇄해야 한다고 주장했으나 법원은 이를 막아섰습니다. CNN 또한 기사 제목을 통해 판사가 트럼프의 워싱턴 D.C. 골프장 재정비 계획을 차단했으며, 이는 트럼프의 워싱턴 개조 작업에 가해진 최신 좌절이라고 보도했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "National Outcry and Mourning for Beaten NYC Chef Jacky Liang",
+   "summary": "National rallies and mourning have followed the fatal beating of 42-year-old chef Liang \"Jacky\" Jie Cai at a Brooklyn subway station. NBC News reported that thousands marched across multiple cities to demand justice and safer public spaces. NBC News also revealed that Liang's family arrived in New York City from China for the funeral after President Donald Trump approved their visa requests following an appeal from Mayor Zohran Mamdani. In parallel coverage, CNN reported through its headlines that rallies across the United States demanded justice for Liang, while a New York lawmaker emotionally condemned the killing as a \"hate crime against the human race.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Thousands march for chef who died after Brooklyn subway beating",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+     "published": "Dec 12, 6:45 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Family of slain Brooklyn chef arrives for funeral after joint effort by Trump and Mamdani",
+     "url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263",
+     "published": "Dec 12, 8:05 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "\"Hate crime against the human race\": NY lawmaker's emotional response to fatal beating of Chef Jacky Liang",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRVo1bHU2RWk4dU9LWnJsUF96eW0tSXY3ZDVvUnJjT3RXak02ejBFcHp0VUFVWVZUWVo5OXpyczN1N3Q0ekplQzUzc3Z1Z3NMUjljTlZ5c0lUQ0M1MU9Yd2RrSlZLelUxc2JWWTYtbVVPd1BIZVh2QWVLVzgwWVV0QVBRMFpaS2xiUVlGNUc2VmxaWnVfSmM0Y2s4X3BFaE95Zi12OW81SWdTVzY2MnNhZ3BQYlpDTVZuYzZJZTE3WnFiTFBlb1lhbWViNWp0Y1NoWWgwN3MzejI2dw?oc=5",
+     "published": "Dec 12, 9:20 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Rallies held across the country demand justice for Jacky Liang",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG85ckdBOExqZmtBRWNYUDE0T2FHdUVIQkFCQXNnYnVrM24wTmhmOHI0OUtkWEJOdW93UlZEeUEtU1IyRjdoeHpBM1l5RHFzcEMxQkhjTlEyMUx2c2VZTUpqUTRGNFFHU0E1dUUzQnBiWkJNVFRrdTNWTktEcDhfdTRJWDlrX3VmZ0NSUEttVUZPNlhyb3c?oc=5",
+     "published": "Dec 12, 5:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "지하철 폭행으로 숨진 뉴욕 셰프 재키 량 추모 및 전국적 규탄",
+   "summary_ko": "브루클린 지하철역에서 발생한 폭행 사건으로 42세 셰프 량제차이(재키 량)가 사망하자 전국적인 추모와 항의가 이어졌습니다. NBC 뉴스는 수천 명의 시민이 여러 도시에서 행진하며 고인을 기리고 안전한 공공장소를 요구했다고 보도했습니다. 또한 조란 맘다니 뉴욕시장의 요청을 받아들여 도널드 트럼프 대통령이 유가족 비자를 승인함에 따라 중국에 있던 유족이 장례를 위해 뉴욕에 도착했다고 전했습니다. 한편 CNN은 기사 제목을 통해 전국 각지에서 재키 량을 위한 정의를 요구하는 집회가 열렸으며, 한 뉴욕주 의원이 이 치명적인 폭행을 두고 \"인류에 대한 증오범죄\"라며 격한 감정으로 규탄했다고 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Ohio State's Jeremiah Smith Wins 2026 Heisman Trophy",
+   "summary": "Ohio State wide receiver Jeremiah Smith has won the 2026 Heisman Trophy as college football's most outstanding player. According to ABC News, Smith beat out three quarterback finalists—Devon Dampier of Utah, Darian Mensah of Miami, and Gio Lopez of Wake Forest—in Saturday night's balloting. He became only the fifth true wide receiver to receive the honor and the first winner since 1969 to play for a team that suffered four or more losses before a bowl appearance. Smith rarely featured in other roles, recording just two carries and no return attempts. CNN likewise confirmed through its headlines that Smith took home the award following a record-breaking season.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHN1bTZYUWZqZS1KQ2RUODZlUF91aVZVVFVORzRvd05KX1RGQ0NaMUYzbUZramx3QzZ5MXlsd0xmbGJjbDVDMWd3Y09ld0JMV01sVlV2eUowODZXLVVUelpfOUgzb0M2QS1Wb2lNVWFBM0dpNnJLa1VzekNRN0dXeGVrbw?oc=5",
+     "published": "Dec 12, 8:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjloSmlpV2tvc1V0TDhxZnFPb3J6UFNZX25LWUt0S0Zfb3FhSDF6VXhULXI2VTROZWYybW1sLW1RVzNrWm8xU0lsdTdCUnZjdmJUX3R4Y05xY1hIQWQxelV1cmV2OHJHdWs3bHUyQ2V0UG05ejVsMEUyNTZvdlJnMG01b3VpRnY1?oc=5",
+     "published": "Dec 12, 8:04 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+     "url": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876",
+     "published": "Dec 12, 8:09 PM ET"
+    }
+   ],
+   "title_ko": "오하이오 주립대 제러마이아 스미스, 2026년 하이즈먼 트로피 수상",
+   "summary_ko": "오하이오 주립대의 와이드 리시버 제러마이아 스미스가 대학 미식축구 최고의 선수에게 수여되는 2026년 하이즈먼 트로피를 수상했습니다. ABC 뉴스에 따르면 스미스는 토요일 밤 투표 발표에서 유타의 데본 댐피어, 마이애미의 다리안 멘사, 웨이크 포레스트의 지오 로페즈 등 쿼터백 후보들을 제쳤습니다. 그는 역대 다섯 번째 순수 와이드 리시버 수상자이자, 1969년 이후 보울 경기 전에 4패 이상을 기록한 팀 소속으로 상을 받은 최초의 선수가 되었습니다. 스미스는 런 공격 2회에 불과하고 킥 리턴 등을 맡지 않는 등 본업에 집중했습니다. CNN 역시 기사 제목으로 스미스가 기록적인 시즌 끝에 하이즈먼 트로피를 차지했다고 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israelis Rally in Support of New Eisenkot Government",
+   "summary": "Coverage of this topic is restricted to headlines provided by CNN. The network reported that Israeli demonstrators gathered to show support for the newly formed government led by Gadi Eisenkot. Additionally, CNN reported that citizens at a rally held in Hostages Square hailed the political shift as a miracle following Eisenkot's unseating of long-serving Prime Minister Benjamin Netanyahu. The available excerpts do not offer further specifics regarding the coalition formation, policy changes, or political timeline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWZmNDhscVBXN3c5UlVlMF9HeXAyOERUY3lfTFdpdmgxLXAtVlgtemZjaVRRWGRxUE8xUzZZcUc3YTB4TjI4TjNneFZlaE5mcEtGTkk0LVNWUjdwSlN0V215VEtZWFBpc0lWM3MwakF6YVNocnFkdUlSOHo5djZ6V191MTZEWW5aLTJuOVE3SHpVUEViZFNiUzl0LUN5Zw?oc=5",
+     "published": "Dec 12, 5:17 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israelis rally to support new Eisenkot government",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV1RJRWxaaUhobUd2ZmVjMW14X202Sm9aRlRqRjROenRUczF0YmoxenFwVzdOempfeG5ydDdRQkw4RG5mYzJZaHRiczJpejNVRjNtUEpSX2ZxRnhjYzVIT0RjWTlVZ3VQV3l1SGFSVG9PVzV3eTdkLXJwcXlvTWpYUTZyQWVqS3F3Q3JfaFJWcTF6S2V1TjVPYWh1dUJmdw?oc=5",
+     "published": "Dec 12, 10:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israelis rally to support new Eisenkot government",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3FremJmNzlYOWVfRHdEek54ejNUM3R0ZWpxaXBObHd1aFpjSGd6enRMa19UU2d0bHZfcTgwU3RlMmFSZG5fYkNMRVNOUVJ6M2QxVXo1S0ZORGwxcXJWTVN2TS1Yb2dWT1FVN01JWkI4a2gzVVEwSU1HVjZFaGpReFlVYzY0RDZKR3JCbURpcDUyTGpyNk1SV1piRGk1Zy1GYkk4?oc=5",
+     "published": "Dec 12, 10:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "이스라엘 시민들, 새 아이젠코트 정부 지지 집회 개최",
+   "summary_ko": "이 이슈는 CNN의 기사 제목들로만 구성된 제한된 내용입니다. CNN 보도에 따르면 이스라엘 시민들은 집회를 열고 가디 아이젠코트가 이끄는 새 정부에 대한 지지 의사를 표명했습니다. 또한 CNN은 인질 광장에서 열린 집회에서 아이젠코트가 베냐민 네타냐후를 총리직에서 물러나게 한 것을 두고 시민들이 '기적'이라 부르며 환호했다고 전했습니다. 연정 구성이나 정책 변화 등과 관련된 세부적인 사실은 발췌문에 제공되지 않았습니다."
+  }
+ ]
+}
