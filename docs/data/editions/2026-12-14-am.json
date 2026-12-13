@@ -1,0 +1,402 @@
+{
+ "id": "2026-12-14-am",
+ "date": "2026-12-14",
+ "slot": "am",
+ "collected_at": "2026-12-14 05:54 KST",
+ "window": "12/13 18:48 ~ 12/14 05:54 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다."
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국 무역대표부의 전임 행정부 대중 반도체 정책 비판",
+   "summary": "조선일보와 연합뉴스 보도에 따르면 제이미슨 그리어 미국 무역대표부(USTR) 대표는 방송 인터뷰 등을 통해 바이든 전 행정부의 대중국 반도체 규제 정책을 비판했다. 그는 전 행정부가 한국 기업들의 중국 내 대규모 생산설비 확충을 방치했다고 지적하며, 지나 러몬도 전 상무장관의 규제 성과 주장에 반박했다. 연합뉴스는 그리어 대표가 \"그들은 한국 기업들이 중국에서 대규모 생산능력을 확충하도록 놔뒀다\"고 발언했으며, 이는 삼성전자와 SK하이닉스 등에 대한 수출통제 유예를 겨냥한 것으로 보인다고 전했다. 또한 그리어 대표는 한국 완성차 기업이 중국산 부품을 사용해 대미 수출을 진행하는 점도 비판했다. 아울러 향후 G20 계기 양자 협의 및 베트남과의 무역 합의 추진 계획도 함께 언급된 것으로 나타났다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "米通商代表「バイデン政権、韓国企業の中国内半導体生産能力拡大を放置」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/14/736JTMVXKBD6PKSQAGBWTCH3ME/",
+     "published": "12/14 03:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/",
+     "published": "12/14 03:19"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214000700071",
+     "published": "12/14 00:56"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부의 부동산 투기 근절 전담 기구 및 단속 체계 추진",
+   "summary": "조선일보는 정부가 종합부동산세 인상에 이어 부동산 투기 단속 체계 강화에 나섰다고 전했다. 이재명 대통령은 13일 부동산 투기를 전문적으로 단속할 기구를 신설하겠다고 발표하면서, 기구 출범 전이라도 전담팀을 먼저 꾸려 가동하겠다는 방침을 공식화했다. 이번 조치는 국회에 1년 가까이 계류 중인 부동산감독원 관련 법안의 통과를 마냥 기다리지 않고 정부 차원에서 즉각 대응하겠다는 취지다. 정부는 세무조사는 물론 행정벌과 형사처벌 등 가용한 행정 수단을 전방위로 결합해 부동산 시장의 투기 행위를 사전에 차단하고 철저히 단속하겠다는 계획이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "韓国政府、総合不動産税引き上げの次は「投機取り締まり」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/14/VGFNT3VVOZF2VKARTLTXOX7YY4/",
+     "published": "12/14 00:54"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "정부, 종부세 인상 다음은 ‘투기 단속’",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/14/H6BCMOWPEBDKRKNQGA2A2EAD2U/",
+     "published": "12/14 00:54"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "AI 인프라 투자 리스크 경고와 오픈AI의 상장 추진 가속화",
+   "summary": "조선일보와 경향신문은 인공지능 산업의 과열 우려와 주요 기업의 동향을 집중 조명했다. 조선일보는 전문가 분석을 인용해 미국 내 AI 인프라 투자액이 향후 약 9조 달러에 달할 것으로 예상되며, 부채에 의존한 데이터센터 건립과 AI 반도체의 빠른 가치 하락이 금융 리스크로 번질 수 있다고 경고했다. 반면 경향신문은 챗GPT 개발사인 오픈AI가 내년 상반기 기업공개(IPO)를 추진 중이라고 보도했다. 오픈AI는 당초 안전성 문제 등으로 일정을 늦췄으나, 최근 실적 부진과 새 모델 흥행 실패로 자금 유치가 시급해지자 일정을 앞당긴 것으로 풀이된다. 이와 함께 오픈AI는 자율 지속작업 기능 등이 추가된 새 모델을 24일 만에 출시하며 시장 대응에 나섰다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[굿모닝 멤버십] 돈 잘 버는 빅테크도 안심 못 한다",
+     "url": "https://www.chosun.com/national/2026/12/14/YM4LIHWZ7ZAGTOAZXC6M7KAGCA/",
+     "published": "12/14 03:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "AI 인프라 투자 9조달러… “빚으로 지은 데이터센터 위험”",
+     "url": "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
+     "published": "12/14 03:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "버블 꺼질 때 찾아온 12번의 ‘가짜 반등’… 살아남는 투자법",
+     "url": "https://www.chosun.com/economy/2026/12/14/WH3R6KYDCRH2TIVEX47BGAKS34/",
+     "published": "12/14 03:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "실적 부진에 조급해진 오픈AI…IPO 추진·24일 만에 새 모델",
+     "url": "https://www.khan.co.kr/article/202612132017025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:17"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추 후폭풍과 헌재 심리 본격화",
+   "summary": "조선일보와 경향신문 보도에 따르면 야당 주도로 통과된 조희대 대법원장 탄핵소추안을 둘러싸고 각계에서 거센 반발과 논란이 이어지고 있다. 조선일보는 전국 다수 대학의 학생회와 로스쿨생들이 사법부 독립 훼손과 헌법 수호를 내세워 연이어 시국선언을 내고 탄핵에 반대했다고 전했다. 경향신문은 100곳이 넘는 대학·고교 시국선언 등 역풍이 커지자 여당 지도부가 당론 준수를 당부하며 내부 단속에 나선 한편, 국민의힘은 여론전과 서명운동을 벌이고 있다고 전했다. 헌정사상 첫 대법원장 탄핵 사건을 넘겨받은 헌법재판소는 14일 전원 재판관회의를 열어 연구팀 구성과 심리 절차 준비에 들어갔으며, 조 대법원장의 퇴임 시점 등을 고려할 때 신속한 심리 진행 여부가 관건으로 떠올랐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "청년들 “이게 86세대가 외쳐왔던 민주주의인가”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/14/F6DAW67MFVC6VCEVXFX44MA7HU/",
+     "published": "12/14 00:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”… 로스쿨도 25곳 공동 성명",
+     "url": "https://www.chosun.com/national/national_general/2026/12/14/H7EGU4D4EJHERL53DXEUT4VPSY/",
+     "published": "12/14 00:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“이렇게 일어날 줄은” 여, 탄핵 역풍에 당혹",
+     "url": "https://www.khan.co.kr/article/202612132114025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 21:14"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재, 14일 첫 전원 재판관회의…탄핵심판 최대 관건은 ‘속도’",
+     "url": "https://www.khan.co.kr/article/202612132058005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:58"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "기자회견·서명운동·1인 시위…국힘 ‘탄핵 반대’ 여론 총력전",
+     "url": "https://www.khan.co.kr/article/202612132055015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:55"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“사법부 독립 침해·삼권분립 훼손” 전국 109개 대학서 시국선언",
+     "url": "https://www.khan.co.kr/article/202612132055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:55"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 오후 의원총회 열고 '曺 탄핵 반대' 투쟁방안 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261213035300001",
+     "published": "12/14 05:01"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'曺탄핵 규탄' 번지는 대학가 시국선언…\"사법부 독립 우려\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213030351004",
+     "published": "12/13 20:38"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행정안전부 장관 후보자 거취 및 여론 반응",
+   "summary": "조선일보와 경향신문은 국회 청문회를 마친 한준호 행정안전부 장관 후보자에 대한 임명 여부를 두고 여러 관측이 엇갈리고 있다고 보도했다. 조선일보는 후보자를 둘러싼 논란에도 청와대가 결정적 결격 사유는 없다고 보고 임명을 밀어붙일 기류를 보인다고 전했다. 반면 경향신문은 최근 여론조사에서 국정 및 여당 지지율이 최저치로 떨어지고 후보자 부적합 여론이 과반을 기록하자 여당 내부에서도 우려와 이견이 적지 않다고 짚었다. 한 후보자는 페이스북을 통해 스폰서 등 특정 의혹은 사실무근이라며 법적 책임을 묻겠다고 밝혔으며, 당 소속 의원들에게 직접 문자를 보내기도 했다. 연합뉴스는 청문회 당일 후보자가 주고받은 문자 상대가 청와대 관계자가 아니라는 청와대 측 해명 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "靑 “한준호 결정적 한방 없어”… 李대통령, 임명 강행 기류",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/14/EUDVXAHB35AQFF5EBVLLXSPT4Y/",
+     "published": "12/14 00:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령, 한준호 행안부 장관 임명 강행 기류",
+     "url": "https://www.khan.co.kr/article/202612132114015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 21:14"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 “감당해야 할 책임은 제 몫…스폰서 의혹 등엔 반드시 책임 추궁”",
+     "url": "https://www.khan.co.kr/article/202612132051015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:51"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 방어하는 여당…“20%대 지지율 땐 위험” 물밑선 ‘비토’",
+     "url": "https://www.khan.co.kr/article/202612132051005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 20:51"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "靑 \"한준호 문자, 청와대관계자 아냐\"…韓 \"사적으로 돕는 인사\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213048500001",
+     "published": "12/13 20:14"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'한준호 논란' 속 임명 가능성에 무게…與, 청문보고서 채택수순(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261212044951001",
+     "published": "12/13 19:57"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "제주공항 군용기 등 무단 촬영 중국인 모자 검거",
+   "summary": "경향신문과 연합뉴스에 따르면 제주경찰청은 13일 제주공항에서 군용기 등을 무단으로 촬영한 50대 중국인 여성과 10대 아들을 붙잡아 조사하고 있다고 밝혔다. 이들 모자는 지난 5일 무비자 제도를 통해 관광객 신분으로 제주에 들어온 뒤, 이튿날인 6일 제주공항 일대에서 군용기와 민간 항공기 사진 100여 장을 무단으로 찍은 혐의를 받는다. 현장을 목격한 시민이 112에 신고하면서 경찰에 긴급 체포되었다. 경찰은 피의자 모자에 대해 출국 정지 처분을 내리는 한편, 현장에서 압수한 휴대전화와 카메라 기기를 바탕으로 대공 혐의점 여부를 집중적으로 확인하고 있다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "제주공항서 군용기 사진 등 100여장 무단 촬영···중국인 모자 긴급 체포",
+     "url": "https://www.khan.co.kr/article/202612132220001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 22:20"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "제주공항 군용기 무단 촬영한 중국인 모자 체포…대공 혐의 수사",
+     "url": "https://www.yna.co.kr/view/AKR20261213051600056",
+     "published": "12/13 22:02"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "하정우 결혼식 하객 참석 스타들의 근황과 루머 해소",
+   "summary": "조선일보는 배우 하정우와 차정원의 결혼식에 참석한 주요 하객들의 근황을 전했다. 배우 차주영은 최근 비출혈 수술을 마친 후 건강한 모습으로 결혼식 하객석에 나타나 우려를 덜었으며, 차기작 드라마를 통해 유연석과 연기 호흡을 맞출 계획인 것으로 알려졌다. 한편 가수 태진아는 최근 온라인상에서 퍼진 악성 사망설을 무색하게 하듯 밝은 미소로 식장에 직접 등장해 황당한 가짜뉴스를 단숨에 일축했다. 조선일보는 태진아가 과거에도 허위 정보 유포로 공연 취소 등 곤욕을 치른 적이 있었으나, 이번 공식 석상 참여를 통해 자신의 건강한 생존 사실을 명확히 증명했다고 설명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'건강 이상' 차주영, 하정우 하객석 빛낸 미모..유연석과 안방 복귀 기대감↑",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GBQTGY3FGY2DMYTEGBSGMODCME/",
+     "published": "12/14 05:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'사망설' 정면돌파..태진아, 하정우 결혼식 웃으며 등장! 가짜뉴스 '일축'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GUZTSMBSMI3GGM3CMNSWGYTEMM/",
+     "published": "12/14 01:25"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "テ・ジナ、ハ・ジョンウ結婚式に笑顔で登場…死亡説を一蹴",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/14/W6NFPSEWMFA4TB6DMDKC6SB53Y/",
+     "published": "12/14 01:25"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "러시아, 신형 대륙간탄도미사일 사르마트 실전배치 공개",
+   "summary": "조선일보, 경향신문, 연합뉴스 보도에 따르면 블라디미르 푸틴 러시아 대통령은 13일 국영방송 인터뷰에서 차세대 대륙간탄도미사일(ICBM) ‘사르마트’의 실전 배치를 공식 선언했다. 푸틴 대통령은 군과 방위산업체가 최신 전략 시스템의 전투 임무 투입을 완료했다고 설명했다. 경향신문과 연합뉴스는 푸틴 대통령이 사르마트 탑재물의 파괴력이 서방 유사 무기의 4배 이상이라고 주장하며, 유럽이 전쟁을 일으킬 경우에도 격퇴할 준비가 돼 있다고 강조했다고 전했다. 북대서양조약기구(NATO)에서 '사탄2'로 명명된 사르마트는 사거리가 1만8000㎞에 달하고 다수의 핵탄두를 실을 수 있어 미국 본토 전역을 사정권에 두는 전략 무기로 평가받는다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "푸틴 “신형 ICBM ‘사탄2′ 실전 배치 완료... 세계 최강”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/14/RM3M6NBEDVFC3FOUFUHOGKWZ3I/",
+     "published": "12/14 05:46"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다”",
+     "url": "https://www.khan.co.kr/article/202612132226001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/13 22:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261213049100108",
+     "published": "12/13 20:29"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Senate Scrutiny Over Nvidia Scandal",
+   "summary": "NBC News reported that Republican Senator John Kennedy of Louisiana stated the Senate may ask additional Trump administration officials, including Secretary of State Marco Rubio and Treasury Secretary Scott Bessent, to testify regarding the ongoing fallout from the scandal involving Nvidia CEO Jensen Huang. Additionally, the Louisiana lawmaker mentioned that he looks forward to collaborating with Democrats to address the affordability crisis affecting Americans. The coverage highlights growing congressional scrutiny surrounding the Nvidia controversy.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
+     "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+     "published": "Dec 13, 9:30 AM ET"
+    }
+   ],
+   "title_ko": "엔비디아 스캔들에 대한 미 상원의 조사 확대",
+   "summary_ko": "NBC 뉴스는 루이지애나주의 존 케네디 공화당 상원의원이 젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 스캔들의 여파와 관련해 마르코 루비오 국무장관과 스콧 베센트 재무장관을 포함한 트럼프 행정부 관료들에게 상원 증언을 요청할 수 있다고 밝혔다고 보도했습니다. 아울러 케네디 의원은 미국인들이 겪고 있는 생계비 위기를 해결하기 위해 민주당과 협력하기를 기대한다고 언급했습니다. 이번 보도는 엔비디아 관련 논란에 대한 의회의 조사가 확대되고 있음을 보여줍니다."
+  },
+  {
+   "section": "정치",
+   "title": "Early Polls and Jockeying for 2028 Presidential Race",
+   "summary": "NBC News reported on early polling for the 2028 presidential race, showing JD Vance and Marco Rubio tied among both MAGA and traditional Republicans, with the GOP split by education. For the Democrats, the field remains wide open and unsettled, with former Vice President Kamala Harris either leading or tied with several potential contenders depending on the survey method. Meanwhile, ABC News covered 2028 jockeying via a roundtable discussion where Patrick McHenry remarked that the soul of the Republican party is being fought for.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
+     "url": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
+     "published": "Dec 13, 9:00 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Poll: Who’s ahead in the 2028 Democratic presidential primary? It depends how you ask.",
+     "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
+     "published": "Dec 13, 9:00 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: ‘The soul of the Republican party is being fought for’: McHenry on 2028 jockeying",
+     "url": "https://abcnews.com/video/138887245/",
+     "published": "Dec 13, 11:48 AM ET"
+    }
+   ],
+   "title_ko": "2028년 대선을 향한 초기 여론조사와 당내 경쟁",
+   "summary_ko": "NBC 뉴스는 2028년 대선 초기 여론조사 결과를 보도하며, 공화당 내에서 JD 밴스와 마르코 루비오가 MAGA 지지층과 전통적 공화당원 모두에서 동률을 기록했고 학력별로 지지 성향이 갈렸다고 전했습니다. 민주당의 경우 구도가 여전히 광범위하고 유동적인 가운데, 조사 방식에 따라 카멀라 해리스 전 부통령이 선두를 달리거나 여러 잠재 후보들과 접전을 벌이는 것으로 나타났습니다. 한편 ABC 뉴스는 토론 패널 방송을 통해 공화당 내부에서 치열한 주도권 다툼이 벌어지고 있는 상황을 다루었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Nithya Raman Sworn In as Los Angeles Mayor",
+   "summary": "ABC News reported that democratic socialist Nithya Raman is being sworn in as the 44th mayor of Los Angeles, marking a significant generational shift and a move leftward for City Hall. The 45-year-old India-born former city council member defeated outgoing Mayor Karen Bass after campaigning that the city was in crisis. Raman assumes leadership of the nation's second most populous city as it confronts major urban challenges, including homelessness and damaged roads, ahead of the 2028 Olympic Games, formally starting her four-year term.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
+     "url": "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520",
+     "published": "Dec 13, 2:48 PM ET"
+    }
+   ],
+   "title_ko": "니티아 라만, 로스앤젤레스 신임 시장 취임",
+   "summary_ko": "ABC 뉴스는 민주사회주의자인 니티아 라만이 로스앤젤레스 제44대 시장으로 취임하며 시청의 세대교체와 좌클릭을 알렸다고 보도했습니다. 인도 출신의 45세 전 시의원인 라만은 도시가 위기에 처해 있다는 점을 내세워 캐런 배스 전 시장을 꺾었습니다. 라만 시장은 2028년 올림픽을 앞두고 노숙인 문제와 도로 파손 등 산적한 도시 과제에 직면한 미국에서 두 번째로 인구가 많은 도시의 수장 자리에 오르며 공식적으로 4년 임기를 시작합니다."
+  },
+  {
+   "section": "사회",
+   "title": "Killing of Jacky Liang in NYC Subway",
+   "summary": "NBC News reported on the fatal subway attack on Chinese chef Liang 'Jacky' Jie Cai in New York City. Mayor Zohran Mamdani stated in an interview that there is currently no evidence indicating the assault was motivated by hate or constituted a hate crime. However, the mayor emphasized that addressing violence against Asian Americans remains a vital issue. In addition, Mamdani publicly expressed gratitude to President Donald Trump for assisting in bringing the slain chef's family to the United States to attend memorial services.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+     "url": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
+     "published": "Dec 13, 9:00 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
+     "url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+     "published": "Dec 13, 9:15 AM ET"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 중국인 셰프 피살 사건과 인종 범죄 논란",
+   "summary_ko": "NBC 뉴스는 뉴욕시 지하철에서 발생한 중국인 셰프 량 '재키' 지에 차이의 피살 사건을 보도했습니다. 조란 맘다니 뉴욕시장은 인터뷰를 통해 현재로서는 이번 공격이 증오에서 비롯되었거나 증오 범죄에 해당한다고 볼 증거는 없다고 밝혔습니다. 그러나 시장은 아시아계 미국인을 향한 폭력 문제에 대처하는 것이 시급한 과제임을 강조했습니다. 또한 맘다니 시장은 유가족이 추모식에 참석할 수 있도록 미국 입국을 지원해 준 도널드 트럼프 대통령에게 감사를 표했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Off-Duty CBP Officer Fatal Shooting in San Francisco",
+   "summary": "NBC News reported that relatives have identified the 50-year-old woman fatally shot in San Francisco by an off-duty U.S. Customs and Border Protection officer as Olivia Kim Quinn. According to local police, the deadly encounter occurred during a road rage incident on Friday evening. Following the shooting, Quinn's family members, friends, and colleagues from Lowell High School gathered on Saturday night in the city's Sunset District to hold a candlelight vigil in her memory. Only limited details were confirmed from the excerpt.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "San Francisco woman fatally shot by off-duty CBP officer identified by family",
+     "url": "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
+     "published": "Dec 13, 11:21 AM ET"
+    }
+   ],
+   "title_ko": "샌프란시스코서 비번 국경단속국 요원의 총격에 여성 사망",
+   "summary_ko": "NBC 뉴스는 샌프란시스코에서 비번 상태였던 미 관세국경보호청(CBP) 요원의 총에 맞아 숨진 50세 여성이 올리비아 킴 퀸으로 신원이 확인되었다고 보도했습니다. 현지 경찰에 따르면 이번 치명적인 사건은 금요일 저녁 운전 중 발생한 시비 과정에서 일어났습니다. 총격 사건 이후 퀸의 가족과 친구들, 로웰 고등학교 동료들은 토요일 밤 시내 선셋 지구에 모여 고인을 기리는 촛불 추모식을 열었습니다. 발췌문상으로는 제한된 세부 사실만 확인되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Actor Lee Majors Dies at 87",
+   "summary": "ABC News reported that actor Lee Majors, who rose to prominence as a major television star in the 1970s and 1980s, has passed away at the age of 87. His wife, Faith, confirmed that he died on Saturday after nearly 32 years of marriage. Majors achieved immense fame portraying injured astronaut Steve Austin on ABC's hit series 'The Six Million Dollar Man', which also spawned the spinoff 'The Bionic Woman'. He later starred in 'The Fall Guy' and drew widespread national attention during his high-profile marriage to actress Farrah Fawcett.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+     "url": "https://abcnews.com/Entertainment/wireStory/lee-majors-star-million-dollar-man-fall-guy-138886132",
+     "published": "Dec 13, 10:21 AM ET"
+    }
+   ],
+   "title_ko": "'6백만 달러의 사나이' 배우 리 메이저스, 87세로 별세",
+   "summary_ko": "ABC 뉴스는 1970년대와 1980년대 미국의 대표적인 텔레비전 스타였던 배우 리 메이저스가 87세를 일기로 별세했다고 보도했습니다. 그의 아내 페이스는 성명을 통해 약 32년간의 결혼 생활을 회고하며 그가 토요일에 세상을 떠났다고 전했습니다. 메이저스는 ABC의 인기 시리즈 '6백만 달러의 사나이'에서 부상당한 우주비행사 스티브 오스틴 역을 맡아 선풍적인 인기를 얻었으며, '더 폴 가이' 출연 및 배우 파라 포셋과의 결혼으로도 큰 화제를 모았습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israel's Diplomatic Moves Under New PM Eisenkot",
+   "summary": "NBC News reported that Israel's new foreign minister signaled a diplomatic reset with Western allies under Prime Minister Gadi Eisenkot, who recently took office after ousting Benjamin Netanyahu. Despite this diplomatic outreach, Israeli military strikes persisted in Gaza, killing 18 people as officials claimed to target Hamas operatives. Meanwhile, ABC News reported that Eisenkot is scheduled to travel to Mar-a-Lago next week to meet with President Donald Trump following the approval of the new Israeli government by parliament.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+     "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
+     "published": "Dec 13, 10:44 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "New Israeli PM Gadi Eisenkot to meet with President Trump next week, officials say",
+     "url": "https://abcnews.com/Politics/new-israeli-pm-gadi-eisenkot-meet-president-trump/story?id=138889333",
+     "published": "Dec 13, 2:51 PM ET"
+    }
+   ],
+   "title_ko": "아이젠코트 신임 총리 취임 후 이스라엘의 외교 행보와 가자 공습 지속",
+   "summary_ko": "NBC 뉴스는 베냐민 네타냐후를 밀어내고 취임한 가디 아이젠코트 신임 총리 체제에서 이스라엘 외무장관이 서방 동맹국들과의 외교 관계 재설정을 시사했다고 보도했습니다. 이러한 외교적 움직임에도 불구하고 이스라엘의 가자지구 공습은 지속되어 18명이 사망했으며, 군 당국은 하마스 요원들을 표적으로 삼았다고 밝혔습니다. 한편 ABC 뉴스는 의회 인준을 마친 아이젠코트 총리가 다음 주 마러라고를 방문해 도널드 트럼프 대통령과 회동할 예정이라고 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Deadly Factory Blasts in Serbia",
+   "summary": "NBC News reported that Serbia declared three days of national mourning after massive explosions at the Prva Iskra explosives factory killed at least 14 people and injured more than 1,700 others. A state of emergency was instituted across the impacted region, prompting the evacuation of thousands of residents living near the industrial facility. The devastating blast rattled the Balkan country as communities began mobilizing humanitarian aid to support individuals affected by the deadly disaster, according to available report details.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+     "url": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
+     "published": "Dec 13, 7:10 AM ET"
+    }
+   ],
+   "title_ko": "세르비아 화약 공장 연쇄 폭발로 대규모 인명 피해",
+   "summary_ko": "NBC 뉴스는 프르바 이스크라 화약 공장에서 발생한 대규모 폭발로 최소 14명이 숨지고 1,700명 이상이 부상을 입으면서 세르비아가 사흘간의 국가 애도 기간을 선포했다고 보도했습니다. 피해 지역에는 비상사태가 선포되었으며, 공장 인근 주거지에 거주하던 주민 수천 명이 긴급 대피했습니다. 보도에 따르면 이번 참사로 발칸 반도 국가 전체가 충격에 휩싸인 가운데 이재민들을 돕기 위한 인도주의적 구호 물품 지원이 시작되었습니다."
+  }
+ ]
+}
