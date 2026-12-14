@@ -1,0 +1,515 @@
+{
+ "id": "2026-12-14-pm",
+ "date": "2026-12-14",
+ "slot": "pm",
+ "collected_at": "2026-12-14 19:25 KST",
+ "window": "12/14 05:54 ~ 12/14 19:25 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행, 국내 생산 실물 금 350㎏ 매입",
+   "summary": "조선일보는 한국은행이 국내에서 생산된 실물 금 350㎏을 매입하면서 외환보유액 내 금 보유량을 104.75톤으로 늘렸다고 전했다. 조선일보에 따르면 한은의 실물 금 매입은 13년(또는 14년) 만이며, 국내 기업이 제련한 금을 직접 사들인 것은 이번이 처음이다. 또한 조선일보는 이번 매입이 외환보유액 다변화 차원에서 이뤄졌고, 시장 변동성을 줄이기 위해 수출 예정 물량을 협의 매매 방식으로 확보했다고 설명했다. 아울러 매입한 금의 보관 장소에 대해 한국예탁결제원이 담당한다는 보도와 한은 금고에 전량 보관한다는 내용이 함께 전해졌다. 연합뉴스도 한국은행이 14일 국내에서 생산된 금 350㎏을 처음 매입했다고 밝힌 사실을 짤막하게 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한은 14년 만에 金 샀다…“금 매입 이어갈 것”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/14/3EOV27XCS5EIXEIT4G4FQNPVPM/",
+     "published": "12/14 18:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한국은행, 13년 만에 실물 金 350㎏ 매입",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/14/MYYDQNRUGVRWMYTFMRSDAMBRGM/",
+     "published": "12/14 18:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓銀、14年ぶりに金購入…「買い入れ続ける」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/14/YWE4VTBX5NFGZCHAISKJBYZMNA/",
+     "published": "12/14 18:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓国銀行、13年ぶりに現物の金350キロ購入",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/14/5R3PVNRAUZEO3MKMJFNLIEBYOE/",
+     "published": "12/14 18:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년만에 실물 금 매입",
+     "url": "https://www.yna.co.kr/view/AKR20261214158900002",
+     "published": "12/14 18:10"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부 무료 대국민 AI 서비스 '모두의 AI' 공개 및 경쟁력 과제",
+   "summary": "경향신문은 과학기술정보통신부가 SK텔레콤, KT, 카카오 등 3개 컨소시엄과 함께 전 국민 무료 AI 서비스인 '모두의 AI'를 공개하고 15일 공식 출시한다고 보도했다. 경향신문에 따르면 이 서비스는 공공 및 생활 서비스와 밀착 연동돼 전화, 카카오톡, TV 등으로 각종 민원과 예매 등을 대신 처리할 수 있으나, 높은 연산비용에 따른 무료 지속 가능성과 개인정보 소유권, 책임 소재 등이 숙제로 지적됐다. 또한 연합뉴스는 정부가 데이터 주권과 보안 등을 고려해 공공서비스 API 개방에 신중한 태도를 취하고 있어 다른 민간 사업자와의 형평성 논란이 제기된다고 전했다. 연합뉴스에 따르면 참여 3사는 자체 성능이 해외 무료 AI 대비 90% 안팎에 달한다고 평가했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "[사설]‘모두의 AI’ 출시, 경쟁력과 부작용 막을 대책 함께 가야",
+     "url": "https://www.khan.co.kr/article/202612141833001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 18:33"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "카톡에 “기차표 찾아줘” 되는데, 광클은 알아서···기대 모은 ‘모두의 AI’ 써보니",
+     "url": "https://www.khan.co.kr/article/202612141749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 17:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘나만의 AI 비서’ 무료로 쓴다…모두의 AI, 3사 차별화 전략은?",
+     "url": "https://www.khan.co.kr/article/202612141747001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 17:47"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "정부 \"외부 AI에 공공서비스 개방, 데이터 주권 등 고려해 신중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214155900017",
+     "published": "12/14 17:52"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "우리은행, 연말까지 개인 신용대출 한도 1000만원으로 대폭 축소",
+   "summary": "조선일보는 우리은행이 연말 가계대출 총량 관리를 위해 12월 15일부터 31일까지 개인 신용대출 및 마이너스통장의 대출 한도를 최대 1000만 원으로 대폭 줄인다고 보도했다. 조선일보 보도에 따르면 기존 최대 1억 원이던 신용대출 한도가 크게 축소되는 이번 긴급 조치는 급증하는 가계부채를 억제하기 위해 단행됐다. 조선일보 일문 기사 역시 금융권을 인용해 우리은행이 가계 융자 총량 관리 차원에서 일반 신용대출과 마이너스통장 대출 한도를 모두 최대 1000만 엔(원)으로 축소하기로 했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "ウリィ銀行、個人信用ローン限度額1億ウォン→1000万ウォン…年末まで",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/14/HABF75A3MZD6RJDBNQ7XLKSL54/",
+     "published": "12/14 18:01"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "우리은행, 신용대출 한도 1억→1000만원으로 축소… 연말까지 시행",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/14/GY3GMNTFMU4DAOJRHEZTMNRQGA/",
+     "published": "12/14 18:01"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령, 순방 중 한준호 행안부 장관 임명 강행 논란",
+   "summary": "경향신문은 G20 정상회의 참석차 방미 중인 이재명 대통령이 14일 국회의 인사청문경과보고서 채택 4시간 만에 한준호 행정안전부 장관 임명을 속전속결로 재가했다고 전했다. 경향신문은 한국갤럽 여론조사에서 부적합 의견(54%)이 적합(17%)을 크게 웃돌았음에도 임명을 강행한 데 대해 야당과 여론의 반발은 물론 여당 내에서도 \"오기 인사\"라는 비판이 나온다고 지적했다. 아울러 중앙일보와 한겨레는 이 대통령이 한준호 장관 임명안을 재가했다는 사실을 신속히 보도했으며, 연합뉴스도 대통령이 순방 중 임명을 강행해 여야 대치 정국이 이어지고 있다고 전했다. 중앙일보와 한겨레, 연합뉴스 기사는 제목 등 일부만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 李대통령, 한준호·강유정 장관 임명안 재가",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sczdyR0ctcGRVRWJFQlpKVy1vS1lYYlZWS19BRURCelFlcEVodEp1RU4yTUF3ckV5SUNPZjkxeEFrM1J1WGdCMUtqWVp0aVJ3RnRvRXVR?oc=5",
+     "published": "12/14 14:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 한준호 행안부 장관 임명안 재가",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZ05KdDRNa1lvSGN6WWd2WEtVbGstRktYM3Vmak1BN0N6dW84RDlKaEd3NjBabHlyS2thWm4waHY0SjBzMzlBdDQyWlMwMmFhT0RSOU1QZ29sNG43TzZwcmRPRTFhRWVxYkZ3?oc=5",
+     "published": "12/14 16:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[사설]순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
+     "url": "https://www.khan.co.kr/article/202612141844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 18:44"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호 ‘임명 강행’ 이 대통령식 ‘오기’ 인사 결정판…“여론과 정면 대결 선언”",
+     "url": "https://www.khan.co.kr/article/202612141800011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 18:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 순방중 한준호 임명강행… 여야 대치 속 정국 시계제로(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261214107352001",
+     "published": "12/14 18:14"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "여야 '한준호 임명'에 충돌…홍익표 청문회 3시간 질의끝 파행(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261214078751001",
+     "published": "12/14 17:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한준호 임명 재가...순방 첫날 속전속결",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTFVGT2lOZUFqN1E2Mnh5M0NQMldCc2xkS2FjMFFETm1IbjQ0N25vVGk5aGlDQU44MTBqQktlTU5BcXFzdUJqWUFYb3k0dURNbWVtX2Y3UXpqckJ1ZHc?oc=5",
+     "published": "12/14 15:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호 임명에 '홍익표 청문회' 파행...국민의힘 불참",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zMndBM0J5YTdBT3BYbEJRb180aG02ZWFDSVZENUZOVjVCSEcyY1VXTDJmRjRRNURKaHNiUkxqSzU4LTZjZ1htQzhLQmZwd0VheFU2eHhRV2phREJFMlE?oc=5",
+     "published": "12/14 17:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 절차 돌입과 법조계·정치권 반발",
+   "summary": "조선일보는 헌법재판소가 조희대 대법원장 탄핵 심판의 첫 변론준비기일을 29일로 지정하고 수명 재판관을 임명했다고 전했다. 또한 조 대법원장이 이종석 전 헌재소장 등이 포함된 대리인단을 선임해 대응에 나섰다고 전했다. 중앙일보는 수명재판관으로 정형식·정계선 재판관이 지정됐으며 조 대법원장이 대리인 4명을 선임했다고 보도했다. 경향신문은 법학 교수 180여 명과 변호사 890여 명이 국회의 탄핵소추를 규탄하고 헌재의 신속한 판단을 촉구하는 성명을 냈다고 전했다. 한겨레는 국민의힘이 국회 보이콧과 범국민 서명운동 등 투쟁에 나서기로 했다는 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[속보] 헌재 “조희대 탄핵 심판, 29일 첫 변론준비기일”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/14/ZSJLISIPSBGQDKIQLYQ3AFHLUQ/",
+     "published": "12/14 18:04"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 헌재 “조희대 탄핵심판 수명재판관에 정형식·정계선”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4NWhWQTJRaHVNdmdJTm1kbkZ4SHo2bUpORFI4RmRhV2NES1lvSE50aldIdUVmcTVWZTJKTm9EUk5CcUhsRnVDSGtkNGRoSFFLUUpEb2pB?oc=5",
+     "published": "12/14 18:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 ‘탄핵 방패’에 이종석 전 헌재소장…대리인 4명 선임",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvTERhUnJZLWs3OVNUaGI0QjVfZWFjNE9RNTJ0R25ROFNWSnNnOEFxbDZDOWx0NEo0V2tXNFh0Z1ExaFY2QThNbWlkNFRTU2xWVjJMaFFR?oc=5",
+     "published": "12/14 12:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국힘, ‘조희대 탄핵’ 맞서 국회 보이콧·범국민 서명운동·현장투쟁 나서기로",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wSGpRQW1qZGhtN2x2bE5vbVB4cTAxRm4tMWgzc3RpY2FvX00zci1zUm9DbW5SNUJhWFRtMnUwSmFIaFBIUHJnVTdWTktVTkhfenZ2M1J5R3ItRDhBWUM5M1hESjlKc2JIb24tNThCODkxVU5n?oc=5",
+     "published": "12/14 19:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "법학 교수 180여명·변호사 895명도 “조희대 탄핵 소추 우려” 성명",
+     "url": "https://www.khan.co.kr/article/202612141913001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 19:13"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재, 29일 조희대 탄핵 변론준비기일…조희대는 전직 헌재소장·재판관 등 대리인단 꾸려",
+     "url": "https://www.khan.co.kr/article/202612141902001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 19:02"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]서울고법 판사들 “대법원장 탄핵소추·직무정지에 깊은 우려와 유감”",
+     "url": "https://www.khan.co.kr/article/202612141826001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 18:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 헌재 \"조희대 탄핵심판, 29일 오후 3시 첫 변론준비기일\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214162300004",
+     "published": "12/14 18:01"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "1호선 방학역 인근 사다리차 전도로 의정부~창동역 운행 중단",
+   "summary": "조선일보와 경향신문은 14일 오후 경원선 방학역과 창동역 사이 선로 쪽으로 이삿짐 사다리차가 넘어지는 사고가 났다고 전했다. 조선일보는 이로 인해 전기 공급에 장애가 발생해 코레일이 긴급 대응팀을 투입했으며, 의정부역과 창동역 간 상하행 전동열차 운행이 중단됐다고 보도했다. 경향신문은 사고 당시 인명피해는 없었으며 코레일이 재난안전문자를 통해 다른 교통수단 이용을 당부했다고 전했다. 중앙일보와 한겨레 역시 방학역 인근 사다리차 전도 사고로 퇴근길 1호선 열차 운행에 차질이 빚어졌다는 사실을 제목 등을 통해 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "議政府－倉洞駅間の電車運行停止、放鶴駅線路側にはしご車転倒",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/14/JC7FEM5TRVEO7LHPDFLUIZKQ3M/",
+     "published": "12/14 17:39"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "의정부∼창동역 열차 운행중지, 방학역 선로에 사다리차 전도",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/14/JSS54EOXTVEYHILNTKQX3BREF4/",
+     "published": "12/14 17:39"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 방학역 인근 선로에 사다리차 전도…1호선 운행 차질",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55QXFWSmpHdTUtdVBSdjEtNEkxYmxQcDNEeUlXUGdNLWlQeW1PY3R4Q1VoRUhLUC0wWlNQS1FJTzQ1MEI3NXBPQ3VvZnN3Wk42b29ETjlR?oc=5",
+     "published": "12/14 17:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "퇴근길 의정부∼창동역 운행 중단…이삿짐 사다리차 넘어져",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FYVlQMDhrSS1id1B3bW1Ic3YyVDVwQmozUUZqM2RqTzNFOEtXazlLRkptbHdlTkxJeDBSUjBUUXMxWEJxVEdsNDAzd3BLYXlVa0lQZjRGNERiUXZCdWdFZWxJSk4tWTRFVnl3dk1Ud2RkZw?oc=5",
+     "published": "12/14 18:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]1호선 의정부~창동역 양방향 운행 정지···방학역 부근 사다리차 전도",
+     "url": "https://www.khan.co.kr/article/202612141739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 17:39"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "사다리차 넘어져 1호선 의정부∼창동 운행 중단…827세대 정전(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261214158851004",
+     "published": "12/14 18:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "의정부∼창동역 지하철 1호선 운행중지…사다리차 전도",
+     "url": "https://www.yna.co.kr/view/AKR20261214158800004",
+     "published": "12/14 17:49"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 방학역 부근 사다리차 전도...서울지하철 1호선 운행 차질",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDZjVRNjFqaDRPZ01ZUWJ4cUxtR0ZEQjljNC0tV0d0dXN1MmhQejY4RVBGVl9ZbWdnbkpWcmltX1JvaTIyQVUwa3FrajU5bDJYZ1AtY0pwaXlzN0loOVE?oc=5",
+     "published": "12/14 17:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "'600만불의 사나이' 주연 리 메이저스 별세",
+   "summary": "경향신문은 1970년대 인기 외화 '600만불의 사나이'에서 주인공 스티브 오스틴 역을 맡았던 미국 배우 리 메이저스가 지난 12일 87세를 일기로 별세했다고 전했다. 경향신문은 당시 국내에서도 큰 인기를 누렸던 고인의 생애와 작품을 조명하며, 현대 인공지능 시대를 맞아 스스로 판단하고 주체성을 지녔던 오스틴의 면모를 되새겼다. 한편 중앙일보와 한겨레도 슈퍼히어로의 원형이자 '600만불의 사나이' 주연인 리 메이저스의 별세 소식을 기사 제목 등을 통해 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "수퍼히어로의 원형, ‘600만불의 사나이’ 리 메이저스 별세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lMjA1Nzh4TVpncFN5czNRSEJBSTJlUUJPMTNNNTcyS0xncU9XSC1QUW1NdWIzM1FaaGZGdVE0Z0RnVWpfaVhvM3JFdnFURTlNQ1VuR0dR?oc=5",
+     "published": "12/14 12:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "리 메이저스를 기리며, ‘600만불 사나이’는 소머즈와 맺어졌을까 [송원섭의 와칭]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc3JLTU1DVUxRLTVpYkcxU2pDMDg0TDFzVFNTTnc5dzBCUW1rU2R1SUFrTXhZaVM5OU5IYnY1MWNkTnpJc1RWcWUtZW5ibGQ4WDBlUUFn?oc=5",
+     "published": "12/14 11:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘600만불의 사나이’ 리 메이저스 별세",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWRWRrRWd6ek81cF8xbFZVeUM1UEdEWnc1aGFURXg3ck41aDQ2WFlNSXJtZ0tTWFVFRnNEUUFPWlR2T2JrYzBYanNkbUo4UXdMRnZ2bFBob0s0MGZnU0NjQkVxY0FpVmFG?oc=5",
+     "published": "12/14 17:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[여적]600만불의 사나이",
+     "url": "https://www.khan.co.kr/article/202612141859001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 18:59"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "프랑스 대선 후보 리스나르 칸 시장 대선 출정식 개최",
+   "summary": "조선일보는 프랑스 대선에서 중도·우파 진영의 다크호스로 주목받는 다비드 리스나르 칸 시장이 대선 출정식을 열었다고 전했다. 조선일보에 따르면 리스나르 시장은 공공 부문 축소와 노동 시장 규제 철폐를 골자로 한 국가 대개조를 선언하며 복지와 규제에 찌든 이른바 '프랑스병'을 개혁하겠다고 공약했다. 또한 조선일보 일문 기사는 리스나르 시장이 13일 리옹에서 지지자 1만 5000명을 모아 대선 출정식을 개최했으며, 시장주의와 작은 정부를 지향하는 인물이라고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘르펜 대항마’ 리스나르 “복지·규제 중독 프랑스병 대수술하겠다”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/14/OL5TRL2Y7RFSLOPN2NGQAXOWCA/",
+     "published": "12/14 18:02"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「ルペン氏の対抗馬」リスナール氏「福祉・規制中毒のフランス病を大手術」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/14/SA3C76XCUNCOFCH55DKNFLV7D4/",
+     "published": "12/14 18:02"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Instagram and WhatsApp Hit by Widespread Outages",
+   "summary": "According to CNN, internet watchdogs reported that Instagram, WhatsApp, and other products owned by Meta experienced widespread service outages. The reports highlighted technical disruptions affecting multiple platforms within the Meta ecosystem, though specific causes and restoration timelines were not detailed in the brief excerpts.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
+     "published": "Dec 14, 1:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog | CNN Business",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGkyX0lUM1Y4ZXdwU3NRWEJTYW1JTkdPWmFPSGZmc1ZmVFBCam9wWVVGTDVjU20tZkpCbTJ0TzNxcTY3TnpmYkc1NzNUd3ZwWEQ0dzNyRzZ0eldwUU83OGMyZ1A2Wi13bzAzVll0MEdCX29yYXAyUHk5TzUzT0lKUHI0N1hPcTROLTRCMUJoV2dOQ1NYYmgxY21qek1XSTNiLUJYTGxjTEZPQldIdVRNNXdMeW5iWXRJb2ZCZUY2UQ?oc=5",
+     "published": "Dec 14, 1:35 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "인스타그램 및 왓츠앱 등 광범위한 서비스 장애 발생",
+   "summary_ko": "CNN에 따르면, 인터넷 감시 단체들은 인스타그램, 왓츠앱 등 메타(Meta) 소유의 여러 제품에서 광범위한 서비스 중단이 발생했다고 보고했다. 이번 보도는 메타 생태계 내 여러 플랫폼에 영향을 미친 기술적 장애를 조명했으나, 구체적인 원인과 복구 일정은 발췌문에 상세히 언급되지 않았다."
+  },
+  {
+   "section": "경제",
+   "title": "Commerce Secretary Lutnick Faces Nvidia Scrutiny",
+   "summary": "CNN reported that Commerce Secretary Lutnick is facing a critical political environment and a fierce firestorm regarding Nvidia. The excerpts indicate that the situation presents a challenging hurdle as part of a high-pressure week for the administration, though deeper details were not provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5",
+     "published": "Dec 14, 12:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러트닉 상무장관, 엔비디아 관련 논란 직면",
+   "summary_ko": "CNN은 러트닉 상무장관이 엔비디아와 관련하여 거센 논란과 비판에 직면해 있으며 중대한 정치적 국면을 맞이하고 있다고 보도했다. 발췌문에 따르면 이는 행정부에 부담을 주는 힘겨운 한 주의 핵심 현안 중 하나이지만, 더 깊은 세부 내용은 제공되지 않았다."
+  },
+  {
+   "section": "경제",
+   "title": "US Housing Market Affordability Woes Expected to Worsen",
+   "summary": "CNN reported on the state of the American housing market, noting that affordability issues show few signs of immediate relief. Citing market outlooks, the coverage warned that '2027 is going to be worse than 2026,' pointing to ongoing financial pressures for homebuyers.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSkJ4ZG9Ud2RlOXZEYWJFYWJaNXF6SlRIMjNmeE1Halo4a2wxYnl6ZzZiTDVvNGI0eXNjSnNnVnpHcWpBN3gzLXZ0LVhFQmYwcXRxaVNIQkhnUF9veVFCNlpmdk5Cb0U2dXc?oc=5",
+     "published": "Dec 14, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국 주택 시장 부담, 2027년 악화 전망",
+   "summary_ko": "CNN은 미국 주택 시장의 상황을 보도하며 주택 구입 부담 완화의 기미가 거의 보이지 않는다고 전했다. 시장 전망을 인용해 '2027년은 2026년보다 더 나쁠 것'이라고 경고하며, 주택 구매자들에게 지속되는 재정적 압박을 지적했다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump to Host G20 Summit at Florida Resort",
+   "summary": "NBC News, CNN, and ABC News reported that President Donald Trump is hosting the G20 Leaders' Summit at his luxury resort in Miami, Florida, marking his first G20 summit of his second presidency. Global leaders, including Chinese President Xi Jinping, are attending the high-stakes summit, which unfolds amid ongoing international conflicts, the Nvidia chip smuggling scandal, and discussions on economic growth, deregulation, and energy supply chains. Additionally, U.S. officials indicated expectations for trade announcements involving Vietnam and India during the summit, with Trump planning a bilateral meeting with Indian Prime Minister Narendra Modi.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "President Trump to host world leaders for G20 summit",
+     "url": "https://www.nbcnews.com/nightly-news/video/president-trump-to-host-world-leaders-for-g20-summit-275204677600",
+     "published": "Dec 13, 6:44 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump prepared to host G20 ahead of Xi meeting with Nvidia fallout looming",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFNc0dHT1BqUzlwTFhYOVJ6RnRqTnRxLUhDUktybHFMN2o3VkNkdWhzaDBUQzk3YjlLZHJfUkcxcHFhYjQxWTFrOGo2Wi1CWHJlaVc2ZlpYb3R2eUd5QmVPM2cwX0QxU0lCYWZVbkt6SzJuenMzVmEwa2U1ZGZJZ0V6ZHdSUUtidnBWQS1DMDNQNktXSzdnMGhkZkRXSDFudHh6S0FJZ3hVazFKMWhTZV93dklPN2dSQXRJQ3hIRGQ2OW9Yb1E?oc=5",
+     "published": "Dec 14, 12:19 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump to host leaders, including Xi Jinping, for G20 summit at his Florida resort",
+     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+     "published": "Dec 14, 5:20 AM ET"
+    }
+   ],
+   "title_ko": "트럼프 대통령, 플로리다 리조트에서 G20 정상회의 개최",
+   "summary_ko": "NBC 뉴스와 CNN, ABC 뉴스는 도널드 트럼프 대통령이 미국 플로리다주 마이애미에 위치한 자신의 리조트에서 G20 정상회의를 개최하며, 이는 두 번째 임기 중 첫 번째 G20 정상회의라고 보도했다. 시진핑 중국 국가주석을 비롯한 세계 지도자들이 참석하는 이번 회의는 국제 분쟁, 엔비디아 반도체 밀수 스캔들, 경제 성장 및 규제 완화 논의 속에서 진행되고 있다. 또한 미국 당국자들은 이번 정상회의 기간 베트남 및 인도와의 무역 협정 발표 가능성을 시사했으며, 트럼프 대통령은 나렌드라 모디 인도 총리와의 양자 회담을 계획하고 있다고 밝혔다."
+  },
+  {
+   "section": "정치",
+   "title": "Democrats Select Philadelphia for 2028 National Convention",
+   "summary": "NBC News and CNN reported that the Democratic National Committee announced Philadelphia, located in a key swing state, as the host city for the 2028 Democratic National Convention. The event is scheduled to take place from August 7 to 10, 2028.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Democrats choose Philadelphia to host 2028 national convention",
+     "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+     "published": "Dec 13, 5:54 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "DNC chooses Philadelphia for 2028 convention",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UW1ITF9od1lqLXQ5SzRWSUNtenVERFJhNWdFVjZjMDFGRng3S1ZqaWFSbEw0c2NISkEybDJpQkdZSEhpcnBXM3g4LVQ4RDQ2dHczTFlabFI0Q2xJVGo0SjVVZ2tsaGhTdVNvYU84VUtoYkJjc0JCSEVxU0s?oc=5",
+     "published": "Dec 13, 4:53 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "민주당, 2028년 전당대회 개최지로 필라델피아 선정",
+   "summary_ko": "NBC 뉴스와 CNN은 민주당 전국위원회(DNC)가 주요 경합주에 위치한 필라델피아를 2028년 민주당 전당대회 개최지로 발표했다고 보도했다. 이번 전당대회는 2028년 8월 7일부터 10일까지 개최될 예정이다."
+  },
+  {
+   "section": "사회",
+   "title": "Oklahoma Town Police Force Resigns After Tasing Elderly Woman",
+   "summary": "NBC News reported that the police chief and all officers in a small Oklahoma town resigned following severe public backlash over an arrest incident. Body camera footage captured an officer pepper-spraying a 70-year-old woman and using a Taser on her three times during a traffic stop after she was found driving with a suspended license.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
+     "url": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914",
+     "published": "Dec 13, 6:53 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Oklahoma police chief and all officers resign amid backlash over elderly woman’s arrest",
+     "url": "https://www.nbcnews.com/news/us-news/oklahoma-police-chief-officers-resign-elderly-woman-was-pepper-sprayed-rcna614321",
+     "published": "Dec 13, 6:55 PM ET"
+    }
+   ],
+   "title_ko": "오클라호마주 소도시, 노인 테이저건 진압 논란으로 경찰력 전원 사직",
+   "summary_ko": "NBC 뉴스는 오클라호마주의 한 소도시에서 체포 과정의 과잉 진압 논란으로 인해 경찰서장과 모든 경찰관이 사직했다고 보도했다. 바디캠 영상에는 운전면허 정지 상태로 운전하다 적발된 70대 여성에게 경찰관이 후추 스프레이를 뿌리고 테이저건을 세 차례 발사하는 모습이 담겼다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "'Six Million Dollar Man' Star Lee Majors Dies at 87",
+   "summary": "NBC News reported that Lee Majors, the renowned action star famous for his roles in television series such as \"The Six Million Dollar Man\" and \"The Fall Guy,\" died Saturday at the age of 87. According to a statement from his wife, Faith, he passed away peacefully at home \"surrounded by love,\" while a specific cause of death was not disclosed.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+     "url": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
+     "published": "Dec 13, 5:15 PM ET"
+    }
+   ],
+   "title_ko": "'6백만 달러의 사나이' 주연 배우 리 메이저스, 87세로 별세",
+   "summary_ko": "NBC 뉴스는 \"6백만 달러의 사나이\"와 \"스턴트맨 파이호\" 등의 TV 시리즈로 유명한 액션 스타 리 메이저스가 토요일 87세를 일기로 별세했다고 보도했다. 아내 페이스의 성명에 따르면 그는 집에서 사랑에 둘러싸인 채 평안히 세상을 떠났으며, 정확한 사인은 공개되지 않았다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Deadly Earthquake Hits Northwest China",
+   "summary": "CNN and ABC News reported that a strong earthquake, measured at magnitude 5.4, struck China's northwest Gansu Province, leaving buildings in ruins. State media confirmed that dozens of people were killed, over 100 were injured, and dozens remained trapped in freezing conditions as rescue efforts got underway.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV2R6aFNkaW0tRk92ZlFnWlRraEthZmp3Umt5OVRhRFJTRDVDelZvYWNEQjk2c29yMDdaYnhvQXpPRHdVVkZhNVJGUG4yOU5fc3dDOEZTV2JvSlN5VG5OaDdvZnYyUEh6NDJvbWM1TldIZkR0Um80UHh6cktrcy1fX3NR?oc=5",
+     "published": "Dec 14, 12:29 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Scores killed by earthquake in China, dozens trapped in freezing conditions",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVENOTm1mSUJTa1E1OUY1YTNvZVJmbkU3V0VtUDBWQm8yMmpiZnlKOWlBZWpiYkd6bDNhRFE0d0kycGVqd0tya3RlWnBTVTFWM2s1cnR0M2Z1WVRNSmtJdG9GdEJscmFfbmhXTkllcEJxYzBEMFRlUllrVnpaU2ZEdldmSllveG8?oc=5",
+     "published": "Dec 14, 12:29 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Deadly earthquake in China leaves buildings in ruins",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUlPZW4ybDV2bmpkbHVxalprYjItTlVyVzIwQWFaTnhicXdSMEZJeGRRSmhuTGNuQkpFUGtIeHNmVllxQlVDQ1Q0MWR2Q01tc1pJZzVBMVR0aG9OM0FDV3VyZGMtMjhtUFotekNUVEZ2MHRoa2hBNGRGRVExbzZUdGlzekkxNzB4RHlJMUxR?oc=5",
+     "published": "Dec 14, 3:48 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Rescue effort underway to free dozens trapped after 5.4 magnitude earthquake in China",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TYjBERmowX29CYmRLb2hxX3dITXFoOW94VS1jRHVMeDZuS3ZURTNhekRIZm96QUZEN0tISXNSWkdPZXBqVzBGS1VPSVZfUmthQ3BXbkk2Q1hBZEwzQl9rX0UyMEFObHduSHZoVFUtcHdKN3F4UWVGeGs4NTlHQQ?oc=5",
+     "published": "Dec 14, 5:03 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Strong earthquake in China kills dozens, injures more than 100, state media reports",
+     "url": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237",
+     "published": "Dec 14, 5:21 AM ET"
+    }
+   ],
+   "title_ko": "중국 북서부서 강력한 지진 발생으로 인명 피해 속출",
+   "summary_ko": "CNN과 ABC 뉴스는 중국 북서부 간쑤성에서 규모 5.4의 강력한 지진이 발생해 건물이 폐허가 되었다고 보도했다. 국영 매체는 이번 지진으로 수십 명이 숨지고 100명 이상이 부상을 입었으며, 영하의 추위 속에 구조 작업이 진행되는 동안 수십 명이 매몰되어 있다고 전했다."
+  }
+ ]
+}
