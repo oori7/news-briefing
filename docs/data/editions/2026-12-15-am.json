@@ -1,0 +1,556 @@
+{
+ "id": "2026-12-15-am",
+ "date": "2026-12-15",
+ "slot": "am",
+ "collected_at": "2026-12-15 06:14 KST",
+ "window": "12/14 19:25 ~ 12/15 06:14 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 연합뉴스, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "G20 정상회의서 미·중 관세 및 경제 정책 충돌",
+   "summary": "조선일보는 미국 플로리다에서 열린 G20 정상회의에서 트럼프 대통령이 시진핑 중국 국가주석에게 파격적 의전을 제공하며 단독 만찬을 가졌다고 전했다. 다만 양측은 관세를 두고 이견을 보였으며, 각국 정상들도 트럼프 대통령의 관세, 규제 완화, 인공지능(AI) 정책에 맞서 보호주의를 비판하고 국제 규제 필요성을 제기했다고 덧붙였다. YTN은 트럼프 대통령의 관세 정책 자화자찬에 시진핑 주석이 반박하며 미·중 간 관세 신경전이 벌어졌다는 내용을 제목을 통해 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "G20서 시진핑만 챙긴 트럼프…옆자리도 첫 발언도 내줬다",
+     "url": "https://www.chosun.com/international/international_general/2026/12/15/YCMKDAWVMFBQBL3XQQQ3RA23LM/",
+     "published": "12/15 01:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "관세·규제 완화·AI…트럼프 G20 의제에 각국 정상들 줄줄이 반론",
+     "url": "https://www.chosun.com/international/international_general/2026/12/15/EFNRTIUDRJG5LP4EGODYZCVVRU/",
+     "published": "12/15 05:34"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 관세 자화자찬에 시진핑 반박...미중 G20서 신경전",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtUXdRdnhNeFlKRlIyTFY5UWVCdnlaa3hTQnpFNmhTaldTeGFfUC1McHQyank2Vko0WGIzRVEyeHd6NXhhM2tNRVJNaDFWSkpoXzlFMmdidDFPWGJTWHc?oc=5",
+     "published": "12/15 06:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프·시진핑 관세 신경전...\"관세로 호황\" vs \"보호주의 안돼\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMV9TWnYwX1hOWXBmSkdXRU5uemNHV2VDeFpiUm0xODJNWkVjX1JyZXBpdnQxbWJGMnBFN1VVSFFZVkprbzM4dE5EakFoWXIzN3B5Y2tsbUxWbU5Vc0E?oc=5",
+     "published": "12/15 05:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부와 통신 3사 대국민 무료 AI 서비스 공개",
+   "summary": "경향신문은 정부가 통신 3사 컨소시엄과 함께 전 국민 무료 AI 서비스인 ‘모두의 AI’를 14일 공개하고 15일부터 서비스에 돌입한다고 보도했다. 이재명 대통령은 축사에서 \"세계에서도 유례가 없는 첫 번째 담대한 도전\"이라고 평가했다. SKT는 전화 대행 중심의 에이닷올, KT는 복지·부동산 연계 중심의 이음큐브, 카카오는 톡톡박사를 선보였으나, 실제 예약이나 신청은 사용자가 직접 해야 하는 등 아직 챗봇 수준에 머무른 점은 한계로 지적됐다. 한국경제는 글로벌 빅4의 AI 비서 출격을 다룬 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "전 국민 모두 무료…15일부터 ‘모두의 AI’ 시대",
+     "url": "https://www.khan.co.kr/article/202612142116005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:16"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“OO행 KTX 예매” 열차 목록서 예약은 직접 …편리하지만 ‘챗봇’ 수준, 활용 범위는 좁아",
+     "url": "https://www.khan.co.kr/article/202612142054025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 20:54"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘모두의 AI’ 3사 뭐가 다를까…SKT 업무 대행·KT 복지 안내·카카오 일정 관리 ‘공공서비스 연계’",
+     "url": "https://www.khan.co.kr/article/202612142054015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 20:54"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘AI 비서’들의 천하쟁패…글로벌 빅테크·토종 플랫폼 격돌",
+     "url": "https://www.khan.co.kr/article/202612142054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 20:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "구글도 AI 비서 출격…글로벌 빅4, 韓서 진검승부",
+     "url": "https://www.hankyung.com/article/2026121496081",
+     "published": "12/15 04:00"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "신혼부부 10년 만에 반등 속 맞벌이와 무자녀 역대 최대",
+   "summary": "경향신문은 지난해 혼인 5년 이내 신혼부부가 97만2000쌍으로 2만쌍 늘며 10년 만에 반등했다고 보도했다. 그러나 자녀가 없는 초혼 신혼부부 비중이 49.3%로 역대 최고를 기록했고, 맞벌이 비중도 62.2%로 처음 60%를 넘어섰다. 초혼 신혼부부의 주택 소유 비중은 45.2%, 아파트 거주 비중은 78.5%로 나타났다. 중앙일보와 YTN은 신혼부부가 10년 만에 증가했으나 절반 가까이 아이가 없고 맞벌이 및 유주택 비중이 역대 최대를 기록했다는 사실을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "신혼부부 10년만에 늘었지만…두쌍 중 한쌍은 아이가 없다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHUjJXMGtDbElQNkZQTUdEZndmTUJ4WGxFTmdVM05oNGNZYjBpZFRwVHBrOTJBeDQ2QjcwdmJuOE9rRmJ2eVl0QU4xUEVRTzhNUngwakhR?oc=5",
+     "published": "12/15 00:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "10년 만에 늘어난 ‘신혼부부’…맞벌이 비중 60% 첫 돌파",
+     "url": "https://www.khan.co.kr/article/202612142110005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "반등한 신혼부부, 맞벌이·유주택 최대...절반은 아이 없어",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUEktUlRiZVdQQm4xTHNhWENVc1pXbjF1YTBXQmFGOXZldENybktHUWM4RWRWQm1MLVoxYVRlY0FXTU1mQ29nOGhRS2x0Zllpbzc2Y0ZiQ09Db0pXUHZfMjZnRzhPR1l4dWsxbG5rdTRoWlVja2c?oc=5",
+     "published": "12/14 22:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 임명 강행과 여야 대치",
+   "summary": "조선일보는 이재명 대통령이 한준호 행정안전부 장관 임명을 강행하자 야당인 국민의힘이 반발하며 홍익표 통일부 장관 후보자 인사청문회를 보이콧하는 등 여야 대치가 심화됐다고 전했다. 경향신문은 이 대통령이 순방 중 한 장관과 강유정 문체부 장관 임명을 재가했으나 민심과 배치돼 레임덕 우려가 나온다고 보도했다. 한겨레와 중앙일보는 이 대통령의 임명 강행 배경과 여론 역행에 따른 후폭풍, 임명 철회 요구 서명운동 등과 관련된 기사 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "野 “이제 전쟁입니다” 홍익표 청문회 보이콧",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/15/CHYVRCIOZVAC7IGQ2OKPJDWR5M/",
+     "published": "12/15 00:52"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "끝내 민심 저버렸다…李대통령, 한준호 놓지 못한 이유",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcUhpTDBIY3ZBTzkzZG8xOWRTdGpUY2ExMzJqTWF2TGlzSjNKU2tqRndNZ09rNVJUTjFiMHRwbVFiOUZQRDQwcWlMVjg3UDAySmJhLThn?oc=5",
+     "published": "12/15 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 한준호 ‘초고속 임명’…결정적 결격 사유 없다 판단한 듯",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwR2UzckRUdmpDdllWX25mbWFmbGNWQUpINFdGQ0dsTlptRk52d3M1UTJnNXlzbVZoc0lZeDZDQ0cxWDd2b0l6YnY1b2MyV0s0SFRQTVFuell6WVhPN19XbWhxTkJ2dWdWUV9Z?oc=5",
+     "published": "12/14 20:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 여론 역행하며 한준호 임명 강행…후폭풍 클 듯",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
+     "published": "12/15 01:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령, 끝내 ‘마이웨이 인사’",
+     "url": "https://www.khan.co.kr/article/202612142115015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:15"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "장동혁, 이 대통령에 “퇴학 앞두고 학교 때려 부수나”",
+     "url": "https://www.khan.co.kr/article/202612142106015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:06"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'적합 17%' 한준호 임명 강행한 李…과거엔 \"폭력적 지배\"",
+     "url": "https://www.hankyung.com/article/2026121495727",
+     "published": "12/14 21:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한준호 장관 임명...속전속결로 순방지서 결론",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LWmJ2cDBuWHBNNS1qQkQydlRacy1ETDl1SUozbC1zTk5Pcm5iWmZNbXA4OTFiN2tZYjJiZ0dZSF81QTdaaWRQTXVCUFR1Z2E0c0FONnhfRFBFTW4ydnc?oc=5",
+     "published": "12/14 21:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵심판 착수와 각계 반발",
+   "summary": "경향신문은 헌법재판소가 조희대 대법원장 탄핵심판의 첫 변론준비기일을 29일로 지정하고 정형식·정계선 재판관을 수명재판관으로 정했다고 보도했다. 조 대법원장은 전직 헌법재판관 출신 대리인단을 선임했다. 중앙일보와 한겨레는 헌재가 매주 1회 이상 평의를 열고 전담연구팀을 구성한다는 소식과 함께 한동훈의 탄핵 반대 서명운동, 서울북부지법 부장판사들의 탄핵소추권 남용 유감 표명 내용을 제목을 통해 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "헌재, 조희대 탄핵심판 29일 첫 변론준비기일…매주 월요일 평의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tdjN0RURGR2t2WDI1Q0Z3YWJJVFVETDZQU3FzdEFJTlltd051QUs2U1VWejRVemNXdzFkdFhUQ1ViUnp0MlJnWm1waVkwNmkyMU9wNHJB?oc=5",
+     "published": "12/14 19:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한동훈 ‘조희대 탄핵·한준호 임명 철회’ 서명운동…3만명 동참",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aSmk1ZkdIdk9NUF9LNXVpUWZpbVRiVXhuOWdDZ1doNGpVU3lTT0RFeldBdzhzZk9QZHBaY0dWNUJFQXY0NFkydXVXOUc5bnFSV2hxdDVB?oc=5",
+     "published": "12/14 23:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울북부지법 부장판사들 “탄핵소추권 남용 안 돼…깊은 유감”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Db1oyY0ZaMlpQRmxpZTh6a0NWV292Y0U1VkdRVEZmaVQ5WGNNcF9waWRwYnE2ejBtQ2dVOGVMQ01iYnZaNUhoazNYMDdObDk2Vy1OdmJPczBUZUd0VmQxNEY1MHVsQm8zUDdoeDZrb1lrUQ?oc=5",
+     "published": "12/14 21:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재 ‘조희대 탄핵심판’ 매주 1차례 이상 평의…전담연구팀도 꾸려",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mNTVld3lNbWlpemFqbGFGVXhiUkFaOENIcW1Qc1V6X2M5cE5aWjN2UGtuazdlcWhmdXFrVUtzOWMwd2NDeExSSFo3RG9rMUdwQ0I2Z0psSk9Dbl9IOUpTS2syQTVsWDJQYXRBODBtMG1OZw?oc=5",
+     "published": "12/14 20:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "조희대 탄핵 첫 변론준비기일 29일…헌재 “신속·공정하게 심리할 계획”",
+     "url": "https://www.khan.co.kr/article/202612142115005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:15"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "판사회의서 잇단 “탄핵안 유감”…가결 전보다 비판 수위 끌어올려",
+     "url": "https://www.khan.co.kr/article/202612142104025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:04"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국힘 “15일부터 출퇴근길 집중 투쟁”",
+     "url": "https://www.khan.co.kr/article/202612142104015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:04"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "헌재, 29일 첫 변론준비기일…주심 재판관은 정계선",
+     "url": "https://www.hankyung.com/article/2026121495001",
+     "published": "12/14 19:33"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "법무부 외국인 전자여행허가 사이트 해킹 피해",
+   "summary": "경향신문은 법무부가 운영하는 전자여행허가(K-ETA) 홈페이지가 해킹 공격을 받아 외국인 약 1만2000명의 신청 정보가 유출됐다고 보도했다. 법무부는 보안 취약점을 악용한 공격을 확인하고 긴급 보안 조치와 함께 피해자 통지, 경찰 수사 의뢰를 진행하기로 했다. 비자 포털 등에서도 유사 공격이 확인돼 조사 중이다. 중앙일보와 한겨레, 한국경제도 전자여행허가 시스템 해킹으로 외국인 1만2000명의 정보가 유출된 사실을 제목 및 속보로 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "법무부 전자여행허가 시스템 공격…1만2000명 정보 유출 추정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSVQ1MWx2TExLMGFRYUtCV2lOUVJ2eHp3R2UwUGZISk5TU0ZnZjdRX3FBQTdGYS1hODU5dHBLM0swRURnaTZKaF9WQnhhNGlaeEUzcmF3?oc=5",
+     "published": "12/14 20:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "외국인 1만2천명 ‘전자여행허가’ 정보 유출…정부 “신속대응팀 구성”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xeDdPNkxlX3JLWXloTUloMER2NWNTNHVoX0hDaDlOMDJnVU5UeTllOF9FOHl2ZGV3Qmo3UjRDcVRKUi1JRDhuNVRKTWJtZU1uSDhoNkZna29jNXhlc19TQnljR1A4bzd6VURWNFBfTG1adw?oc=5",
+     "published": "12/14 20:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
+     "url": "https://www.khan.co.kr/article/202612142149005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/14 21:49"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "법무부 홈페이지도 해킹…외국인 1.2만명 정보 유출",
+     "url": "https://www.hankyung.com/article/2026121495891",
+     "published": "12/14 22:35"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
+     "url": "https://www.hankyung.com/article/2026121495087",
+     "published": "12/14 19:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "법무부 '전자여행허가' 신청 외국인 1만2천명 개인정보 유출",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ody1kT3hjLWJyVTF5bE1CbnlJRlliWTZKQ2w3UGJkZVNKb1hYZGczZmNxMmJVa2pKZU04MkJ3OW1tcW5PYjloOEd5T0psRWVwemdyeldtdkltZ2PSAWBBVV95cUxOdW5jUWdKR0NER29fTlFtUGFPMXBDMVpUSm41dVNEWW83Sk5YSjFBR0ROeUM0VUo5WnRRanE4R1FVZFNaa29QYW1haThUaVIxOHl1dHRHYmJWT3pSWjQtdE8?oc=5",
+     "published": "12/14 19:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "방송인 배성재·김다영 아나운서 부부 득남",
+   "summary": "한국경제는 방송인 배성재와 아나운서 김다영 부부가 결혼 1년 7개월 만인 지난 12일 득남했다고 전했다. 배성재는 아이가 자신을 닮지 않아 다행이라는 소감을 밝히기도 했다. 중앙일보와 연합뉴스 또한 배성재가 아들을 얻었으며 육아휴직 없이 계속해서 열심히 일하겠다는 뜻을 밝혔다는 내용을 제목을 통해 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "배성재, 아들 아빠 됐다 “날 안닮아 참 다행…육아휴직 없어”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FdnpWOFQ3LUwzQkgzSTQ3Tnk2NXppcnpndmtocmtNcHpWRHNzVEc2c0VXdjVfaTVvTTFmUzItek1BWkExbEd1eFBwVHRPNjNFTjlqdzJR?oc=5",
+     "published": "12/14 21:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"저를 안 닮아서 다행\"…'48세' 배성재가 전한 '득남 소식'",
+     "url": "https://www.hankyung.com/article/2026121495827",
+     "published": "12/14 22:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfR1lfaXBpbjFES0xmZmlrQjROMWJyX3FDM0h3ZW5QWEZFcjZqeFVxcUYyUWJQUVJta3dWeVJuMHVTN3JJUTFyU1ZheTZQaU9kb1ZZTzMwc2NJZEXSAWBBVV95cUxNWVE5NGVwd0NvT3Vhb1hBUEZDY212dkVFVUZsZC1ZMGh2N2s2M0ZnTHU0SW5BT3JVcVBVUjJPS2RnN0RTUUxvSzFWTzROc1VwUVBZRGFaVU9vWGppWDJBR2M?oc=5",
+     "published": "12/14 20:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 정부기관 80여 곳 AI 악용 해킹 피해",
+   "summary": "한국경제는 AI로 무장한 해커 2명이 마이크로소프트 소프트웨어의 취약점을 악용해 NASA와 핵연구시설을 포함한 미국 정부기관 80곳을 대규모 공격했다고 전했다. 보안업계에 따르면 AI 악용으로 공격 속도가 최대 100배 빨라졌으며 잠재적 피해 기관은 300곳 이상으로 파악됐다. YTN 역시 NASA와 미 에너지부 등 80여 곳이 AI 해킹 피해를 입었다는 사실을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "AI 무장한 해커 2명에 美 정부기관 80곳 뚫렸다…NASA·핵연구시설까지",
+     "url": "https://www.hankyung.com/article/202612149599i",
+     "published": "12/14 23:16"
+    },
+    {
+     "outlet": "YTN",
+     "title": "NASA·미 에너지부 등 80여 곳 무더기 AI 해킹",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxbFFGcTg0UVd2MVluUTFLZ3hmOWJFSS05YkpEU0JFNHk3Y0xxYnZoZXNfR29hM1E2WExxM3pjWUlDRER0dWhRckxlMGpEblgxZEtMbU9PRHpKRGQ0RmRvUk1RQkF6TlN5REFkWUlIQk5xd29TWGc?oc=5",
+     "published": "12/15 05:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "White House Holds Hearing on Firing Fed Governor Lisa Cook",
+   "summary": "According to ABC News, top White House officials conducted a closed-door hearing regarding President Donald Trump's attempt to remove Federal Reserve Governor Lisa Cook over mortgage fraud claims. Three officials are evaluating whether she committed gross negligence when applying for a loan on a second home by improperly designating properties in Georgia and Michigan as primary residences. The hearing follows a June Supreme Court ruling that Trump failed to provide proper notice or defense opportunities. Cook has denied wrongdoing.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
+     "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
+     "published": "Dec 14, 1:54 PM ET"
+    }
+   ],
+   "title_ko": "백악관, 리사 쿡 연준 이사 해임 청문회 개최",
+   "summary_ko": "ABC 뉴스에 따르면, 백악관 고위 당국자들은 도널드 트럼프 대통령이 모기지 사기 의혹을 이유로 리사 쿡 연방준비제도 이사를 해임하려는 시도와 관련해 비공개 청문회를 열었습니다. 행정부 관계자 3명은 쿡 이사가 조지아주와 미시간주의 주택을 모두 주 주거지로 부적절하게 지정해 세컨드 하우스 대출을 신청하면서 중대한 과실을 저질렀는지 여부를 검토하고 있습니다. 이번 청문회는 트럼프 대통령의 해임 조치가 충분한 고지와 소명 기회를 제공하지 않았다는 지난 6월 연방대법원 판결에 따른 것입니다. 쿡 이사는 모든 혐의를 부인했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Massachusetts Court Blocks Kalshi from Offering Sports Betting",
+   "summary": "ABC News reported that the Massachusetts Supreme Judicial Court blocked Kalshi from offering sports betting, finding the prediction market is dodging state regulations. Kalshi claimed its event contracts are financial swaps outside state control, but the court ruled \"Kalshi's sports contracts are not swaps because they bear no resemblance to the term.\" The 41-page opinion emphasized that barring Kalshi serves the public interest and upholds laws restricting sports gambling to adults over 21 and prohibiting collegiate sports betting.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Massachusetts court blocks Kalshi from offering sports betting in the state",
+     "url": "https://abcnews.com/US/massachusetts-court-blocks-kalshi-offering-sports-betting-state/story?id=138913306",
+     "published": "Dec 14, 2:57 PM ET"
+    }
+   ],
+   "title_ko": "매사추세츠주 법원, 칼시의 스포츠 베팅 영업 차단",
+   "summary_ko": "ABC 뉴스 보도에 따르면 매사추세츠주 최고법원은 예측 시장 플랫폼인 칼시가 주 규제를 회피하고 있다고 판단하여 스포츠 베팅 제공을 차단했습니다. 칼시는 자사의 스포츠 이벤트 계약이 주의 규제 권한 밖에 있는 '스왑' 형태의 금융 파생상품이라고 주장했으나, 법원은 \"칼시의 스포츠 계약은 해당 용어와 전혀 닮지 않아 스왑이 아니다\"라고 판시했습니다. 41쪽 분량의 판결문은 칼시의 영업을 금지하는 것이 공익에 부합하며 21세 이상으로 도박을 제한하고 대학 스포츠 베팅을 금지하는 주 법률을 보호한다고 덧붙였습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Rising Global Commercial Market for Camel Milk",
+   "summary": "Only the headline from CNN is confirmed, reporting on why camel milk, dubbed the white gold of the desert, could be expanding into a global commercial market.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘White gold of the desert’: Why camel milk could be going global",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WbGNjbklNQ0xjdWNIclRpUm1hWXNaRFZpMXZ1MzdEYTMwaE91Z3h3MXBtTlNYbGgzOURQZUVfQUFDWW4xZTZESTBRY05YT054TUJLOE9HSnJjekowa3hseENMSzV3TDF4dDUtemh2T0xSY0RabnEtZWw2NmRxUQ?oc=5",
+     "published": "Dec 14, 8:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "낙타유의 세계 시장 진출 가능성",
+   "summary_ko": "사막의 하얀 황금으로 불리는 낙타유가 왜 전 세계로 뻗어나갈 수 있는지 보도한 CNN의 기사 제목만 확인된 상태입니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Hosts G20 Summit at Florida Luxury Resort",
+   "summary": "Only headlines from CNN are confirmed, reporting on President Trump hosting the G20 summit at his Florida luxury resort where world leaders are receiving rooms priced between $400 and $900. The network noted that Trump once scrapped plans to host world leaders at his resort amid backlash but proceeded this year. Additional headlines reported that Trump and Xi sat together as the summit kicked off, while Vance declared ahead of the event that the era of globalism is over.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Rooms for $400-$900 at Trump’s luxury resort? That’s what some world leaders are getting at the G20",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hUXduUTNVUmpySllsa2ZaeUhwNlBVVlNFS1pVTmw3RjB6Z3NmdHNJdm1OdGFXZzdTYjE0SGdmMkMxSWJWVjRXLXFueWttVW5Ecy1JVnZiLTNraUlvcFAyTGpVaExJbjFGRTBkcDhMSjNZZw?oc=5",
+     "published": "Dec 14, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVI4WHB2eFByaFFXZF82bUdVRUhCTE9GRkh3MFY2RHVCZEplaWRCcW5rS1drcm5NemcwdGxpdlBDWmFQMWhFWFE3UnJBV2NSS1ZSdmw0Y1M1WjJBZWlYZXRzRDJERTFKM0JUZUdLb05oOTVZN1RRblIwQTJSZGFrRGFEOEpkd2R0eXRYSW5nT0h4bXlGUFBLYzNEb1Q2YmJGajdGU01B?oc=5",
+     "published": "Dec 14, 9:47 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "President Trump Hosting the G20 Summit at His Hotel",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUG8xYzVwcGdDR3FlS3RqN2FhOEkwY3pKeGt1WUIxdGdNNlZtWEFydXpFZWRlRzVtQjQwTzNHdXZpNFhBY0VSYjdJdF9jdlhKVllNMG9VaTA3Qzd4TXp3bHhpWHMyMnJlcEpaVDYxMHVrMVA3LTE0eG1NQjlOVUtfaG9Lb0xLdE5PMzhUMEZnQ3FOV1U?oc=5",
+     "published": "Dec 14, 7:40 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump and Xi sit shoulder to shoulder as G20 kicks off in Florida",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUtIWV9CQjNXRkdTSFBFU2oxZ0FYSjlMWXhDR1FCZV9aVk5xVnBLcEI4U2FNNlZrS0RHUG9uNDQ0cjNSRFE4S2Z5aEF6S3Itd05jc0RGNWZmX2ZieWpkY1FrTW9Ua20tOUlTUWdmdmdQMVRkcEFMcjItTXZMb3ZjcnlSRENpRWtIc2FkTU05OVVoVW1CbGxScXVrNTh3Mnd5Mnk5cm1VQklHOXdlMDFNT2NyS1ZkNjRudGNodA?oc=5",
+     "published": "Dec 14, 2:16 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump, facing backlash, once scrapped plans to host world leaders at his resort. Not this year",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTHkycFRZWmtmSXpxZERGcThsREpWZGt6NmNVNDRBZkMzejVuVExUZjhlbTB0TlMzcDhFM2xIOXVSNVBEbHFfQy1US0ltdXVueHdqSjdvVjEzbkNzZmJYdk1majVwTGFPUkloY2Z6UTU?oc=5",
+     "published": "Dec 14, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 플로리다 고급 리조트에서 G20 정상회의 개최",
+   "summary_ko": "CNN의 기사 제목들만 확인된 이슈로, 트럼프 대통령이 각국 정상들에게 400~900달러 상당의 객실을 제공하며 플로리다 소재 본인 소유의 고급 리조트에서 G20 정상회의를 개최했다는 소식을 다루고 있습니다. CNN은 트럼프가 과거 반발에 부딪혀 리조트 행사 계획을 철회했으나 올해는 강행했다고 전했습니다. 아울러 트럼프와 시진핑이 나란히 앉아 회의를 시작했다는 내용과, 밴스가 개막에 앞서 세계화의 시대는 끝났다고 선언했다는 기사 제목들도 함께 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Declines to Block Public School Ten Commandments Laws",
+   "summary": "NBC News reported that the Supreme Court declined challenges brought by families who argued that measures requiring public school classrooms in Texas and Louisiana to display the Ten Commandments violate the First Amendment's separation of church and state. The decision allows the state laws to remain in place. Headline coverage from CNN also confirmed that the Supreme Court refused to stop Texas from requiring public schools to display the Ten Commandments in classrooms.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court rejects challenge to Ten Commandments laws in Texas and Louisiana",
+     "url": "https://www.nbcnews.com/now/video/supreme-court-rejects-challenge-to-ten-commandments-laws-in-texas-and-louisiana-275244613984",
+     "published": "Dec 14, 2:44 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509",
+     "published": "Dec 14, 11:00 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzg1eWlERUs3UGoxeG9HQ25oOVBrNFdTRjAtTzdfSEdCbFZfUVVTYjhtSDllZFBhVGpUYzF4ck5jOXlzMHdNUFlrUkRRQzc5WFBBT3RHUE1LQUhIUEFYbE50SlY4N1RfbkJDcXVtaDZYSFRHSU1waWRta21yY0NIMA?oc=5",
+     "published": "Dec 14, 9:35 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in schools",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zR3gyYzNESUlCb3dFUXc4LUdkUUU0VEFnWG9DdmRpSTdobXZCM0QySXBkdi1xdjBLODVReUpjQzZ3S2hqZVNBN2VJbjQ4bUxGRVhGWDNrZXhfOTk0TDdXMkFFTXJsbElnZDBBQTBGV0M0czJndC04RHl3NjJ2cGc?oc=5",
+     "published": "Dec 14, 9:35 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대법원, 공립학교 십계명 게시 의무화 법안 제동 거부",
+   "summary_ko": "NBC 뉴스는 텍사스와 루이지애나 공립학교 교실에 십계명 게시를 의무화한 법안이 정교분리를 명시한 수정헌법 제1조를 위반한다고 주장한 학부모들의 이의 제기를 대법원이 기각했다고 보도했습니다. 이번 결정으로 해당 주법들은 효력을 유지하게 되었습니다. CNN의 제목 보도 역시 대법원이 텍사스주 공립학교의 십계명 게시 의무화 법안을 저지하지 않기로 결정했음을 확인했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Teen to Be Tried as Adult in Fatal NYC Subway Beating of Chef",
+   "summary": "NBC News reported that a Brooklyn judge ruled the 17-year-old oldest suspect in the fatal subway beating of chef Liang Jie Cai will be tried as an adult. The teen pleaded not guilty while footage of the beating prompted weeping in court. Two other minors face charges in family court. CNN confirmed via headlines that the teen pleaded not guilty, will face an adult trial, and noted public pressure on Mamdani. ABC News similarly confirmed the not-guilty plea from the suspects.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Teen defendant in deadly New York subway beating to be tried as an adult",
+     "url": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613",
+     "published": "Dec 14, 12:24 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court",
+     "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+     "published": "Dec 14, 11:46 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkI1OHRsVUlBVUJ6NU50LXBWTi1mMllpYjEtcVRWM1dPYTJzaUJjOGlxQ2hqSG5IZk9CcHI3eVNXemllMFZlaUpVdmRkMTdqZGx3WlB1cGR6TTFKS0tMVXFrQUtTQWJubE96UVVtMllIVzg1dG9hR2k2eFRvSnNIMG8yZVhfM3k2NFhtV0RNTUpyNU1jdjlz?oc=5",
+     "published": "Dec 14, 12:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Mamdani under public pressure for response to Liang subway killing",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04ZGlQTEk3a2RWY0hHR25qbmRxc0N3bTBNVHlzTG5zY2RhMGduQnV1eXlTdDU2a3ZreGRKU2kwaG9fbHJaN19kdjVybHZFbm9zQWNEVWVVLTl4QzlFbjFVMjQ0RnRVSHNwU3Job0g4d1I2Umd5VGxqcG16Yw?oc=5",
+     "published": "Dec 14, 6:59 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+     "published": "Dec 14, 1:34 PM ET"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 셰프 폭행 치사 사건, 17세 피의자 성인으로 재판",
+   "summary_ko": "NBC 뉴스는 브루클린 법원 판사가 지하철에서 셰프 량제차이를 구타해 사망에 이르게 한 혐의를 받는 17세 최고령 피의자를 성인으로 재판하기로 결정했다고 보도했습니다. 법정에서 폭행 영상이 공개되자 방청객들의 눈물이 이어진 가운데 이 10대는 무죄를 주장했습니다. 함께 기소된 미성년자 2명은 가정법원에서 재판을 받습니다. CNN은 제목을 통해 해당 10대의 무죄 주장 및 성인 재판 회부 소식과 맘다니에 대한 여론 압박을 전했고, ABC 뉴스 역시 피의자의 무죄 주장을 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Lindsey Vonn Has Cancerous Cells Removed From Eyelid",
+   "summary": "Only headlines from CNN are confirmed, reporting that Olympic skier Lindsey Vonn stated she had a cancerous mole and cancerous cells removed from her eyelid.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Lindsey Vonn says she had cancerous mole removed from eyelid",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3Q1QkJKUlZqaGh5d3dnWldhWWxGR0ZVMy1LTWM0NEZuaGdyVEFTOWQ1SlJiYzU3WFgwNnU3X3I5Y0xTdGc3UEk1ZE45WGxkOWV6cnl6aW5ubXdnbnhvZHl2OTdFamhwWnRsT25DeFM3c190ZDlDU1FFdFY0SnFPcGl0eTlrSDR5?oc=5",
+     "published": "Dec 14, 6:17 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Lindsey Vonn says she had cancerous mole removed from eyelid",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFNXdEFOWU0yUV9jdVZTaGlXbVlxUTdzMkZTNWgzVGt3b293eTBCTVJQbnlNOXlqaXUyelRldXIwcW5zQWY4NTJRTVJrX1JnOXR5bVpIcmtvY1hiWTFEWkt5VHp1d2lra09iWEFBaDZtU0w5elNDRlVydS1iWU0xeGtyLVhiT3VYaE1QX3VB?oc=5",
+     "published": "Dec 14, 6:17 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Lindsey Vonn has cancerous cells removed from her eye",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlZZRnp1dFlSODEySjFhYXdCR2tIOTU2MExKeW84aTRNZlktYU93VXNOY3U2REF4UXNmMUhBUEdHSHJqNUJCdWpRSy1mcUVLZjJqVFBMTjI1M0JDZGdQN3p0N1hldWVsN1ZFSmNHSlFaaWlYb0E0R2FXeGtTSVR4M1FlXzhBQWp3YXBwTUZPaWZjUUJqRWc4Y1JaR0dPS25GRWZlYWZud2ZIQ3N0UFE?oc=5",
+     "published": "Dec 14, 10:12 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "올림픽 스키 선수 린지 본, 눈꺼풀에서 암세포 제거",
+   "summary_ko": "올림픽 스키 선수 린지 본이 자신의 눈꺼풀에서 암성 점과 암세포를 제거했다고 밝혔다는 CNN의 기사 제목들만 확인된 상태입니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Putin Joins G20 Virtually Amid Tensions Over Ukraine Exclusion",
+   "summary": "NBC News reported that the atmosphere at the G20 summit grew tense as Russian President Vladimir Putin made a virtual return via video link despite his ongoing war in Ukraine. The report highlighted that President Trump urged respect for Putin while leaving out Ukrainian President Volodymyr Zelenskyy. CNN headlines confirmed that Putin participated via videoconference and criticized economic sanctions, while examining Ukraine's exclusion, Trump's priorities, and the reaction of the EU ambassador.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Putin’s virtual return to G20 fuels tensions as Trump urges respect, leaves out Zelenskyy",
+     "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+     "published": "Dec 14, 6:23 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "A seat at the table for Putin, but not Ukraine: Is the G20 showcasing Trump’s priorities?",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTG9mSWNxU0dsT3M3MFFkSEtMRDRMdGxVTHdpM3lROFNIMGRzRzNfX0hweVNucU45VFlsRzE4cTBXcHlfeEd5ZmQ3ZS1IVmtnNTJHQUd3MTlaNFVOVGgyd1BWWEdWN3g1a2VRaGZPQjZsdTNIa3JGZTQ5WHFjMmJpeTJldmVidw?oc=5",
+     "published": "Dec 14, 1:58 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "EU ambassador reacts to Putin at G20 after Ukraine uninvited",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0IxbzJHWnRzOGhGRHdMZ2NzdDNZYlBpR1ExQWpOQkR3TGIwa19jbDFQMTJaRl9yQWF2S3ZZUENkY2dtalpIRGp0SHliSDhvSmRHQUFPMnNfQUlQQmdFdDMyRjY1eE1qemxhX2NoYlp4YlhzbGdNLV9jdnk4LTVEbFA2bnRxTkNXRERRYmJVYnlUcDEweE1POFZFNU8wOTNYbnpkR0R6dWUtdi14djBhTDZleE1pYlJOdmhLcGROQXZqZw?oc=5",
+     "published": "Dec 14, 2:20 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Putin joins G20 via video conference, criticizes economic sanctions",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmxacHdDNFUxNlduQlBmVDMyeU4tRHJmSWRoQTNBMmFUZXJvWkFzNFhLRFVENkttcXRCYmFSZGUtVGk1RTFlY3FKb1JONlNsRGpvNU5WMDFmemhoT3NKQ3NqRGZMb0M2bmJsUmFYRFlwejdvS0ptcURudzVYTlJ0U0M1ajVINGVuQklUU3ViSHVCNDFSMEtF?oc=5",
+     "published": "Dec 14, 2:33 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "우크라이나 배제 속 푸틴 G20 화상 참석으로 긴장 고조",
+   "summary_ko": "NBC 뉴스는 러시아의 블라디미르 푸틴 대통령이 우크라이나 침공을 지속하는 상황에서 영상 연결을 통해 G20 정상회의에 화상으로 복귀함에 따라 회의장 분위기가 냉랭해졌다고 보도했습니다. 이 보도는 트럼프 대통령이 볼로디미르 젤렌스키 우크라이나 대통령을 배제한 채 푸틴에 대한 존중을 촉구했다고 강조했습니다. CNN 기사 제목들은 푸틴이 화상 회의에 참석해 경제 제재를 비판한 사실과 함께 우크라이나의 미초청, 트럼프의 우선순위, 유럽연합(EU) 대사의 반응 등을 전했습니다."
+  }
+ ]
+}
