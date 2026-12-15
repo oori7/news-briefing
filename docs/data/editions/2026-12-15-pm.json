@@ -1,0 +1,560 @@
+{
+ "id": "2026-12-15-pm",
+ "date": "2026-12-15",
+ "slot": "pm",
+ "collected_at": "2026-12-15 19:00 KST",
+ "window": "12/15 06:14 ~ 12/15 19:00 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "코스피, 외국인 대규모 매도세 속 5000선 턱걸이 마감",
+   "summary": "경향신문과 한국경제는 코스피 지수가 외국인의 강한 매도세와 AI 수익성 의구심 등으로 장중 4900선 밑으로 밀렸다가 5010.04로 간신히 5000선을 지켰다고 전했다. 연합뉴스도 지수가 2.36% 하락 마감했다고 보도했으며, 중앙일보와 YTN은 코스피가 외국인 매도세에 밀려 5000선에 턱걸이했다는 제목의 기사를 전했다. 경향신문은 오라클의 잉여현금흐름 적자 확대와 SK하이닉스의 20조 원 규모 자사주 매입 종료 임박에 따른 수급 공백 우려가 악재로 작용했다고 분석했다. 한국경제는 외국인이 8거래일 동안 약 12조 원어치를 순매도했으며, 한·미 장단기 금리차 축소 및 역전으로 KB금융 등 주요 금융주가 경기 침체 우려 속에 급락했다고 설명했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "코스피, 외국인 2조 매도에 장중 4900선 아래로",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WZ24yZVVPWXBqenAxLWhvc2NXNnZ5ME5GMEg2Qjd6bGNXaVFSQno5eGhoUVpZSEtQWEcxQ1BYMDhJbmNzNjF5NkpGaUJxTmJSU1cwYlJB?oc=5",
+     "published": "12/15 13:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "코스피 ‘5000선’ 간신히 사수···SK하닉 자사주 매입 종료 임박, AI 산업 우려 지속",
+     "url": "https://www.khan.co.kr/article/202612151559001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 15:59"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "외국인 8일 간 12조 순매도…위태로운 5천피",
+     "url": "https://www.hankyung.com/article/2026121519271",
+     "published": "12/15 17:50"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://www.yna.co.kr/view/AKR20261215166000011",
+     "published": "12/15 18:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "2% 넘게 하락한 코스피, 5천 선 턱걸이로 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52Y1NSVVRYVThOSl9STzUxcS1wSTlmbTdFUGkxMGZSd1doRnhVclJiWE5HM2s4Yzc4QUN0RHY2R3FXeFNRdTBiaU50VE5TUTdrbTdrMDJiNjdGTzB1RWpCTHlPN2MyNTJUbFhsRVBhUQ?oc=5",
+     "published": "12/15 16:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 코스피, 2.36% 하락 마감...5,000선 턱걸이",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLc2pXNC02aWdPZXJjbXd1YXZJNGsxS3FZa0JTMGwweURyTjY0RUJNZV90NmxKR2FtWXg1d1VfemIybi15bXdKR1JBS2JlYW1DbkFhcXU3NUNyckkyN0dHa01COWlZTmZJMnA5dy0xOA?oc=5",
+     "published": "12/15 15:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "2% 넘게 하락한 코스피, 5천 선 턱걸이로 마감",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Mc0V6NHZVbzQyQ05oQlNoUDVGZHZCNmtxcWdUNFJJY3JEWmE4cFMwWjlQVzVSOVVsekFYWVE4WERLREFSSmd4QXFQM0c3SUJrRC1YSkU0WTdWcjgxWjh0YnFIZFI3NHhyTWFudWJiM3hVTDFyYVE?oc=5",
+     "published": "12/15 16:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "5천 선 무너진 코스피...오후 들어 낙폭 확대",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VYnVRclNxNXRMRTZnS0g5dlJxcEhzT3pqNTdSWG5fLU42QkZ3aEM1cUJpRkJkSU5ZSldaZTF5c1l5MFRpM04tYk5oTktMaDN3bzNmTVJTWFBCUmJMREtHRVVQM1g3UGlZa3R1ZWM5d05rR2dfRGc?oc=5",
+     "published": "12/15 14:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "코픽스 2년 11개월 만에 최고치 기록하며 주담대 변동금리 인상",
+   "summary": "경향신문과 한국경제는 은행 주택담보대출 변동금리의 기준이 되는 코픽스가 2년 11개월 만에 최고 수준을 기록해 대출자들의 이자 부담이 커졌다고 전했다. 경향신문에 따르면 은행연합회가 발표한 11월 신규 취급액 기준 코픽스는 전월 대비 0.12%포인트 상승한 3.74%로 집계됐다. 이에 따라 시중은행들은 주담대 변동금리를 상향 조정하며, KB국민은행은 4.97~6.37%로, 우리은행은 5.25~6.45%로 각각 올린다. 한국경제는 신규 취급액 코픽스가 8개월 연속 올랐다고 보도했다. 한편 한겨레는 주택담보대출 금리가 최고 6%대 중반까지 또 오른다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "주담대 금리 최고 6% 중반까지 또 오른다",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYMTYxNEE0MWctcGZFRnlsMVIzNTg0Z0RoZ01nSUVlZ1JfblBoNkwxaFhfcFhZU3g5eTZKRnRJQnZIR21US3hMMklYWEpzYUlPSWVDYV82MkxUa1VEV0pIdXBNaThOSzg?oc=5",
+     "published": "12/15 16:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
+     "url": "https://www.khan.co.kr/article/202612151709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 17:09"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "코픽스 2년 11개월 만에 최고치",
+     "url": "https://www.hankyung.com/article/2026121519371",
+     "published": "12/15 17:39"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "진에어, 청주~제주 노선 좌석 공급 의무 위반으로 이행강제금 107억 부과",
+   "summary": "연합뉴스와 조선일보는 공정거래위원회가 대한항공과 아시아나항공의 기업결합 승인 조건을 지키지 않은 진에어에 약 107억 원(조선일보 기준 106억 6천만 원)의 이행강제금을 부과했다고 전했다. 연합뉴스 보도에 따르면 공정위는 결합 승인 조건으로 청주~제주 노선 좌석 공급을 2019년 동기 대비 90% 이상 유지하도록 했으나 진에어가 이를 어겼다고 판단했다. 진에어는 공시를 통해 내년 1월까지 납부할 예정이라고 밝히면서도 행정소송 등 \"법적 대응을 검토 중\"이라고 밝혔다. 아울러 연합뉴스는 진에어가 세무조사 추징금 24억 원을 납부하고 추가 추징금 47억 원에 대해서는 과세전적부심사를 청구해 다투고 있다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "공정위, ‘좌석 공급 의무 위반 혐의’ 진에어에 이행강제금 107억 부과",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/15/HBTGKOBRGFSGKNTDMU4DSMZSHA/",
+     "published": "12/15 18:23"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "진에어, 공정위 이행강제금 107억원…좌석 공급 의무 위반",
+     "url": "https://www.yna.co.kr/view/AKR20261215174600003",
+     "published": "12/15 18:23"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한동훈, 영남대 앞 대법원장 탄핵 반대 집회 참석 중 물체 맞아",
+   "summary": "조선일보는 한동훈 의원이 15일 경북 경산시 영남대역 인근에서 열린 조희대 대법원장 탄핵 규탄 집회에 참석했다가 시민이 던진 물체에 얼굴을 맞았다고 전했다. 조선일보 보도에 따르면 한 의원은 투척된 미상의 물체에 맞아 쓰러졌으나 별다른 큰 외상 없이 자리를 지키며 시국선언을 경청하는 등 일정을 지속한 뒤 귀가했다. 한겨레도 한 의원이 대법원장 탄핵 규탄 영남대 집회에 갔다가 날아온 물건에 맞았다는 제목의 기사만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+     "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+     "published": "12/15 18:14"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한동훈, ‘대법원장 탄핵 반대’ 집회서 날아온 물건에 얼굴 맞아",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/15/AT37LZ7GAFERXCBRJ3EKV3V6KA/",
+     "published": "12/15 18:35"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한동훈, 대법원장 탄핵 규탄 영남대총학 집회서 미상 물체 맞고 쓰러져",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/15/GY4WKMZUMEYDSNBXMI2TGODEGU/",
+     "published": "12/15 18:31"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ハン・ドンフン議員、嶺南大駅前の弾劾反対集会で顔に物",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/15/RWFLNDEGO5CXHFGCTDKVMSJIFY/",
+     "published": "12/15 18:14"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한동훈, 대법원장 탄핵 규탄 영남대 집회 갔다가 날아오는 물건 맞아",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tM0xIcUVDSzRVLUs3bnctQTZVNXdVX0d4SE13SjdxX2hENjFKYVBseDR5eVlISmsyN2xFbDNHbVU1MExudzNUbWZKbW1SU1lyWXY2OVBlQjd6VUF1ekN0YXFfNWY?oc=5",
+     "published": "12/15 18:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]‘조희대 탄핵 규탄’ 영남대총학 집회 찾은 한동훈, 시민이 던진 물건에 봉변 당해",
+     "url": "https://www.khan.co.kr/article/202612151822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 18:22"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대법원장 탄핵 규탄집회 참석 한동훈, 시민이 던진 물체에 봉변(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261215175851053",
+     "published": "12/15 18:44"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변",
+     "url": "https://www.yna.co.kr/view/AKR20261215175800053",
+     "published": "12/15 18:13"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추안 의결 이후 법조계와 정계 안팎 파장",
+   "summary": "연합뉴스는 서울회생법원 판사들이 전체판사회의를 열고 대법원장 탄핵소추에 대해 깊은 유감을 표명하며 재판 독립 훼손을 지적하는 공동 의견을 채택했다고 전했다. 또한 더불어민주당은 탄핵 정당성을 알리기 위해 외신 설명회를 열고 국제 여론전에 나섰다고 덧붙였다. 중앙일보는 서울회생법원 판사들의 유감 표명과 함께 조 대법원장 대리인인 이종석 전 헌재소장이 \"탄핵은 선 넘었다\"고 밝힌 기사를 제목으로만 전했다. 한겨레 역시 국회의 조희대 탄핵소추단 구성, 주요 대학 총학의 여야 공개 질의 및 집단행동 검토, 청년들의 헌재 앞 맞불 회견 등 관련 소식을 제목으로만 확인했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "서울회생법원 판사들 “대법원장 탄핵소추 깊은 유감”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kYzhoaVJaMzNnNlV3UUJhcjJ3bkZYTllScUgtbVRZU0drWlplTmVDaTl0Um1nNzdOSE9RZWxkV3U2Rk9LaEczT0V4Y3NfbVptWDBqRl9B?oc=5",
+     "published": "12/15 16:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘조희대 대리인’ 이종석 前 헌재소장 “탄핵은 선 넘었다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84RDNFeXhLa3JqcnZyVG9YbldPQVp5S0dpQnFCTmxTSjJfLWxpTEg3a3B0TUE5ZmdqdE5XbFk4RFFHQ2pYVkthZEMtaXBFWG9OdmdfTDVR?oc=5",
+     "published": "12/15 11:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국회 측 ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WkxOMnBCTXNoQTRWVk5Ga0xGUnVrYUVYOFlSMHB4TkhVUzIyQ3BhZld0YVZwRjhzbTRfVGZjWHAwa0JZb2NNV3VtX1VTazBLUGNqeUZYSDJwdnZVVldmNVhiWXlKUi1jYUJOSHlrV0ZnbWdC?oc=5",
+     "published": "12/15 09:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5",
+     "published": "12/15 16:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵에 청년들 헌재 앞 ‘맞불 회견’…대학가선 “과잉 대표 경계해야”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aSkZLTG1HTnJqZkRQNWctbms0d3FnT05DTjk5VTBKalJ4VzZtVTZBZTcyWW01UHdVVkUwOUNVenFmVE9ISkRYQWVmMXJoSmpRcHV2MjVzcEVEOVRiZE96SEhlb0ZlbHhSWVVCZ0VOYjdfUQ?oc=5",
+     "published": "12/15 18:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울회생법원·특허법원·제주지법 판사들 “대법원장 탄핵소추 깊은 유감”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMc1Vxd25VNHFldmU0MVdTRFNyOXVyMEZscnJRVV9hX20wakVDeW5XSThiLVk1ajdTN0hhRFJqQXRtMkRQa2otT0p0QzhQWURiV2Z5NmY0NVFnemlEWU5uSDVvU282ckY1?oc=5",
+     "published": "12/15 18:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "특허법원 판사들 “재판 독립 위협 시도 용인될 수 없어”",
+     "url": "https://www.khan.co.kr/article/202612151835001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 18:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[사설]헌정질서 규범될 조희대 탄핵심판, 헌재는 쟁점별 기준도 제시해야",
+     "url": "https://www.khan.co.kr/article/202612151810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 18:10"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "청담동 아파트 오토바이 출입 제한에 반발한 배달기사 분신 시도",
+   "summary": "조선일보는 서울 강남구 청담동의 한 아파트 단지 앞에서 배달 오토바이 출입 통제 조치에 항의하던 50대 배달 기사가 분신을 시도했다고 전했다. 해당 기사는 다행히 큰 부상을 입지 않았으며 경찰에 신병이 확보되었고, 배달 기사들은 과도한 통행 제한이라며 반발하고 있다. 중앙일보와 한겨레, YTN은 아파트 측의 오토바이 통제 조치와 배달 기사의 분신 시도, 단지 내 경비·감시 초소 설치 등 '배달 갑질 논란'이 격화되고 있다는 내용의 기사를 제목으로만 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "고가 아파트 갑질 논란에... 배달기사 분신까지 시도",
+     "url": "https://www.chosun.com/national/national_general/2026/12/15/CJGQWNI5LZFTZFU2P5ZXD444JI/",
+     "published": "12/15 15:22"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "배달 오토바이 출입 제한 갈등 격화…청담동 아파트 앞 배달기사 분신 소동",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DcTFSQktieWk4OEdoU3pId1JzMGhnaTUwd3YtNkVIVnBNbXJBdXFMTnZLWlRpYnZ2RGwtbGtoZkNMTGZ1M3Y3ODF2Yk96bUxxZ0Qxc2xR?oc=5",
+     "published": "12/15 14:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘배달 갑질 논란’ 청담르엘…오토바이 막으려 ‘경비 초소’ 세웠다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zZlphbHFxbjRIN3ExZjduQTJxZXJ0LXdzcG90bHlFbkg0Y0N3Z2U5OExCa3lfZTlORUJrU0RIMk96VHhUX3VFNTl1YjYxZUxOZ2tyTlhR?oc=5",
+     "published": "12/15 10:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "청담동 아파트서 배달기사 분신 시도…‘걸어와, 오토바이 금지’ 갑질",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ieWpaNkRQUGNFSEkxaTRtTjJMbzhaci1scXN5bUl5ZVNYZUxfc2VCZ1Vfcmg5NTZBczFQQ20wRjNRTUZyeGVzYnFCVTBCUVZiTDB3NDY1RVpockVXVDNvd05IVk54X0VtYTNtRzFSQTNkUQ?oc=5",
+     "published": "12/15 15:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"걸어서 배달해\"...'갑질' 청담 아파트서 '감시 초소'까지 포착",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVmhxUlQ4cmlaQ2dLQXUxNlo3VEVzUGxndXd1SXlYMENVb3hJajMzNnRxaGFXX0UxejJtLWd2MHpIOElITEZXNjczN0hHYkxnNElPUFpMdEdYc3pZNHc?oc=5",
+     "published": "12/15 09:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "대한야구소프트볼협회, '2026 야구·소프트볼인의 밤' 행사 개최",
+   "summary": "조선일보는 대한야구소프트볼협회가 15일 서울 송파구 올림픽파크텔에서 '2026 야구·소프트볼인의 밤' 행사를 열고 한 해 동안의 아마추어 야구와 소프트볼 성과를 총결산했다고 전했다. 이날 행사에서는 키움 히어로즈의 부산고 하현승 선수가 우수선수상(고교 우수선수상)을 수상했으며, 각 부문별 우수 선수와 지도자에 대한 시상이 진행됐다. 조선일보 보도에 따르면 양해영 대한야구소프트볼협회장이 환영사를 맡았고 허구연 KBO 총재가 축사를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[사진]2026 야구·소프트볼인의 밤 우수선수상 수상한 하현승",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/15/MNRDAMDFMZRTMYTGMY2DIM3FHA/",
+     "published": "12/15 18:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘16억 대형 신인’ 부산고 투타겸업 에이스 하현승, ‘야구소프트볼인의 밤’ 우수선수상 수상 (종합)",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/15/GE4TCODBHFRTINTFGUZTSODCGI/",
+     "published": "12/15 18:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "[사진]환영사하는 양해영 회장",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/15/GQZTANZQMZQWCNBZGJSWKODCG4/",
+     "published": "12/15 18:07"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "[사진]'2026 야구·소프트볼인의 밤' 축사하는 KBO",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/15/HA4GMMLCGA2WCNJTG5SDOMRXMI/",
+     "published": "12/15 18:07"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "[사진]환영사하는 대한야구소프트볼협회 양해영 회장",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/15/MFSWENDCGBSTEZBTMRSGIZRXGU/",
+     "published": "12/15 18:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김건 이영민타격상·이영복 지도자상…야구·소프트볼인의 밤",
+     "url": "https://www.yna.co.kr/view/AKR20261215179100007",
+     "published": "12/15 18:51"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 플로리다 G20 정상회의 개최 속 미중 정상 회동",
+   "summary": "경향신문은 트럼프 미국 대통령과 시진핑 중국 국가주석이 기술 갈등이 커지는 가운데 만찬 회동을 가졌으나 미국 측이 회담 기대감을 낮췄다고 전했다. 양국은 인공지능 대화와 무역합의 연장 등에서 교착 상태를 보였으며, 중국은 미국의 양자 반도체 수출 통제에 반발했다. 한편 한겨레는 트럼프 소유 리조트에서 G20이 열려 가족 사업 논란이 일었다는 기사와 함께, 트럼프의 예우에도 시 주석이 면전에서 보호무역주의를 직격했다는 기사를 제목으로 전했다. 중앙일보도 시 주석이 개인 컵을 사용했다는 소식과 정상 간 기념 촬영 자리 배치 관련 기사를 제목으로만 확인했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 ‘극진 예우’에도…시진핑, 미국 잔 거부하고 ‘개인컵’ 썼다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vUlhPM25CeGI2eUJNREJjRWlpV0IzdFJ4WUduVF9hWUliU1dNQ2ZwUTFuSEc0NnI1OWJWcXdIYXBObEJBazJUMVFERDQ4T191RkFOSllB?oc=5",
+     "published": "12/15 07:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "시진핑 차지하고 하나 남은 트럼프 옆자리…에르도안이 섰다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTekRzeDU5NlhqbVlScTE4UVRmNXI5bEhzczNtMVdNck51RFNZNlBNN1VmUC1sb0E0bTZ4OG1mcThpOEFtUEJQbzhBdmRKZ3pEMlUzd0hn?oc=5",
+     "published": "12/15 07:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "트럼프 소유 리조트서 G20 개최…국제회의마저 ‘가족 사업’ 논란",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnMyZFE4bC1BUTFuVHRyYUJOMFJBTFM2VWhCZFI0b2gtNzRZV1V1YXB1U3Jfem1jd2NIZTZMcEZSVWRyMG4tTjZqanc2MXVKMjNZQkI4MG1FcEdHZUNlMDQzbGxfMWhqNWI0X3QwdnNaV1JiWWdzTTVYMDVHdTJFMV93?oc=5",
+     "published": "12/15 09:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“내가 존경” 트럼프는 특급 예우…시진핑은 면전서 ‘보호무역주의’ 직격",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmlWZl9oY0I4TmpZYTBGUndTYVFTNHBtXzBlcThjR0p2aV9pTXJXbzk2VXF0VlBUX2VMVkoxaGc5OUZFVnVoTEp2SWRIOURud1JaWU1yTURLenNoaFl2amlackh4V29ic1NvRGhidXhsM2gzWFFKQ3lUblQxekhudDJn?oc=5",
+     "published": "12/15 10:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프·시진핑 정상회담 기대감 낮춘 미···중국은 양자 반도체 수출 통제 반발",
+     "url": "https://www.khan.co.kr/article/202612151712001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 17:12"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "룰라 “어두운 곳서 열쇠 잃고 가로등 밑서 찾는 G20”···트럼프 면전서 비판",
+     "url": "https://www.khan.co.kr/article/202612151625001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/15 16:25"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "States Sue Administration Over Prediction Markets",
+   "summary": "This issue is based on confirmed headline reporting only. CNN reported that twelve Republican states have joined critics of former President Donald Trump to file a lawsuit against the administration regarding prediction markets. No further factual details were provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "12 Republican states join Trump critics to sue administration over prediction markets",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
+     "published": "Dec 14, 5:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "공화당 주들, 예측 시장 관련 행정부 상대 소송 제기",
+   "summary_ko": "이 이슈는 제목만 확인된 보도에 기초합니다. CNN은 공화당 소속 12개 주가 도널드 트럼프 전 대통령 비판자들과 합세하여 예측 시장 문제와 관련해 행정부를 상대로 소송을 냈다고 전했습니다. 추가적인 세부 내용은 제공되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Trump Agrees to Vietnam Trade Deal Tied to Trump Tower",
+   "summary": "This issue is based entirely on confirmed headline reporting. According to CNN, Donald Trump entered into a trade agreement with Vietnam following the country's approval of a Trump Tower project. The available excerpt did not include further specifics regarding the deal.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump Makes Vietnam Trade Deal After It Approves Trump Tower",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZmxzSGJpU3ZKNEZMTGNEaHpfYlQ5VmpoaURKUzVXNXZQZVd2aFZBZmRuV1JyMFpIM0FuN3dwN3o3Z01iaGctdjJDMHBmV254YUxkYmN3ZFlLLVFfLTdXem8tcVk5N3plQXR2VVdKcHc4amJTektOTGFTa2t3bVcxYmd0NEdUTEZpbk0zanhUU19QbURwMjZXX2lZMmxLVnhzMjRDcEc5MU8xdw?oc=5",
+     "published": "Dec 14, 9:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 트럼프 타워 승인 후 베트남과 무역 협정 체결",
+   "summary_ko": "이 이슈는 제목만 확인된 보도를 바탕으로 작성되었습니다. CNN은 도널드 트럼프가 베트남 측의 트럼프 타워 건립 승인 직후 베트남과의 무역 협정을 체결했다고 보도했습니다. 제공된 발췌문에는 협정에 대한 구체적인 추가 정보가 포함되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Warren Buffett Allocates Fortune to Family and Employees",
+   "summary": "This issue is based solely on confirmed headline reporting. CNN reported that billionaire Warren Buffett has arranged to leave financial assets to his family members as well as to all long-serving employees at his corporate headquarters. No other details were provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
+     "published": "Dec 14, 8:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "워런 버핏, 가족 및 본사 직원들에게 유산 배분",
+   "summary_ko": "이 이슈는 제목만 확인된 보도에 근거합니다. CNN에 따르면 억만장자 워런 버핏이 자신의 가족과 본사에서 오래 근무한 모든 직원들에게 자산을 남기기로 결정했습니다. 발췌문에는 그 외의 세부적인 내용은 들어있지 않습니다."
+  },
+  {
+   "section": "정치",
+   "title": "G20 Summit at Trump's Florida Resort",
+   "summary": "NBC News reported that Donald Trump hosted the G20 summit at his resort in Doral, Florida, where European leaders strongly criticized Russian President Vladimir Putin and the ongoing war in Ukraine during Putin's virtual address. NBC News noted Trump was also anticipated to meet with Chinese President Xi Jinping. Meanwhile, CNN ran headlines focusing on the summit, highlighting Trump hosting world leaders at his Florida clubs with merchandise and a gold statue, while also reporting on Putin claiming the war is \"not an invasion.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "European leaders ‘obviously’ critical of Putin as he virtually addressed G20: Foreign policy expert",
+     "url": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
+     "published": "Dec 14, 4:39 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump is showcasing the global system he destroyed at the G20",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5Gdi1Rc1dTZnVucmhlUUxRWUl2Znl4bnZORkhoSHd0Y3ZwUHFLdWplZG1DMFVrXzdRS29FaUpiMW4wWTVSNUJmdnMwYTh2RU90ampVdWY0NWlzNi1vT1poVndlaFRfVGVyOExiTUk4Xy1sN0VJRk44ZXhOeTV3LUp3bw?oc=5",
+     "published": "Dec 15, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "G20 leaders greeted at Trump’s luxury resort with merch and gold statue",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13U1dOLUhfaXo4S3hqRF9PNndLVlpvS1EyekctbXd2OFFfOXBaSTVSd2RQWlo1bE9sTHFzMVplcEl2TzdLaHdDQ1kwWjhxZkZNcGh5aXZ6eGNyV0FJZU82azVld0Vtd2lYcEJKMW1rdVc4aFdKRFJhUFpMQ0FqQQ?oc=5",
+     "published": "Dec 14, 7:28 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump gets what he's wanted for more than a decade & hosts world leaders at his Florida clubs",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlRKN1p1TGRmenVac04zY21ScndWNUQzXzE1ZXRjX0lnZ3lZa1lwQXE0aGFibkpqREV1SVYtakdpVi1uUGJzbGxCb05CS1N2d3JrQ2xVMWRYS1VMUHJmWC14M3VLR3F1ejVpWUVTYklLWTJQUUVhOUs4dVE5TUg1bmIweGtxbENTSE1UYWQxYlo4N1VweVl2ZFh4T3pKeWh5c05MYWZtMzBDczQ?oc=5",
+     "published": "Dec 14, 9:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Putin on Ukraine invasion: “it’s not an invasion”; Finland President Stubb reacts on Erin Burnett OutFront.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkNyZi1YelM4dG13ZGRxQ0l5VWxNclFmQll1dkpENDQwM2pnM1FsdDdwZF9vOTZyNFE0N3lfUXl2S2xSdDZScTBySUtmSFRLbzFibU9Yd29DY05Pc28xaE5zcHpvMXpRQld0b1BKTFJEaU9DWUJHQkhBenk1QnF4Y18xZEw2V25TcUViYTNhcHJ0QWFxNmMtQmpSTUFnd056RGpUcW1LdnhGTXBGaGowTk9pS1BwV3o0?oc=5",
+     "published": "Dec 14, 7:56 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "A few I don’t respect ‘in the slightest’: Trump on G20 leaders",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZTT29xMGZNYVNFSHAzakxNdktvdWVpcWlBVjNaNEd0Y3c5ay14NklWWEVScElrcmNlcDBaOWxaX0haMlV2WGlJT1loWE9XMTkxUUlrT1BiY05LY1BUVnRxZUo1dXhjbFk2TEhLd1JBY2xScVV6SVEzZEx4SjNHSVd1bWpUNXNTOHNWTndUdEZUeEZEUWRicWk4am9TdjFsZmtoRERDa1FRdExfVlc5akZsckhDdw?oc=5",
+     "published": "Dec 15, 12:34 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Alayna Treene at Day 1 of G20: Leaders clash with Russia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHZhR2RpX1JGaDZYTE5jVk9iWWM2Qk56MGVfWW5lMHk0Wkw3cW9ZR1NKLVVOYU9oazBSV18zNENkYklvdl9sWDRqTkJ0ZWgxRF9iN1F4OWI2LXhlUUNiMmhnckZwY0VPWDVjYlFVVnRzSGw2M2ZNZG9DR1pHV05Ld1BMSE1kbmxqQ2hRNnpDVC1hZw?oc=5",
+     "published": "Dec 14, 11:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: As G7 leaders meet at Trump's Florida resort, Putin joins via video",
+     "url": "https://abcnews.com/video/138922438/",
+     "published": "Dec 14, 9:03 PM ET"
+    }
+   ],
+   "title_ko": "트럼프의 플로리다 리조트에서 개최된 G20 정상회의",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프가 플로리다주 도럴의 리조트에서 G20 정상회의를 개최했으며, 유럽 정상들이 화상으로 연설한 블라디미르 푸틴 러시아 대통령과 우크라이나 전쟁을 강력히 비판했다고 전했습니다. 또한 트럼프와 시진핑 중국 국가주석의 회담 전망도 함께 보도했습니다. 한편 CNN은 트럼프가 상품과 금상을 선보이며 플로리다 클럽에서 세계 정상들을 맞이한 점을 집중 보도했고, 푸틴이 침공에 대해 \"침공이 아니다\"라고 언급한 것에 대한 핀란드 대통령의 반응 등을 제목으로 다루었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Judge Dismisses Classified Leak Case Against Comey",
+   "summary": "NBC News reported that a federal judge dismissed a Trump administration criminal case against former FBI Director James Comey in Washington, D.C., which had accused him of transmitting national defense information more than a decade ago. CNN similarly noted via its confirmed headline that a judge had dismissed the criminal leak case brought against James Comey.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Judge dismisses D.C. criminal case against Comey alleging he helped leak classified information",
+     "url": "https://www.nbcnews.com/video/judge-dismisses-d-c-criminal-case-against-comey-alleging-he-helped-leak-classified-information-275255365682",
+     "published": "Dec 14, 5:27 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Judge dismisses criminal leak case against James Comey",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2MxQlZLUjh1YnhGRXowQUZPendpWGh6QTNxdTFFRXh6SnlKelFvQjRlbFFqOXpzX0ZCTnZRR296QXhQMzd3c0kxQWdwazAwczUxVXJVaUpTeGRUbWxROHdlQ0xzcDFRNlplN1hncXNjMmN3TENlWmk5NXljbjRtTFJpMGk0dUZwT3JjeWNMbS1wMUNZaEJJTjlEc29pWFY3V0JzZ0tWTGQ3QQ?oc=5",
+     "published": "Dec 14, 8:58 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "법원, 제임스 코미 전 FBI 국장 기밀 유출 혐의 사건 기각",
+   "summary_ko": "NBC 뉴스는 연방 판사가 10여 년 전 국방 정보를 전달했다는 혐의로 트럼프 행정부가 제기했던 제임스 코미 전 FBI 국장의 워싱턴 D.C. 형사 사건을 기각했다고 전했습니다. CNN 역시 제목 보도를 통해 제임스 코미를 상대로 제기된 형사 기밀 유출 혐의 사건이 법원에서 기각되었다고 확인했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Two Planes Collide on JFK Airport Tarmac",
+   "summary": "NBC News reported that two airplanes collided early Tuesday on the ground at New York's John F. Kennedy International Airport, with El Al stating its aircraft made contact with an Endeavor Air plane while being towed. ABC News stated that the tails of an El Al plane and a Delta Air Lines plane collided around 12:11 a.m., resulting in three minor injuries among 310 total passengers, with the Port Authority noting that \"the airport is operating normally.\" CNN also confirmed the tail collision in its reporting.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Two planes collide on JFK airport tarmac; minor injuries reported",
+     "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+     "published": "Dec 15, 4:05 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tails of two planes collide at JFK airport, officials say",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MbzZVeGh0bmxpX2RBblQ5UjhudDJtYnZMdW1ORVl2dEpoZWhvUUVlYnEtVFVkM0RkcURCWko1eUlXRGxicVoxY2hqdmZzdkZVV2R2bHlualg5alE0bEwzZWtRX28tWDRlQ2lmdko1QS1Eb3d5RWs5Ng?oc=5",
+     "published": "Dec 15, 2:04 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "2 planes collide on JFK tarmac, resulting in 3 injuries, officials say",
+     "url": "https://abcnews.com/US/2-planes-collide-jfk-tarmac-resulting-3-injuries/story?id=138933105",
+     "published": "Dec 15, 4:59 AM ET"
+    }
+   ],
+   "title_ko": "JFK 공항 계류장서 비행기 두 대 충돌, 경상자 발생",
+   "summary_ko": "NBC 뉴스는 화요일 이른 시각 뉴욕 존 F. 케네디 국제공항 지상에서 항공기 두 대가 충돌했으며, 엘알 이스라엘 항공기가 견인 중 엔데버 항공기와 접촉했다고 밝혔습니다. ABC 뉴스는 엘알 여객기와 델타 항공기의 꼬리 날개가 오전 12시 11분경 충돌해 총 310명의 승객 중 3명이 경상을 입었으나, 항만청이 \"공항은 정상 운영 중\"이라고 밝혔다고 보도했습니다. CNN 또한 두 비행기의 꼬리 날개 충돌 사실을 제목을 통해 확인했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Avengers: Doomsday Holds World Premiere in Los Angeles",
+   "summary": "ABC News reported on the world premiere of \"Avengers: Doomsday\" in Los Angeles as movie theaters brace for the highly anticipated release. The outlet noted that the film's trailer had already set a company record as Disney's most-watched movie trailer within a 24-hour window, amassing more than 563 million views.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
+     "url": "https://abcnews.com/video/138922427/",
+     "published": "Dec 14, 9:01 PM ET"
+    }
+   ],
+   "title_ko": "영화 '어벤져스: 둠스데이' 로스앤젤레스에서 월드 프리미어 개최",
+   "summary_ko": "ABC 뉴스는 극장가가 큰 기대를 모으고 있는 영화 '어벤져스: 둠스데이'의 로스앤젤레스 월드 프리미어 소식을 전했습니다. 해당 매체는 이 영화의 예고편이 24시간 동안 5억 6,300만 회 이상의 조회수를 기록하며 디즈니 역사상 가장 많이 시청된 영화 예고편이 되었다고 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "China Earthquake Survivors Face Freezing Temperatures",
+   "summary": "ABC News reported that thousands of residents displaced by a deadly earthquake in northwestern China faced freezing conditions around minus 4 Celsius amid snowfall as authorities sent relief supplies. The quake, measured at magnitude 5.8 by state media and 5.4 by the USGS, struck Gansu's Huining County, killing at least 62 people, injuring over 150, and forcing more than 7,000 residents into temporary tents or relatives' homes.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+     "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
+     "published": "Dec 15, 3:58 AM ET"
+    }
+   ],
+   "title_ko": "중국 북서부 지진 생존자들, 영하의 혹한에 직면",
+   "summary_ko": "ABC 뉴스는 중국 북서부의 치명적인 지진으로 집을 잃은 수천 명의 주민들이 눈이 내리는 영하 4도 안팎의 혹한에 직면한 가운데 당국이 구호물자를 급파하고 있다고 전했습니다. 관영 매체 기준 규모 5.8, 미 지질조사국 기준 5.4로 측정된 이번 지진은 간쑤성 후이닝현을 강타해 최소 62명이 숨지고 150명 이상이 다쳤으며 7,000명 이상의 주민이 텐트나 친척 집으로 대피했습니다."
+  }
+ ]
+}
