@@ -1,0 +1,581 @@
+{
+ "id": "2026-12-17-am",
+ "date": "2026-12-17",
+ "slot": "am",
+ "collected_at": "2026-12-17 05:39 KST",
+ "window": "12/16 17:57 ~ 12/17 05:39 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미 상무장관의 '삼성 지분 15% 요구설' 보도에 한미 정부 전면 부인",
+   "summary": "파이낸셜타임스가 하워드 러트닉 미국 상무장관이 삼성 지분 15%를 요구했다는 취지로 보도한 것에 대해 한미 당국이 즉각 반박했다. 조선일보는 김정관 산업통상부 장관과 러트닉 장관이 해당 기사를 두고 양국 신뢰를 해치는 가짜뉴스로 규정하며 시정을 위한 조치를 촉구했다고 전했다. 한겨레와 한국경제는 러트닉 장관의 지분 요구설에 이 대통령이 격노하고 방미 취소 경고까지 나왔다는 취지의 제목으로 기사를 내보냈으나 본문 발췌는 확인되지 않았다. 중앙일보 또한 러트닉 장관이 삼성 지분을 요구했다는 보도에 대해 대통령실과 러트닉 장관 모두 사실이 아니라고 부인했다고 제목을 통해 전했다. 한편 연합뉴스 기사 일부에서도 김정관 장관이 해당 보도에 격분했고 러트닉 장관과 관련 논의가 이뤄졌음이 짤막하게 언급되었다. 양국 정부는 이번 보도 내용이 사실무근이라는 입장을 확고히 하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "김정관, 러트닉에 “FT 기사 큰 충격… 용납할 수 없는 가짜 뉴스”",
+     "url": "https://www.chosun.com/international/us/2026/12/16/7KGXNJC5BFANHIGQPYYIT2ZDY4/",
+     "published": "12/16 23:55"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“美러트닉, 작년 李에 삼성 지분 15% 요구”…靑 “사실 아냐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSX3Mxa0JGWnRMcURhUXp4YnNrYnJGUDJEcUZEUUh0S1FoaUVOMG5CSUpRVjJGYTN2dE9FQTNpUGItVW1iR05fM0R1WUtHZDZpeGd6WGpR?oc=5",
+     "published": "12/16 20:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“삼성 지분 15% 요구” 보도에…靑 이어 러트닉도 “사실 아니다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfMW5WXzU0T2ZOUnJVSllpaUswLWR0QTl3NWlpVEo3X2ZiYW1ibmNMd21ZTjc3RWdORkNldTBEQWZQUF9scUF4X0M2TnRXUXdzeHc4M2dR?oc=5",
+     "published": "12/16 21:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“러트닉 미 상무, 지난해 삼성 지분 15% 요구…이 대통령 격노”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbFFGT1pBaDFMTjZVVUVMTkZMaDk3Nk03YU5CbjZnVkxJc1FoZzlQSE51OHp5cDdNS09MUkEybUdNZ2ZfYnZ0M0tzSkt5UnBPdy05ZmVKLWpkU1hqQTFsTE9FVUNVbGtFQlFNRElkYw?oc=5",
+     "published": "12/17 00:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"러트닉, 삼성 지분 15% 요구…李대통령 격분, 방미 취소 경고도\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HajI5ajlXODM5NVd2azhNRDJIeml6R25lN1BkX0dzU0NkTzdxZ1FXZW1qUV9TWG5XaGhicURFQmFDVU03dWE5SGhNTThIbHo4TjFWeDJYa1Y5QQ?oc=5",
+     "published": "12/16 20:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "아시아나항공, 38년 만에 고별 비행 마치고 대한항공 통합 수순",
+   "summary": "아시아나항공이 대한항공과의 통합을 앞두고 마지막 운항을 마무리했다. 연합뉴스는 아시아나항공이 16일 나리타발 인천행 OZ1073편 착륙을 끝으로 38년간의 독자 비행을 마쳤다고 전했다. 해당 편의 인성호 기장은 기내 방송을 통해 \"아시아나항공과 함께한 지난 38년간 아름답고 소중했던 인연을 내일부터는 대한항공에서 계속 이어가겠다\"라며 승객들에게 감사 인사를 전했다. 김포공항에서는 양대 노조 주최로 고별 행사가 열렸으며, 최도성 조종사노조 위원장과 권수정 노조 위원장은 통합 대한항공에서의 안전 운항과 직원 적응 지원을 다짐했다. 중앙일보, 한겨레, 한국경제, YTN 등 다수 언론은 고별 비행 현장의 감동적인 분위기와 항공 역사의 마침표를 알리는 제목의 기사를 전했으나 상세 본문은 제공되지 않았다. 온·오프라인에서는 아시아나항공의 마지막 여정에 아쉬움과 격려를 보내는 시민들의 반응이 이어졌다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "OZ는 이제 오지 않습니다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSm52SnBpOTdlS3FNZklucTgtQUw0SU5Hd3hGQkt4WURZTkNDQWhiMmFYWEpIQ1Y4MzN6aDJOaEFlNzN4c3VyTG1QN2E3cEhTLWM4VGFB?oc=5",
+     "published": "12/17 00:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“굿바이, 아시아나”…38년간의 여정 속 항공역사에 남긴 기록들",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MU3puenZxVnhpRFdCVzNvYnhPQzFPQnBFbVVWLTYzczNLdl92VEx3dS1pMzVwMmF3MWx5X1RkWGs3aDNRc09CaHFvQUM5QkhRMlRDRUMzTFdTcFVFdVkySFk0WU1PWTllWmc?oc=5",
+     "published": "12/17 00:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "기장이 울먹이자 터져 나온 박수…아시아나의 '마지막 비행'",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yN2pieDFhTlp1QzlZUVlRY3JGN0pxTFlCaXhqWEdMazFhWjB3ZHpIRm1UTU9HWHpNSm8wWGJ2X3NFM2FUY1NlRmhCN3c2T19JQ2toSTAtNFBpdw?oc=5",
+     "published": "12/16 18:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"추억 속에 남을 것\"…아시아나 마지막 비행에 쏟아진 작별 인사",
+     "url": "https://www.yna.co.kr/view/AKR20261216176700003",
+     "published": "12/16 23:23"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"굿바이 아시아나\"...'색동 날개' 접고 38년 여정 마침표",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LT3RSeGJual9vN1hRWTBhZTB4cHp0VmNSbUNTampEU21nY3EybVhBZVhjSXBDUTNMM3BKN2w5MmJtbkZKcVhpWXo5cTVLQlZnbHFuYTBhVHNqdWU2M0E?oc=5",
+     "published": "12/17 02:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성전자 텍사스 반도체 투자 대폭 확대 및 TSMC의 투자 경쟁",
+   "summary": "연합뉴스는 삼성전자가 미국 텍사스 지역의 총 투자 규모를 최대 1천330억 달러로 늘리고 팹 세 곳을 추가 건설한다고 보도했다. 이 가운데 750억 달러는 테일러 공장 세 곳을 짓는 데 투입되어 2나노미터 이하 첨단 로직 반도체를 생산할 예정이다. 전영현 디바이스솔루션 부문 대표이사는 미국 고객 지원과 반도체 공급망 강화를 강조했고, 하워드 러트닉 미 상무장관도 일자리 창출과 첨단 반도체 미국 내 생산을 반겼다. 한편 중앙일보와 한국경제는 TSMC가 '삼성 안방'인 미국 텍사스에 30조 원을 투자하며 2나노 경쟁에 나선다는 제목의 기사를 내놓았으나 세부 내용은 발췌되지 않았다. 한국경제는 공장 인근 투자로 인해 삼성전자에 남은 시간이 5년이라는 승부처가 되었다는 제목을 게재했다. 양사의 텍사스 반도체 설비 확충으로 현지 파운드리 주도권 경쟁이 한층 달아오를 전망이다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "TSMC, 삼성 안방 美 텍사스에 30조원 투자…2나노 경쟁 격화",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zblBXakw2aVJ3NzlsejBMMW1UUFFZLTR3ZDJqQkdmWEV3dmdzcklMN1R3THY2anJ3TEhtcjZOMWptWUdfVHhod3Z1UDRVU3FJQ0VjT2Fn?oc=5",
+     "published": "12/16 18:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BMkpiZUVMZHNLN0hjbVB5aFpCbnJSUUR6QVBJLUlQWGhHR1ppZzZtaVF1bEZWMTY3VmJhR21JSk5sNjlKVkNHV3B3OEx3Wk1PNlBnSF93Wm4xdw?oc=5",
+     "published": "12/16 18:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "TSMC, 텍사스 삼성공장 옆에 30조원 투자…삼성에 남은 \"5년의 승부\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SOGtXSFV6VTI0N2xEX0FlME16TzNiVjFta2dHSlV3Qm4ybGN3OW1JZkI2NWxaSEhmVVhpcjJMdWpzRV9LZ3lRQWk4NE1pcDlMekJzT0JBTnAzQQ?oc=5",
+     "published": "12/16 20:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
+     "url": "https://www.yna.co.kr/view/AKR20261217004000075",
+     "published": "12/17 03:41"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵안 가결 후 법원장 첫 사의와 헌재 심리 본격화",
+   "summary": "경향신문은 조희대 대법원장 탄핵소추안 접수 이후 헌법재판소가 17일 전원재판부 평의를 열어 본격적인 심판 논의에 착수한다고 전했다. 조 대법원장 측 대리인단은 국회의 탄핵소추권 남용 여부를 중점적으로 살피는 동시에 재판관 기피 신청 가능성을 열어두고 있다. 또한 경향신문은 윤상도 서울북부지법원장이 지난 14일 대법원에 사의를 표명해 탄핵 이후 첫 법원장 사직 사례가 나왔다고 보도했다. 조선일보는 윤 법원장의 사의 표명 이후 법원 내부에서 재판 독립 침해에 대한 항의 성명과 회의 소집이 이어지고 사법부와 정치권의 갈등이 격화되고 있다고 전했다. 한겨레는 사법연수원 법관 교수들이 유감을 표명했다는 기사와 법관들의 연쇄 사직 가능성을 짚는 기사를 제목으로만 보도했다. 헌재의 절차 진행과 사법부 내부의 집단적 반발 조짐이 겹치며 파장이 이어지고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "현직 법원장 사의… 탄핵 역풍 커진다",
+     "url": "https://www.chosun.com/national/court_law/2026/12/17/NVYEEXV77ZBELJ4RT3VE44KKG4/",
+     "published": "12/17 00:45"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "사법연수원 법관교수들 “조희대 탄핵소추, 깊은 우려와 유감”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zRFpqTHdjOUpvb1BUVkRWLUFmMzN5WncyT2pWckVnSWRJeDFsNXVkWXp2UVJ5UXhXQUJKUkFVYnBQek5XalRxZGlsZFhKbVIwMFF3ZkdCMWEzTlFVQWZicmZXd2lobkxKNnloZDhlMFBjdw?oc=5",
+     "published": "12/17 00:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5",
+     "published": "12/17 00:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재, 17일 전원재판부 평의 “탄핵심판 진행 논의”",
+     "url": "https://www.khan.co.kr/article/202612162100025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 21:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘조희대 탄핵’ 이후 첫 법원장 사의…‘집단 사직’ 이어지나",
+     "url": "https://www.khan.co.kr/article/202612162100015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 21:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 헌재 앞 현장최고위…張, 인천서 '조희대 탄핵' 규탄대회",
+     "url": "https://www.yna.co.kr/view/AKR20261216158600001",
+     "published": "12/17 05:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최",
+     "url": "https://www.yna.co.kr/view/AKR20261216172200004",
+     "published": "12/17 04:30"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'탄핵 반발' 현직 법원장 첫 사직...오늘 대법관 회의",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hcXlfUXNERzZqaDBucUljeUkxUk9jR3BudUF0VnFDVFo0VDZLQmFESlJteGY2d1JqNTlHMWpMcmJzUFBHVEtvMnZmbU5oQ1ZENmdIWlhvVm5pb1NBZ1E?oc=5",
+     "published": "12/17 02:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한미 정상회담 개최 예고 및 국방장관 회담서 전작권 전환 연도 논의",
+   "summary": "조선일보는 이재명 대통령이 18일 트럼프 미국 대통령과 마러라고에서 정상회담을 열고 원자력 추진 잠수함 도입, 전작권 전환, 조선 협력 등 안보 및 경제 현안을 논의한다고 전했다. 경향신문은 한국과 미국 국방장관이 회담을 갖고 내년 초 열릴 한미안보협의회(SCM)에서 전작권 전환 목표 연도 발표를 포함한 논의를 진전시키기로 합의했다고 보도했다. 중앙일보와 한겨레도 국방장관들이 내년 초 전작권 전환 목표 연도 발표에 대한 기대를 내비쳤다는 내용을 제목으로 실었으며, 한겨레는 양국 국방장관이 이견 조율을 위한 탐색전에 돌입했다고 전했으나 세부 본문은 제공되지 않았다. 이번 연속 회담을 계기로 양국은 동맹 현안인 전작권 전환 일정과 첨단 안보 협력의 가시적 성과를 도출하기 위한 구체적인 조율 작업을 이어가고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한미 정상, 18일 회담… 원잠·핵연료 농축 등 논의",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/18/MBICLPQZ4NAPXNGSVEYB3R7UZM/",
+     "published": "12/17 00:45"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한·미 국방 “전작권 전환연도 논의 포함 내년초 발표 기대”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LOWx2RlNrZERWYUoyWVh6OEJ1Z0V1WFBWT0FNLXlVQzhuMEhWdzVJcGd5RElpRkpjMlpCdjNaNEVJVlg0bG9QRkZieGZfM0RJSGhaeUxR?oc=5",
+     "published": "12/17 00:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한-미 국방장관, 전작권 이견 조율 ‘탐색전’",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44VXVHTE1ObVNZWUF0LTRTTUdleFFvYUhydXc2Qnh3STZqWGRPRFRtWlEzZFJNTDNTRXlEZXdyVDRiU1IxQ3ljOFJPcnJTbF80ajJrMmptTlo3UGVCUWxGLXpZSDgtYlJp?oc=5",
+     "published": "12/16 20:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한미 국방장관 “내년 초 전작권 전환 목표연도 발표 기대”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85QzlVX3AycTYwcjhFSURVa1ZEMXJINGRoWldKUFZWT3ZfLUdvTHZscVJJZ1dySnJoT0ZTZXFYaUk2N1c1dXcxenBxeGxvV3VWX0xaZkdoZGp6TkV0dHR5QkRrdlZvMUNE?oc=5",
+     "published": "12/17 00:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”",
+     "url": "https://www.khan.co.kr/article/202612170105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 01:05"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "19일 한·미 정상회담…전작권·핵잠·대미투자 등 의제로",
+     "url": "https://www.khan.co.kr/article/202612162123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 21:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한·미 국방, 전작권 논의…미 ‘영공통과·기지사용권’ 요구한 듯",
+     "url": "https://www.khan.co.kr/article/202612162104015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 21:04"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한미 국방 \"전작권 전환연도 논의 진전 포함 내년초 SCM 기대\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216191100071",
+     "published": "12/17 00:00"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "정부, 2040년까지 석탄발전 60기 단계적 폐지 및 대체 지원책 발표",
+   "summary": "경향신문은 정부가 기후에너지환경부 주재 임시위원회에서 2040년까지 석탄발전소 60기를 단계적으로 폐지하고 대체전원으로 전환하는 로드맵을 발표했다고 전했다. 계획에 따라 2032년까지 노후 발전소 23기를 폐지하고, 2037년까지 16기를 추가 정리하며, 최종적으로 2040년까지 21기를 폐지하되 9기는 비상용 안보전원으로 남겨둔다. 폐지되는 설비 상당수는 LNG 발전소나 양수발전, 에너지저장장치로 대체된다. 또한 경향신문은 발전 노동자의 직무 전환과 지역 산업 육성을 위해 훈련비와 훈련장려금 최대 900만 원 지원, 기존 인프라를 활용한 데이터센터 유치 방안 등이 포함되었다고 덧붙였다. 다만 노동계는 사전 협의 부재를 이유로 반발했고 기후단체는 가스화력 대체 문제를 지적했다. 한국경제는 석탄발전 일부를 LNG로 전환해 수도권에 배치한다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "2040년까지 석탄발전 60기 폐지…LNG 발전소 등 대체",
+     "url": "https://www.khan.co.kr/article/202612162117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 21:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "발전 노동자 직무전환 지원…폐지 지역엔 대체산업 육성 담아",
+     "url": "https://www.khan.co.kr/article/202612162057005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 20:57"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'비상용' 석탄발전 남겨두고 일부 LNG로 바꿔 수도권 배치",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQ0dNNGRYMGp0RXI2U2dLTGthMl9oWklyU2lQbm5paG1xRm1hNTFub2d3VmZxTmc1a2RWOVd5NTg3SXVMaW0wRXpXWHVjTzA0U0NYV1dsVXdDdw?oc=5",
+     "published": "12/16 18:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "축구대표팀 신임 모레노 감독의 한국 입국",
+   "summary": "축구 국가대표팀의 신임 사령탑으로 선임된 모레노 감독이 한국에 입국했다. YTN은 모레노 감독이 입국을 완료했으며 모레 정식 취임 기자회견을 열 예정이라고 보도했다. 또한 YTN은 그가 극적으로 대표팀에 합류한 뒤 구상할 첫 과제로 절실해진 선수단 세대교체 문제를 조명했다. 다만 제공된 자료에는 모레노 감독의 입국 소식과 기자회견 일정, 향후 과제를 다룬 기사 제목 외에 구체적인 인터뷰 발언이나 세부 본문 내용은 포함되지 않았다.",
+   "sources": [
+    {
+     "outlet": "YTN",
+     "title": "모레노 감독 입국...모레 정식 취임 기자회견",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40aDAybXZWU1ZHNUt5amhYX2Y0LVRjeVFyUzVhRGxwQnJkdG9VOEJnOVU1b3FoTGZIRGJjdTA1c3JWSDZDNEtHRWhhN2o3cFZ6YmpzZkRHRUdURkdVWFBJ?oc=5",
+     "published": "12/16 22:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "극적으로 돌아온 모레노 첫 구상은?...세대교체 절실",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10QWVVdzk3NTVYcXZxU2RQODMtcUY3amdUVUJlaVVheUVFV1ppOGdFbk9UdldPaFNBSXNRWFQ5eHNUdDBhMjI2UzZzczNnMkxEd3JGQVpnRVlGRTFFbGc?oc=5",
+     "published": "12/17 03:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "모레노 감독 입국...모레 정식 취임 기자회견",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PdUVhdGZtbHNhejdGNXdhM3hkTWpvUmlITlJMYzJ4UEFxNmpUOW5rbmhYWk9UNGtyaGFXdS1lMXk2Q2E3b241TjJ4dzd6dnhjbFdJbjl0ck9HR1c5eUtaT0xyU21TcHd6cG9mdVJ5SElqNy1lcWc?oc=5",
+     "published": "12/16 22:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "중국 법원, 반간첩법 위반 혐의 삼성전자 출신 한국인 기술자에 징역 8년 선고",
+   "summary": "연합뉴스는 중국 안후이성 허페이시 법원이 반간첩법 위반 혐의로 기소된 삼성전자 출신 한국인 기술자 A씨에게 구금 3년 만에 징역 8년을 선고했다고 전했다. A씨는 중국 창신메모리테크놀로지(CXMT) 내부 명단 등을 한국 국정원에 넘긴 혐의를 받았으나 가족 측은 핵심 정보 접근 권한이 없었다며 반박했다. 연합뉴스는 A씨가 한국 기술의 중국 유출을 제보한 이력이 있어 이번 판결이 보복성 조치라는 해석과 함께 정부의 외교적 교섭도 성과를 내지 못했다고 짚었다. 조선일보는 이번 판결이 개정 반간첩법 시행 이후 한국인을 대상으로 실형이 선고된 첫 사례라고 보도했다. 아울러 중앙일보도 반도체 기술 유출을 제보해 구금된 한국인 기술자에게 실형이 내려졌다는 제목의 기사를 내보냈다. 우리 외교부는 중국 측에 공정한 사법 절차를 지속해서 요청하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "中国、サムスン電子出身の韓国人技術者に懲役8年…反スパイ法違反",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/17/RU5JV7UYMJGELNAQBMQQTELNCA/",
+     "published": "12/17 01:35"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "中, 삼성전자 출신 韓 기술자에 징역 8년 선고… ‘반간첩법 위반’ 혐의",
+     "url": "https://www.chosun.com/international/international_general/2026/12/17/HEYTKMRUHBSDOYZXMQZDIMZRGY/",
+     "published": "12/17 01:35"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘반도체 기술 유출 제보’ 구금 韓기술자에…中, 징역 8년 선고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RGFiZnExU19BQWRBaGVKM1VzWmx2YnJBalQ3YTE5VXhFb0QwaE9ndmRYcmNiTXBtTjJ1ODF1aTdMXzJia1JxOFlnWm1XLTJsaTJERjhB?oc=5",
+     "published": "12/16 22:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "中, '반간첩법 위반 혐의' 韓반도체기술자에 징역 8년 선고",
+     "url": "https://www.yna.co.kr/view/AKR20261216190700083",
+     "published": "12/17 00:36"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "NY AG Probes Nvidia Amid Jensen Huang Congressional Testimony",
+   "summary": "According to NBC News, New York Attorney General Letitia James launched an investigation into Nvidia, deepening scrutiny on the firm and CEO Jensen Huang following his admissions of extramarital relationships. NBC News and CNN both reported that Huang admitted during closed-door congressional testimony to having sexual affairs with additional foreign nationals. Furthermore, NBC News noted that Donald Trump appeared to distance himself from Huang's reinstatement while Nvidia stock touched a year low. CNN also noted that Howard Lutnick faced the Senate with few friends over the matter.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "New York Attorney General Letitia James investigating Nvidia, source says",
+     "url": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967",
+     "published": "Dec 16, 1:09 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
+     "published": "Dec 16, 8:59 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "New York Attorney General Letitia James opened probe into Nvidia | CNN Business",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
+     "published": "Dec 16, 1:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rMklZRlpwcHdzM09YM3lCYWRsU2VicWIxZFlsVlE5SGNoaUpRSDlpZ3dfSnhEYkdqdWRLTzRVaG9YV0ZqdG96V1JKTjBOUjVrbDRNbkhFWlEyNnpOOUd1YzFnQWlYWkc4LWR0MVdB?oc=5",
+     "published": "Dec 16, 12:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jensen Huang told lawmakers he had sex with additional foreign nationals, sources say",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzRBV1hTUnZUVVVJaTBBRXphd2dJdVA0Tnp2S0NoMmhoclRqWERNallsQjhsLTIyeTlrMUFaU1BtSHFUR1NhWEVsMnBpZmJ0cG1LZl9TVUxqbUEyeHVSMldyN1k4Q0lYU1MtdzNRSWtESk5SSkxuY0k1Y0l0cjQtU21BM1FFdw?oc=5",
+     "published": "Dec 16, 10:56 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jensen Huang admits to having sex with more foreign women",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEFjXzk4cEM5bmxpaTc3ckxCUDNyM29wZmU1OWpSNFhULXF2UG5WVk40eUpxUFl0QWpSNlREaTNhcjA1UEpIaFlkLUlWOTR0bXBrb1hyeW1mY2dhaDJsUnliMGpnTGFqMWtFajl3TXlwZnltN3Rwa1cyMlo3c05zV1k2U2RGLU02dmtYZTA2YWxXMGpiaTFZYlA1eTlRMWQwN1BidVRpTQ?oc=5",
+     "published": "Dec 16, 6:50 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Nvidia's Jensen Huang under investigation by NY attorney general: Sources",
+     "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119",
+     "published": "Dec 16, 1:43 PM ET"
+    }
+   ],
+   "title_ko": "젠슨 황 의회 증언 속 뉴욕주 법무장관 엔비디아 조사 착수",
+   "summary_ko": "NBC 뉴스에 따르면 레티샤 제임스 뉴욕주 법무장관은 젠슨 황 CEO의 혼외 관계 시인에 따라 엔비디아를 겨냥한 조사에 착수했습니다. NBC 뉴스와 CNN은 모두 젠슨 황이 비공개 의회 증언에서 외국 국적자들과 추가로 성적 관계를 가졌음을 인정했다고 보도했습니다. 또한 NBC 뉴스는 도널드 트럼프가 황의 복귀와 거리를 두는 모습을 보였으며 엔비디아 주가가 연중 최저치를 기록했다고 덧붙였습니다. 아울러 CNN은 하워드 루트닉이 이번 스캔들로 상원에 출석했다고 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Trump and Xi Discuss US Chip Exports to China",
+   "summary": "NBC News and ABC News, citing Chinese accounts, reported that Donald Trump told Xi Jinping during a G20 dinner that the United States is willing to increase computer chip exports to China. Chinese state media noted both leaders agreed to collaborate in the chip sector, though ABC News and NBC News emphasized that the White House had not issued its own readout. NBC News reported that Beijing's account sparked alarm in Taiwan. ABC News added that lawmakers had opposed such exports, citing geopolitical concerns raised by Tim Scott regarding Jensen Huang. CNN's reporting confirmed the statements via headlines.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+     "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+     "published": "Dec 16, 9:19 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump told Xi he was ‘willing to export’ more chips to China, Beijing’s foreign ministry says",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TlFvWHVFRlJYNnRzZUxTSjhvRDVfVGdoWllEc2FMNXQ5eUZmT01YRnJEWHJZbXV1UVdkUlBuWHVYQnlHal9DS3k1T2ZId3lzZjBpTXJ5T1JFVUxaMWxmeFI0SVk1QWxnd3JfdWZUakNGZw?oc=5",
+     "published": "Dec 16, 8:16 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+     "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+     "published": "Dec 16, 12:16 PM ET"
+    }
+   ],
+   "title_ko": "트럼프와 시진핑, 대중국 반도체 수출 논의",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 중국 측 발표를 인용해 도널드 트럼프 대통령이 G20 만찬에서 시진핑 국가주석에게 미국이 대중국 컴퓨터 칩 수출 확대를 희망한다는 뜻을 밝혔다고 전했습니다. 중국 관영 매체는 양국이 칩 부문 협력에 합의했다고 밝혔으나, ABC 뉴스와 NBC 뉴스는 백악관이 별도 공식 발표를 내놓지 않았다고 강조했습니다. NBC 뉴스는 중국 측 설명이 대만 외교부의 우려를 불렀다고 보도했고, ABC 뉴스는 팀 스콧 등 의원들이 안보 문제를 제기하며 반대해 온 배경을 언급했습니다. CNN은 헤드라인을 통해 해당 내용을 확인했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Google Settles FTC Probe Over AI Features on School Devices",
+   "summary": "According to NBC News, Google agreed to a historic $1 billion settlement with the Federal Trade Commission requiring the company to allow schools to adopt a search engine version devoid of AI tools. The agreement followed intense backlash from parents and educators after Google previously refused to offer an option to disable its AI Overview feature within search results on student laptops. NBC News also reported that parents had staged demonstrations outside Google offices in Chicago and six other cities in November to protest the mandatory AI features on school devices.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Google backs down on forcing AI search on student devices",
+     "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+     "published": "Dec 16, 12:42 PM ET"
+    }
+   ],
+   "title_ko": "구글, 학교 기기 AI 기능 관련 FTC 조사에 10억 달러 합의",
+   "summary_ko": "NBC 뉴스에 따르면 구글은 연방거래위원회(FTC)와 사상 최대 규모인 10억 달러의 합의를 맺고, 학교가 인공지능(AI) 기능이 없는 검색 엔진 버전으로 전환할 수 있도록 허용하기로 결정했습니다. 이는 구글이 학생용 노트북의 검색 결과에서 'AI 오버뷰' 기능을 끄는 옵션을 제공하지 않아 학부모와 교육계의 거센 반발을 산 데 따른 것입니다. 또한 NBC 뉴스는 11월에 학부모들이 시카고를 포함한 7개 도시의 구글 사무소 앞에서 학교 기기 AI 강제 도입에 반대하는 시위를 벌였다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Takes Up Trump Appeal in E. Jean Carroll Case",
+   "summary": "NBC News reported that the Supreme Court agreed to take up an appeal by Donald Trump that could overturn an $83 million defamation verdict in favor of writer E. Jean Carroll. According to NBC News, the Department of Justice argued that the defamation claims should be dismissed under provisions of the Westfall Act. Meanwhile, CNN confirmed the Supreme Court's agreement to review the appeal in its report headline without providing further text. Gary Grumbach of NBC News explained that justices will weigh key aspects of Trump's challenge against the judgment.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court to take up E. Jean Carroll case",
+     "url": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+     "published": "Dec 16, 10:06 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court agrees to hear Trump’s bid to toss $83 million E. Jean Carroll verdict",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-agrees-hear-trump-e-jean-carroll-83-million-verdict-rcna610230",
+     "published": "Dec 16, 9:39 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court to review Trump’s appeal of $83M verdict for E. Jean Carroll",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlSk1WNmlGcnJudjU5RzVEcGlFdGVYUk9SNTNWM0RaT2lIM09RODI2SC1DOXh4c2tPd3ZyNzY4U0lVQUhHVWVmTjZZNnZJcWE1M1UteGJJSE9qOUQ4OEtQbXR6UzJVS2NRckc5cmZoWC00TkZvcHFoZ1R2UVA4aE0?oc=5",
+     "published": "Dec 16, 9:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대법원, E. 진 캐럴 명예훼손 배상금 판결에 대한 트럼프 상고 심리 결정",
+   "summary_ko": "NBC 뉴스는 대법원이 작가 E. 진 캐럴에게 8,300만 달러를 배상하도록 한 명예훼손 판결을 파기할 수 있는 도널드 트럼프의 상고를 심리하기로 결정했다고 보도했습니다. NBC 뉴스에 따르면 미 법무부는 웨스트폴 법에 근거해 캐럴의 명예훼손 소송이 기각되어야 한다고 주장하고 있습니다. 한편 CNN은 헤드라인을 통해 대법원이 트럼프의 항소 검토를 개시했다는 사실만 짧게 전했습니다. NBC 뉴스의 게리 그럼바크는 대법관들이 이번 심리에서 다룰 주요 쟁점들을 설명했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Supreme Court Tosses Alabama Redistricting Ruling",
+   "summary": "ABC News and NBC News reported that the Supreme Court tossed out a lower court ruling finding that Alabama's congressional map intentionally discriminated against Black voters. ABC News noted this came after an April decision weakening the Voting Rights Act, with Justice Ketanji Brown Jackson dissenting from the latest ruling. Both NBC News and ABC News highlighted that despite the state's Republican-leaning map, a Democrat won the disputed district, preserving two Democratic House seats out of seven. Lower court litigation is expected to continue.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court formally ends bitter Alabama redistricting fight",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
+     "published": "Dec 16, 9:56 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Supreme Court tosses court finding that Ala. map discriminates against Black voters",
+     "url": "https://abcnews.com/Politics/wireStory/supreme-court-tosses-lower-court-finding-alabama-map-138975011",
+     "published": "Dec 16, 11:19 AM ET"
+    }
+   ],
+   "title_ko": "대법원, 앨라배마주 선거구 획정 차별 판결 파기",
+   "summary_ko": "ABC 뉴스와 NBC 뉴스는 대법원이 앨라배마주의 연방 하원 선거구 획정안이 흑인 유권자를 의도적으로 차별했다고 판단한 하급심 판결을 파기했다고 보도했습니다. ABC 뉴스는 이번 조치가 투표권법을 약화시켰던 4월 결정의 연장선에 있으며, 커탄지 브라운 잭슨 대법관이 반대 의견을 냈다고 밝혔습니다. NBC 뉴스와 ABC 뉴스는 공화당에 유리한 지도에도 불구하고 11월 선거에서 민주당이 논란의 선거구를 지켜내며 7개 의석 중 2석을 유지했다고 지적했습니다. 하급심 소송은 계속 이어질 전망입니다."
+  },
+  {
+   "section": "사회",
+   "title": "Federal Border Agent Charged in Fatal Shooting of Alex Pretti",
+   "summary": "NBC News reported that Minnesota prosecutors brought charges against federal border patrol officer Jesus Ochoa nearly 11 months after the recorded fatal shooting of U.S. citizen Alex Pretti in Minneapolis. The January shooting occurred amid nationwide immigration crackdowns, triggering widespread protests, and the Department of Homeland Security is challenging the charges. CNN headlines reported Ochoa being charged with murder, an arrest warrant being issued for him, and a legal expert noting there is still a long way to go, though additional details were only available in headlines.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Minnesota Prosecutors Charge Federal Agent in Alex Pretti’s Death",
+     "url": "https://www.today.com/video/border-patrol-agent-faces-murder-charge-in-alex-pretti-shooting-275358277785",
+     "published": "Dec 16, 7:24 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jesus Ochoa charged with murdering Alex Pretti: What we know",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OMjVFMldKR3M1dGNkNnJISlNHbGlYRDF2NFhaTlpKeURnZ19hc0taR3hSRUxadHBiVUQ0TWVYVXpaWkZobTIyVWZNdVNFaHk2UEdMR3JRQ3Nfa3E3T2VwR05LQ0VkaG5qTTFVRjh6Y0dCc25jaDlBOERR?oc=5",
+     "published": "Dec 16, 11:02 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "\"There's a long way to go\": Legal expert weighs in on legal challenges in Alex Pretti case",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNF9ob1BsNUhXajhraDBJc2ctTkdlNWExUVFKZmtOc295dlAzQ1ZhU09TVTVTcTlkQzNoaEtpQXhlQS16VmR6RVY2Z05RbzJFR0NsWHB0NnVLMG51WTZUSmE3MFF4WVg1S05Eam40N2YzUEFKOGoxWWx5N2R3MjlYTEdaV3RvUkY4emRSbzQzOVRVN0FiRzVwREJiZGZUZ3JsT09FeTEwSlkyUW80Ynk5SThEb3lhUVVPT2sybGUwdFFZSk0xX2ROdXpn?oc=5",
+     "published": "Dec 16, 10:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Arrest warrant issued for U.S. border agent charged in Alex Pretti killing",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUoyOEpZWTkyc3RkZ1NORzF2amMyTkdWUGxhUFVuT01QeGFXdlpXOXJGZW1SMml0SEN1Nl9IeU10b1ZDMVA5b0R1M0RMcEljLWxISmdLNElpb2JOa2czNWtsMDEwR2NDSl8zSzJVR2tuVVVBY042VlRfMDhrU3VHWjhDZV9MWTlMd1hZZzc0eDc2cUlJTzhKQkpBMU16LUxjU09qZDhjMA?oc=5",
+     "published": "Dec 16, 10:43 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "What we know about the case against the federal agent charged in the fatal shooting of Minnesota protester Alex Pretti",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CRDZfcFNlNGROZEFoRGJhLXItWmEtRnFaVlJOVmp5cTlXOHYwclJwbVFJS052VjNYeENZbFpaaFJvQllUczlVVXFkSlBpTVo2ejkxN0VWTjYyLW03eWZhdzdoR1pSTTg0REFocEVEVVhFZlBISURlYQ?oc=5",
+     "published": "Dec 16, 11:02 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연방 국경순찰대 요원, 알렉스 프레티 총격 사망 사건으로 기소",
+   "summary_ko": "NBC 뉴스는 미네소타주 검찰이 미니애폴리스에서 미국 시민권자 알렉스 프레티를 총격 살해한 혐의로 연방 국경순찰대 소속 헤수스 오초아 요원을 약 11개월 만에 기소했다고 보도했습니다. 이 사건은 1월 이민 단속 국면에서 촬영되어 전국적 시위를 불렀으며, 국토안보부는 기소에 반발하고 있습니다. CNN은 오초아에 대한 살인 혐의 기소 및 체포 영장 발부, 그리고 갈 길이 멀다는 법률 전문가 평가를 기사 제목으로 전했으나 세부 본문은 제공되지 않았습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Texas Tech QB Ruled Ineligible Ahead of College Football Playoff",
+   "summary": "NBC News reported that Texas Tech athletic benefactor Cody Campbell stated quarterback Thomas Castellanos would play against Miami despite being declared ineligible, even if it forces a forfeit in the College Football Playoff. The ruling originated from a Kentucky court decision supporting the NCAA against nearly 40 athletes, prompting Castellanos's attorneys to seek emergency intervention. ABC News highlighted a video report analyzing what the eligibility ruling means for the team, while CNN covered Texas Tech's scramble days before the playoff, with details limited to headline references.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Texas Tech’s QB will play vs. Miami even if CFP rules team must forfeit, board chair says",
+     "url": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969",
+     "published": "Dec 16, 12:59 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Texas Tech scrambling after starting quarterback ruled ineligible days before College Football Playoff",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSWFGNGR4dWxKQlVjcjJUZWRmZ2c5V3F2cVVyQ2Z5THJQOW9oN0NzeUx2NjFyeEJqRThURG5IMTRUZ054MGVpQ1JvblRQSFd1ak01ZU05cVFvVHZKeWQ3cU1IOXlGRHltNURDMG9WOVlDbTh5?oc=5",
+     "published": "Dec 16, 12:16 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
+     "url": "https://abcnews.com/video/138968864/",
+     "published": "Dec 16, 11:31 AM ET"
+    }
+   ],
+   "title_ko": "텍사스 테크 쿼터백, 플레이오프 앞두고 출전 자격 박탈",
+   "summary_ko": "NBC 뉴스에 따르면 텍사스 테크 체육계 후원자인 코디 캠벨은 쿼터백 토머스 카스텔라노스가 출전 자격 박탈에도 불구하고 마이애미전에 뛸 것이며, 플레이오프 몰수패 처분을 받더라도 감수하겠다고 밝혔습니다. 이번 자격 박탈은 켄터키주 법원이 NCAA의 손을 들어준 판결에서 비롯되었으며 선수 측은 긴급 결정을 구하고 있습니다. ABC 뉴스는 이번 자격 판정이 팀에 미칠 파장을 분석한 영상 리포트를 전했고, CNN은 플레이오프 직전 텍사스 테크의 혼란을 다룬 기사 제목을 게재했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russia and Ukraine Complete Major Prisoner Swap in Belarus",
+   "summary": "ABC News reported that U.S. Special Envoy Steve Witkoff and Jared Kushner traveled to Belarus to oversee the war's largest prisoner swap between Russia and Ukraine, ahead of planned ceasefires arranged through peace negotiations. According to Kushner, approximately 3,400 Russian and Ukrainian captives were anticipated for release. Witkoff publicly thanked Donald Trump for pursuing peace, alongside acknowledging Vladimir Putin and Volodymyr Zelenskyy. CNN confirmed Witkoff and Kushner's arrival in Belarus and their interactions with prisoners via headline-only reports, without further body details.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "US special envoys Witkoff and Kushner arrive in Belarus",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2FveDRKVGdZQTJ1Zjg5aUQ2azZpbmVRZXhCWFVSMEpIdHVmMWhPQ1M2UDFxcVJMWE5sODZ3U2Vfbk81cWVqMzNTc1dSdmFmUlNjMnRaSUpOWDhhOWV0b2piaUQ0RzdfbURKY0s5UkxrLVlWM0s0T0E1MUNVX21KWEFnU2FGV3ZYTEYxOE1GVEd3czFETmpxUUR6MWpaVGRfZE5rcmFXYmJHcm1pX1BnQi1yQQ?oc=5",
+     "published": "Dec 16, 6:02 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Witkoff and Kushner reflect on meeting Ukrainian and Russian prisoners during swap in Belarus",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXEza1hVU2s3RlVoMFJzR0NsU3pLVzRxTUc1ajlOUEZ2d1lGcXhEZ0czdkpmVnZGX093V3pNcXFrM0M4d095Y0tFT3o4RHZiVHVoM3k5SENVMWlLZHhrR1JFa2EyY3FKbUhCSXdvbk9iQWlMVHBWM2psSVJieXJhUTkwWlJDVEhCXzN0aA?oc=5",
+     "published": "Dec 16, 7:49 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+     "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+     "published": "Dec 16, 11:47 AM ET"
+    }
+   ],
+   "title_ko": "러시아와 우크라이나, 벨라루스에서 대규모 포로 교환 단행",
+   "summary_ko": "ABC 뉴스는 도널드 트럼프 대통령의 특사 스티브 위트코프와 사위 재러드 쿠슈너가 미 중재 평화 회담에 따른 휴전을 앞두고 전쟁 발발 이후 최대 규모의 러시아·우크라이나 포로 교환을 참관하기 위해 벨라루스를 방문했다고 보도했습니다. 쿠슈너에 따르면 양국 수감자 약 3,400명이 석방될 예정입니다. 위트코프는 평화를 추진한 트럼프 대통령과 더불어 푸틴 및 젤렌스키 대통령에게 감사를 표했습니다. CNN은 위트코프와 쿠슈너의 벨라루스 도착과 포로 면담 소식을 제목으로 확인했습니다."
+  }
+ ]
+}
