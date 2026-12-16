@@ -1,0 +1,571 @@
+{
+ "id": "2026-12-16-pm",
+ "date": "2026-12-16",
+ "slot": "pm",
+ "collected_at": "2026-12-16 17:57 KST",
+ "window": "12/16 06:08 ~ 12/16 17:57 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "코스피 장중 4800선 밀린 뒤 저가 매수세로 5000선 사수",
+   "summary": "경향신문은 코스피가 인공지능(AI) 수익성 및 금리 인상 우려와 수급 공백으로 출렁이며 연이틀 장중 4800선까지 밀렸으나, 저가 매수세가 유입돼 16일 전 거래일 대비 0.59% 오른 5039.69에 마감했다고 전했다. 외국인은 9거래일 연속 순매도했으나 삼성전자와 SK하이닉스 등 주요 종목이 상승 전환했다. 반면 신규 매수세 유입이 줄고 변동성지수가 높아 투자 여력은 위축된 상태다. 이재원 유안타증권 연구원은 “고점 대비 낙폭이 이미 너무 커서 외국인 매도세만 조금 약해져도 어느 정도의 반등은 나올 것”이라고 밝혔다. YTN도 코스피가 저가 매수세에 힘입어 반등해 0.59% 상승한 5039선으로 장중 5000선을 지켜냈다고 보도했다. 한편 한국경제는 코스피의 아슬아슬한 흐름과 나스닥의 연간 상승분 반납을 전하는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "연이틀 ‘5000피’는 지켰지만···‘불안불안’ 코스피, 누가 사주나요",
+     "url": "https://www.khan.co.kr/article/202612161740001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 17:40"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLaU84SC1SblhqdGFIamJwb3h4YXpJd3hsb2didHVUWlB2SkVITlJEN2dmbFpBOUJZeDlXdDdodllIYXB0alBTanVKYW43OXFPYzV0X2FfWUFMUQ?oc=5",
+     "published": "12/16 17:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 코스피, 0.59% 오른 5,039선 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sN2lGdXdXSkxJbW1RMFM3R2l6REJVN0tsSlhZN1dIckJ6Z1FwS0NQa2VfdmJ0dzZTN3dnTG9fWWg1dVBoNnc1WnprSFg2T2IzWjc3Nm5aY19nelcxN3FJcHpVUGV4QmEzeWlQSHNGNA?oc=5",
+     "published": "12/16 15:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 장중 5천선 회복...저가 매수세에 반등",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56Nzd6eW9SUGhfcG1XWVljZnU3RFhzYl9RcG9Td3laMHlaOF9EcU9tU25nam9iYnpoWnhmNEt2T1BQRmtLWlNCWmJpSGtQRDNtMVhCb21PR0szUVpiYVFfR0hBdjFYX3NoRDhwVWR0aw?oc=5",
+     "published": "12/16 14:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 저가 매수세 유입에 반등...5천피 사수",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyOFUxdXU0SWJZdVM2LTVaTXgxcUllaWtHZ3REcTNNOEFESzR1S3FvN0xOLXBqVGQzZmt3YlJiLVBnek0xUFhpeWk0Y0I4djNtMmRsUFZvLXo1bXFVWkE?oc=5",
+     "published": "12/16 17:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "부실징후 기업 300개 돌파…금융위기 이후 최대",
+   "summary": "경향신문은 금융감독원의 ‘2026년 정기 신용위험평가 결과’를 인용해 은행권이 선정한 부실징후 기업이 전년 대비 87개 증가한 308개로 글로벌 금융위기인 2009년 이후 17년 만에 최대를 기록했다고 전했다. 특히 자구노력을 통한 정상화가 어려워 법원 회생절차를 거쳐야 하는 D등급 기업이 186개로 59% 급증했다. 업종별로는 부동산업이 82개로 가장 큰 비중을 차지했다. 금감원은 신용공여 비중이 낮아 은행 건전성 영향은 제한적이라며 내년에 옥석 가리기에 나설 방침이다. 한겨레와 YTN 역시 빚을 갚지 못하는 부실징후 기업이 1년 새 크게 늘었으며 부동산업에서 급증세가 두드러졌다는 제목으로 보도했고, 한국경제도 금융위기 이후 최다라는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "빚 못 갚는 ‘부실징후’ 기업 1년 새 87곳 급증…부동산업은 2배 넘게 불어",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZ2ZvNE1LMkFxYkFBUnh5RzRWSmU0aUpmZVUyZ3p4T2FIRzllOFA4QUd1RDlva2FQc0pxei1YZ0lmdVEtaFZnM2RZMFNSV0NrZ1NiOXlVNk03T1lxYWh0Z1pjUWRLWVk?oc=5",
+     "published": "12/16 12:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "부실징후 기업 300개 넘어…경영정상화 낮은 ‘D등급’ 59% 급증",
+     "url": "https://www.khan.co.kr/article/202612161701001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 17:01"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "부실기업 글로벌 금융위기 이후 최다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMa1pXNEcyc0lrZzR5VE02UjF2dXBIdEZfZ2h5MmFNWTVINzFhSFdHdWw1VWwyWnkxRXhxcVpEcnJHUmpPenJ6ZVdnd3Z5VUxqUEtKU1NXcDA2QQ?oc=5",
+     "published": "12/16 17:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "올해 부실징후기업, 작년보다 40% 급증...부동산업 '최다'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xVWtkVjg3NzdyNktkS1BZbW9uRXhPRi1Db05UQWJRR1ctMlFSaG1jalhyZXl3WU1rX2JJMjU1eXZqQUU0MGFpbHIwNGV0c0tfX1Ryb1pPRm5JMEV3LVE?oc=5",
+     "published": "12/16 17:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부 한은 지방 이전 추진 논란에 총재·노조 공개 반발",
+   "summary": "경향신문은 정부가 한국은행을 세종시 이전 대상에 포함하는 방안을 논의 중이라는 소식이 알려지자 한은 내부의 반발이 거세지고 있다고 전했다. 신현송 한국은행 총재는 긴급 간부회의를 소집하고 한국은행은 일반 행정기관과 다르다며 “급작스러운 중앙은행 본점 이동은 마치 심장을 몸에서 분리하는 것과 같으며 온몸에 큰 충격을 줄 수밖에 없다”고 강조했다. 이어 독일과 호주 등 주요국 중앙은행도 금융 중심지에 본점을 두고 있다고 덧붙였다. 강영대 한은 노조위원장 역시 일방적인 지방 이전 시도가 통화정책 안정성을 훼손하고 경제 불안을 일으키는 졸속 행정이라고 강하게 비판했다. 한편 중앙일보는 한은 총재가 지방 이전 시 국가 대외신인도에 부정적 영향을 미칠 수 있다고 밝혔다는 속보 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQU4zeXNMbGdwbjVUdVNVSkZJU2JUQ1RCZWc0WnBWMFdHUE5zM1N5S1FOcUY2NU15TGlLeUVtb3RwVEFWN2t1eG11ZktGYlFkcy1UcTRn?oc=5",
+     "published": "12/16 15:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "신현송, “한은 지방 이전, 심장을 몸에서 분리하는 것”···공개적 반대 목소리",
+     "url": "https://www.khan.co.kr/article/202612161626011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 16:26"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "북한 서해상으로 미상 발사체 발사…군 제원 정밀 분석",
+   "summary": "조선일보는 합동참모본부 발표를 인용해 북한이 16일 오후 서해상으로 미상 발사체를 발사했다고 전했다. 군 당국은 현재 해당 발사체의 세부 제원과 사거리 등을 정밀 분석하고 있으며, 북한은 지난 10일 평양 일대에서 900km 이상 비행한 단거리 탄도미사일을 발사하는 등 도발을 거듭하고 있다고 보도했다. 연합뉴스도 합참이 근거리 탄도미사일을 포함해 서해로 발사된 여러 발의 발사체를 포착했다고 전했다. 한편 한겨레, 경향신문, 한국경제는 북한이 서해상으로 미상의 발사체를 쏘아 올렸다는 군 당국의 속보 내용 위주로 다루며 제목 또는 단신만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "합참 “北, 서해상으로 미상 발사체 발사”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/16/MEZDSZLEMRSGCYZQMUZDKMBWGQ/",
+     "published": "12/16 17:15"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 합참 “북한, 서해상으로 미상 발사체 발사”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5",
+     "published": "12/16 16:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 합참 “북한, 서해상으로 미상 발사체 발사”",
+     "url": "https://www.khan.co.kr/article/202612161654021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 16:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 합참 \"북한, 서해상으로 미상 발사체 발사\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUbUFRSWU5czVhU2JZQ3ZCanBoci1Wa2RiM2l4bGs3aXM5Y25SY1lwblpxQ3JaM29xT3RXeFBtSzNkTllSa1NJdllqNkRDeWZvZkRaVW5iaF96QQ?oc=5",
+     "published": "12/16 16:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 합참 \"北 서해로 쏜 근거리탄도미사일 포함 여러발 포착\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216169300504",
+     "published": "12/16 17:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 합참 \"북한, 서해상으로 미상 발사체 발사\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83VVQ5aE5COHNtUFhNWXB2Y0JmUmJXVFpMZ092UzRUY3ZkS2NhNFJoNGxVaGtUM0lVc21OdHJubGZKRnNyM0FTYmM5emtpR1R4SG5zNkVTcXNnaW11QlE?oc=5",
+     "published": "12/16 16:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "합참 \"북한, 서해상으로 미상 발사체 발사\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yLWFDSkx6eHhjRGxhWmlkMVBmdXlUTE0zVk1nRG1fZG13QnpEQ29kaDJtQ0MtRE9EbGtfRFQ0NVg4UHNTNWdTM1Q3TnpFMjBLWlFMakJNVWJYVC13Y0E?oc=5",
+     "published": "12/16 17:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 탄핵 여파에 윤상도 북부지법원장 사의…법원 술렁",
+   "summary": "경향신문은 조희대 대법원장이 국회에서 탄핵소추된 이후 윤상도 서울북부지법원장이 지난 14일 사의를 표명했다고 전했다. 조 대법원장 탄핵 이후 고위 법관의 사의 표명은 처음으로, 일각에서는 항의성 사직이라는 해석과 함께 법관들의 집단 사직으로 번질 가능성을 우려하는 목소리가 나온다. 또한 경향신문은 인천지법 단독판사들이 회의를 열고 헌정사상 초유의 대법원장 탄핵소추와 직무정지 사태에 대해 깊은 유감을 표명했다고 보도했다. 한편 중앙일보는 법원장의 사의 수리 주체에 주목하는 제목을 전했고, 한겨레는 윤 원장의 사의 사실과 대구가정법원 판사들이 탄핵에 깊은 유감을 밝혔다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 탄핵소추 이후 첫 현직 법원장 사의 표명…수리는 권한대행이?",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uakwwRkVhYlVLNm03bElqYWFaV1Q2Wk1vNXh5NWpMNVo3amhfN1N3VUhPREVweGRyVFJLNDBWWXo3UmNJUUFfcWJOSjFQSk9yaDR1ZmFR?oc=5",
+     "published": "12/16 12:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "윤상도 서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5",
+     "published": "12/16 11:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "대구가정법원 판사들 “조희대 대법원장 탄핵 깊은 유감”",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TVGx6dDNaY1BzOGdwX0ZWRzk0b3BlbUxzcV9TVTZ6ZDRQNmJ6MW9lb01Wc1dISHJPMU1vN29YVmgtdUxnX1lEMmZwQm1VMTNFRDM2QXB3MmpXM0VoYi1DZS1xWWk?oc=5",
+     "published": "12/16 14:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘조희대 탄핵’ 이후 첫 법원장 사의 표명…‘법관 줄사퇴’ 신호탄?",
+     "url": "https://www.khan.co.kr/article/202612161723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 17:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "인천지법 단독판사, 대법원장 탄핵소추 우려 표명…18일엔 부장판사회의",
+     "url": "https://www.khan.co.kr/article/202612161548001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 15:48"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "서울북부지방법원장 사의 표명…조희대 탄핵소추 이후 첫 사례",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hSVBuZm0zSkNIR3FNMVgzT2Jzdkl5c19qWFZUS0dmMGRtRERiT2lxVml4V3lZM2JCWUg1T1VYSjIxTmowSlhEZXl1YWJwbEZBSXJVaUVNOXFqZw?oc=5",
+     "published": "12/16 10:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "조희대 탄핵소추 이후 현직 법원장 첫 사직...반발 확산",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80Q2V1cFBkZG43RkxrY29tQkpLU0pEM3d4aDlyMFZjWHl3NmRRQ1pRaFctUXV4TE56WkRDYmpXZW5MM1JPZFotTU5XTk81OV9MNmpSRS1uTVJkQmtGYzZLMDdjcTlwc0RTdjlrd2hCZw?oc=5",
+     "published": "12/16 15:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울 서대문구 다세대주택 화재로 7명 사상·주민 긴급체포",
+   "summary": "경향신문과 한겨레, YTN 등의 보도에 따르면 서울 서대문구 남가좌동의 한 다세대주택에서 화재가 발생했다. 한겨레는 부상자 6명 가운데 20대 여성 2명이 심정지 상태에 빠졌다가 회복되었다고 보도했으며, 중앙일보도 20대 여성 2명이 심정지 상태로 병원에 이송됐다는 제목을 전했다. YTN은 이번 화재로 7명의 중경상자가 발생했다고 전하며, 경찰이 해당 건물 거주자를 중실화 혐의로 긴급체포해 정확한 화재 경위를 조사 중이라는 속보를 보도했다. 이들 기사 외에 추가 세부 내용은 제공되지 않아 주로 제목과 단신 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "서대문구 빌라서 화재…20대 여성 2명 심정지 상태로 이송",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSFdKMThkd1VjYkxvNzY5bEhNNm43TWdzd0o2RDRTdjllVXF6X1RaN0JHYUZrWGp2SEVZY1hUbHFISm5MRFVVZTZnWHNFbVpkUWVIcUhn?oc=5",
+     "published": "12/16 07:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울 남가좌동 다세대주택 화재…부상 6명 중 2명 심정지 뒤 회복",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95THdpS285ZThiUFl6UEpmNWY5ZVFlTHV1MXhXd1BTZDJRaHU3d3dldUtMRnFMb1FNbXpTY1cxVjhQVkd0RU5tWnZ4Q3JsTHFUeHRXSlV2UTFTdFJWQnVJWmp4N1FMUVhoYllGZXNNZ1pZUQ?oc=5",
+     "published": "12/16 10:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "서울 서대문구 주택 화재...5명 중상·2명 경상",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOeUlJWkJzWnotOXNFWDRQbWw5TkNPYXBySGtDandxVlBUaWFQZ082QWFpNmhFRGhCRlN6RGZGSS13VVpZbkd3RUhwUE5YbTJaMjhJWUdQclZwWk5TWmYyV1NDSjRZTUFlQkoxajg5Zw?oc=5",
+     "published": "12/16 08:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "빌라 화재로 7명 중경상...주민 중실화 혐의 체포",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QRlpxSlR0R2s1LWhEYWttQmdOS29xNjFvTXZhb2Q4a0RDcWpkWTRCOFNCcGdQR3ZlaVBNa2xISXRBZkRXdEtieEpwRXo1NTdtcWctc21laGNFWDl3azJyUjBoYS16bjVsZ0lPdTFOTHh5VjZHTlE?oc=5",
+     "published": "12/16 15:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 경찰, '서대문 주택 화재' 거주자 중실화 혐의 긴급체포",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3WWs2dHA0cE1GS2UyM2NtS0ZMT2JRWGNxbi01eVVwVmJ0TkY2TXN5cFBRSXQ4S0Y0X3dnU0xSV1NGTmRob2VLdHFsNjI2MUVOMU9tQTdQYkJCZUxLUzFKM2EtYzUxblJlNVROMGoyOA?oc=5",
+     "published": "12/16 13:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "이상민·이혜영 과거 40억 채무 대위변제 둘러싼 진실 공방",
+   "summary": "조선일보는 이혜영이 과거 채무를 대납했다고 주장한 방송 프로그램 ‘남겨서 뭐하게’의 재방송 편성이 제외되었다고 전했다. 이상민이 관련 주장에 대해 해명을 요구하며 강력히 반박하자 제작진은 유튜브 댓글을 차단하고 추가 입장을 내놓지 않고 있는 상황이다. 중앙일보는 이상민이 이틀 연속 반박에 나서며 40억 대위변제를 둘러싼 진실 공방이 가열되고 있다는 제목을 보도했다. 한국경제는 양측의 채무 공방에 고영욱이 가세했다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"이혜영, 40억 해명해\" 이상민에 저격당한 ‘남겨서’, 재방송 편성표서 빠졌다",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GEZTKNJRG42WMNJZHBRDKYTGGM/",
+     "published": "12/16 17:14"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "이상민, 이혜영 발언에 이틀 연속 반박…40억 대위변제 진실 공방",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHZWsxV0hKQy10WXJCQ0JubWoyMGNZOTI0cVoyWEhsY252N1BVel9RMmdlRWNKNi1WQklzSXE0RVM3dzJOelRIY0FIUmVzM3BpbUxnTFh3?oc=5",
+     "published": "12/16 16:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"누나 고생 많았네\"…이혜영·이상민 40억 공방에 고영욱 등판",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Xdk5DY1dmTFE5RUszZXVDRHhDXy1XcDJvRGNXQWhRblo5RmU1eWlkZUxsN0g0cGswWUFXYVhvdHJrMXptNkVzRW5BUmotdHBDcDFvYVUySUlnQQ?oc=5",
+     "published": "12/16 08:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미·중 정상 만찬 회담…핵심 합의 없이 한반도 문제 등 논의",
+   "summary": "경향신문은 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 마이애미에서 만찬을 겸한 정상회담을 열었으나, 무역 휴전 연장이나 인공지능(AI) 협력 같은 주된 의제에서 합의를 내놓지 못했다고 전했다. 중국 외교부는 두 정상이 대만 및 일본·한반도 현안을 논의했으며 반도체 협력에 의견을 모았다고 발표했으나 구체적인 대화 내용은 밝히지 않았다. 시 주석은 양국 관계의 안정을 당부하며 “중·미 관계라는 배를 굳건히 항해해 나가야 한다”고 밝혔다. 반면 미국 백악관은 회담 관련 공식 자료를 내지 않았다. YTN은 두 정상이 150분 동안 회담하며 일본 및 한반도 문제를 논의했다는 속보 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "AI·무역합의 없이 끝난 미·중 정상회담···중 “일본·한반도 문제 논의” 미 측은 발표 없어",
+     "url": "https://www.khan.co.kr/article/202612161654001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/16 16:54"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프·시진핑 만찬 회담...150분 동안 무슨 얘기?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0OF9sQnNXTm5RQmxBNGVqcll6NTVQYXI3cDhualZQeE1XdTJxSGlHaXVyeFkwa0JycFpPSkp4SkhkZndMdl9iY1NHWnA2SGhUa1pwQzl3M1BGbTNwR05fNUtydzFzS0k2aEdMNVNBQQ?oc=5",
+     "published": "12/16 14:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] \"미중 정상, 일본·한반도 문제 등 의견 교환\" [신화통신]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XdGZfLUp6M05YT0wzLU5lQXREcjllb2lCLXRQYWJjYWtVQWszd2FaTHg5OXYwdGkwaTdzcnQ3UU9YWU1UWHo3azJxa0RzbnR1dFE1U094NWdYYmZiS0psTUYyRURwZ21YeFI0ZFB2SQ?oc=5",
+     "published": "12/16 13:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Chipotle Removes Nonstick Grill Covers After Backlash",
+   "summary": "According to NBC News, Chipotle Mexican Grill announced plans to eliminate nonstick coatings from grills across more than 2,000 restaurants. The restaurant chain originally introduced the Teflon-coated grill tops in 2023 to improve kitchen efficiency. However, the company decided to change its food preparation methods following public outrage and customer complaints across social media regarding food taste as well as potential health risks associated with the material.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Chipotle removes nonstick coating on grills after public outrage with unclear safety risks",
+     "url": "https://www.nbcnews.com/video/chipotle-removes-nonstick-coating-on-grills-after-public-outrage-275344965819",
+     "published": "Dec 15, 8:16 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
+     "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
+     "published": "Dec 15, 6:24 PM ET"
+    }
+   ],
+   "title_ko": "치폴레, 안전성 논란 속 눌어붙지 않는 그릴 코팅 제거",
+   "summary_ko": "NBC 뉴스 보도에 따르면, 치폴레 멕시칸 그릴은 2,000개 이상의 매장 그릴에서 눌어붙지 않는 코팅을 제거하겠다고 발표했습니다. 이 체인점은 주방 효율을 높이기 위해 2023년 테플론 코팅 그릴을 처음 도입했습니다. 그러나 해당 소재의 안전성에 대한 우려와 음식 맛에 대해 소셜 미디어 등에서 제기된 대중의 반발과 불만이 이어지자, 사측은 음식 조리 방식을 변경하기로 결정했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Reports on Nvidia CEO Jensen Huang's Personal Conduct",
+   "summary": "Only headlines have been confirmed for this issue. CNN reported that Nvidia CEO Jensen Huang allegedly admitted to sexual relationships with additional foreign nationals, and subsequently covered a political strategist's critical reaction to the revelations.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVRoSG1aRGh0cncwMW9Vd1U0VFRnX1gxZlpUQjhsWHgwalRYaWJvQ3ZhQVFxRmJyY0pZRkdoaGJlLUtaZGpsZjN6elE2RkNRZnNRdkd5VFdmOUV2WjZLblFZMWVLeF82NkVYVm56ZGxUZktVVXIzMWNrRG1SY3FmdFplQQ?oc=5",
+     "published": "Dec 15, 10:36 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Keep it in your pants man’: Political strategist on Jensen Huang new revelations",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHF2VWhTMENhcGlXallCcFFSV29vTmVieUN2S284OEZLM1BnMlU1ODdhOWNicDJNd0Q4RHlBM0t5Qlp4ajZVNDJaM0dlVTY2b0lYdjQtbGxuT1hBWFBsZ0VaNUZFUF82ZnFzbFY4RGRXSW1vUGtBUW43NlloZ0lFQzUzNXdPVURRX1lTSk5RZHlvVTdHdi1sYkt6VjduV0JvOXlVaXN6d1dVYXdRYWd1Yi1ndF9pQ0gyTWFRQm1MaXJhME5NcF9v?oc=5",
+     "published": "Dec 15, 11:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 CEO 젠슨 황의 사생활 관련 보도",
+   "summary_ko": "해당 이슈는 제목만 확인된 기사입니다. CNN은 엔비디아의 젠슨 황 CEO가 외국인들과 추가적인 성관계를 가졌음을 인정했다는 소식과 이에 대한 정치 전략가의 비판적인 반응을 제목으로 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Dow Wipes Out 2026 Gains Amid Market Downturn",
+   "summary": "Only headlines have been confirmed for this issue. CNN briefly reported through its headline that the Dow Jones Industrial Average wiped out all of its accumulated market gains for the year 2026.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "The Dow just wiped out its 2026 gains",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
+     "published": "Dec 15, 4:19 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "다우 지수, 2026년 상승분 모두 반납",
+   "summary_ko": "해당 이슈는 제목만 확인된 기사입니다. CNN은 다우 지수가 2026년에 기록했던 상승분을 모두 반납했다는 사실을 제목으로만 짤막하게 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Remarks on Putin and Ukraine at G20",
+   "summary": "NBC News reported that Donald Trump described his rapport with Vladimir Putin as a geopolitical \"positive,\" claiming his mediation prevents worse outcomes for Ukraine and averts global conflict. Meanwhile, CNN highlighted Trump's G20 press conference through headlines, noting his pro-Putin messaging, an increasingly awkward retribution campaign, and tense exchanges where he bristled when pressed by reporter Kaitlan Collins over corruption concerns.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+     "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+     "published": "Dec 15, 5:47 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The one real, significant shift from Trump’s G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VkVQYjE3UVFWMmFwMmYyWENSOUIyb1JHVkNUTm90QmNtOFJGYXlRODZNQm9wODRRVWs2TVVTZ1dMNVIxMjFHdWhIZXUzdmVzV3JGdGxULWZVSVFBSVE1ZGhuaGw0Wi1xWGhKWGJwYjdZZUI3RHlv?oc=5",
+     "published": "Dec 16, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Kaitlan Collins pushes Trump on corruption concerns",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzJ0TzMwdkVzay1kbXJuSGRzMFlzeW43aVhhYURHamNhZExBb2d6a21pU00zbFZlZUc3TmloQVVSZlVFblhQZkxJREstVEd3S3ZPQTN1WTlfdU9oS1JqVmJ5N3dUaHRFTXRrTDBkRDBlQnNhbk5pWGo3REJHM1laWGRFcEk4R2V4Sl8zTUVnZlBrMy01TnFaMk9RTFUxUXMxWnRKMkpGNTJobjM2bmZRcmc4UTdGQmlENGlmYTVhaHo?oc=5",
+     "published": "Dec 15, 10:40 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump’s retribution campaign is increasingly embarrassing",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45QU4wZHlnWnFOYnQ4TW9NVVdVYXdhZXlxcGNEczRocUlHRDhVWmlSeGlnZERnQnBzQ3RqVkptSVpLeHpnZ3ItTkpIdE5BYWxRbjVuRzY2RzJQX1pKZmg4RUVqN2hVWGJzTnJRWFA3Mmx5VUhDSi1Hbg?oc=5",
+     "published": "Dec 16, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5",
+     "published": "Dec 15, 8:02 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "TRUMP SIDES WITH PUTIN; TOP OFFICIALS WON’T SAY RUSSIA INVADED UKRAINE",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnFrX1lNZFp4RkJUNkpkMUJxd29rZ2ZXOGttMHlEYWV5VkFtWFVKSlFxQ3dheHpFcnV2THhJdjdHVmdHNk9KUnl5QTEzX01GU0VqTzBNVWtuWGJrMk9sSzFycVpiQWtnZ1k5STFidWpENzF2eEpMQVVsUW5qM2NQRUswTTFuUlViMnZPQVJrQ1FTd29zdEdzT0J4SUtpQ29CenNBUUhTUTU?oc=5",
+     "published": "Dec 15, 8:18 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+     "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
+     "published": "Dec 15, 11:38 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, G20에서 푸틴 및 우크라이나 관련 발언",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프가 블라디미르 푸틴과의 관계를 지정학적 '긍정 요소'로 평가하며, 자신의 중재가 우크라이나의 참화를 막고 세계 대전을 방지하고 있다고 주장했다고 보도했습니다. 한편 CNN은 헤드라인을 통해 트럼프의 친푸틴적 발언과 점점 난처해지는 보복 행보를 다뤘으며, 케이틀런 콜린스 기자의 부패 의혹 질문에 불쾌감을 드러낸 G20 기자회견 상황을 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Grand Jury Refused to Indict James Comey Before Dismissal",
+   "summary": "NBC News and ABC News reported that a federal grand jury refused prosecutors' bid to indict former FBI Director James Comey over alleged 2016 media leaks regarding surveillance before Judge Trevor McFadden dismissed the case over a lapsed ten-year statute of limitations. ABC News noted this added to recent failed DOJ efforts. CNN reported that the Justice Department failed to disclose the grand jury's refusal to indict Comey to the court.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Grand jury refused to indict James Comey in DOJ case tossed by judge, officials say",
+     "url": "https://www.nbcnews.com/politics/justice-department/grand-jury-refused-indict-james-comey-doj-case-tossed-judge-officials-rcna614804",
+     "published": "Dec 15, 5:32 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "A grand jury refused to indict James Comey, but the Justice Department didn’t tell the court",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTRQM3Y4MEIySm5USWhYbGpZY09pZU8wYnFWN3RvNmNKUzNqa2wtWkRxVjZiSWNiVGpJXzEwUHlXd2ZYOFdYcEJ2YURqdWQwZjdyU0EwR2xIVk1GVzN6RlFRRnIyakw0SzRXMkhsa1YzZFBWZURtRzFKUmxBMkRfRU9HR2xTM3c?oc=5",
+     "published": "Dec 15, 4:59 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Prosecutors failed to secure indictment of Comey before judge tossed charges",
+     "url": "https://abcnews.com/US/prosecutors-failed-secure-grand-jury-indictment-comey-judge/story?id=138954995",
+     "published": "Dec 15, 7:24 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Judge dismisses classified leaks charges against former FBI Director James Comey",
+     "url": "https://abcnews.com/Politics/judge-dismisses-classified-leaks-charges-former-fbi-director/story?id=138918996",
+     "published": "Dec 15, 5:27 PM ET"
+    }
+   ],
+   "title_ko": "기각 전 제임스 코미 기소 거부한 대배심",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 2016년 감시 프로그램 언론 유출 의혹과 관련해 트레버 맥패든 판사가 10년의 공소시효 만료로 소송을 기각하기 직전, 연방 대배심이 전 FBI 국장 제임스 코미의 기소를 거부했다고 보도했습니다. ABC 뉴스는 이것이 법무부의 연이은 기소 실패 중 하나라고 전했으며, CNN은 법무부가 대배심의 기소 거부 사실을 법원에 알리지 않았다고 보도했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Border Agent Charged with Murder in Alex Pretti Death",
+   "summary": "NBC News reported that federal agent Jesus Ochoa was charged in Minnesota with second-degree murder for shooting ICU nurse Alex Pretti ten times during a January operation, noting Pretti's gun remained holstered and that Ochoa had described protests as a criminal conspiracy. CNN covered the legal filings, the family lawyer calling the death murder, and the Hennepin County Attorney expressing hope that the charged agent will turn himself in voluntarily.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+     "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+     "published": "Dec 15, 6:45 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
+     "url": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
+     "published": "Dec 15, 10:33 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Attorney for Alex Pretti’s family: ‘this was a murder’",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0hMMVpENU8tNzh5d2Jsa2xMOXI4ay1BZ3UwUUhibFV6MlBXZUN5WVlYMGlyRWRBOVo3emRqemlQVHVQUTBRZnV0LTl5QnNwYndmNlhiX0s0dUJoQ2haNFNWYzZIQjJEUU1PSXNURG92UnNvMGRBZjJ4c2FrTWVtVlJac3pDT0xaSWktdGN1NVpucHpqNzR0bUpLYzc1eDh0R0E?oc=5",
+     "published": "Dec 15, 11:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Hennepin County Attorney: We hope the federal agent charged in Alex Pretti shooting 'volunteers to turn himself in'",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbC00WGV4dmN2cENMekw1bUxrNmpjYWdWM2JTd08zakJ6NmZVc2NxdTQ2aUQ1T19GM1hjSDlzVU5RYXE3ZGdXM1NzblMzb05jYk54M1JJdkwzMDdfNkxNZFA3QzhCOHVNWTNUZDQ5b1lpaktscFV0T3ZGSnpNZy1rM1hqRkNoaFBoZE44?oc=5",
+     "published": "Dec 15, 9:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwVjhQdm02b2FzX3Z5Uko4N1c5cW04SFlaVkxfSWF6M28zNEstZWVoTmdxVlR1MjRhbEJmdG1KNEFNMURDenNXMTNseWhaQW4wckF4Zm5pRnI1WktzbGhpMUh6NFRCV19xQklPRllGN2h4UUhCcjdhLVFR?oc=5",
+     "published": "Dec 15, 6:47 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Former federal prosecutor reacts to border agent charged in Alex Pretti killing",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHpETU9Sa05UdWRGODBYRkRaWWJ1aUZjUDBGWnR6RWVsU2Y2T242OG8wSDdPX0FfV3F5ckg1TTFxN25YMVIyS1VuOUpiTnE3THROM0xMQjBVanpGS1ZOejVSZklBNVNEOC1rS3o4S29QQ0RCVVpZaXV3NW5Ga1A0MXBHdElQZXdVQ1BqbU53NTEzbFNiX29mZkhaYWI3ZVplRUliU0JCVEhNQQ?oc=5",
+     "published": "Dec 15, 6:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Federal agent charged in the shooting death of Minnesota protester Alex Pretti",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXRYTWhPTU5GMG05cmh3RDFGTGhzZXpDUW5HaGtTOWg4TVFkeDZraFFONml0Z1JoUzl3ZXdmUGIxenFPM1UyWlEteTA2djlncWtjTE9YUmhmLWlNVlM2bE5iZkREbXIxMkpvQzM1SG1IY282aUQzeXhaRzVRWlV5R2tkcFZZMGd6b0owMXlR?oc=5",
+     "published": "Dec 15, 4:33 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "MN AG: Second agent could face charges in Alex Pretti killing",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1I4TGgzb0loQ3ZHVVF0dXQ4cHl6ckRqbkhnc0YzTV9vay1XMWJQdVlISVIyYVlIQmxoaUZaV21yc2pxQ0MtY090SGNEUDhtQXo5MHJYYVczeWgxS0pMOXFTVjd2VXNRaVNreTI3OHlFYnpZNDJ6Z0ItMTlsOVdJczV0YjFaaUY3YTRFc2VHYjJBdkxocWdqZWNWczlFbEEyN3c?oc=5",
+     "published": "Dec 15, 9:02 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "알렉스 프레티 사망 사건으로 국경순찰대원 살인 혐의 기소",
+   "summary_ko": "NBC 뉴스는 지난 1월 단속 작전 중 중환자실 간호사 알렉스 프레티를 10발 쏴 숨지게 한 혐의로 연방 요원 헤수스 오초아가 미네소타에서 2급 살인 혐의로 기소되었다고 보도하며, 프레티의 총은 홀스터에 있었고 오초아 요원이 시위를 범죄 모의로 규정했음을 전했습니다. CNN은 법원 제출 문서와 함께 유족 변호사가 이를 살인이라고 주장한 내용 및 헤너핀 카운티 검사가 피고인의 자진 출석을 촉구한 사실을 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Supreme Court Declines Challenge to Transgender Athlete Policy",
+   "summary": "NBC News reported that the Supreme Court declined to address whether states may permit transgender girls to participate in girls' sports leagues, rejecting an appeal brought by a Washington high school wrestler who claimed federal civil rights laws barred such inclusion after an alleged assault during a match. Headlines from CNN similarly noted that the Supreme Court ruled against the high school wrestler who objected to competing alongside transgender peers.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Supreme Court rejects challenge to Washington state’s trans-inclusive sports policy",
+     "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-challenge-transgender-girls-sports-rcna603263",
+     "published": "Dec 15, 6:35 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Supreme Court rules against high school wrestler who didn’t want to compete against transgender athletes",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFlqa25FajZmRHprcEpCVmdWbGlWU2VLSGtXYjZVUklxQ0YyYzUzM01MSEFJd0hMdUQzU0lMcHhTOHVqdjlsbG9FUWR2b01FUXpKUjBpN0FrcVVLcTc1bm5yN2diTkJHdmtaUUlWbmZKYkNscTRReVZoOHZsQ1d5b2owYVhxNkhVRDYxNjNjdnFmd2FxUFp5YzkxSnpUQmpRNW9XVVdJa1RIWGlPalE?oc=5",
+     "published": "Dec 15, 7:02 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대법원, 트랜스젠더 선수 포용 체육 정책에 대한 이의 제기 기각",
+   "summary_ko": "NBC 뉴스는 경기 도중 성폭력을 당했다고 주장하며 연방법상 트랜스젠더의 참가가 제한된다고 주장한 워싱턴주의 한 고교 레슬링 선수의 항소를 연방 대법원이 기각하고, 트랜스젠더 여학생의 여학생 리그 출전을 허용할지 여부에 대한 판단을 미뤘다고 보도했습니다. CNN 역시 헤드라인을 통해 대법원이 트랜스젠더 선수와의 경쟁을 거부한 해당 고교 레슬링 선수에게 불리한 판결을 내렸다고 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russian Missile Strikes on Kyiv and Massive Prisoner Swap",
+   "summary": "NBC News reported that Russian missile strikes hit Kyiv, killing at least seven people and wounding ten, while another person was killed in Dnipro. Ukrainian President Volodymyr Zelenskyy asserted that Moscow's aggressive actions demonstrated a deliberate attempt to undermine ongoing peace efforts. In related war developments, a headline from CNN reported that hundreds of captured soldiers were released in the single largest prisoner exchange of the conflict.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
+     "url": "https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830",
+     "published": "Dec 15, 8:20 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Hundreds of soldiers released in largest single-day prisoner swap of Russia-Ukraine war",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSllJd2FPWUlVZk1ZMzlKMXFCZ05IUVpxWlFHM3NQWWlOamVRa0tTVC10N0ZMLTdBSWdJZ1N2a0F5Si1qUVFoVWs0czE0dThMal9JVW4yaDJKRUxJbE9XdjFnZHRabF9pamdoWDBydF85ODh2RkVDNFNua2xET1JjS0dhdXpTeUFpWElhN0dUbGxsYVdfb2JZaFU5TGpHSmYxUF9hWExMOEdHZw?oc=5",
+     "published": "Dec 15, 4:41 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러시아의 키이우 미사일 공습과 대규모 포로 교환",
+   "summary_ko": "NBC 뉴스는 러시아의 미사일 공습이 키이우를 타격해 최소 7명이 숨지고 10명이 다쳤으며 드니프로에서도 1명이 숨졌다고 보도했습니다. 볼로디미르 젤렌스키 우크라이나 대통령은 모스크바의 이러한 공격 행위가 평화 정착 노력을 방해하려는 의도를 드러낸 것이라고 비판했습니다. 이와 함께 CNN은 헤드라인을 통해 우크라이나 전쟁 발발 이래 단일 규모로는 최대인 수백 명의 포로 교환이 성사되었다고 전했습니다."
+  }
+ ]
+}
