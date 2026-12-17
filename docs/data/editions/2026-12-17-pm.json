@@ -1,0 +1,543 @@
+{
+ "id": "2026-12-17-pm",
+ "date": "2026-12-17",
+ "slot": "pm",
+ "collected_at": "2026-12-17 17:52 KST",
+ "window": "12/17 05:39 ~ 12/17 17:52 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 세종 이전 추진에 내부 반발 확산",
+   "summary": "한국은행의 세종시 이전 문제를 둘러싸고 기관 안팎에서 반발이 거세지고 있다. 조선일보는 한국은행 본점을 세종시로 옮길 경우 약 1조 원의 예산과 8년 이상의 기간이 소요될 것으로 추산된다고 전했다. 아울러 중앙은행은 금융 심장 역할을 하기 위해 금융기관 밀집 지역에 자리해야 하며, 강제로 이전할 경우 해외 시장에 행정부 종속으로 보일 수 있다는 한은 측의 우려를 덧붙였다. 중앙일보는 한은 현관에 근조화환이 놓였으며 노조가 지방 이전 발표 시 정부와 전면전에 나서겠다고 밝혔고, 여당은 지켜야 할 선이 있다며 경고했다고 보도했다. 한겨레는 한은 총재와 노조에 이어 부서장들까지 대외신인도에 미칠 부정적 영향을 우려하며 이전에 반발하고 나섰다는 제목의 기사를 전했다. 한국경제는 전·현직 총재 4인이 중앙은행의 독립성을 지켜야 한다며 비판에 나섰다는 기사를 보도했으나 구체적인 본문 내용은 전해지지 않았다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한국은행 “지방 이전 비용 최대 1조원… 조직 이기주의 아냐”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/17/MIYTKY3CGE3TQMRYGBSTAOJYGU/",
+     "published": "12/17 17:27"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한은 현관에 근조화환…노조 “지방 이전 발표땐 정부와 전면전”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQM0RYQW1ZX3VJeHJseWJ6QTlSUlYtYnlmU1A0S21NTmwtYUJIcHZlRFVxd05SMEJlT24zUDRnR1JSTVdjWmZQWkx3R3E4MUI0RVZDUkZn?oc=5",
+     "published": "12/17 14:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "근조화환 뜬 한은 ‘지방 이전’ 반발…與 “지켜야 할 선 있다” 경고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSi1ZVjNGdDJnV3BMakRwUTFzUW9uOENHVW8zNjEwMjV2VGJpS0paNWdzRVRKeXBGeGpkSlp4TmM5bFRBN0JmeWpBWWRIeTB0cldLczVB?oc=5",
+     "published": "12/17 10:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한은 총재·노조 이어 부서장들도 지방 이전 반발…“대외신인도 부정적 영향”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53Z0MzaklkaDcwMmxTbHVlMmpLZkpSd0J0a3c1a2RKdmRYQWlOTnNibmZERTlGX1lRa3p4TTNZRnJVWHVrLTF2WGlnMEE1ZEt2WkFfOEdVU0RERmF3RHJoSmJCNGhvejZlaXoxcUdnMnRQZw?oc=5",
+     "published": "12/17 14:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "지방 이전 '작심 비판' 나선 전·현직 총재 4人...\"중앙은행 독립성 지켜야\"",
+     "url": "https://www.hankyung.com/article/202612176677i",
+     "published": "12/17 16:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한은 \"세종 이전에 최소 9천600억원…본점 신축에만 8년 이상\"",
+     "url": "https://www.yna.co.kr/view/AKR20261217163400002",
+     "published": "12/17 17:16"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'한국은행 이전' 반발 격화...\"선 넘지 않았다\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkR0JEZ21TS0VsYjJzN2lKZ3lVbW1aOWRFVU4zS2lhaDJBa3pOTWY5QmpiTmdaY1JuN09JUFR6bnRzNm9QaDkycTBweThSWWZvaEMzU1hQeG45ZTkxRnVHZVMzSnA1MTd5Sjd0NGxEQ0JLQWY4alE?oc=5",
+     "published": "12/17 16:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "코스피, 반도체 대형주 중심 강세로 5150선 마감",
+   "summary": "코스피 지수가 반도체 대형주의 상승세에 힘입어 5150선 위에서 장을 마쳤다. 한국경제는 코스피가 반도체와 보험, 보안 관련 주의 상승 흐름 속에 전일 대비 2.26% 오른 5153에 거래를 마쳤으며 이틀 연속 상승세를 기록했다고 전했다. 특히 삼성전자가 18만 원 선 진입을 눈앞에 두고 SK하이닉스는 122만 원대를 회복하는 등 대형 반도체 종목이 지수 상승을 주도했다고 설명했다. 아울러 1.95% 오른 5100선 위에서 장을 시작해 기관 매수세와 반도체 강세가 맞물리며 오름폭을 키웠다고 전했다. YTN 역시 코스피가 반도체주 중심의 강세에 힘입어 5100선을 회복하며 출발한 뒤, 2.26% 상승한 5153선으로 장을 마감했다는 속보 위주의 소식을 보도했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
+     "url": "https://www.hankyung.com/article/202612176743i",
+     "published": "12/17 15:42"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
+     "url": "https://www.hankyung.com/article/2026121767316",
+     "published": "12/17 15:41"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 코스피, 2.3% 오른 5153 마감…이틀 연속 상승",
+     "url": "https://www.hankyung.com/article/2026121766976",
+     "published": "12/17 15:34"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 코스피, 2.26% 오른 5,153선 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44UnNkUU0yaEUwZzBKSnhlRlA0OHRCTWlxWmxaX3RkTlpjWi1KWmI5MTZTQTJPUGpPQnJ4RXNaZnltamFUdnU1Z2FmU2x4TU5xZy01emlFTWFiRFJIRlJ6a05SaEcySDdhdHkyb0hRSQ?oc=5",
+     "published": "12/17 15:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피 상승 출발 5,100 회복...반도체주 중심 강세",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pc0JkeVhiZkVybG5QU0lrRzh5OThjWXcyVW1Vb0RkNHpNZms5ckVrd29oQUI4ZXUtQVk5T09ZX2JjMTZhUFFGbTY1WmlicnVmUFEzdFlqTVZQQzhUWmJEdFhOZU1oVlFpNE5qUmR2Sl9wWWlZeUE?oc=5",
+     "published": "12/17 14:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피 상승 출발 5,100 회복...반도체주 중심 강세",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mdlotMDZSc0F5elpWOHExT3c0V0hJYkx6WGE3b3JseDRXelJyaElSXzNwQlJlWWFNMjdtR0lYbkxVa2Rhc09MOVUxenY3MVlvUlN4VjhhU1lhRnM1OGJEQmZBWGlWQnlHZXlqSU5Mdw?oc=5",
+     "published": "12/17 14:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 코스피, 2.26% 오른 5,153선 마감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWnpMaVJMUW1XZi1RSmprUlVyYmpEclYtRk9fMzd1Q3pBdVY1Z09zdHNSOFd1eGdVU0xVOGI2U01XQWRKSlNGT0t0TzhuQ2VxZjVoVlBnQTQ3STVCbWc?oc=5",
+     "published": "12/17 15:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 반도체 '훈풍'에 2%대 상승...5,150선 마감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UVo4dW1UbEJ5VUZZVDdfbkhudmtmdVpMM1ZjVGFyRHRYVDZRN09RTkFtWGRPcndGTm9GakE3c1BDNFNoWmRfVldqOWtqbFozUmhfSG9oOV9ScXZaaEE?oc=5",
+     "published": "12/17 16:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미·중, 무역 전쟁 휴전 합의 추가 연장 추진",
+   "summary": "미국과 중국이 내년 1월 만료 예정이던 무역 전쟁 휴전 합의를 추가 연장하기로 했다. 연합뉴스에 따르면 중국 상무부는 시진핑 국가주석과 도널드 트럼프 미국 대통령이 마이애미 정상회담에서 중요 합의를 달성함에 따라 무역 휴전 합의를 추가 연장할 것이라고 밝혔다. 또한 쿠알라룸푸르 협상 공동 계획의 추가 연장을 이행해 기업들에 안정적 환경을 제공할 것이라고 설명했다. 경향신문은 양국 정상이 정상회담에서 연장 문제를 매듭짓지 못해 장관급 협상으로 공이 넘어갔으며 2~3개월의 단기 연장이 유력하다고 전했다. 조선일보는 중국 정부가 무역 휴전 추가 연장을 발표했으나 기간과 조건은 미공개 상태라고 보도했고, 한국경제는 추가 연장 방침에 관한 속보를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "中, 미·중 무역 휴전 추가 연장 발표…기간·조건은 공개 안 해",
+     "url": "https://www.chosun.com/international/international_general/2026/12/17/5XJWU3EKNBEMZIO5VAR6YPADQA/",
+     "published": "12/17 16:59"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미·중 무역휴전 연장, 장관급 회담으로…내년 ‘불안한 휴전’ 속 마찰 증가 전망",
+     "url": "https://www.khan.co.kr/article/202612171654011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 16:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 中상무부 \"미중, 무역 휴전 합의 연장할 것\"",
+     "url": "https://www.hankyung.com/article/2026121769057",
+     "published": "12/17 16:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "中 \"미중 무역휴전 연장할 것…소통 강화·상호 우려 존중\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217160251083",
+     "published": "12/17 17:34"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 논란 확산과 헌재 평의 돌입",
+   "summary": "조희대 대법원장에 대한 탄핵소추를 둘러싸고 논란이 이어지는 가운데 헌법재판소가 본격적인 심리에 들어갔다. 중앙일보는 헌법재판소가 조 대법원장 탄핵심판의 첫 평의를 열고 소추 쟁점과 일정을 논의할 예정이라고 보도했다. 또한 중앙일보는 광주 부장판사가 “조희대 탄핵, 법관 자부심 떨어졌다”며 처음으로 사표를 냈다는 소식과 여당이 당원 청년 등의 의견을 청취했다는 기사를 전했다. 조선일보는 민주당이 대학가 시국선언 확산에 대응해 청년 간담회를 열었으나 참석자가 당 관계자로만 채워져 민심 반영에 한계가 있었다고 지적했다. 한겨레는 시국선언문 관련 발언 논란에 민주당이 하루 만에 사과하며 몸을 낮췄다는 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "曺탄핵 청년 민심 간담회 연 與…“탄핵, 당원이지만 잘 모르겠다”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
+     "published": "12/17 16:36"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“조희대 탄핵, 법관 자부심 떨어졌다”…광주 부장판사 첫 사표",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Md0RlNkhHYlZibGktT0xCMm9XOGlHaC1VZG1BVkI2cng4MkRYQXVJOUR4VE9SX3NOX1NhcmY5c2Q3cUgxYlpad3lDd2RaMWlGM05lNXRR?oc=5",
+     "published": "12/17 11:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與, 曺탄핵 청년 민심 듣기 나서…“당원이지만 나도 잘 모르겠다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yOWFaajQwN3BDelpxTFBIU29nZHVKTXk0bnUzYTRTQ1hGUDR2ZVlFNnZsSXk4VXlobk5neFRXc25WWHFmbnNFS0lRcHNnQTlId2daazNn?oc=5",
+     "published": "12/17 16:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "헌재 ‘조희대 탄핵심판’ 첫 평의…소추 쟁점·일정 논의 예정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93c3Y2YnlfaXdpR0RWS29naWNYbVhvZTVGSnpJdWwyVG9SN3NiQXRvX2FhTzZjM09hVFhiaTg3ckI5bkt2NThrUFpXVDhiZU5PNDFyUTVn?oc=5",
+     "published": "12/17 11:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5",
+     "published": "12/17 10:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "광주지법 부장판사도 사직서…조희대 탄핵 관련",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WTdpQ0taYkRjV3Nja29QUWJmbmhsZENrQXE3V2R6U0tvb3BIUDdUYnhSZFN2SlhJanlhdmlHYjZzYzVvZkp3MExPR0VneHdUbVE2OFk4Z3QyaS0wMmhDTw?oc=5",
+     "published": "12/17 11:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재, 탄핵심판 첫 전원재판부 평의…조희대 측 “소추권 남용 중점 검토”",
+     "url": "https://www.khan.co.kr/article/202612171719001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 17:19"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국민의힘, 헌재 앞 1인 시위·50만 서명운동으로 헌재 압박…“조희대 탄핵이 민주당 레크리에이션인가”",
+     "url": "https://www.khan.co.kr/article/202612171610001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 16:10"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "선관위 특검, '투표록 변조' 등 혐의 직원 3명 구속영장 청구",
+   "summary": "선거관리위원회 특별검사팀이 6·3 지방선거 투표록 변조 등의 혐의로 선관위 직원 3명에 대해 구속영장을 청구했다. 연합뉴스에 따르면 특검은 중앙선관위 직원 2명과 시·도선관위 직원 1명에 대해 직권남용권리행사방해, 공문서 변조 및 행사 혐의를 적용해 영장을 청구했다. 이들은 무번호 투표용지 사용 책임을 피하기 위해 투표록을 사후에 수정한 정황이 드러났다. 경향신문은 특검이 다수의 증거인멸 정황을 확보했으며 투표자 수 통계 조작에 100여 명이 관여한 것으로 파악했다고 전했다. 조선일보 역시 시간대별 투표자 수 허위 입력 연루자가 100여 명에 달한다고 전했으며, 한국경제는 중앙과 지방 공무원 3명에 대한 구속영장 청구 소식을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "선관위 특검 “시간대별 투표자 수 허위 입력 연루자 100여 명”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/17/QKRCUI2OS5CGFCQNXOZOGF2WO4/",
+     "published": "12/17 17:36"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]선관위 특검, ‘투표록 변조’ 선관위 직원 3명 구속영장 청구···증거인멸 정황 확보",
+     "url": "https://www.khan.co.kr/article/202612171602001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 16:02"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] '투표록 변조' 중앙·지방 공무원 3명 구속영장",
+     "url": "https://www.hankyung.com/article/2026121768207",
+     "published": "12/17 16:02"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "선관위특검 \"투표율 허위입력 연루자 100여명\"…3명 영장(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217144652004",
+     "published": "12/17 17:21"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "평택 위험물 보관 창고서 선반 붕괴 사고로 2명 고립",
+   "summary": "경기 평택시의 한 위험물 보관 창고에서 20m 높이의 선반이 무너져 근로자가 갇히는 사고가 발생했다. 경향신문에 따르면 17일 오후 2시 12분경 평택시 청북읍 어연리의 위험물 보관 창고에서 높이 20m가량의 선반이 무너졌으며, 지게차 운전자 등 노동자 2명이 고립된 것으로 추정된다. 소방 당국은 구조 작업 장기화를 예상해 오후 3시 2분 대응 1단계를 발령했다. 조선일보는 당시 창고 내부에 있던 22명이 대피했고 현장에 105명의 인력이 투입되었다고 전했다. 한국경제와 YTN은 위험물 보관 창고 붕괴 사고로 근로자 2명이 고립된 것으로 보여 대응 1단계가 발령되었다는 제목 위주의 속보를 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "평택 위험물 보관 창고서 선반 무너져…2명 고립 추정",
+     "url": "https://www.chosun.com/national/national_general/2026/12/17/ZPRHSS3EURBPLN3ZK4UOSN2D64/",
+     "published": "12/17 15:28"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "평택 위험물 보관 창고서 20m 높이 선반 무너져…2명 갇힌 듯",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96T0ljblpBZ0ZmYXljWnZtWlltdlJQNUhtWFVUaW9DSVJEZ0FCUmhwV093X0xncWxFU2Z3UklLTERoZkctX01QNTBubjF2UU9fcHlUMTZ3?oc=5",
+     "published": "12/17 15:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "평택 위험물 보관 창고서 높이 20m 선반이 ‘쿵’ 노동자 2명 고립···소방 당국, 대응 1단계 발령",
+     "url": "https://www.khan.co.kr/article/202612171614011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 16:14"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "평택 위험물 보관 창고서 선반 붕괴…근로자 2명 고립 추정",
+     "url": "https://www.hankyung.com/article/2026121766467",
+     "published": "12/17 15:28"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 경기 평택 어연리 물류창고 붕괴...대응 1단계 발령",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wZmY1Y0lLcUhYVUJpQXpzQWctT2VpaUhzeF9VRWRiOHAta21SbmpiMUg5aERVU3NEdlNhSHVheTdEenpVU0xYYmFTTG9sbmcxaFJuU1pDY29qZmMydEE?oc=5",
+     "published": "12/17 15:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "평택 위험물 보관 물류창고 선반 붕괴...내부 직원 수색 중",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTTVldDBoNFRxa2IwYlYxVTh4Ml9lUGVrREhvRTN2MjFMamdrRm9RazdFdkZBRmJzbHh3VE5fRmtRRHhScVhpUExDWE9JYWNONU9EbVN2ZFhpTlVhV09zeGRaQ2pPOVJjWGJ4aTZiVQ?oc=5",
+     "published": "12/17 16:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "경기 평택 물류창고 선반 붕괴...대응 1단계 발령",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbmR5eTlXLVBPejQ0S3gwcDk3eUpfMm1PelJ0bXczY0p4VEZiRU9iWFpSYWY2VVV1YlBhbkQyN2JzRVBOa1RORFNQT1VMajAycTdrZ0hDblNwM1NOSFJxMFJzZFVTUnJxbXB3MHh4RQ?oc=5",
+     "published": "12/17 15:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "이강인, 아틀레티코서 2도움 활약하며 국왕컵 16강 견인",
+   "summary": "축구선수 이강인이 소속팀 아틀레티코에서 멀티 도움을 기록하며 팀을 국왕컵 16강으로 이끌었다. 중앙일보는 이강인이 아틀레티코 이적 후 처음으로 2도움을 올리며 팀의 국왕컵 16강 진출에 크게 기여했다고 전했다. 한겨레 역시 이강인이 2개의 도움을 기록하는 활약에 힘입어 아틀레티코가 국왕컵 16강에 진출했다는 제목의 기사를 보도했다. 다만 두 기사 모두 구체적인 세부 본문은 제공되지 않아 제목 위주로 활약 사실만 전해졌다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "이강인, 아틀레티코 이적 후 첫 멀티도움...국왕컵 16강행 기여",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VWmtwMWt2WGZiYTg4aS1LSkhaZXdpMms2OUNnZXhQOHFubGI5Qm11bGtJeDlTczlMUElXdHg0ZW1qYzROb0xUdHh3bjV4cUozR0pKM2ZR?oc=5",
+     "published": "12/17 10:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "아틀레티코, 이강인 2개 도움으로 국왕컵 16강행",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80SzNiaGw4SEJzRFVYRkJlYlFSSERnY0Y1b2Z5QjlYVUZPaUpWSTFWMF9iaHlfQ0xDMnJRdE5CZldiYUlHNjlUYWpkczlfekd3V0liZmdYb0plMzZEWHBWMWVmYms?oc=5",
+     "published": "12/17 09:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 4개 주, 오픈AI 등 9개 기업 상대 고위험 AI 개발 중단 소송",
+   "summary": "미국 4개 주 정부가 안전성이 검증될 때까지 고위험 AI 모델 개발과 출시를 중단하라며 주요 빅테크 기업들을 상대로 소송을 냈다. 경향신문에 따르면 켄터키, 뉴햄프셔, 뉴멕시코, 로드아일랜드주 법무장관들은 오픈AI, 구글 모회사 알파벳, 앤트로픽, 메타, 스페이스X 등 미국 기업 5곳과 알리바바 등 중국 기업 4곳을 상대로 연방법원에 소송을 냈다. 이들은 첨단 AI 개발을 ‘극도로 위험한 행위’로 규정하며 안전성 검증 전까지 추가 학습과 출시를 금지하는 예비명령을 요구했다. 한겨레는 “주민 생명 건 러시안룰렛”이라는 비판과 함께 4개 주가 개발 중단 소송을 냈다는 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "미국 4개 주, ‘고위험 AI’ 개발 중단 첫 소송…“주민 생명 건 러시안룰렛”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TVmZnU2lZQnRVQllDdlBhRDhqWFZzMWVpeDFmQW1YOWtnSHl3SVo3TEE1dzFRZHV0LU1IdWhibHJQejU4MkhINlpTUG9BSmxyRUUweWFveDdHOW54S3Uwb2xLNHFvNTR1cE01MEtNSQ?oc=5",
+     "published": "12/17 09:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 4개 주, 오픈AI·구글 등 9곳 소송···“안전 검증될 때까지 AI모델 개발 중단하라”",
+     "url": "https://www.khan.co.kr/article/202612171628001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 16:28"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Nvidia AI Chip Scandal and Lutnick Scrutiny",
+   "summary": "Howard Lutnick faces intense Senate questioning over his role in the Nvidia artificial intelligence chip scandal threatening President Trump's administration. NBC News reports the Commerce Secretary will testify before the Senate Banking Committee, claiming tightened export controls under his leadership. Meanwhile, CNN highlights expanding investigations surrounding Nvidia, with a top Democrat on the Oversight Committee declaring that CEO Jensen Huang should not be running the company, calling the situation a \"national security crisis.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+     "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+     "published": "Dec 16, 7:37 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2QtMFpBM2lIZ3gweU9abXBhQ3lqeGR5ekFVU1hmSjdKSExaSVNaUHZGazlJM3c1YWhtTXNlWldYUkkwLURfeWxWaE90VzRvR2xkZXVDT0JSYUQ2TExKR2xRVFNxYTNaMGJKOUY0R05TQmgybkl6RlpoYjZ0cmxoQk5FNC1JV19jdVBj?oc=5",
+     "published": "Dec 16, 8:07 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Democrat previews what he’ll ask Commerce Secretary Howard Lutnick during public testimony",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZHdMVFptTERPaFRMQm5lWEVRNzhfVG5UZWc5SnVHaVRXRG1UdFhnMmFQNjNLbVp5VzJFNjBRVHJLdVpmb1ZLVFFOZmVHcVlRYm1DSlNQclZKSGFvZWhwQWFEYk04UjRubnZzbkxKeEgzUkpUWGpjT1NHR2pNbmc5ZkJvNDJ6dE1TMVlBMlcwWXg3T055UzZKX0t2ejdqZnIzY2owY1pfQ3p4S0ZNaGxqa0J4UjJpV2xhYXpJbWhnOTl2UWw5MDBhVzhLY2cyVTRBa3ZhYXQ0cnI0YmdI?oc=5",
+     "published": "Dec 16, 6:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Top Dem on Oversight Cmte: Huang should not be running Nvidia; “national security crisis”",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHVtZzBYUGg3ZmEtSkRLUTN1eWMyblZ4YWY2bHBZSDVLT3paT1BnT1NRRHlNclNVcjhobGRmMHBYa2I4OWNneF9BaXJ5c3ZwdjA2VHdVUnlabVZ5dWJsZVV0TTRuQXp6cS1IaXlpS3lyUkZlVUxndGI5Z3BDelk3Rm14REFRUTZHbnRURl9ENk15bUdHSzdmQQ?oc=5",
+     "published": "Dec 16, 8:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "List of Nvidia’s Investigations Keeps Growing",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1hOLXFnQk9ybnIyWWMweWJCYldOS2VaVVBCcTBzOXpRUGtpczlNeTRTTXVpdElaSUhkb0otd1pOSUI1eFZKUnhac0k1emxQOE55QXpWMXRlUk02bVdKWnpFay1idTlRc3JHMVBGenRNQ0FkcXdIUjMzNnRVZVZYUnliZE5WTGdtRGJHUXdpakhnaXM?oc=5",
+     "published": "Dec 16, 4:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 AI 칩 스캔들과 러트닉 상무장관 조사",
+   "summary_ko": "하워드 러트닉 상무장관은 트럼프 행정부를 위협하는 엔비디아 인공지능 칩 스캔들에서 자신의 역할에 대해 상원의 강도 높은 질의를 받고 있습니다. NBC 뉴스에 따르면 상무장관은 상원 은행위원회에 출석하여 자신의 주도하에 수출 통제가 강화되었다고 증언할 예정입니다. 한편, CNN은 엔비디아를 둘러싼 조사가 확대되고 있음을 조명했으며, 하원 감독위원회 간사 의원은 젠슨 황 CEO가 회사를 운영해서는 안 된다며 이번 사태를 \"국가 안보 위기\"라고 규정했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Security Concerns Over Nvidia CEO Jensen Huang",
+   "summary": "Only article headlines are confirmed for this topic. CNN reports that Nvidia Chief Executive Officer Jensen Huang has admitted to engaging in multiple affairs involving foreign nationals. These personal relationships have subsequently sparked significant security concerns surrounding the executive's conduct and responsibilities. Because no detailed article bodies were provided in the extracts, further context or official responses regarding these allegations remain unconfirmed beyond the reported headlines.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Nvidia CEO’s relationships with foreign women spark security concerns",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
+     "published": "Dec 16, 8:13 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Huang Admitted to More Affairs With Foreign Nationals",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTFJVWxhZGpoQ01DNEd3eTV1bkx0NUtRS3R6SDU3WkN3N21nb0FoYks2RHludDhPdHdoYXp4RDhCbzZ5VHBsS0NzRTNmcktXTlZaaFlfSjlmelVMd0lCV0dsakFzdTNOaW14by00VVZZb1RMaXhsNFE2a3BndndpN3dlSHVoOVZVXy1lZGVGMUl1b3B5clIyRG9IR1dqdmVMWmhnLW0xUTRIdw?oc=5",
+     "published": "Dec 16, 8:40 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 젠슨 황 CEO를 둘러싼 안보 우려",
+   "summary_ko": "이 주제에 대해서는 기사 제목만 확인되었습니다. CNN은 엔비디아의 젠슨 황 최고경영자(CEO)가 외국인 여성들과의 여러 혼외 관계를 인정했다고 보도했습니다. 이러한 개인적 관계는 이후 해당 경영자의 행실 및 책무와 관련된 심각한 안보 우려를 불러일으켰습니다. 발췌문에는 자세한 본문 내용이 제공되지 않았으므로, 보도된 제목 이외의 추가적인 배경이나 공식 입장은 확인되지 않은 상태입니다."
+  },
+  {
+   "section": "경제",
+   "title": "Senate Stalls on Lawmaker Stock Trading Ban",
+   "summary": "NBC News reports that bipartisan legislation prohibiting members of Congress, the president, vice president, and Supreme Court justices from purchasing individual stocks has hit a standstill in the Senate. Although the House of Representatives overwhelmingly approved the measure last week, Senate leadership is deferring action to the upcoming Congressional session. In the next Congress, newly empowered Democrats are expected to demand even stricter guidelines regarding personal stock trading by federal officials.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+     "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+     "published": "Dec 16, 8:35 PM ET"
+    }
+   ],
+   "title_ko": "의원 주식 거래 금지법, 상원에서 난항",
+   "summary_ko": "NBC 뉴스는 의원, 대통령, 부통령 및 대법관의 개별 주식 매수를 금지하는 상하원 당파적 법안이 상원에서 표류하고 있다고 보도했습니다. 하원에서는 지난주 이 조치안을 압도적인 찬성으로 통과시켰지만, 상원 지도부는 해당 안건 처리를 다음 회기로 넘기고 있습니다. 차기 의회에서 새로 권한을 갖게 될 민주당 의원들은 공직자의 개인 주식 거래와 관련해 더욱 엄격한 규정을 요구할 것으로 예상됩니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Vetoes Epstein Files Bill",
+   "summary": "President Donald Trump vetoed the Epstein Files Transparency Act II shortly before it was scheduled to automatically become law late Wednesday. Major outlets including NBC News, CNN, and ABC News report that the measure strengthens disclosure requirements for records regarding the late sex offender Jeffrey Epstein. Trump's last-minute decision sets up a high-stakes override vote in Congress on Thursday, as lawmakers evaluate whether they possess sufficient legislative support to enact the transparency bill over executive disapproval.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+     "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+     "published": "Dec 16, 3:57 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVNhcTBpUG55SXpmem1ZaWgtSGZCQUZhV2VkNDRSRTVrOVdhS0Q2Z0lFWEV5eTJtY1NsaGpzUWh0V2JBUmN6dzNBUC1mN3dIWC1uYk5Ra09KbDBYTjJHREdhTm5wWWdEVW5OZndTMDVhWnBTd0todlQ4anZWZWc5NWtyZw?oc=5",
+     "published": "Dec 17, 1:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump strongly considers a veto of Epstein files bill, sources say",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3EzeWJxdTNVUDZERnFXbXY3SUR1ckdWdEpkbzQ2VTgzNjVjQXNMRFRUQXJKd3ZRS0IwNmdFVWRlcmlNMEZ5OVNOZGdyQzRoQVhjblc5YnBJWTZVdEN3LXpTX0hYUkhhMXJOaUJhdkg0RWxmeEpvR2FJRnBhZ3ZpWDFzeVVYTC1OSzZSMU4tdFlFLTRJRVdnUXhCR2lEQlUxSUZoQmJKaXhMVEpPQndMXw?oc=5",
+     "published": "Dec 16, 10:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Could Congress override Trump's Epstein files veto?",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUcwbUdseWQ0M1k5ak5zVzU4R294SzNpNlV2XzJ5Vm94V2h5UFJHYVlsRm95TXJUeWs5SU5wMFRFZGF2Y3RULWRqQ0RZbHRTUnN3SzBIZXBaYW9hTk53YXRDMURIME5vS3RneEh1b1BmVkpJV09vSV9QYTRKeHdBTjVRT1QzNkd2QWVYTHFfUDhpR0NQUjlRVkJxQ1lZc2I1Tmc?oc=5",
+     "published": "Dec 17, 3:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump vetoes 2nd Epstein Files Transparency Act",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "published": "Dec 17, 12:00 AM ET"
+    }
+   ],
+   "title_ko": "트럼프, 앱스타인 문서 공개 법안에 거부권 행사",
+   "summary_ko": "도널드 트럼프 대통령은 수요일 늦게 법안이 자동 발효되기 직전 '앱스타인 문서 공개 법안 II'에 거부권을 행사했습니다. NBC 뉴스, CNN, ABC 뉴스 등 주요 매체들은 이 조치가 고인이 된 성범죄자 제프리 앱스타인에 관한 기록 공개 요건을 강화하는 내용이라고 보도했습니다. 트럼프의 막판 거부권 행사로 인해 목요일 의회에서 무력화 투표가 예정됨에 따라, 의원들이 행정부의 거부에도 법안을 발효시킬 찬성표를 확보할 수 있을지 주목됩니다."
+  },
+  {
+   "section": "정치",
+   "title": "House Ethics Panel Recommends Censure of Rep. Henry Cuellar",
+   "summary": "A House ethics subcommittee recommended that Democratic Representative Henry Cuellar face official censure and a fine exceeding $600,000. According to ABC News and CNN, investigators uncovered evidence that Cuellar violated congressional rules by receiving over $600,000 in improper gifts funneled as payments to his wife from foreign entities. While Cuellar insisted the money was for legitimate consulting services, maintaining \"my answer is absolutely not\" to wrongdoing, the panel found little proof of actual work being performed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04TEdPVW1oWDg1M3QyeTV0NHFlZ1NEWFNhRWR5OFlGVVBHYmNRTUVtZVprXzBqSi1zcWhXc0c4WlJzZU1hZnZKWWItcDU1MEI5MEhpOFE0LVBMSm1CTVNwZWtlcGk4M0M1OEdzakpXbEx5U1oz?oc=5",
+     "published": "Dec 16, 8:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
+     "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242",
+     "published": "Dec 16, 5:14 PM ET"
+    }
+   ],
+   "title_ko": "하원 윤리위, 헨리 쿠에야르 의원 견책 권고",
+   "summary_ko": "하원 윤리 소위원회는 민주당 헨리 쿠에야르 하원의원에 대해 공식 견책과 60만 달러가 넘는 벌금 부과를 권고했습니다. ABC 뉴스와 CNN에 따르면 조사관들은 쿠에야르 의원이 외국 단체로부터 부인의 보수 명목으로 60만 달러 이상의 부적절한 금품을 받아 의회 규칙을 위반했다는 증거를 발견했습니다. 쿠에야르 의원은 불법 행위 주장에 대해 \"제 대답은 절대 아닙니다\"라며 해당 자금이 정당한 자문 서비스 대가라고 주장했으나, 위원회는 실제 업무 수행 증거를 거의 찾지 못했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "NTSB Finds Florida Learjet Broke Apart in Midair",
+   "summary": "Only article headlines are confirmed for this topic. CNN reports that the National Transportation Safety Board (NTSB) has revealed new details regarding a fatal aviation incident in Florida. According to preliminary NTSB findings highlighted in the report, a Learjet that plummeted into the ground was actively breaking apart while still in midair. Because only the headline was provided in the text extract, further details regarding casualties, flight origins, or potential causes remain unconfirmed at this time.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Learjet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
+     "published": "Dec 16, 4:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "NTSB \"플로리다 추락 리어젯, 공중 분해돼\"",
+   "summary_ko": "이 주제에 대해서는 기사 제목만 확인되었습니다. CNN은 미국 국가교통안전위원회(NTSB)가 플로리다주에서 발생한 치명적인 항공기 사고와 관련해 새로운 내용을 공개했다고 보도했습니다. 보도된 NTSB의 조사 결과에 따르면 지상으로 추락한 리어젯 항공기는 공중에서 이미 분해되고 있었던 것으로 나타났습니다. 제공된 발췌문에는 기사 제목만 포함되어 있으므로 사상자 규모, 운항 경로, 추락 원인 등 세부 사항은 현재 확인되지 않았습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NBA Advances Expansion Plans for Vegas and Seattle",
+   "summary": "NBC News reports that the National Basketball Association is finalizing plans to expand to 32 teams. The league's board of governors scheduled an upcoming vote next week to award a new Las Vegas franchise to an ownership group led by Walmart heiress Nancy Walton Laurie. Additionally, a second vote is projected for early 2027 to approve a team in Seattle under Kraken owner Samantha Holloway. These strategic steps signal that the long-anticipated league expansion is nearing official completion.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "NBA schedules vote on Las Vegas expansion, Seattle deal moves closer, reports say",
+     "url": "https://www.nbcnews.com/sports/nba/nba-vote-seattle-las-veags-expansion-teams-rcna615060",
+     "published": "Dec 16, 5:36 PM ET"
+    }
+   ],
+   "title_ko": "NBA, 라스베이거스·시애틀 구단 창단 추진",
+   "summary_ko": "NBC 뉴스는 미국프로농구(NBA)가 32개 팀으로의 구단 확정 계획을 마무리 짓고 있다고 보도했습니다. 리그 이사회는 다음 주 월마트 상속녀 낸시 월튼 로리가 이끄는 구단주 그룹에 라스베이거스 신생 구단을 승인하는 투표를 진행할 예정입니다. 또한, 시애틀 크라켄 구단주 사만다 홀로웨이가 주도하는 시애틀 연고지 복귀안에 대해서는 2027년 초에 2차 투표가 열릴 것으로 보입니다. 이러한 단계적 조치는 오랫동안 기대되어 온 리그 확장이 최종 단계에 도달했음을 보여줍니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "G20 Summit Takeaways and Trump Diplomacy",
+   "summary": "Reporting on the G20 summit held in Doral, Florida highlights major global policy issues and political dynamics surrounding President Donald Trump. NBC News examines how the summit could represent a pivotal tipping point for Trump on the international stage, while also noting political maneuvers regarding JD Vance ahead of 2028. Meanwhile, CNN emphasizes key policy takeaways from the international gathering, focusing specifically on global efforts to combat corruption, manage artificial intelligence, and address the ongoing Russia-Ukraine war.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "How the G20 could be a tipping point for Trump on the world stage: From the Politics Desk",
+     "url": "https://www.nbcnews.com/politics/politics-news/g20-tipping-point-trump-world-stage-politics-desk-rcna615063",
+     "published": "Dec 16, 6:11 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Corruption, AI and the Russia-Ukraine war: These are the takeaways from the G20 summit",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYTBvblNOLVhiT3BKNF9Tc2FDd1BlRlUtWnNQRGFMVml0UFdLV3FWMm9MQnVQU0h3OElVbC1hNER0aWtySW9vQUF4UEpWMWtIX1JDQ1FXMTVKdWcyUEkwalI2YmhwMmZaTGJEOEJjMnRLanNjZnBwMFk5OXFLS24xRVF5cGs?oc=5",
+     "published": "Dec 16, 11:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "G20 정상회의 주요 성과와 트럼프 외교",
+   "summary_ko": "플로리다주 도랄에서 열린 G20 정상회의 관련 보도는 주요 글로벌 정책 현안과 도널드 트럼프 대통령을 둘러싼 정치적 역학 관계를 조명합니다. NBC 뉴스는 이번 정상회의가 국제 무대에서 트럼프 대통령의 중요한 변곡점이 될 수 있다고 분석하며 2028년을 앞둔 제이디 밴스의 정치적 행보도 언급했습니다. 한편 CNN은 부패 방지 노력, 인공지능 관리, 계속되는 러시아-우크라이나 전쟁 등 이번 정상회의에서 다루어진 핵심 과제들을 중점적으로 보도했습니다."
+  }
+ ]
+}
