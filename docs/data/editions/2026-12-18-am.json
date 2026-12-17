@@ -1,0 +1,671 @@
+{
+ "id": "2026-12-18-am",
+ "date": "2026-12-18",
+ "slot": "am",
+ "collected_at": "2026-12-18 05:36 KST",
+ "window": "12/17 17:52 ~ 12/18 05:36 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미 상무장관 러트닉, 청문회서 수출통제 의혹 반박 및 공방",
+   "summary": "하워드 러트닉 미국 상무장관이 미 상원 청문회에 출석해 대중 반도체 통제와 관련한 의혹을 강력히 부인했다. 조선일보는 러트닉 장관이 대중국 수출 통제를 소홀히 했다는 지적을 일축하며 벌금 부과액이 크게 늘었다고 밝혔고, 앨리스 황의 조속한 기소를 예고했다고 전했다. 중앙일보는 러트닉 장관이 앨리스 황 부부의 기소를 알리며 상무부 책임론을 제기한 베선트 재무장관의 주장을 반박했다는 제목을 실었다. 경향신문은 러트닉 장관이 수출통제 지연 책임을 베선트 장관과 그리어 USTR 대표 등 타 부처로 돌리며 여야 의원들과 충돌했다고 보도했다. 또한 러트닉 장관은 한국 대통령에게 삼성 지분을 요구했다는 외신 보도에 대해 “허위 뉴스가 전 세계를 모욕하고 있다”며 전면 부인했다고 덧붙였다. 연합뉴스는 여야 의원들이 청문회에서 사퇴를 요구하는 등 질타를 쏟아냈다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "美상무 “앨리스 황, 조만간 기소”… 안보불감증 지적도 반박",
+     "url": "https://www.chosun.com/international/us/2026/12/18/C3Q72N2MLBGTXLGK2NJ5PV465Q/",
+     "published": "12/18 00:18"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "러트닉 “앨리스 황·남편 곧 기소…‘상무부 책임’ 베선트 주장 틀렸다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PMW5TYzB1bTFyUTFFdXF2SE9lcmJLcDlrY3hlWHJQVy10dDZvOUZrQWRydjMzOUVxOGlpMF9oUzJxZlk5Ym9RQ0VyOGVDR2NaRWc3X0R3?oc=5",
+     "published": "12/17 23:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "여야 ‘십자포화’ 맞은 러트닉, “베선트 책임” 남 탓···엔비디아 청문회서 드러난 트럼프 내각 균열",
+     "url": "https://www.khan.co.kr/article/202612180515001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 05:15"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "러트닉, ‘삼성 지분 요구’ 부인…“허위 뉴스가 전 세계를 모욕”",
+     "url": "https://www.khan.co.kr/article/202612172040015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 20:40"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "청문회 선 러트닉…공화 \"단세포냐\" 질타, 민주는 사퇴 요구(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261218001851071",
+     "published": "12/18 05:23"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "러트닉, 엔비디아 청문회서 \"베선트 책임\"…시종일관 '남탓'(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261218003951071",
+     "published": "12/18 04:39"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"허위증언·단세포생물\" 초당적 질타…러트닉 \"가짜뉴스\" 반발",
+     "url": "https://www.yna.co.kr/view/AKR20261218001800071",
+     "published": "12/18 01:18"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "러트닉 \"앨리스 황 곧 기소될 것…'상무부 책임' 베선트 틀렸다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218001000071",
+     "published": "12/18 00:27"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "유럽중앙은행 연 2.75%로 금리 인상…영국은 기준금리 4% 동결",
+   "summary": "유럽 주요국 중앙은행들의 통화정책 행보가 엇갈렸다. 중앙일보와 한겨레는 유럽중앙은행(ECB)이 예금금리를 연 2.75%로 올리며 올 들어 세 번째 금리 인상을 단행했다고 전했다. 이어 중앙일보는 영국 중앙은행이 통화정책위원회에서 5 대 4, 한 표 차이로 기준금리를 연 4%에서 동결하기로 결정했다고 보도했다. 한국경제는 미국에 이어 유럽도 금리를 인상했으며 내년 물가 전망이 상향 조정돼 물가상승률이 2029년에야 2%대에 도달할 것으로 전망된다고 전했다. 아울러 같은 날 한국경제의 다른 기사에서는 영란은행이 깜짝 동결 결정을 내렸다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "영국 기준금리 연 4% 동결…통화정책위 5:4 한 표 차이로 결정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JN3hZMWgxaDg3b0lfNFFCVE9HVUdVWGhiTVZ1eU96Y2N4NDRkX3FqT1pzenNONm5rcnRRTnZZS1BGZXBrUmZvQ3BNNkd4R3R3LXlBYldR?oc=5",
+     "published": "12/17 21:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yd25sNUhFNGxfWXVsLXdTV05ON01GZGFaM0d1MUZ6aWFycGhCbFB2Q2VpcnR6ZmstN2pONmtGcndJMWJYaVpock82NjdIOHdFQlR4Nzhn?oc=5",
+     "published": "12/17 22:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "유럽중앙은행, 예금금리 연 2.75%로 인상…올 들어 세번째",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWMzR0xHUjR0Y0g2WW02akcwTDNYT25TRzBWZUptZzVkcXRuQnp0ajlqVUVnQXhDZkJXSFdXM0pjNWVSSVBpWmpmd3VJMG5abjJHbjF5RjdTT0dvQ080ZS0wYkZHTHF4Z2NqSldYYjBBYVRiLU4teGVsVUFET3dhbUZR?oc=5",
+     "published": "12/17 23:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+     "url": "https://www.hankyung.com/article/202612177515i",
+     "published": "12/17 23:24"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+     "url": "https://www.hankyung.com/article/202612177508i",
+     "published": "12/17 23:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75%",
+     "url": "https://www.hankyung.com/article/2026121774897",
+     "published": "12/17 22:18"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 영국 기준금리 연 4%로 동결",
+     "url": "https://www.hankyung.com/article/2026121774597",
+     "published": "12/17 21:04"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261217189253082",
+     "published": "12/18 01:58"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "‘통합 대한항공’ 공식 출범 속 마일리지 오류와 노사·소비자 혼선",
+   "summary": "대한항공과 아시아나항공의 결합으로 거대 항공사가 출범한 가운데 다양한 파장이 전해졌다. 한겨레는 ‘통합 대한항공’이 출범하면서 국제선 여객의 50%를 차지해 소비자 부담 우려가 나오는 한편, 첫날부터 마일리지 시스템이 먹통을 겪어 연말 소멸을 앞둔 고객들의 불만이 이어졌다고 보도했다. 한편 박주미, 한가인 등 과거 아시아나항공 모델을 맡았던 배우들이 승무원 유니폼 사진을 올리며 감사 인사를 남겼다는 소식도 중앙일보와 한겨레를 통해 전해졌다. 또한 중앙일보는 직장인 커뮤니티 등에서 대한항공 직원이 아시아나항공 직원을 조롱하는 글을 남기며 통합 초기 구성원 간 갈등이 불거졌다는 기사 제목을 실었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“찐댄인 척 역겹다”…아시아나 직원 조롱한 대한항공 직원들",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vbU53d0ZidzlYUlJoVUN0Sk9PZnlodVI5c2pWWGtYNUVROU9pNHVBNFkwVWJfSERfT0VrVHYyTU14bjVfNTlUWGljeWdVczhBZjhzUGV3?oc=5",
+     "published": "12/17 19:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“아시아나 감사했습니다”…박주미·한가인, 승무원복 사진 꺼냈다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ETC1XVFpkaHFDV0ZyUzdLMTZIYnlLQnlBdS1qa2QxTzhZOVRJNXNqX1JFS3VSWjRZVGYxaGdSZUdQdnBlSVNzclZxaE1JNUJEaFVoN3R3?oc=5",
+     "published": "12/17 19:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 통합 대한항공 첫날부터 ‘마일리지 먹통’…“연말 소멸되는데 어쩌나”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZmRRRVEyeDBLcUxJeHR1Y2R3TENmcm0wY05YT3IzNEh2eG8xamtqb3VObW5nWUdpRDJrQVpIVmVJWGVlTk15LVBGODhLMG1nek9fY0JfRi1VeXgyWC1TYmM5Z2lvQmYwTEE?oc=5",
+     "published": "12/17 22:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xQmFuUnEwWXJIZEo1U1hYMVB0Ri0tR1NiY0RNZGI4NzllZVdqQkhDQnMzaUpWbXZmcEtNejdhNGhMUG9veDFyakwwV1o4OUJKT0lXRklMRjhxNlpzRFFXaGxPMjF3VlN0cEE?oc=5",
+     "published": "12/18 03:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘아름다운 사람들’ 아시아나의 얼굴…박주미·한가인 “감사했습니다”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qNXBTMWhlT3otM29kNkRNTm1Hek13dlJUUEp1TXZwWGFlTURycEJ0TmkxZ3VkS0M3bWFFUDB4VnpoMHFFODhKbFdZRkhpek42Y3dmdTI0eGxVdG40a3FKN0lmTElRVmYySjI5OTBac0ZsQQ?oc=5",
+     "published": "12/18 00:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[포토뉴스]‘더 넓은 세상을 향해’…통합 대한항공 출범",
+     "url": "https://www.khan.co.kr/article/202612172054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 20:54"
+    },
+    {
+     "outlet": "YTN",
+     "title": "아시아나 역사속으로...통합 첫날부터 '시끌' [앵커리포트]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0YzZRS3dTQlJtSVBTRGNmSy1SaVdLbk5fSzY2VjVoSTFIZkZUZXk2dGpsZzZvVGRmSl9OYVloajk2TVhBR2VUY0NSSDdqVEc3eGtYVDJFTFVaY0ZWWmpJZEJBdGVHVjdpNnVTcno4NWp2M1o5RWc?oc=5",
+     "published": "12/17 18:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "서열 갈등에 지분 경쟁...통합 대한항공, 과제 산적",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yQktLZGNwZzN6RndiRjBwendacVROUnVxU3Uzc0ZXNGtCd0kwX01fYm4tZE9sNDB6WWJMVTZEWjJJSDV4U3Z6SVB2dWJJMlBObVFFR1NDVXgta0JJakE?oc=5",
+     "published": "12/17 22:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한·페루 정상회담 개최, 방산·조선·핵심광물 협력 확대",
+   "summary": "이재명 대통령과 게이코 후지모리 페루 대통령이 페루 리마에서 정상회담을 열고 전략적 협력을 강화하기로 했다. 조선일보는 양국 정상이 방산, 조선, 핵심 광물 등 경제 안보 전반의 협력을 다지며 잠수함 건조 및 방산 수출을 위한 MOU 등 총 15건의 문서를 채택했다고 보도했다. 경향신문은 양국 정상이 ‘포괄적 전략 동반자 관계 강화를 위한 공동선언문’을 채택해 잠수함 공동 개발·생산과 한국 퇴역 잠수함의 양도 협의를 이어가기로 했다고 상세히 전했다. 또한 13년 만에 FTA 공동위원회를 재가동해 협정 현대화를 추진하기로 합의했다고 덧붙였다. 중앙일보와 연합뉴스는 양국 정상의 회담 개최 및 교역·방산 협력 의지를 담은 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "韓·페루 정상회담 “방산·조선·자원 협력\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/18/6MWALPWVGVFW5LLUAFY5UP34FU/",
+     "published": "12/18 03:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "李 대통령, 페루 대통령궁서 공식환영식…후지모리와 정상회담",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/18/GRTDCNBRGEYGIZLEMYZDEYJYMU/",
+     "published": "12/18 01:04"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령, 페루 공식환영식 참석…곧 후지모리와 정상회담",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44c1FkcUFoUVFvTG4xZktBQUFSV3hGMU1aUWw1MWdaS0xPZXdTYUdXOGQzc1NVQnh2eWFkNk45NkZENmhUM3UzUXJETDFEQnRUMlVlRzJR?oc=5",
+     "published": "12/18 01:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “페루와 잠수함 공동건조 모색”…후지모리 “FTA 현대화 첫발”",
+     "url": "https://www.khan.co.kr/article/202612180334001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 03:34"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"한-페루 FTA 성과 바탕 교역확대…방산 지속협력\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218004000001",
+     "published": "12/18 03:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "韓-페루, 잠수함 공동개발·아연 공급…방산·핵심광물 협력확대",
+     "url": "https://www.yna.co.kr/view/AKR20261218001500001",
+     "published": "12/18 03:32"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BMG5CZ0xIZVN4TFdvZ0d4QlBaNTZ3VTE2UUhzQ1ptdVFWVGhMX1VVZkdNMUJHa0k4elYtc2xoWXpHV1VCVnBEZlo5ZFFiZEdleUlRbXp3ay0zaXdkTXc?oc=5",
+     "published": "12/18 04:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한-페루 정상 공동언론발표...이 시각 페루 [현장영상+]",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bUQyOU9qRElScEQzT0tUcnRHMWUwdUxLTW5fUXZ3cHNhR29JbFZiTmwySFp5bTdKdUJuVE5oVkZGTDl3eWh3RmpjTjlQampUd05fTHR6dC1BTmR2RHc?oc=5",
+     "published": "12/18 03:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "고려대 학생총회, 2년 만에 조희대 대법원장 탄핵 규탄 결의안 가결",
+   "summary": "고려대학교에서 2년 만에 열린 학생총회에서 국회의 대법원장 탄핵소추를 규탄하는 결의안이 압도적으로 통과됐다. 연합뉴스는 18일 새벽 재학생 2,201명이 참석한 가운데 찬성 2,166표, 반대 9표, 기권 26표로 결의안이 가결됐다고 보도했다. 연합뉴스에 따르면 기말고사 기간임에도 학생들이 장시간 대기하며 정족수 2천 명을 넘겨 새벽 1시가 넘어 총회가 열렸고, 현장에서 헌법상 탄핵의 당위와 사법권 독립을 둘러싼 찬반 토론이 치열하게 이어졌다. 조선일보 역시 2,201명의 학생이 참석해 결의안을 가결했으며 후속 대응은 총학 중앙운영위원회가 맡는다고 전했다. 중앙일보와 한겨레는 새벽 총회 개의 및 찬성률 98.4% 가결 사실을 전하는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’",
+     "url": "https://www.chosun.com/national/national_general/2026/12/18/5POZNFPX5JHN3DCN64IYNM6YVI/",
+     "published": "12/18 01:13"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "새벽 1시까지 모인 고대생 2151명…曺탄핵 규탄 학생총회 개의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhcXhSSDMwTmNSaVNqZmJpQVUyVTl0Ni05UFV6M0hMV0czcmpNZU1PTWpGOFpuaXJMeDZjRzRXOHRtSWhBckJVbEdObTF5YzRjd0NSbFFR?oc=5",
+     "published": "12/18 01:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성 98.4%",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zR01NVEdReFlENGNOSWF5cjZjWTF4dGVTc2FhWlFjU2lYWDA5a1F6YmE2dUlwZHZRUFNoN1ktUVZvYVEwajJIVzlMdjJfUEVINHg5aFE4RkVONTZyQmlWdHlhWmJrMUhwVGs1cE9wcVhoQQ?oc=5",
+     "published": "12/18 03:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261218002151004",
+     "published": "12/18 03:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 고려대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+     "url": "https://www.yna.co.kr/view/AKR20261218004600004",
+     "published": "12/18 02:59"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261218002100004",
+     "published": "12/18 01:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54bFpBNzZkN1hqdnA0NTJ2VXN1WTFCWGNNbm52Uk9nbVdUcWpwTk15VGdfWDBwcnliZmk0MDNDbW1QbGk4ZDlpMV9wbnY4WV9Hc3JwZTd0VnctbmRfb1E?oc=5",
+     "published": "12/18 03:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'조희대 탄핵 규탄' 고려대 학생총회 개의 선언",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2N25jT0IxZWdzQmdOUVoxdW5tenRUVEt6UFhRcFBFYmp4TU9CekVpQ0JOOEx1UC1NVmtQSF9MVGJoZjBJcERGSTBjOXBVLTZpOVRIWDhVYVZHOTVwMXc?oc=5",
+     "published": "12/18 02:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "평택 위험물 물류창고 20m 선반 붕괴로 작업자 2명 고립",
+   "summary": "경기 평택시 청북읍 어연리의 한 위험물 보관 창고에서 대형 적재 선반이 무너지는 사고가 났다. 경향신문은 17일 오후 2시 12분경 높이 약 20m 선반이 붕괴해 지게차 운전자 등 노동자 2명이 고립됐다고 보도했다. 매체에 따르면 사고 당시 인근 공장 직원 22명은 자력 대피했으나, 무너진 선반 잔해와 제4류 인화성 위험물 취급에 따른 추가 화재·붕괴 위험 탓에 구조 진입이 지연되고 있다. 또 창고 밖으로 유출된 인화성 물질의 하천 유입을 막기 위해 평택시가 방제둑을 쌓았다. YTN은 평택 물류창고 선반 붕괴로 작업자 2명이 고립돼 7시간째 구조 작업이 진행 중이라는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "평택 위험물 창고서 20m 선반 붕괴…지게차 운전자 등 노동자 2명 고립",
+     "url": "https://www.khan.co.kr/article/202612172050005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/17 20:50"
+    },
+    {
+     "outlet": "YTN",
+     "title": "평택 물류 창고 선반 붕괴...7시간째 구조 작업 중",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6MEdxZ01Md2d3WUFwNlEwZzNwdWt0bTNEb0ZneURkTHBnVlJfSWFrOHd6V3lPNEd2bWYweS14aFFlelBxdlp1MUxQMi02ekhQLWUzR1BRT3FlOHpPRXc?oc=5",
+     "published": "12/17 21:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "평택 위험물 보관 창고서 선반 붕괴...\"작업자 2명 고립\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jMER6QUZvSm1NWUxOT3QzaVc0VzhBWWt6RVhmaFJfWHpRc2dBcDJjcDNfc3ltMVhIS1cyQ05Vc3piYzVuUldpUHpXNVJGOU1JcGh0a1FvcktmVVV0YUE?oc=5",
+     "published": "12/18 02:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "호날두, 경기장 보안요원 외모 비하 논란 확산",
+   "summary": "사우디아라비아 알나스르 소속 축구선수 크리스티아누 호날두가 경기장 보안요원의 외모를 비하했다는 논란에 휩싸였다. 조선일보는 호날두가 보안요원과 웃으며 악수한 뒤 돌아서서 “작고 뚱뚱해”라며 막말을 했다는 의혹이 불거졌다고 보도했다. 또한 피해를 입은 보안요원이 자신이 호날두의 팬이었음을 밝히며 깊은 상처와 실망감을 호소했고, 영상 공개 후 현지 팬들의 비판 여론이 높아졌다고 전했다. 중앙일보 역시 호날두가 하이파이브를 나눈 뒤 뒤돌아 외모를 조롱해 인성 논란이 재점화됐다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'충격' 호날두 인성 왜 이러나! 웃으며 악수→돌아서서 \"작고 뚱뚱해\" 막말 논란...\"난 호날두 팬인데\" 피해자 상처 호소",
+     "url": "https://www.chosun.com/sports/football/2026/12/18/HAYDOOBVMNRDEN3DGFSTINBZGI/",
+     "published": "12/18 04:20"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ロナウド、笑顔で握手後「小さくて太っている」物議",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/18/URDM7J6VLNCOHHVZMONGEWN3TU/",
+     "published": "12/18 04:20"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "호날두 또 인성 논란…하이파이브 해놓고 뒤돌아 “작고 뚱뚱해”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jVFdUNnBTQlB6ZkNyVWhSTzBnZ1VydEEtOHdCMTNGdV9fbVltRXZVY29uMWdMUmVWRTJsVHRMWEhUeEg3WG9ubDItV1JndDJMOXN2YWdB?oc=5",
+     "published": "12/17 19:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미 의회, 트럼프 거부권 무력화하고 엡스타인 파일법 초당적 재의결",
+   "summary": "미국 연방의회가 도널드 트럼프 대통령이 거부권을 행사한 엡스타인 파일 추가 공개법을 상·하원 압도적 찬성으로 다시 통과시켰다. 연합뉴스는 하원이 찬성 415표 대 반대 5표로 법안을 가결한 데 이어 상원도 찬성 98표 대 반대 1표로 재의결해 트럼프 2기 행정부 출범 후 처음으로 대통령 거부권을 무력화했다고 전했다. 트럼프 대통령은 법무부가 피해자 사생활을 침해하지 않는 선에서 이미 문서를 공개했고 본인은 수사 대상이 아니라고 주장했으나 의회의 초당적 재의결을 막지 못했다. 조선일보는 이번 사태를 ‘미스터 거부권’ 트럼프의 굴욕으로 평가하며, 공화당 의원들의 대거 이탈로 트럼프의 당내 장악력 약화와 레임덕 가속화가 현실화했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘미스터 거부권’ 트럼프의 굴욕…美의회, 대통령 거부권 뒤집었다",
+     "url": "https://www.chosun.com/international/international_general/2026/12/18/5B6DXTDGSJEKZL5QM4HIKYUDXI/",
+     "published": "12/18 03:17"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "共和党支配の米下院、415対5でトランプ氏の拒否権覆す",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/18/HAL6WQDUJFDIXFWYCVNUSHENA4/",
+     "published": "12/18 03:17"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'엡스틴파일법' 트럼프 거부권 의회서 무력화…2기서 첫 사례(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261218003851071",
+     "published": "12/18 04:54"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美하원, 엡스틴파일 공개법 재의결…트럼프 거부권 무효화 수순",
+     "url": "https://www.yna.co.kr/view/AKR20261218003800071",
+     "published": "12/18 02:18"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"엡스틴 자료공개법 거부권 무효화돼도 또 거부권\"",
+     "url": "https://www.yna.co.kr/view/AKR20261217190400071",
+     "published": "12/17 22:55"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 하원, 엡스타인 파일 공개법 재의결...트럼프 거부권 무효화 수순",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FNnZTbXk3YTBqcFAzdjNuM3VzVk13RFRmbDFGT2JIeUp4QTU1czJLdVZvUzcwUFpUYVp0QzdIdWNWdVBWcUhGWFFOSzNELTJCXzBTYjhUamhtNGxZYmc?oc=5",
+     "published": "12/18 03:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Lutnick Testifies on Nvidia AI Chip Exports to China",
+   "summary": "According to NBC News and CNN, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding Nvidia chip exports potentially diverted to China. NBC News reported that Lutnick struck a defiant posture, blaming Scott Bessent and Jamieson Greer for delays in key export restrictions. While Senator Warren criticized him as uninformed, Lutnick stated it was unlikely chips went directly to China, driving tech stocks up by $1.5 trillion. He also mentioned that an indictment of Alice Huang was coming \"very soon,\" though charges did not appear imminent. CNN headlined that the hearing offered no smoking gun.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
+     "url": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
+     "published": "Dec 17, 12:34 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street reassured",
+     "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190",
+     "published": "Dec 17, 3:09 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+     "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+     "published": "Dec 17, 1:50 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Lutnick says Alice Huang indictment coming ‘very soon’ but charges do not appear imminent",
+     "url": "https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186",
+     "published": "Dec 17, 12:22 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
+     "published": "Dec 17, 1:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Commerce Secretary Howard Lutnick says his department will ‘ultimately’ indict Alice Huang",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEV5NHoycmx3WjhxeGxwT3g0RC04aG5EbGNkZUdCMDhaTmFhMjYwMHBYLVA5bVN4UUlmTkZUX2NuUWsxcW41RHdMUXhQVmN5OVliYUJiQnV0eDNXZUZyczNKQVhDNFY3NW5FLVpoU2pyaUVMd0NhdVBjdUM5RXlzaw?oc=5",
+     "published": "Dec 17, 9:54 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nvidia’s stock plunge: How the Jensen Huang scandal unfolded",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHNVZGNEZ09QNkdXTnhhM0hWRmlpUWFSNEJVWmZzejU0bzNpVW1JV3ZpV0lCNGRjTHUtQlBuYTVROTlEVXE4LU9hXzI0YXRhOXJhbXdLN1VXSUtOelBSNGRpcnJoZ2RzX25Xc1NYcnVZc2RJSlNqRVdmTktkaS1NNHBld0JaSTZmYXozclI3dTFHRHA2X2tES3EzQUU?oc=5",
+     "published": "Dec 17, 4:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Lutnick testimony updates: Lutnick deflects blame in hearing on Nvidia chips",
+     "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567",
+     "published": "Dec 17, 2:16 PM ET"
+    }
+   ],
+   "title_ko": "러트닉 상무장관, 엔비디아 AI 칩 대중국 수출 관련 의회 증언",
+   "summary_ko": "NBC 뉴스와 CNN 보도에 따르면, 하워드 러트닉 미 상무장관은 중국으로 유출되었을 가능성이 있는 엔비디아 인공지능 칩 수출 사안과 관련해 상원 은행위원회에 출석해 증언했습니다. NBC 뉴스는 러트닉 장관이 당당한 태도로 맞서며 핵심 수출 규제 지연의 책임을 스콧 베센트와 제이미슨 그리어에게 돌렸다고 보도했습니다. 워런 상원의원은 그를 강하게 비판했으나, 러트닉 장관이 칩이 중국으로 직접 넘어갔을 가능성이 낮다고 밝히면서 기술주 가치는 1조 5천억 달러 상승했습니다. 그는 또한 앨리스 황의 기소가 \"매우 곧\" 이뤄질 것으로 본다고 말했으나 즉각 기소될 조짐은 보이지 않았습니다. CNN은 이번 청문회에서 결정적 증거가 나오지 않았다는 제목을 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "EU Fines TikTok Record $2 Billion Over Addictive Design",
+   "summary": "This event was identified only by a headline from CNN. According to the article headline, European regulators have hit social media platform TikTok with a historic $2 billion fine concerning the app's addictive design features.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Europe slaps TikTok with record $2 billion fine over addictive design",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
+     "published": "Dec 17, 6:36 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "EU, 중독성 설계 이유로 틱톡에 20억 달러 역대급 과징금 부과",
+   "summary_ko": "이 이슈는 CNN의 기사 제목을 통해서만 확인된 내용입니다. 해당 보도 제목에 따르면, 유럽 규제 당국은 소셜미디어 틱톡의 중독성 있는 앱 설계와 관련하여 20억 달러에 달하는 역대 최대 규모의 과징금을 부과했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Denies Policy Shift on Chips After Trump-Xi Talks",
+   "summary": "According to NBC News, an American official stated that the United States has made no changes to its stance regarding Taiwan or chip exports heading to China. The clarification downplayed any policy alterations following China's public characterization of a private dinner between President Donald Trump and Chinese leader Xi Jinping held in Florida after the G20 summit.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
+     "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+     "published": "Dec 17, 8:03 AM ET"
+    }
+   ],
+   "title_ko": "미국, 트럼프-시진핑 만찬 후 반도체·대만 정책 변화설 일축",
+   "summary_ko": "NBC 뉴스에 따르면, 한 미국 관리는 G20 정상회의 이후 미국 플로리다에서 열린 도널드 트럼프 대통령과 시진핑 중국 국가주석 간의 비공개 만찬에 대한 중국 측 설명에 대해 대만이나 대중국 반도체 수출 관련 미국 정책의 변화는 전혀 없다고 밝히며 정책 변화설을 일축했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Overrides Trump Veto on Epstein Files Bill",
+   "summary": "According to NBC News and CNN, lawmakers delivered a bipartisan rebuke to President Donald Trump by overturning his veto of the Epstein Files Transparency Act II. NBC News reported that the House cleared the measure by a decisive 415-5 vote, and both chambers met the required two-thirds threshold to enact the disclosure law despite broad presidential opposition. CNN highlighted the vote breakdown across the House, characterized Congress's override vote as a major act of defiance against Trump, and noted House Minority Leader Hakeem Jeffries declaring \"checkmate\" following the outcome.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "House votes to override Trump’s veto on Epstein files bill",
+     "url": "https://www.nbcnews.com/video/house-votes-to-override-trump-s-veto-on-epstein-files-bill-275448389649",
+     "published": "Dec 17, 11:03 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+     "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+     "published": "Dec 17, 10:48 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How each member of the House voted on overriding Trump’s Epstein files veto",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWdyLXhLcjExTFpSUHVrbVZpa2ZmSWlHSjZYamRhYzVQR2FiSmhvdlFCZ0Z5bnJ6X09TVlVkS0Q1REdjWlRxcnFIcUUtTnZqaGRPRWxHdF95RkxBcFFlRjlqZFY0akpyUnBpQ1I5YnpmOURqY1V5dXJhdGZ0OFRJN1NKanlETWU1MzVz?oc=5",
+     "published": "Dec 17, 11:37 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DTnhnTlNTZG5uc0cxNEhxb282SDBVMnEtU0c1UVNIemxaaXc0cWtVaFlmTUoxQWdFS05melU3dTdLZVJCS08weDgxdE5Xa1hzZEZ5RUwzcjVqckhRdnp6cW1BQjkxRm5ud2hEQ3hOQVNCcHlvc2N6SUFwcE8?oc=5",
+     "published": "Dec 17, 10:47 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jeffries tells Trump ‘checkmate’ over Epstein veto",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlJFS1RaTlVKczdVSDdSWjNESXFJa3RNYzZGM1Q5anRGNlMtVi1GNHFPUW1fZ1hmYUlNc2w2aGRoeDgyZnZyaHJ3ZU02Nzh1X0tPU3FNLUtaaDJGeFdsTVZsSWh6WXlremxfaUV3OWRfN1NkTWVJUDFjLXQzWG5TdDRjRGRsRHI2OHNiTmpOZG9sYzl2bG1hM3Z3?oc=5",
+     "published": "Dec 17, 9:52 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZGQxX255M20wU2dRa1gxdlpCZ3ptNmdrcHZmd2dwTEFubm55QXdpanV6bHNzeVZtSjNTZTgxdzRZRGQ1clc1QnowcDU0R3dSdHk1VXVKeUhVYk1YWXpOTEFxcVdlU2FVeGZsSDJTajZicnZNTTE0RU10TEZKU0pSWkxTY3RMcHFZU3JCSzlyTUZJdHZENGN3ZFlDd1BBQVN4a0JmQVdOUUJYMk9OSzh1U1RRQlp3Y2p3Vm93VjlPaV9EUQ?oc=5",
+     "published": "Dec 17, 2:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Nancy Mace delivers fiery rebuke of Trump’s Epstein veto",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaG9qSERrQ19CVHNSeHdhTVV4cHFRdFJFQmluMndRVDNKUkFHT2NLVGZHdkMxUHY1d0dPVDdzd0JGZjlLMGNQRUlZZkI1eG1iRWNRRVdyYmt3MF9Qd3BZQ043V012WVJRQmFxUnNzanZQUHZNclVZUXZRUms2WFRqOGJabWZWLWNrVlUwRDBUVQ?oc=5",
+     "published": "Dec 17, 11:29 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Senate overwhelmingly votes to override Trump’s Epstein veto",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2lZc0NseF8wRjRMOTZuT2ZiVkhmVGVIT05pSDZsQ0w5bXBCZWVTWVpTNW80TTk5d0xCTFpwZkJXb1E3LURmTGZwSUtXdFA3YzZnMXF0VHRYU001TVcwMi1QT1Q0bU1DTXYwWEhFMGVFMWhZUmJUQ0VRWE1kTm5Pb2RFWDIySjZJQ3d5eHVpaUhsRTNXMlBHLXdiaDB0QQ?oc=5",
+     "published": "Dec 17, 2:17 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 의회, 트럼프 대통령의 엡스타인 파일 법안 거부권 무효화",
+   "summary_ko": "NBC 뉴스와 CNN 보도에 따르면, 미 의회는 도널드 트럼프 대통령이 거부권을 행사한 엡스타인 파일 투명성 2차 법안을 초당적으로 무력화했습니다. NBC 뉴스는 하원이 415대 5라는 압도적 표차로 통과시켰으며, 양원 모두 대통령의 반대에도 불구하고 법안을 확정하는 데 필요한 3분의 2 의결 정족수를 넘겼다고 보도했습니다. CNN은 하원 의원별 투표 내역과 함께 이번 의회의 표결을 대통령에 맞선 중대한 도전 행위로 규정하며, 하킴 제프리스 원내대표가 트럼프를 향해 \"체크메이트\"를 외쳤다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Administration Extends ACA Health Enrollment",
+   "summary": "This story was identified only by a headline reported by CNN. According to the news headline, the Trump administration prolonged the enrollment window for Obamacare coverage following public complaints about newly introduced identity verification requirements.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump administration extends Obamacare enrollment after complaints about new ID requirements",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HeEptYzhoY3VpWTBpZ2JVN3VyVlVGczRyMGlIOW1iMHlqOURJMDJYem5mZFpwamxEN0VFREw4c0UtS2hjd19zamZPckxyU3pNNnRpbkozQng3UXAyUFB4OW9aRzJyRnBtc3U3ZkpvU0p2OU9nZ0lFVA?oc=5",
+     "published": "Dec 17, 1:34 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프 행정부, 신분 확인 불만 제기 후 오바마케어 등록 기간 연장",
+   "summary_ko": "이 이슈는 CNN이 보도한 기사 제목을 통해서만 확인된 내용입니다. 해당 제목에 따르면, 트럼프 행정부는 새로 도입된 신원 확인 요건에 대한 불만이 제기된 이후 오바마케어(건강보험개혁법)의 등록 기간을 연장하기로 결정했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Widow Charged in 1970 Cold Case Headless Body Murder",
+   "summary": "This event was identified only by headlines published by CNN. According to the reporting titles, an 86-year-old widow has been charged with murder in connection with a decades-long cold case that began when her husband's decapitated body was discovered beside a rural road in 1970.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Man’s headless body found on rural road in 1970 posed a mystery for decades. Now his 86-year-old widow faces a murder charge",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fZGtScjBXTUp0bHZ1S3dzaDFjVU1Hem1idDZaVkQ4bVBLTEFYd3RkTzBtNG9Id1NFU0FxQ0lFRGNrNGcwOHNvX3gxbWYxaFdOcUtIMWFkcTdJOExwNUNrblJ6UQ?oc=5",
+     "published": "Dec 17, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Man’s headless body found on rural road in 1970 posed a mystery for decades. Now his 86-year-old widow faces a murder charge",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNGNpQ0Y0enFLNDA3RHNLT2RiZl9xd2ZXc1NwTl9Uckxid2lDX19HUTZCS1lIZjBfU2ZVRzV4aHJ1ZWNzTlhtQnNQVV9DQUR0azF0Yi1jeXhTb0R2VnIxMFBXLVFfQ0k4Y1ljd0FnWFdhaUN1OUhBRGgzS2trS0hMcEVkTnZSMy05TV85SVFuQS1tZGx0TUNQajlOY2RHRk8tNFQxSERYY0Q3SnZsZnVpTmFrYkRoaXpMbnk2NXZBSTJHaVp6TDRlaHBfd2FTNHZ2eTZtTFpUY29XUlpoSmZJZDIxVXFCOHFT?oc=5",
+     "published": "Dec 17, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "1970년 목 없는 시신 미제 사건, 86세 미망인 살인 혐의 기소",
+   "summary_ko": "이 이슈는 CNN에서 게재한 기사 제목을 통해서만 확인된 내용입니다. 해당 보도 제목에 따르면, 1970년 시골길에서 한 남성의 목 없는 시신이 발견되며 수십 년간 미제로 남아 있던 의문의 살인 사건과 관련해 피해자의 86세 미망인이 살인 혐의로 기소되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Texas Tech QB Files Lawsuit Over Playoff Eligibility",
+   "summary": "According to ABC News and CNN, Texas Tech quarterback Thomas Castellanos filed a lawsuit in Lubbock seeking a court order to reinstate his eligibility ahead of a playoff clash with Miami. ABC News reported that the suit claims the NCAA's transfer regulations constitute an unreasonable restraint of trade, seeking $1 million in damages alongside legal protection preventing forfeiture penalties against Texas Tech. CNN similarly reported on Castellanos's legal action to regain eligibility before the postseason game under the threat of a potential game forfeit.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Texas Tech QB files lawsuit to restore eligibility before playoff amid forfeit warning",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HYmJCRDVPV25zc1dhTVZnbkFDRDFHNkI2YnFtTlhFQl8wQTNsdXpGdm9sc3AxSUs3dDd2dG9vUUVOQ2cwRnVkRG5RZmZlMjhaWklXVkk4Szk5RnRVMXZOeTlEdWNjQTQ1NXExZllPMA?oc=5",
+     "published": "Dec 17, 1:57 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Texas Tech QB Castellanos files lawsuit asking court to restore eligibility",
+     "url": "https://abcnews.com/Sports/wireStory/texas-tech-qb-castellanos-files-lawsuit-court-restore-139014078",
+     "published": "Dec 17, 3:31 PM ET"
+    }
+   ],
+   "title_ko": "텍사스 테크 쿼터백, 플레이오프 출전 자격 회복 요구 소송 제기",
+   "summary_ko": "ABC 뉴스와 CNN 보도에 따르면, 텍사스 테크의 쿼터백 토마스 카스텔라노스는 마이애미와의 플레이오프 경기를 앞두고 자신의 출전 자격을 회복해 줄 것을 요구하는 소송을 러벅 법원에 제기했습니다. ABC 뉴스는 해당 소송이 NCAA의 현행 자격 규정을 거래 제한으로 규정하며 100만 달러의 손해배상과 텍사스 테크의 몰수패 방지를 요구하고 있다고 전했습니다. CNN 역시 몰수패 경고 속에 플레이오프 전 자격을 회복하기 위한 쿼터백의 소송 제기 사실을 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "UK Plans to Abolish House of Lords for Elected Senate",
+   "summary": "According to NBC News and CNN, British Prime Minister Andy Burnham announced plans to eliminate the 700-year-old unelected House of Lords. NBC News reported that the proposal envisions replacing the chamber by 2030 as part of Burnham's broader ten-year national plan, a move that prompted an unusual intervention from King Charles. CNN covered the government's formal intention to replace the historic aristocratic upper house with a modern elected senate, noting similarly that King Charles raised questions regarding the initiative.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Britain’s leader lays out plan to abolish House of Lords, sparking a rare King Charles intervention",
+     "url": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+     "published": "Dec 17, 7:59 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0MxdFZtUUdVOW02SDdScUFHa0lUT3N0RHhZN2dmNUlLRVZtbjVocG5uM0UxejdfQ2E4UjZ2bTJsN0dxMDZUWENvMGxoZnNTQ05ZQjFlNVhhM1VxY2Y1VXpHbEhaV0ZQelpvYmdzWURzaEQ5a0tnTlB1MWwyS2d2bFB3TQ?oc=5",
+     "published": "Dec 17, 7:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Britain announces plans to replace House of Lords with an elected senate, prime minister says",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlBpWkdOY0hvUUpIUlNDZ0hURFdmdVVwcHZjazhCeEhyUThRWnZwZ29oekd0ZlZKWDczNU9BSEttWkpSRXl6T3hMeS14NUNYTF9pWFhkTDRBR0RtMEZ0ejN1elVzQ2x0Nkpyd1g1ZEY1RU1nQVZJWm1VcU00bURqTnJR?oc=5",
+     "published": "Dec 17, 7:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Britain’s prime minister unveils plan to replace 700-year-old House of Lords with elected senate",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXBmVTBJVlNxUFhmVTNMbHNCcDBha2daa2hNZHB2bE0tUG5NVmY4SGxjMTVRUlAwa21DdUdvdlBqOV9qdzZxLTVXVUppRkEzOVlsZUNqS25fX1QxWVY2OWZVM09aZmYwb0FtQ3N5WGNSX2c2VmNWSERfZkQ3b1FpTFk0NlN1dTFT?oc=5",
+     "published": "Dec 17, 7:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOU1IOFJKamVHSG5VU2Qwd0ZwVDBKNVFsSllMZTkxT2ZTTllacjY5U1MtNmNCMFFLcS1UZW9TOWp6WXhCdDJBWmo2RFNmQTAxdXVLbUMxWTJhLWJsbFNJSk5RaTRUZlQ4aW5nS0ZzaWdSNHk2SGFYMGJjS2ZKbG1GQ24yR1RESTBTUUNJMXBUUlY0NE5CNlNEMFRCRnFQaXlLRXptY3ZCTk8tOHR6c1dMMzNpRHM4OTVJWEkxWlMxWjBoUDZ5THR2bFY0c1JWVEZZN0NtNGF6NkxZMkF3XzQzdjNIaS1GakhybjlpbWVrVGVYREUySGVjaVh3eDFkZDA?oc=5",
+     "published": "Dec 17, 9:28 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Britain to replace House of Lords with an elected senate, prime minister says",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVTZZMXpaSlpmelB1aGN6RVpUMVgxSEZjdDBvTzVOT2FwbU1CYW52LVh6bTRQX013clFNWEI5dkE4U0JfN184NWFDZXNmMm5uZ2s4RDA2LVg4NVB5czh5bFRhOG1HNmhISjdhNTU1R2NvZzR1eEtTOW8xdThtSkdXTlJYZDdxOGdMT1VSZWN1ZjdtallFUnZ1OGhDWERJMWJtQVZpWlNsM1pwdFlDMG9raGpXVnZDd2g4WnY0NGVHU204cXc1UmotMFE5VHJYQWRKOVpKN0VwNFR0a21NQkhUeDREZ0lDSW01RmUxNXdDQ0pWV0pmYzZvNg?oc=5",
+     "published": "Dec 17, 7:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "영국, 상원 폐지하고 선출직 상원으로 개편 계획 발표",
+   "summary_ko": "NBC 뉴스와 CNN 보도에 따르면, 앤디 번햄 영국 총리는 700년 역사의 비선출직 귀족원(상원)을 폐지하겠다는 계획을 발표했습니다. NBC 뉴스는 번햄 총리가 제시한 국가 10개년 비전의 일환으로 2030년까지 상원을 대체하려는 방안이며, 이에 대해 찰스 3세 국왕의 이례적인 개입이 촉발되었다고 전했습니다. CNN 또한 정부가 유서 깊은 상원을 선출직 상원으로 개편하려 하고 있으며 국왕 찰스 3세가 의문을 표명했다는 내용을 집중 보도했습니다."
+  }
+ ]
+}
