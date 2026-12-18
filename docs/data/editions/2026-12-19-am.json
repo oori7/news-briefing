@@ -1,0 +1,500 @@
+{
+ "id": "2026-12-19-am",
+ "date": "2026-12-19",
+ "slot": "am",
+ "collected_at": "2026-12-19 05:33 KST",
+ "window": "12/18 17:51 ~ 12/19 05:33 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 세종 이전 논란과 내부 반발",
+   "summary": "조선일보는 미국을 순방 중인 이재명 대통령이 공공기관 지방 이전을 국가적 과제로 강조하며 한국은행 측에 협조를 당부했다고 전했다. 경향신문은 2차 공공기관 지방이전 계획에 한은 본점 포함 가능성이 제기되자 신현송 총재에 이어 간부진 성명 발표와 노조의 총파업 거론 등 집단 반발이 이어지고 있다고 전했다. 아울러 일극 체제 완화를 위한 마중물이 될 수 있으므로 한은은 무조건적인 고집 대신 대안을 고민하고 정부 역시 공론의 장을 마련해야 한다고 짚었다. 연합뉴스는 한국씨티은행 보고서를 인용해 한은과 주요 금융 공공기관의 이전이 서울의 금융기관 집적 효과를 약화시켜 국제금융허브 경쟁력에 부정적 영향을 줄 수 있다는 우려를 전했다. YTN은 지방 이전을 둘러싼 한은과 정부의 충돌을 제목으로 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李, 한은 세종 이전 반발에 “누구도 지방 이전 원치 않아...협조해야”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/19/U7TKK3LCLRCHNP7GLB4KHLQ32A/",
+     "published": "12/19 05:28"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[사설]한은의 지방 이전 집단 반발, 국가 균형발전 고민도 필요하다",
+     "url": "https://www.khan.co.kr/article/202612181800011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 18:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218176200002",
+     "published": "12/18 22:10"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"오늘 강행되면 내일은 금리\"...한은·정부, 지방이전 충돌",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44dGF6M3o1N0ZEWmNDS1hiRDdpMjZhN2lwUHF1N3A5Nk96RC1UQTcwc3RiX2F0VURzVDltY005OExoendEMk5RTWY1cHpjVGVLRjZJNWZnX1lFcGVsREc5T1k4U1lVV2xQOXFnb09nOHdTYXdkanc?oc=5",
+     "published": "12/18 22:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한미 통상교섭본부장 디지털 비관세 장벽 논의",
+   "summary": "조선일보는 박정성 통상교섭본부장이 방미해 디지털 규제 등 양국의 비관세 장벽 문제를 집중 논의하고 무역법 301조 대응 및 자동차 우회 수출 의혹 해소에 주력할 방침이라고 전했다. 연합뉴스는 박 본부장이 제이미슨 그리어 미국 무역대표부(USTR) 대표와 만나 조인트 팩트시트에 담긴 비관세 합의 이행을 집중 협의할 계획임을 밝혔다고 전했다. 박 본부장은 미국 의회 관계자들을 만나 디지털 규제 집행 과정의 오해를 풀고 한미 협력의 중요성을 설명할 예정이다. 또한 미측이 제기한 자동차 업계의 '중국산 부품을 우회 사용해 원산지를 세탁하고 있다'는 지적에 대해 시장 질서 유지 차원에서 집중 관리하고 있음을 강조하고 추가 우려를 들을 계획이라고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "韓国通商交渉本部長が訪米、デジタル規制など非関税障壁を集中協議",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/19/CHNB6NG66RDGXK2LDMZTDUS4XY/",
+     "published": "12/19 01:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "통상본부장 방미… “디지털 등 비관세 장벽 집중 논의”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/19/MMYTIZRQGZSWKODCMNRTQMLGGE/",
+     "published": "12/19 01:51"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "방미 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261219000951071",
+     "published": "12/19 02:17"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "방미 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219000900071",
+     "published": "12/19 01:26"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "엔비디아 AI 클라우드 고객 심사 및 수출통제 강화",
+   "summary": "연합뉴스는 미국 엔비디아가 인공지능 자원을 임대하는 네오클라우드 업체들에 미국의 수출통제 규정 준수 책임을 대폭 강화했다고 전했다. 네오클라우드 업체들은 직거래 고객사뿐 아니라 이들을 거치는 하위 고객사까지 심사하고 위반 의심 사례를 보고해야 하며, 이로 인해 엔비디아 반도체 출하가 지연될 것으로 전망됐다. 한국경제는 투자 수요 감소로 네오클라우드 업체 엔스케일이 446억 달러 규모의 프로젝트를 잠정 중단하는 등 AI 생태계의 약한 고리가 됐다고 전했다. YTN은 엔비디아가 하위 고객 심사까지 요구하며 수출통제를 강화하고 있다는 기사 제목을 확인했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "'자금난' 네오클라우드, AI 생태계 약한 고리 됐다",
+     "url": "https://www.hankyung.com/article/2026121895541",
+     "published": "12/18 17:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261219001500072",
+     "published": "12/19 02:03"
+    },
+    {
+     "outlet": "YTN",
+     "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구...수출통제 강화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Zc3lMYkFNaHNMaXRwdjkwRnBvbVRvN3dMeFFVVFhoeG5Xc3haRElRbUlia1VNTTdHcjg3ZkU1X0szTVItMmdRWGh2SFktVU9MUHlweXRzREhYOVJ4eWc?oc=5",
+     "published": "12/19 02:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "마러라고 한미 정상회담 개최",
+   "summary": "조선일보는 이재명 대통령이 도널드 트럼프 대통령과 정상회담을 위해 미국 마이애미 마러라고를 방문했다고 전했다. 조선일보는 백악관이 회담을 앞두고 한국의 3,500억 달러 대미 투자 유치 성과를 공식 발표했으며, 이번 회담에서는 조인트 팩트시트 이행과 함께 원자력 추진 잠수함 도입 및 우라늄 농축 권한 확보가 핵심 과제로 다뤄진다고 보도했다. 한편 청와대는 양국 정상 간 골프 회동 계획은 없다고 공식 확인했다. 중앙일보와 한국경제는 한미 정상의 골프 회동 일정이 없다는 점을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "백악관, 회담 직전 투자 유치 성과 부각… “李대통령 만나 계속 성과 창출”",
+     "url": "https://www.chosun.com/international/us/2026/12/19/YE7I2UUNUVBXBJA65HFZOJZIIY/",
+     "published": "12/19 04:59"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "다시 마이애미 돌아온 李대통령... 靑 “트럼프와 골프회동, 계획 없다”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/18/KNPDQPYUUBC7FMBXVSW2MDK2DE/",
+     "published": "12/18 22:10"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한미 정상회담... 대미투자 상응하는 원잠·우라늄 농축 진전이 관건",
+     "url": "https://www.chosun.com/politics/blue_house/2026/12/19/YJPRUAAACFHUBA65UELHIHB254/",
+     "published": "12/19 00:39"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "靑 “한미 정상 골프 회동…계획된 일정 없다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lRDZNdnN1X2IwVEFCTjVabm5ZcEJROVRVbHRudFY2Wk13elBFYWZHcDg0TFNaR2FoUF9kbVpRclNnOFNXYTU4Skx5eGNwRHl2SDZXQm5B?oc=5",
+     "published": "12/18 20:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"한미 정상, 골프 일정 없어\"…이재명·트럼프, 라운딩 가능성은?",
+     "url": "https://www.hankyung.com/article/2026121897457",
+     "published": "12/18 20:51"
+    },
+    {
+     "outlet": "YTN",
+     "title": "오늘 네 번째 한미 정상회담...안보·조선 협력 의제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LS0VWZnVjaDRtXzJzaDJyUlhxWlgzejctRWF2RFlCT20tcVZkN0RsRVFfZm15Vm1abUx0MWlENk5uWENNSFBxcGZrbHZMUmo4azFZTFRZQWpFR1dSbkRDc3N3aWZsVl91R2FPZl85OA?oc=5",
+     "published": "12/19 00:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "잠시 뒤 네 번째 한미 정상회담...안보·조선 협력 의제",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uYzVzRjdxalBFN2MtRTMza2hsTGJkNVpULVpCWm0wQ0NMN1ZQRXBWUzIwdktCWWE3endtaWdZcmxnR3lwUUF6aU8zZkY5TUhqbVl4WVNJSWhuS3lKSUE?oc=5",
+     "published": "12/19 05:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 미국 마이애미 재방문...내일 한미정상회담",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RmpQWXdLanhmbjcyUFF1azNSODh0Y3VKMjFjSzBLVDZIcjRhYnlBYXJ5YzBPVnhKbUJHWlVGN0FOS2tISU1kNlE2VGtIcC1Sb1pGbWtkYzhJNV9Lbmc?oc=5",
+     "published": "12/18 18:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대학가·법조계 '조희대 탄핵' 반발 확산",
+   "summary": "조선일보는 고려대학교 중앙광장에서 2,151명의 학생이 모여 9시간에 걸친 총회 끝에 조희대 대법원장 탄핵소추 규탄 결의안을 가결했다고 전했다. 한겨레는 고려대 비대위원장이 극우 세력이 학생들의 뜻을 활용하는 데 불쾌감을 표했다고 단독 보도하는 한편, 대학생들의 반대 뜻과 공동행동 가능성을 다뤘다. 아울러 서울 법원 두 곳의 판사회의에서 탄핵 유감 입장이 나왔으며, 서울대에서도 탄핵 규탄 학생총회 소집 인원 기준이 충족돼 개최가 임박했다고 전했다. 한국경제도 서울남부지법 판사들이 깊은 유감을 표명하고 서울북부지법이 판사회의를 여는 등 사법부 내 반발을 언급했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "published": "12/19 00:39"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 고려대 비대위원장 “극우가 학생들 뜻 활용, 불쾌하다”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WOFFMTlFWWWpXWEhTdFlobWtNeHZEQnJwMVowaEFCUWEydkxqWVpmQWpWTzNZYWxwdWNTQ1djUmhRZnkzNGFldGJhWmJiWnNjRk0zRmxXM1RKR3c2ZEo4d2ljeGhHV3FlYlBYSTBwc0pfUQ?oc=5",
+     "published": "12/18 22:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵 반대’ 뜻 모으는 대학생들…공동행동 이어지나",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5panZ5VVVlNEhXcVhwSVlNVkVKVDltWmJXTmY2aFJpZnZiam9kQ3ozNHZ1azluVXBPdXg2SXl1SmJSTTYtekZHVEI4VDRFYkk3c2cxTURlbmFscmppNzdWRHhpeEZDYU5tUTNmOU9QZS1BZw?oc=5",
+     "published": "12/18 21:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울 법원 2곳 판사회의…“조희대 탄핵 유감” 입장 잇달아 내놔",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qU2JqUGNpdlRpbnVEWWRDRk9IVGIzUmZ4dnBpMDNxd3FVejBNQWZXMmdfWHdJODRVdG1CVGc0bkg1b3IwSW53dW5SNVZMdnMwTjAwcllJR2cxenRJTl9GaENlREpOUUZhbndReWhMLThuZw?oc=5",
+     "published": "12/18 18:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5",
+     "published": "12/18 21:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
+     "url": "https://www.khan.co.kr/article/202612182117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 21:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]서울북부지법 판사들 “특정 재판 계기의 대법원장 탄핵소추 깊은 유감”",
+     "url": "https://www.khan.co.kr/article/202612181813011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 18:13"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다",
+     "url": "https://www.yna.co.kr/view/AKR20261219001100004",
+     "published": "12/19 01:15"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울 지하철 2호선 신호장애로 운행 지연",
+   "summary": "경향신문과 한국경제는 18일 오후 6시 15분경 서울 지하철 2호선 신대방역에서 합정역 구간에서 신호설비 오류가 발생해 퇴근길 열차 운행이 22분간 중단되었다가 복구 완료됐다고 전했다. 경향신문은 이번 사고가 관제시스템의 현장정보전송장치 이상으로 인해 일어났다고 서울교통공사를 인용해 설명했다. YTN은 신대방역부터 합정역 사이 신호 오류로 지하철 2호선 열차가 지연 운행되었다는 속보를 제목으로 확인했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "퇴근길 서울지하철 2호선 신호장애로 22분간 멈춰···복구 완료",
+     "url": "https://www.khan.co.kr/article/202612181917001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 19:17"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 2호선 신대방∼합정역 신호장애로 22분간 운행 멈춰…복구완료",
+     "url": "https://www.hankyung.com/article/2026121896717",
+     "published": "12/18 18:54"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 서울 지하철 2호선 지연 운행...신대방~합정역 신호 오류",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNNk9qdnFoQmtfYnByVWhscUV3X1daREpHc20yOERJWkNoS0xjT3dqSmtGR296UFZ1WFhtaDVJS3V6RjYzNDRhQ0hSU3RGMndFSjQ0Rkg5ZDBYaE1JRWZCbUF4dGtLVGJSTGh1RnBQaw?oc=5",
+     "published": "12/18 18:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 서울 지하철 2호선 지연 운행...신대방~합정역 신호 오류",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaQkk0TElscWxacW1aVVRWLVM5TzFEbmYwTUVLQUd6anEwX2N5amI2V3VHWnpwem81X1dYSHNTanEwNTBlSU54U0hMaS1QeUJqRTFXUWhIV3NIV2xvNmpWQkI3N0kyMkE5UmRrS0cxZFdQOVBGQWc?oc=5",
+     "published": "12/18 18:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "피아니스트 조성진, 독일 공항서 인종차별 피해 고백",
+   "summary": "경향신문은 피아니스트 조성진이 독일 일간지 쥐트도이체차이퉁과의 인터뷰에서 독일 공항 보안요원에게 짐 수색과 검문을 자주 당하는 등 인종차별을 겪었다고 털어놓은 내용을 보도했다. 조성진은 보안요원에게 아시아인을 수색하는 것인지 묻자 “제지당하고 싶지 않으면 집에 머무르는 게 나을 것”이라는 폭언을 들었다고 전했다. 또한 언젠가 기술만 뛰어나다는 아시아계 연주자에 대한 편견을 없애고 싶다는 포부를 밝혔다. 중앙일보와 한겨레는 조성진이 공항 검문 과정에서 차별을 당했다고 전하는 기사 제목을 확인했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“검문 싫으면 집에 있어”…조성진, 독일 공항서 당한 인종차별",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FdHctQjVlRm1XTlZyUjZWVDB3ZkN0ZWI4Y183WmxhbU1lLU9PLTJrNlA4bnlLV0FWYlhyLVd1NnlUY0Jyazl1VlhQLXItcTEzMnZBNS13?oc=5",
+     "published": "12/18 18:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“검문 싫으면 집에 있어”…피아니스트 조성진이 독일서 겪은 인종차별",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnh6QWVfc0Zpd2J4NEM4SGtPaHB6SXc0QXdFSlRpeE1ZaEh1NEtpY1BsTTJnZEl0Vkktc2FPTlpuQ2h2OFV1RUFyMExncXpUZ0k5TFctQ0JZd0swVHc5bk13aU9TeHhDS2o0OFpUQVA1RW0zS2ppZ09teTNQZ0FNVjBB?oc=5",
+     "published": "12/18 22:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "피아니스트 조성진, 인종차별 경험 고백···“독일 공항, 짐 수색 싫으면 집에 있으라더라”",
+     "url": "https://www.khan.co.kr/article/202612181942001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 19:42"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "일본 홋카이도 동쪽 해상서 규모 7.2 강진",
+   "summary": "연합뉴스는 18일 오후 9시 55분경 일본 홋카이도 아사히카와시 동쪽 372km 해역(북위 43.70도, 동경 147.00도)의 깊이 40km 지점에서 규모 7.2의 지진이 발생했다고 기상청을 인용해 보도했다. 중앙일보는 홋카이도 동쪽 해상에서 발생한 이번 지진으로 최대 진도 5강이 관측됐다고 제목으로 전했다. 한국경제와 YTN 또한 홋카이도 인근 해역에서 규모 7.2의 강진이 발생했다는 사실을 제목으로 확인했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "日 홋카이도 동쪽 해상서 규모 7.2 지진…최대 진도 5강",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lY1JSLXVSMk5oVG0zcUVJQ01wd0VCd21XR2FvNkJCY0NiRWdGWE14SXRudWdOajN3OXUwMGd4TmlYSTZ2NWktMkE2bTJzdE9zWF9LdVFR?oc=5",
+     "published": "12/18 22:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+     "url": "https://www.hankyung.com/article/2026121897947",
+     "published": "12/18 22:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.yna.co.kr/view/AKR20261218176900530",
+     "published": "12/18 22:05"
+    },
+    {
+     "outlet": "YTN",
+     "title": "일본 홋카이도 동쪽 바다서 규모 7.2 강진 발생",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UTHVhTFBFdWtVY0dIVGlXTlE2cVdaNjVUR0hqM2xpSC1xeTRjazBmaXFZaV92eUFFRFQwSnNHQ3lTRWxSN1A0R25uVW9TUFVzWkJVY0ZreDU3X0pXZ3c?oc=5",
+     "published": "12/18 22:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Nvidia Supply Chain Controversy and Key Figures Under Scrutiny",
+   "summary": "CNN covered an unfolding controversy involving Nvidia through two reports focused on key implicated figures and revelations from internal documents. The headlines highlight months of unanswered questions regarding the company's meteoric rise and its secretive supply chain. However, because only the article titles have been confirmed without any accompanying body text, specific factual details regarding the individuals, documentation, or exact allegations are unavailable.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Who are the key figures implicated in the Nvidia scandal?",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+     "published": "Dec 18, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1gxLVI4cUxfRkR1SVhRdGNJT0tCTjViN3kzdkUydGNmSUx0UWlVUTFpeklWazZqQTNGaEJ6NjBBTkF6RXJ5ZS1XSk9OR2R0N3Z2bXkycjBCaVYwZWwzUlpUaENGYm5CdGlsQ0VmMlh0WGVuQ1VidWQwU3Nabk1RN1R0OFFuVGM?oc=5",
+     "published": "Dec 18, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엔비디아 공급망 논란 및 핵심 연루 인물 주목",
+   "summary_ko": "CNN은 연루된 핵심 인물들과 내부 문건의 폭로 내용에 초점을 맞춘 두 건의 보도를 통해 엔비디아와 관련된 논란을 다루었습니다. 기사 제목들은 회사의 급격한 성장과 비밀스러운 공급망에 대해 수개월간 제기된 의문점들을 강조하고 있습니다. 다만 본문 없이 기사 제목만 확인되었기 때문에, 해당 인물들이나 문서, 구체적인 혐의에 대한 사실관계 세부 정보는 확인할 수 없습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Block Inc. Agrees to Pay $964M Over Cash App Compliance Failures",
+   "summary": "NBC News reported that Block Inc., the operator of Cash App, agreed to pay $964 million to settle allegations brought by federal prosecutors. Authorities alleged the company failed over several years to prevent illicit platform activity, enabling the service \"to become a fast lane for dirty money.\" The settlement aligns with previous reporting by NBC News from 2024, where former Block employees disclosed that the firm's compliance operations were riddled with significant flaws.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges",
+     "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339",
+     "published": "Dec 18, 12:26 PM ET"
+    }
+   ],
+   "title_ko": "블록, 캐시앱의 돈세탁 방지 미흡으로 9억 6,400만 달러 합의",
+   "summary_ko": "NBC 뉴스는 캐시앱 운영사인 블록(Block Inc.)이 연방 검찰이 제기한 혐의를 해결하기 위해 9억 6,400만 달러를 지급하기로 합의했다고 보도했습니다. 당국은 회사가 수년간 플랫폼 내 불법 행위를 차단하지 못해 캐시앱이 \"검은돈의 급행 차로가 되도록\" 방치했다고 주장했습니다. 이번 합의 내용은 이전 2024년 NBC 뉴스 단독 보도와 일치하며, 당시 전직 블록 직원들은 회사의 컴플라이언스 시스템에 심각한 결함이 있었다고 밝혔습니다."
+  },
+  {
+   "section": "경제",
+   "title": "UniUni Halts US Shipments Amid Peak Holiday Demand",
+   "summary": "ABC News reported that last-mile shipping company UniUni has abruptly halted its operations, temporarily suspending new United States shipments until further notice according to a retailer notice. The broadcast noted that this sudden stoppage took place amid the holiday peak shipping season. Because the provided reporting consists only of a brief broadcast update and headline, additional details explaining the underlying causes of the suspension are not available.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Major last-mile shipper abruptly suspends US shipments amid holiday peak",
+     "url": "https://abcnews.com/video/139031912/",
+     "published": "Dec 18, 6:17 AM ET"
+    }
+   ],
+   "title_ko": "라스트마일 배송업체 유니유니, 연휴 성수기 중 미국 내 배송 일시 중단",
+   "summary_ko": "ABC 뉴스는 라스트마일 배송업체인 유니유니(UniUni)가 소매업체 대상 공지를 통해 추후 통지가 있을 때까지 미국 내 신규 배송을 일시 중단하며 운영을 급작스럽게 멈췄다고 보도했습니다. 방송은 이번 중단 조치가 연휴 배송 성수기 도중에 발생했다고 전했습니다. 다만 제공된 보도가 짧은 방송 알림과 제목으로만 구성되어 있어, 배송 중단의 근본적인 원인을 설명하는 구체적인 세부 사항은 확인할 수 없습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Approves Long-Awaited Five-Year Farm Bill",
+   "summary": "NBC News and CNN reported that Congress passed a major five-year farm bill, sending the legislation to President Donald Trump. NBC News detailed an 88-9 Senate vote on the sweeping measure, noting it delays federal food assistance cost shifts to states by two years, with Congress not having passed a farm bill since 2018. Meanwhile, CNN's headline confirmed that the bill is the first in eight years, carrying broad impacts for SNAP, pesticides, and agriculture policy.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
+     "url": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
+     "published": "Dec 18, 10:48 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Xclllb3pfRWRlY0xKb01zRjVURlRNZ3RhczI4dFRCZ09kd0Z3QnR2eDFIbmVfYnp0MU9lb1UtT2tXaE14T0NvN3NKZENFTzNWZGlVcGJDV05fWTRYS1ZDWnQ3QWgzZmRUUHU0?oc=5",
+     "published": "Dec 18, 10:50 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 의회, 8년 만에 5년 단위 농업법 통과",
+   "summary_ko": "NBC 뉴스와 CNN은 미 의회가 5년 단위의 주요 농업법을 통과시켜 도널드 트럼프 대통령에게 법안을 송부했다고 보도했습니다. NBC 뉴스는 상원에서 88대 9로 통과된 대규모 법안의 표결 결과를 전하며, 연방 식량 지원 비용의 주 정부 분담 조치가 2년 연기되었고 의회가 2018년 이후 농업법을 통과시키지 못해 왔다고 언급했습니다. 한편 CNN의 기사 제목은 이 법안이 8년 만에 처음 통과된 농업법으로 SNAP, 농약 및 농업 정책에 광범위한 영향을 미칠 것임을 확인했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congressional Override and Legal Resistance Surrounding Epstein Files",
+   "summary": "CNN published multiple reports concerning the legislative and legal battles over the Epstein files. The network's headlines highlighted congressional action overriding President Trump's veto, which drew praise from Virginia Giuffre's family. CNN also addressed the contents of a second Epstein measure and Attorney General Blanche's insistence that the Justice Department will contest the bill in court. Because only article headlines were confirmed, further details remain unverified.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump keeps making the Epstein files personal — and making it worse",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkNycktUX0lCekpfQUxpRGFZaDh5NXdsS2tlYUR2VENIWlI0X29ka1FZV2VSbHZuS2E1RUxwZlNmQ0dOeHFHRF9YcXpSWGNrMmlrSE14QWNfODdBS1U3dDU0UURoSmVJNWZCbFd0WjlLdw?oc=5",
+     "published": "Dec 18, 11:55 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why was a second Epstein law needed, and what’s inside?",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhUeEtaLXhWaG1wR3BDXzhPaDltU0w0d2FtVm5XRmVWVFNBRUdFVzA2cmdCMmgyWUktQTdzQ0xCQUc4NUhPSjNUUzM2d0RxVE9GRWxsSGJCc185VjR2NE40cUptLW10RHBzck5xZm9WYzQ4LTBKSnRNM0t1M1BsSDBR?oc=5",
+     "published": "Dec 18, 6:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Attorney General Blanche insists DOJ would fight Epstein bill in court",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFUtT1M5RGNPMUxYWFNaRWdfMHRSTjJ2RTQycWFtS2x5R2xqc19sa1Ita0ZLazNGb2RuRUl5Q0I5bEtNaEVCOWZGaDFqc2Z2cXQ2djZFRmt2eWxtS1FTdWRfUTVkRTN5amZuN0JuTFl0c3J4MzZtZ2dmOUxRcWVNeWlGcG01VWRFbTB5RXpraHMyU1lybmk1R0tiMHFrQ000UUd0ZDhR?oc=5",
+     "published": "Dec 18, 7:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump has made the Epstein files personal. It’s been a recipe for disaster",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRDlVT1FLTmdfZkFOQ25TODdhUGcwRFVLRWpxZGdxWEUtUElzZHhJTS1pUUtNMkZXTWdLaVdEb09lNzBXUWVJWG5vUkJSWC1DdWVuX0VyVjM1djd5cy1MN2ZWOUNncVNhWXF1SHpCYlRiTlhTRWlZ?oc=5",
+     "published": "Dec 18, 11:55 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Virginia Giuffre’s family praises Congress for overriding Trump’s veto on Epstein files",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3FaWGdTVUQ2VzFIOHhwd24xbDJvU1lJVXhFcTlRazkyNWlxNG96bHA3UEVhSDhJTWZkdnJ4SHlJVkplWHhvcE1PNG5CdG9xNFdJTWpHbmt0dWlCQzZUWHlsODVwMEVSZGZRVGRJNWktemRnWDMzLTVETjR3bkNkNGk3dW9Pak1GaTdyMGc4WENOb1BZYzlBaXhPNXFYMTQ?oc=5",
+     "published": "Dec 18, 4:44 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Epstein victims sue under new law; Rep. Garcia demands additional records",
+     "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339",
+     "published": "Dec 18, 3:19 PM ET"
+    }
+   ],
+   "title_ko": "엡스타인 문건 법안 관련 의회의 거부권 무효화와 법적 공방",
+   "summary_ko": "CNN은 엡스타인 문건을 둘러싼 입법 및 법적 공방에 대해 여러 건의 기사를 보도했습니다. 해당 매체의 제목들은 트럼프 대통령의 거부권을 무효화한 의회의 조치를 조명했으며, 버지니아 주프레의 가족은 이를 칭찬했습니다. 아울러 CNN은 두 번째 엡스타인 법안의 내용과 미 법무부가 법정에서 해당 법안에 맞서 싸울 것이라는 블랜치 법무부 장관의 주장을 다루었습니다. 다만 기사 제목만 확인되었으므로 구체적인 세부 내용은 확인할 수 없습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Sentencing Hearing Held for Luigi Mangione in Healthcare CEO Slaying",
+   "summary": "NBC News and ABC News covered the federal sentencing hearing of Luigi Mangione, who pleaded guilty to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan. Prosecutors urged the judge to impose life imprisonment, arguing Mangione \"chose murder as a means of political and institutional change,\" whereas the defense requested twenty-five years. NBC News also reported that Thompson's widow delivered emotional remarks excoriating Mangione in the courtroom.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione to Be Sentenced for Killing UnitedHealthcare CEO",
+     "url": "https://www.today.com/video/luigi-mangione-to-be-sentenced-for-killing-unitedhealthcare-ceo-275511877604",
+     "published": "Dec 18, 7:39 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
+     "url": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
+     "published": "Dec 18, 1:08 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Prosecutors ask for life behind bars at Luigi Mangione's sentencing hearing",
+     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+     "published": "Dec 18, 3:05 PM ET"
+    }
+   ],
+   "title_ko": "유나이티드헬스케어 CEO 살해범 루이지 만조네 양형 심리 진행",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 맨해튼에서 유나이티드헬스케어의 브라이언 톰슨 CEO를 스토킹하고 총격 살해한 혐의를 인정한 루이지 만조네의 연방 양형 심리를 보도했습니다. 검찰은 만조네가 \"정치적, 제도적 변화의 수단으로 살인을 선택했다\"고 주장하며 종신형을 선고해 달라고 판사에게 요청한 반면, 변호인단은 25년형을 요구했습니다. NBC 뉴스는 또한 톰슨의 미망인이 법정에서 만조네를 강하게 비난하는 감정적인 발언을 전했다고 덧붙였습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Court Ruling Clears Texas Tech Quarterback for Upcoming Playoff",
+   "summary": "CNN reported through a confirmed headline that a court ruled a Texas Tech quarterback is eligible to play. According to the title, this judicial decision cleared the path for the player to start in an upcoming playoff game scheduled for Saturday. Because this entry consists entirely of a single headline without any accompanying article body or further context, additional specifics surrounding the court case, eligibility dispute, or player identity remain unavailable.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRTJUUTRWUWxuMFBjOTBvRUtDMTFOV0gyTjJVLTVyM3JMeVZDUkZ4blpmbWJ1ZHNNVTVSaWk2aWpIb003NEFBbUxqUzlSTkNoQjZoMkYyWWtZMHJfdUlLTUYxV2J6dHJpVG92YTdmNDJsTE1EYmw3cHFyRzVzVXNTOXJ4blZtV0IzYWV0eFNkQUFYQ3RZR0Zqcmh6Um51d19MaVZSS3VOeC1uc2Jwd3MwRnMzNVRkWkhwZjdEQi0wNmhYNVpBc0hUcThORXd0Sl9WTklxRllUUkc3WGMwTHV5NnEzZWR6Tmc?oc=5",
+     "published": "Dec 18, 5:50 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "법원 판결로 텍사스텍 쿼터백의 플레이오프 출전 길 열려",
+   "summary_ko": "CNN은 법원이 텍사스텍 쿼터백의 출전 자격을 인정하는 판결을 내렸다고 기사 제목을 통해 보도했습니다. 제목에 따르면 이 사법적 판단을 통해 해당 선수는 토요일로 예정된 플레이오프 경기에 선발 출전할 수 있는 길이 열렸습니다. 다만 본문이나 추가적인 배경 설명 없이 단 한 줄의 기사 제목만 확인되었기 때문에, 법적 소송의 배경이나 출전 자격 분쟁, 해당 선수의 신원 등에 대한 구체적인 세부 사항은 알 수 없습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Migrant Vessel Wreck Near Lampedusa Leaves 15 Dead",
+   "summary": "CNN reported that fifteen people died after a dinghy struck rocks near the migrant hub of Lampedusa. According to the article's headline, the victims included a young girl wearing a shirt that said 'Hope.' Because only the headline was confirmed without any additional article text, further details concerning the circumstances of the vessel's journey, the origins of the passengers, or potential rescue operations remain completely unverified in the available reporting.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Girl wearing ‘Hope’ t-shirt among 15 killed after dinghy hits rocks near migrant hub Lampedusa",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzMzcEI2ZTFyYlcxTkd0NXVXYS1KaWdwRjdOUWJkUFVRX01jczhjZnVUeUlTQ2VGUFY3SzZpNDlJXzNIWkUzTlM2XzVraXM0REk0LUhMTG1aUWZPMy1jdjZJQndINmQxNkRWcUhnZzc1bWQwRDNtM3VVR042SDdweg?oc=5",
+     "published": "Dec 18, 10:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "람페두사 인근 암초 충돌로 이주민 15명 사망",
+   "summary_ko": "CNN은 이주민 허브인 람페두사 인근에서 고무보트가 암초에 부딪혀 15명이 목숨을 잃었다고 보도했습니다. 기사 제목에 따르면 희생자 중에는 'Hope'라는 문구가 적힌 셔츠를 입은 어린 소녀도 포함되어 있었습니다. 하지만 추가적인 본문 기사 없이 제목만 확인되었기 때문에, 해당 선박의 이동 경로, 탑승자들의 출신지, 구조 작업의 전개 상황 등 구체적인 세부 내용은 제공된 보도에서 확인할 수 없습니다."
+  }
+ ]
+}
