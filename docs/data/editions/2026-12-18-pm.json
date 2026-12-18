@@ -1,0 +1,573 @@
+{
+ "id": "2026-12-18-pm",
+ "date": "2026-12-18",
+ "slot": "pm",
+ "collected_at": "2026-12-18 17:51 KST",
+ "window": "12/18 05:36 ~ 12/18 17:51 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 본점 지방 이전 논란 및 내부 반발",
+   "summary": "조선일보는 경제 석학들이 한국은행 본점의 지방 이전에 대해 중앙은행 독립성 훼손과 국가 신뢰도 하락을 우려했다고 전했다. 한겨레는 \"심장 분리\"라는 우려 속에 총재와 간부, 중간관리자까지 내부 반대론이 확산하고 있음을 보도했다. 경향신문은 재정경제부와 국토교통부 차관이 한은의 파업이나 소송 언급을 과도하다고 비판하며 여권과 한은이 정면 충돌했다고 상세히 전했다. 더불어민주당은 중앙은행의 독립성이 본점 위치의 문제가 아니며 한은의 기존 보고서와도 모순된다고 지적했다. 한편 한은 직원들은 29년 만의 장외 집회를 열어 반대 총력전을 벌였고 세종시는 본점 세종 이전을 촉구했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[단독] 세계적 경제 석학들, 한은 지방이전에 우려 표명 “韓 경제 신뢰도 흔들 것”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/18/HH7QHKR3DBGQBBD5NWANYSZGZA/",
+     "published": "12/18 13:31"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ReWd2NEQzdTYzbl8zd29ocmxfOWZwTng0NER0eGpBNVpOWVVWaTFxVXBvbWU0dWc1Y3gwejRCekk1M0xxbUJQWEgwLXhvN0RHUUN1bmdEU0xVNEhWX2ZlYnE1Y296dWJkS3Vnd0NhMzBEUQ?oc=5",
+     "published": "12/18 14:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“심장 분리” 총재 이어 간부, 중간관리자까지…한은 내부 ‘이전 반대론’ 확산",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sc2RGOGtvM2xtLS11OXBGa2h4bXNGSG1xU19RZnZyazBTSm5ueDBCYVdoalF3MF83TTdqTlNNa3BrRFdYMWctQ1JYbGdmaFpBY2VfbDNBbEdKMnFjWVB2MjNaajhPU1U?oc=5",
+     "published": "12/18 13:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회",
+     "url": "https://www.khan.co.kr/article/202612181723001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 17:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘이전 논란’ 한국은행···세종시장 “한국은행 본점도 세종으로”",
+     "url": "https://www.khan.co.kr/article/202612181719001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 17:19"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[포토] \"본점 지방 이전 결사반대\"…거리로 나선 한국은행 노조",
+     "url": "https://www.hankyung.com/article/202612189225i",
+     "published": "12/18 16:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218150700063",
+     "published": "12/18 17:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다",
+     "url": "https://www.yna.co.kr/view/AKR20261218138500704",
+     "published": "12/18 17:13"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국 의회, 중국 자동차 판매 금지 법안 통과",
+   "summary": "중앙일보는 미국이 중국차에 15년간 빗장을 걸며 완성차업계에 미칠 파장을 조명했다. 경향신문은 미 의회가 중국 등과 연계된 커넥티드 차량 및 관련 부품의 판매를 금지하는 법안을 최종 통과시켰다고 전했다. 이에 따라 내년 1월부터 최소 2042년까지 중국차의 미국 시장 진입이 차단된다. 국내 완성차업계는 전기차 직접 경쟁을 피하지만 이미 높은 관세가 적용 중이라 반사이익은 제한적이며, 부품의 중국 의존도 점검이 과제로 떠올랐다. 미 무역대표부 대표는 한국산 차의 중국 부품 사용을 원산지 \"세탁\"이라 비판했다. 한국경쟁은 상무부 판단으로 규제가 무기한 연장될 수 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "美, 중국차 15년간 빗장 건다…벤츠 0.33%P로 기사회생, 현대차는",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VOE0zLUxlVEwwMlcyb0RlaXh0b0Z0a2QtTVBuNmNUYklnb2VKSTNGVlRyQTNXWE5obDlNa0h4alpoekN2YjJNZm5kYUxxdk1qSmJBTnh3?oc=5",
+     "published": "12/18 14:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘중국차 15년 빗장’ 미 의회 통과…현대차·기아에 ‘반사이익’일까, ‘중국 부품’ 숙제일까",
+     "url": "https://www.khan.co.kr/article/202612181446001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 14:46"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"유럽처럼 당할 수 없다\"…美 의회 '중국車' 금지 초강수",
+     "url": "https://www.hankyung.com/article/202612189180i",
+     "published": "12/18 15:55"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "서울·경기 토지거래허가구역 6개월 재연장",
+   "summary": "중앙일보와 한겨레는 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장하고 규제지역도 유지한다고 속보로 전했다. 경향신문은 집값 하락세를 감안해 연장 기간을 1년이 아닌 반년으로 정했다고 보도했다. 전문가들은 실거주 의무 유지로 갭투자가 차단되어 가격 조정 압력이 커지고 전세 매물 감소로 주거비 부담이 지속될 것을 우려했다. 한국경쟁은 전셋값 상승 속 실거주 2년 의무 유지를 짚으며, 서울시가 신속통합기획 재개발 후보지 6곳과 도로 토지를 토허구역으로 지정해 투기를 차단했다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nbm5QaXBTRFk4UEYwSE94N0hSRjFaMEVyZ0NqTTdRQ01ZZEFWNFE1c3Z5a3NtSy1nSzU0NVRJc3Z0YVJCel9CTmdMV3Q3di1ISmtBZmVB?oc=5",
+     "published": "12/18 14:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울·경기 토지거래허가구역 6개월 더 연장…규제지역도 유지",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xNUpWb2I2elVqRjZCR3U1X0YzZno3bjE0dVJtOVpWVEhsVUtVQXVvLUZfNGdDYVhjWXVfeDRCOXdSV2ltVjFRLUk3WV9EVVpHYmVwdjl5amVMVHVOei00TDNsZHZ1VzN0?oc=5",
+     "published": "12/18 15:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "서울 전역 토지거래허가구역 ‘반년’ 연장…1년 아닌 6개월인 이유는?",
+     "url": "https://www.khan.co.kr/article/202612181406001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 14:06"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 '실거주 2년' 그대로",
+     "url": "https://www.hankyung.com/article/202612189118i",
+     "published": "12/18 15:32"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 규탄 대학가·사법부 확산",
+   "summary": "조선일보는 조희대 대법원장 탄핵소추 사태와 관련해 고려대에서 2,200여 명의 학생들이 모여 규탄 결의를 가결했으며, 서울대와 연세대 등 주요 대학가에서도 학생총회 서명 운동이 확산하고 있다고 보도했다. 중앙일보도 고려대 총학이 새벽 시간에 정족수를 채워 규탄 결의를 채택한 소식을 전했다. 한겨레는 서울대 로스쿨 학생들의 시국선언 및 연서명 소식을 다루는 한편, 인천지법 부장판사들이 대법원장 탄핵소추는 \"재판 독립을 심각하게 침해\"한다며 우려의 목소리를 냈다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울대·연대서도 ‘대법원장 탄핵 규탄’ 학생총회 제안... 서명 진행 중",
+     "url": "https://www.chosun.com/national/national_general/2026/12/18/I2D6DYKAYVEG5GA76NDL2A5UTU/",
+     "published": "12/18 15:28"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "고대 학생 대표 “새벽까지 뭉친 학우 2200명... 민주주의 지키고 싶었다”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/18/CBUH2LTMBJGPTL4N3S3I6UZV3Q/",
+     "published": "12/18 15:26"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "새벽 3시, 2200여명 모였다…고려대 총학, ‘曺탄핵 규탄 결의’ 채택",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNREFKeGR0Nlp4RWIwbFRzaXNULUxOenphVnk0aS02YndXS01QZ0N6Wk1QWjlrWXBzTGhpS3JTOC1IU0tTQWZqb1k2dkdrSXlUV2ltZVhR?oc=5",
+     "published": "12/18 05:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울대도 ‘탄핵 규탄’ 학생총회 소집 연서명…로스쿨 학생들은 시국선언",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5",
+     "published": "12/18 16:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "인천지법 부장판사들 “대법원장 탄핵소추, 재판 독립 심각하게 침해”",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tUklqb1BTaUFSZzIzcVhkMDF0UkZBMWJZVE5zTGpINnRYdm9WeVlsRHJaYy1ERE94N29ManJhZUZHcmJ2V0ZvVFl0NHFva25yOFN0aHpkTjhidmpmamFwbVBQTQ?oc=5",
+     "published": "12/18 14:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]서울남부지법 판사들 “대법원장 탄핵소추에 깊은 유감”",
+     "url": "https://www.khan.co.kr/article/202612181723011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 17:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘조희대 탄핵’에 전국 판사들 비판 목소리 확산···“사법권 독립 흔들림 없어야”",
+     "url": "https://www.khan.co.kr/article/202612181226001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 12:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "서울남부지법 판사들 \"대법원장 탄핵 소추에 깊은 유감\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261218096951004",
+     "published": "12/18 17:13"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령, 페루 조선협력 MOU 체결 및 방미",
+   "summary": "중앙일보는 이재명 대통령이 페루 방문 중 \"해군력은 배 만드는 힘에서\" 나온다며 K-조선이 페루 경쟁력에 기여할 것이라 발언했음을 전했다. 경향신문은 한국과 페루 정부가 조선협력 양해각서를 체결하고 HD현대중공업이 페루 시마조선소와 2조 원 규모의 차세대 잠수함 2척 공동 건조 및 상선 협력 MOU를 맺었다고 보도했다. 또한 양국은 무역촉진 MOU 체결 등 경제 협력을 강화하기로 했다. YTN은 이 대통령이 페루 일정을 마치고 한미정상회담을 위해 미국으로 이동한다고 전했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "李 “해군력은 배 만드는 힘에서…K-조선, 페루 경쟁력 기여”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMNC11eDNsRHdGMTFtYkZCN0pIVmNBSWJJN0NZTm1WTHRnenNSUWM2dWlqdkIxb2JTYmc3YWZHNGZvVFIyVGhfUTgxQ3hVQmtEaktIaFNB?oc=5",
+     "published": "12/18 08:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "K조선, 중남미 시장 진출 활로 열리나…페루와 전략적 상생모델 구축",
+     "url": "https://www.khan.co.kr/article/202612181521001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 15:21"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 페루 떠나 다시 미국으로...내일 한미정상회담",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91alV0UlJscThpUlVWSHF4MmU1MFhURVF2QWxaTnptbk5wUHlpWmE0SWViNHpVbTB4YkpPbXZYb1VDdE9CdFJUMTlvcTNlT0NQaGxJVkszVjBBSnE5ZUlDc3dtMFR2dnRwenFQSXdNcw?oc=5",
+     "published": "12/18 13:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "평택 물류창고 선반 붕괴로 작업자 2명 사망",
+   "summary": "한겨레와 YTN은 평택 위험물 물류창고에서 발생한 선반 붕괴 사고로 고립되었던 작업자 2명이 모두 숨진 채 발견되었다고 전했다. YTN 현장 브리핑 보도에 따르면 이번 사고로 사망 2명, 부상 1명의 인명 피해가 발생한 것으로 확인되었다. 노동부는 사망 사고가 발생함에 따라 해당 창고에 대한 특별감독을 즉시 실시하기로 했다. 본 이슈는 단편적인 속보 위주로 보도되어 핵심 정보 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "평택 위험물 창고 ‘선반 붕괴’ 2명 숨진 채 발견",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41SUU4WHZ3dVNUNE04ZGt3Qnd4RUpRUENnTXFtQUxuUHY4aXZBbFJ0RTRUQzNYNjN3OE5RV0RwVWVYb0o3N0oxdW5zTDdqcmRUT0lMaGNvcGgxOXZkNDNMOU91aw?oc=5",
+     "published": "12/18 13:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'창고 선반 붕괴' 고립 작업자 1명 숨진 채 발견",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hd0xHX3NhOFUzeEhNS3QyazdYcUVhaUJBU2dPdTMzdTVKQWtNUUtvQ0c5YzR2dWpfejhtVjFFRTVQbmRicTV3M1Q0VEVIdzFqeVRweTZQbnd4UUx3VFVkQ28tWTBvVWNuMTloSEE2MA?oc=5",
+     "published": "12/18 11:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'평택 창고 선반 붕괴 사고' 브리핑...\"사망 2명·부상 1명\" [현장영상+]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UT3RtOWFQTjF4c1NIMWZrNDY0U1ktQVA5MHRHd3NGZVFZcUU2ZURXcmZnVzlYUWtqcWhmX0hpbzA2dDRmX2p1NHRBOVFLTWVIRG94TjBkNzlSSnl3ZUtuWmdBWVNla3JFdHJFbFBJTQ?oc=5",
+     "published": "12/18 12:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'선반 붕괴' 평택 창고 고립 작업자 2명 모두 사망",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZUtUVTlWUmlXakVHbDE1cVA2SXRvTDVqMmhYTlVubEdjYXpXTEN4aXo3b2JTSThFbHhjY3JxZktBRGpwZE1ZazhpOGJHYzlnRjlMZ1JHS1dXQVlNckFRc05lMXZWVGVMVmxsMkpwTWgxUTBic0E?oc=5",
+     "published": "12/18 15:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "노동부, '2명 사망' 평택 물류창고 특별감독 실시",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsdmhLMVNzRGo1bWlydXRuSURleVpTQ09mTldxWlp0bURPdUlBVk1ITzJTaVBpT1FPOEZBVjQ5MnkzRE1pOHRiZksybXhkdEtEVDMyUEswQmtoVEkxa2c?oc=5",
+     "published": "12/18 15:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "프로야구 개막일 확정 및 FA·보상선수 지명",
+   "summary": "조선일보는 LG 트윈스가 KIA로 떠난 홍창기의 FA 보상선수로 6년 차 내야수 박민을 지명했다고 보도했다. 차명석 단장은 내야 수비 보강과 군 복무 완료, 타격 잠재력을 높게 평가했다고 설명했다. 중앙일보 역시 LG의 선택 배경을 조명했다. 한편 중앙일보와 한겨레는 2027 프로야구 정규시즌 개막일이 역대 가장 이른 날짜인 3월 20일로 확정되어 막을 올린다고 전했다. 본 이슈는 보상선수 지명 이유와 개막일 확정 사실 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"KIA가 투수를 잘 묶었다\" 100억 홍창기 보상선수, 왜 '1할 타율' 박민을 지명했을까, 차명석 단장이 설명하다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/18/GEZTKYLBGQ3WEMDFGMZDCYRUMM/",
+     "published": "12/18 15:10"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "LG는 왜 홍창기 보상선수로 6년차 내야수 박민을 선택했나",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45akdjdzdxMEZtT1lvME5yQlZXbkY2dlJZVk9sOFoyaDNsRWI5SEJ6V2JFRl9KeU5jUjRwc0FWY1RaYVpvNmpYU2wtYkN2d1dCOGlOY1lB?oc=5",
+     "published": "12/18 14:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "2027 프로야구, 역대 가장 빠른 3월20일 개막",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qRy12VzNWanVwYVBYMUpOYXJKWlQzSDZ5SVlQWHBqbkdfbmV1cEJvVldmOEJSdzgxRjZyeDNNR3ZrWjlzSkdtSmsycXNGVWxUZDJZVVhn?oc=5",
+     "published": "12/18 16:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "프로야구, 내년 3월20일 막 올린다…역대 가장 이른 개막",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PM18yUnpGVDFpVjJtWmlWamhXQzd3X3JuLUEzc19BNTR3SHFDYVJQNk9sLWozUHFyYTllMnlaQW1nQ0dUeVhud2JEOG1xX0tpYTlnQUdUTFYzT2ctQzJCQm9GNG1PMzA?oc=5",
+     "published": "12/18 14:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "LG, 홍창기 보상선수로 KIA 내야수 박민 지명",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vTUlQUC1BbkdKYnkzTGpqMXNTSVdUUURHa05xbUlwMmdfSmNjVHhNMnlQOEhfdDZLWGZ0Z1lFU0dzUHQwZzQ5Mlp6cUg2UjNZM3lHQnBMbTBHc2Z0ekRRSGJKY1kzNDA?oc=5",
+     "published": "12/18 14:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘18년 두산맨’ 정수빈, 두번째 FA도 잔류…4년 최대 44억원",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OZ195X0x6WEZfS3R0cmV3ODJMYXNxWUo0cTg2aUs2dklaaG1CdGRkSHVoZ3JwVmY3dTZZd2xSZmU4VTR2UjdUSk1mOFhULUJmOVE3dnNmN044MS1kd2h0Z0tTRWs1U0k?oc=5",
+     "published": "12/18 14:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "일본, 안보 3문서 개정 및 원자력 잠수함 도입 검토",
+   "summary": "조선일보는 일본 정부가 4년 만에 안보 3문서를 개정하며 원자력 잠수함 도입 검토와 방위비 66조 엔 증액을 결정했다고 전했다. 경향신문은 개정안에 독도 영유권 억지 주장이 되풀이되었으며, 핵 추진 잠수함 도입 결론 시한을 2028년 3월로 명시했다고 보도했다. 연합뉴스는 5년간 방위비를 1.5배 늘린 66조3천억 엔으로 책정해 주변국의 반발이 예상된다고 분석했다. 국방부는 독도 억지 주장에 \"단호히 대응할 것\"이라 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "日, 안보3문서 4년만에 개정... 원잠 도입 검토 공식화",
+     "url": "https://www.chosun.com/international/international_general/2026/12/18/SXXXWRK6NFFLFPZECB7Z2XOLBU/",
+     "published": "12/18 16:38"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]일본, 개정 3대 안보문서에서 또 “독도는 일본 땅”",
+     "url": "https://www.khan.co.kr/article/202612181724001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 17:24"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]일본, 핵 추진 잠수함 도입 검토 공식화…2028년 3월까지 결론",
+     "url": "https://www.khan.co.kr/article/202612181646001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/18 16:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "日 방위비 1.5배로 껑충…美 요구엔 못 미치나 주변국 반발 예상",
+     "url": "https://www.yna.co.kr/view/AKR20261217138300073",
+     "published": "12/18 17:39"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국방부, 日 독도 영유권 억지 주장 되풀이에 \"단호히 대응할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261218154400504",
+     "published": "12/18 17:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "日, 개정 안보 3문서에서도 독도 영유권 억지 주장 되풀이",
+     "url": "https://www.yna.co.kr/view/AKR20261218147751073",
+     "published": "12/18 17:20"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Elizabeth Holmes Seeks Conviction Overturn and Prison Release",
+   "summary": "NBC News, CNN, and ABC News reported that former Theranos CEO Elizabeth Holmes filed a court motion to vacate her fraud conviction and sentence, demanding her release from prison. Her legal team argues that prosecutors concealed critical evidence central to her defense. According to NBC News, attorney Daniel Fetterman stated that Holmes spent a long time attempting to access this vital defense data. CNN and ABC News emphasized her allegations of government misconduct, highlighting her push to overturn her conviction based on suppressed evidence.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+     "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+     "published": "Dec 18, 3:12 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2RWSEN2RFRpeVowODhzYWhlMmRtX2cyVmJrMzVUelF0ajF4SVlDY3dJT19STGVrS3BXM2o3LU9od2JPYW5LQmJhTjA3TE5oa25hR3Z2aVd2YU9yU2p5SEFNbVAtWVFkbUpQQnowcFhQM0tfTmNMY3pjMnlDMUJ2UjZ3RDg?oc=5",
+     "published": "Dec 17, 8:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Elizabeth Holmes calls for release from prison, alleging evidence was concealed",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQV9MckVXY2s3cE1rTURSMjN1c0tPMnRDRUFUQjh1UWhvcG4zZlFTUmowU05PQzRtQnNUd3p4NVBrcGp1a3ZKdEJvQTVUU1RiTGpQdlJhOXBZRWhBRmZmdHNHcmdOLU9La2JLd3pQTjREZ3VRdmEtbnZ4STFDWm5kc0Z0dkwyQWR2VUdtQTVaakd5bWVGRW4xTnlMbXA5X3ZEbkE?oc=5",
+     "published": "Dec 18, 1:11 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Elizabeth Holmes calls for release from prison, alleging evidence was concealed",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSERjSDVKMFlfTmVCRlhJN04wWWJLbTJfaGtvRkt5QUhxUHdRTzFWd184Y1k1dldJZzV5WkkzUXkxVUdrNUxCTUJBQU02T1FieTNzY2lZZ1Q1eTZTX0pnNXVDWGxrNGEySXVRNTRURG5mc3hPcVNlUDVsWFBPVTlycTRXbVJVLWF6U0sxZGtVTW1NekVHUHkwaGNKUkI?oc=5",
+     "published": "Dec 18, 1:08 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+     "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+     "published": "Dec 17, 10:11 PM ET"
+    }
+   ],
+   "title_ko": "엘리자베스 홈스, 유죄 판결 취소 및 석방 요청",
+   "summary_ko": "NBC 뉴스, CNN, ABC 뉴스는 테라노스의 전 CEO 엘리자베스 홈스가 사기 혐의 유죄 판결과 형량을 취소하고 석방해 줄 것을 요청하는 신청서를 법원에 제출했다고 보도했습니다. 변호인단은 검찰이 그녀의 방어권 행사에 핵심적인 증거를 은닉했다고 주장합니다. NBC 뉴스에 따르면 다니엘 페터만 변호사는 홈스가 이 중요한 방어 데이터를 확보하기 위해 오랜 시간 노력해 왔다고 말했습니다. CNN과 ABC 뉴스 역시 은폐된 증거를 이유로 유죄 판결을 뒤집으려는 그녀의 주장을 강조했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "FDA Approves Novo Nordisk Combination Weight Loss Drug",
+   "summary": "NBC News and CNN reported that the Food and Drug Administration approved a new combination GLP-1 weight loss drug manufactured by Novo Nordisk. According to NBC News, the medication, named Glemway, is a next-generation once-weekly injectable drug. In clinical trials, Glemway demonstrated significant effectiveness, helping participants lose 23% of their body weight. CNN noted that this approval provides patients with a fresh therapeutic option for weight management, expanding the available treatments in the growing field of GLP-1 medications.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "FDA approves new combination weight loss drug from Novo Nordisk",
+     "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209",
+     "published": "Dec 17, 5:55 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "FDA approves combination GLP-1 drug, offering a new option for weight loss",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RbEw5NE9zYjBkVlhWYmQwcmxuZDg1eHo0dnBJR2J4T1BleHB2V2trMHJJZ2tDT0FPNnZWZHRzWlNQWlpZUk1XZ3NVTjZCTmtFUlVtT3J1RTJNT3dtLXhNbjVJUjQtN08tSmVxTXFRN1pqeVZO?oc=5",
+     "published": "Dec 17, 8:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "FDA, 노보 노디스크의 복합 비만 치료제 승인",
+   "summary_ko": "NBC 뉴스 및 CNN 보도에 따르면 미국 식품의약국(FDA)이 노보 노디스크가 제조한 새로운 복합 GLP-1 비만 치료제를 승인했습니다. NBC 뉴스는 글렘웨이(Glemway)라는 이름의 이 약물이 차세대 주 1회 투여 주사제라고 전했습니다. 임상 시험에서 글렘웨이는 참가자들의 체중을 23% 감량시키는 뛰어난 효과를 보였습니다. CNN은 이번 승인이 비만 관리를 위한 새로운 치료 옵션을 제공하며 GLP-1 약물 분야 선택지를 넓혔다고 언급했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Legal Cannabis Smuggled Into European Illicit Markets",
+   "summary": "Only headlines from CNN were available for this issue. The reporting addresses how cannabis legally produced and sold in the United States, specifically referred to as \"Cali weed,\" is illegally entering European markets. CNN's coverage focuses on the illicit flow of American cannabis into Europe and explores the reasons behind this illicit smuggling operation. Because no detailed article text was provided in the excerpts, only these headline-level details regarding the illegal invasion of US weed into Europe are confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘Cali weed’ is sold legally in the US, but illegally invading Europe",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2p1eGRMdmo1bHU4bnFrZ3lDbEllNHQxekpDM0Z1UWtIUWVUR1J3VEFoWTFHR1RSODFnYm5MY0tFZHRMbHFWNkFUZHlkTmF3S2pnTVphd081QUdaeFZWbmlObWM1LXBhV09QR3NmOHVYTEZQaVEyTUhDeE9UeTVPMHN2cHR3a1lC?oc=5",
+     "published": "Dec 18, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why is US cannabis flooding illegally into Europe?",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLU1KWlRxOTdCb3I5bmdDUlg1bmg4SzlRRlAxallFNUh3YnJuS3VpRk55MVZKeDlJRnM1S3UyRDNOWEl6RS1yZXM1R3JERWtiUW1idHdZYnVqVlFrSXhqMTA2a1dKRjdJeXZEZnhCVnJ1YTBuUks3cUZhMDRGdFBLUDYzUTE2VUV6MUg1Y01PQ29kUS1jVU4tTGk3RzBsLTV2RjVRbFk0X3RrRTItTmZkbGM1b1MzaDhqZDBEeVJteHVkSGc?oc=5",
+     "published": "Dec 18, 2:28 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국 합법 대마초, 유럽 불법 시장으로 밀반입",
+   "summary_ko": "이 이슈에 대해서는 CNN의 기사 제목만 확인되었습니다. 해당 보도는 미국에서 합법적으로 판매되는 일명 '캘리 위드(Cali weed)' 성분의 대마초가 유럽의 불법 시장으로 유입되는 현상을 다룹니다. CNN은 미국산 대마초가 왜 유럽으로 불법 밀반입되고 있는지에 초점을 맞추고 있습니다. 발췌문에는 자세한 본문 내용이 포함되어 있지 않아, 미국산 대마초의 유럽 유입에 대한 제목 수준의 사실관계만 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congress Overrides Trump Veto on Epstein Files",
+   "summary": "NBC News and CNN reported on Congress overriding President Donald Trump's veto of a bill compelling the release of additional Jeffrey Epstein files, allowing it to become law. NBC News highlighted that nearly every Republican voted alongside Democrats in an unprecedented split, signaling a shift in Trump's control over his party. Meanwhile, CNN reported that Trump's standing within the GOP is fracturing amid ongoing scandals. CNN also noted Representative Massie's suggestion that Trump vetoed the legislation to protect himself and his friends.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Congress overrides Trump’s veto of Epstein files bill",
+     "url": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511",
+     "published": "Dec 17, 9:06 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Republicans break with Trump in historic fashion: From the Politics Desk",
+     "url": "https://www.nbcnews.com/politics/politics-news/republicans-break-trump-historic-fashion-politics-desk-rcna615249",
+     "published": "Dec 17, 5:06 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump’s authority in the GOP splinters as scandals consume his presidency",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVko3aVJySW5waXE2RFZhWXN5dWtnTGRvR04xOTR0ZUZFMmN0ZDJBRkE4NFd6c1Q5SDVpMXJkUkZFamdiYjJLNDNMNHMzTW53UDByTE10RDJPNVNuTmdaZnM5QkpJQnJkaHdhckNQMG45MW1GekJDY2JRcFdUUQ?oc=5",
+     "published": "Dec 18, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Massie suggests Trump’s Epstein veto was about protecting himself and his friends",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2ZDcmRlbFdKN0RnT1Y1YXQ0aXhZTHFhM2diWWtLMXJpRS0xM29pSWtWNDNGREJyZzhtYVVXSUxaOEdVZ1BiVk9neGllQ09Oa2xmSlBpUEwybHF1aTFZSUNWeHJDVnlFYXZoaWRrQzdYaVRUQnJGa2lERXZYU21xZFh2RmVhRnF2dkVfRTFBdTN0RUIxdFJsOXRPbkFGeGl3ek9JWmdXVzFVdjVCekN2Q3Z6UWtiMlBUcHA4elNKblJJZVc3SzcyckZlYUxUdw?oc=5",
+     "published": "Dec 17, 4:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 의회, 엡스틴 문서 관련 트럼프 거부권 무력화",
+   "summary_ko": "NBC 뉴스 및 CNN은 제프리 엡스틴 관련 문서를 추가로 공개하도록 강제하는 법안에 대한 도널드 트럼프 대통령의 거부권을 의회가 무력화하여 법안이 최종 확정되었다고 보도했습니다. NBC 뉴스는 거의 모든 공화당 의원이 민주당에 합류해 거부권을 무력화했으며, 이는 트럼프의 당 지배력 약화를 보여준다고 분석했습니다. CNN은 스캔들로 인해 트럼프의 입지가 흔들리고 있으며, 매시 의원이 트럼프의 거부권 행사가 자신과 지인을 보호하기 위한 것이라고 시사했다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Commerce Secretary Lutnick Face Senate Scrutiny",
+   "summary": "NBC News, CNN, and ABC News reported on Commerce Secretary Howard Lutnick’s testimony before the Senate Banking Committee regarding NVIDIA chip smuggling to China via Megaspeed. NBC News noted lawmakers questioned why Megaspeed was omitted from the Entity List. ABC News and CNN highlighted senators' frustration over Lutnick deflecting responsibility, with Senator Elizabeth Warren observing that \"everything was a variation on 'not me.'\" While a GOP chairman warned cabinet infighting hurts the country, President Trump praised Lutnick's combative appearance.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+     "url": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
+     "published": "Dec 17, 7:08 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "After Lutnick hearing, GOP chairman says Trump cabinet infighting ‘not good for America’",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDkyZ25Ia2JOdGVNb3hsN0dVLWp4ZlBmQy1GdnZpbFVxeDNPMVZFWmJrZWlQTlFCdElXT3R1Q0ZiWHRFUjIxOHFrRktIVWpGMDJETTQ2NEtKQkxGaS11enI5dWdULUZMcVZsUVE2QzFWOXFhT2w2X2NqaW9qdF8zS2NWaXBERFJhNUVPMjZiVl85U0ZTbWhKUmQ1cEVaQnZjSWhNV3ZqMnhZTWxKdjRfMkcwVk4?oc=5",
+     "published": "Dec 17, 6:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Do you just sit at the kiddie table?’: Warren slams Lutnick for deflecting blame",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2dYOXREWC1JN0t4dHlfYl9BSDFHMHl1enRic2NaLW1kaGFGTTJMSXU5YUdweGtkRWpGc29iajhXMmVCUkNya1ctLVVvVEJLN1NwUTJ5TldmbUpCWGdaRTFYNUJVcmdVRVp1dXZYemUzX3Y2YVRZenlsRUkyRHBRZVluNGMySW5fd0ZpZHUyeEtGZ25kMnN3X0tHT2ZWUQ?oc=5",
+     "published": "Dec 17, 7:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump praises Lutnick’s combative testimony",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0dFOU05TDFWODl4c3hCX2EwQ05qcEZKZmVFNWh0bmN0WWhaSTgzenJDMVltWER2RG9kU2tSVXRCV3paQTYyVnFRM21aTkR3bGdVRnlPcHhmSmlONXplZzFuTXZrYlUyMUtTLUhfVVBtUUQ2Rk8zYlc5M2NvbklKc1dOOVBySGY1YVhEdEE2STVFSzloQk5sbWVLMDMtWUNQMmc?oc=5",
+     "published": "Dec 17, 4:42 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "'We didn't really get to the truth': Senators frustrated over Lutnick’s blame game",
+     "url": "https://abcnews.com/Politics/truth-senators-frustrated-lutnicks-blame-game/story?id=139018696",
+     "published": "Dec 17, 5:36 PM ET"
+    }
+   ],
+   "title_ko": "러트닉 상무장관, 엔비디아 칩 밀반출 관련 상원 청문회 출석",
+   "summary_ko": "NBC 뉴스, CNN, ABC 뉴스는 메가스피드를 통한 중국으로의 엔비디아 칩 밀반출 의혹과 관련해 하워드 러트닉 상무장관이 상원 은행위원회 청문회에 출석했다고 보도했습니다. NBC 뉴스는 의원들이 메가스피드를 왜 제재 목록에 즉시 올리지 않았는지 추궁했다고 전했습니다. ABC 뉴스와 CNN은 러트닉 장관의 책임 회피에 대한 상원의원들의 분노를 전했으며, 엘리자베스 워런 의원은 \"모든 답변이 '나는 아니다'의 변형이었다\"고 비판했습니다. 공화당 상임위원장의 우려에도 불구하고 트럼프 대통령은 그의 호전적인 증언을 칭찬했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Teen Suspect Released in Fatal NYC Subway Attack Case",
+   "summary": "NBC News reported that a 15-year-old girl charged in connection with the fatal subway beating of 42-year-old father Liang \"Jacky\" Jie Cai was released to her mother’s custody following a judicial ruling. Court proceedings indicated that while she faces attempted assault charges, she is not accused of directly participating in the beating that killed Cai. Under the judge’s order, the teenager must remain at her family's Stamford, Connecticut home unless accompanied by her mother or a legal guardian as the legal case moves forward.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Teen released in deadly NYC subway attack case",
+     "url": "https://www.nbcnews.com/nightly-news/video/teen-released-in-deadly-nyc-subway-attack-case-275490373682",
+     "published": "Dec 17, 7:17 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+     "url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+     "published": "Dec 17, 4:15 PM ET"
+    }
+   ],
+   "title_ko": "뉴욕 지하철 치사 사건 피의자인 10대 소녀 석방",
+   "summary_ko": "NBC 뉴스는 42세 가장인 량 \"재키\" 지에 차이의 치명적인 지하철 폭행 사건과 관련해 기소된 15세 여학생이 판사의 판결에 따라 어머니의 보호 아래 석방되었다고 보도했습니다. 해당 청소년은 미수범 혐의를 받고 있지만 차이를 사망에 이르게 한 직접적인 폭행에는 참여하지 않은 것으로 조사됐습니다. 법원 명령에 따라 이 소녀는 어머니나 보호자와 동행하지 않는 한 커네티컷주 스탬퍼드에 있는 자택에 머물러야 합니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Justin Timberlake Reveals Childhood Abuse in Docuseries",
+   "summary": "NBC News and CNN reported that pop star Justin Timberlake revealed he suffered abuse as a toddler in a new Apple TV docuseries. According to NBC News, Timberlake described the event as \"an incident that sent a shock-wave through our family.\" His mother, Lynn Harless, noted in the series that she discovered her son had been victimized when he was three years old. CNN highlighted the public significance of Timberlake sharing his personal childhood trauma, emphasizing why discussions surrounding his experience matter to broader audiences.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Justin Timberlake says he experienced abuse as a toddler",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/justin-timberlake-says-experienced-abuse-toddler-rcna615282",
+     "published": "Dec 18, 1:05 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Justin Timberlake says he was abused as a child. Why his story matters",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU19SVmlEamV2Y0ZIdVRuaXhfbjJ6cGZGRnR4UkpEcUlySjhnZFNqelc5LUJSVl9CWUpJU0ZIVmZIQUpIbjg2UGZ2TUQydmJlZWhZX2t3VnVyR0JPSFpKMkVYUFRjRWUzU2JQNnpSdmQwdWlfcm9hNDVtQXhzRlgwV0Q4X09GelJ0?oc=5",
+     "published": "Dec 17, 9:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "저스틴 팀버레이크, 다큐멘터리에서 유년기 학대 고백",
+   "summary_ko": "NBC 뉴스 및 CNN은 팝스타 저스틴 팀버레이크가 애플 TV의 신작 다큐멘터리 시리즈에서 걸음마 시절 학대를 당했다고 고백했다고 보도했습니다. NBC 뉴스에 따르면 팀버레이크는 해당 사건을 \"우리 가족에게 충격을 준 사건\"이라고 설명했습니다. 그의 어머니 린 할리스는 그가 3살이었을 때 피해 사실을 알게 되었다고 밝혔습니다. CNN은 팀버레이크가 유년기의 개인적 트라우마를 공개한 사건의 사회적 중요성과 그의 스토리가 갖는 의미를 조명했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "ICC Issues Warrants for Former Venezuelan Officials",
+   "summary": "Only headlines from CNN were available for this issue. The network reported that the International Criminal Court unsealed arrest warrants targeting former Venezuelan military officials. This legal action is part of an ongoing investigation into potential crimes against humanity linked to Venezuelan President Nicolás Maduro. Because no further details or full article text were provided in the news excerpts, only the headline information regarding the unsealed warrants for Venezuelan military officials in the ICC probe can be confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "ICC unseals warrants for former Venezuelan military officials in crimes against humanity probe tied to Maduro",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcU5SbWp2czF3RTVWSWVIcXJTOEdiMk82REUwT1BJU3pDOU4xb0xPLVAyYTAtazNDUHJBSnFnWUJ4dHhFYVZDQ3lOcUt4bVFreVh1YXdMYW91R190TkZ2WTNMbVY4UkYzaTVvd1oxcTBQellndHB2aUhqb3Nra0FLT0I1ODFJYkIyREJlZDM4c09nWXlBejlXUDYtTQ?oc=5",
+     "published": "Dec 17, 9:15 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "ICC, 전직 베네수엘라 군 관계자에 수배령 발령",
+   "summary_ko": "이 이슈에 대해서는 CNN의 기사 제목만 확인되었습니다. CNN은 국제형사재판소(ICC)가 마두로 대통령과 연관된 인도에 반한 죄 조사와 관련해 전직 베네수엘라 군 관계자들에 대한 수배령을 공개했다고 보도했습니다. 뉴스 발췌문에 더 이상의 세부 내용이나 본문이 제공되지 않았으므로, ICC의 조치 및 수배령 공개와 관련된 제목 수준의 내용만 확인 가능합니다."
+  }
+ ]
+}
