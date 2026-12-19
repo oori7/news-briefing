@@ -1,0 +1,414 @@
+{
+ "id": "2026-12-19-pm",
+ "date": "2026-12-19",
+ "slot": "pm",
+ "collected_at": "2026-12-19 17:40 KST",
+ "window": "12/19 05:33 ~ 12/19 17:40 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다."
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 본점 지방 이전 논란과 노조의 공개 토론 요구",
+   "summary": "조선일보, 경향신문, 연합뉴스에 따르면 한국은행 노조는 정부와 여당의 본점 지방 이전 기습 발표 추진에 반발하며 사전에 공개 토론을 열 것을 촉구했다. 노조는 절차적 정당성을 지적하며 고위당정협의회 회의장 인근 1인 시위를 예고했다. 이재명 대통령은 X(옛 트위터)에 국가 균형 발전을 위한 정책에 협조해달라고 당부했으나, 신현송 한은 총재는 이전 추진이 대외신인도와 한국의 중앙은행 제도 신뢰를 저해할 수 있다고 우려를 표했다. 한은 내부에서는 대책 회의와 장외 집회가 잇따랐다. 한편 국제결제은행(BIS)은 개별 사안에 대한 직접적인 논평은 피하면서도 “중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것”이라고 밝혔다. 반면 정부 측 관계자는 한은이 정식 발표도 전에 과하게 반응하고 있다고 유감을 표명하며 통상적인 검토 대상이라는 입장을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한은 노조, 정부·여당에 “지방 이전 발표 전 공개 토론 촉구”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/19/MQYTQYZTGEYGMYRQGJRTQNJYMM/",
+     "published": "12/19 16:54"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓国銀行労組、政府・与党に「地方移転発表前に公開討論を」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/19/A5BSICKUNRHZRKVFMH4364LMYQ/",
+     "published": "12/19 16:54"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한은 노조 “지방 이전 기습 발표하려 했나···정부·여당, 공개 토론하자”",
+     "url": "https://www.khan.co.kr/article/202612191635001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 16:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘세계의 중앙은행’ BIS, 한은 이전 논란에 “개별 지역 논평 않지만···독립성이 통화정책 보호”",
+     "url": "https://www.khan.co.kr/article/202612191521001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 15:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219050600002",
+     "published": "12/19 16:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219044600002",
+     "published": "12/19 14:45"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한미 무역 불균형 해소 위한 미국산 에너지 추가 구매 추진",
+   "summary": "연합뉴스 보도에 따르면 한미 양국은 정상회담에서 대미 무역 불균형을 해소하기 위한 방안으로 미국산 LNG와 원유, 셰일가스 등 에너지를 추가 구매하는 방안을 폭넓게 논의했다. 올해 대미 무역 흑자가 1천200억 달러로 사상 최대치를 기록한 가운데, 중동 정세 불안에 따른 수입선 다변화 정책과 맞물려 미국산 에너지 도입 확대가 추진되고 있다. 도널드 트럼프 미 대통령은 회담 전 방위비 분담과 무역 적자 문제를 제기하며 주한미군 철수 가능성까지 언급해 압박에 나섰다. 한편 130조 원 규모의 삼성전자 대미 투자와 조선업 협력에 대해서는 긍정적 평가가 이뤄졌으나, 백악관이 홍보한 500억 달러 규모의 알래스카 LNG 파이프라인 사업 투자를 두고는 양국 간 시각차를 다시 드러냈다. 한미 정부는 무역 불균형 해소를 위해 실무선에서 세부 논의를 이어갈 예정이다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "[한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견",
+     "url": "https://www.yna.co.kr/view/AKR20261219047400003",
+     "published": "12/19 16:43"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "인도-캐나다 CEPA 타결 및 대규모 투자 약속",
+   "summary": "연합뉴스에 따르면 인도가 캐나다와 포괄적경제동반자협정(CEPA)을 체결하고 향후 15년간 2천500억 달러(약 336조 원) 규모의 외국인 직접투자를 유치하기로 합의했다. 피유시 고얄 인도 상공부 장관은 캐나다의 투자가 인프라와 원자력 에너지 등 제조업 전반에 투입되어 수십만 개의 일자리를 창출할 것이라 기대를 표했다. 또한 이행이 미진할 경우 관세를 다시 인상할 수 있는 시정 조치 조항도 포함됐다고 설명했다. 양국은 핵심 광물 공동 채굴 및 2030년까지 무역액을 500억 달러로 확대하기로 했으며, 관세 대폭 인하 및 철폐에도 뜻을 모았다. 지난 2023년 시크교 분리주의 지도자 암살 사건 배후 논란으로 대립하며 서로 외교관을 추방했던 두 나라 관계는 마크 카니 캐나다 총리 취임 이후 정상회담 등을 거치며 교역 다변화와 관계 정상화 결실을 맺게 됐다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "인도 \"캐나다, 15년 동안 336조 투자 약속…일자리 창출 기대\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219052400104",
+     "published": "12/19 16:45"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한미 정상회담 개최 및 안보·통상 현안 논의",
+   "summary": "조선일보와 경향신문 등은 이재명 대통령과 도널드 트럼프 미국 대통령이 플로리다주 마러라고 리조트에서 한미 정상회담을 진행했다고 보도했다. 회담에 앞서 트럼프 대통령은 이 대통령 옆에서 골프 스윙 동작을 시늉하고 두 정상은 45·47대 문구가 새겨진 황금빛 골프채 등 선물을 주고받았다. 이 대통령은 핵추진잠수함 도입 등 안보 협력 이행을 요청했으나, 트럼프 대통령은 대미 무역 적자와 주한미군 유지 비용 문제를 집중 제기했다. 트럼프 대통령은 “김정은과 대화한 적이 있나”라고 질문하는 등 북미 대화 가능성을 내비쳤으며, 회담은 구체적인 공동선언문 발표 없이 마무리됐다. 여당 측 비판에 대해 청와대는 무역적자 관련 발언에 대한 과도한 해석을 경계했으나 전작권 환수 및 핵잠 협의 확답은 얻지 못했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李, 트럼프에 “핵잠 협력 당부”... 공동선언 없고, 골프 회동 불발",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/19/5RJ5TZPTJFBCLCTFVZL7ANZMYU/",
+     "published": "12/19 13:56"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국힘 “천문학적 돈 퍼주고 안보 불안... 美는 실리, 李는 사진 챙긴 셈”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/19/P2WDVRY2BZD7ZLSBOYDHI73NMM/",
+     "published": "12/19 15:40"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 맞이한 트럼프, 골프 스윙 시늉도…이 대통령, 북·미 정상회담 언급에 미소",
+     "url": "https://www.khan.co.kr/article/202612191604001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 16:04"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "거북선·금관 이어 ‘황금빛 골프채’···이번에도 트럼프 취향 저격한 이 대통령의 선물",
+     "url": "https://www.khan.co.kr/article/202612191551001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 15:51"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "청와대, 트럼프 ‘주한미군 철수’ 언급에 “무역적자 관련 발언…과도한 해석 삼가야”",
+     "url": "https://www.khan.co.kr/article/202612191520001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 15:20"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "국민의힘, 한미 정상회담에 “천문학적 청구서와 초라한 협상 성적표뿐”",
+     "url": "https://www.khan.co.kr/article/202612191517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 15:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “트럼프 대통령님, 가까운 시일 내 한국에서 다시 만나길”",
+     "url": "https://www.khan.co.kr/article/202612191427001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 14:27"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘핵잠·원자력’ 경주 합의 이행 꺼낸 이 대통령···트럼프는 ‘무역적자·주둔비’ 압박하며 동맹 청구서",
+     "url": "https://www.khan.co.kr/article/202612191302001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 13:02"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추안 둘러싼 정치권 공방",
+   "summary": "조선일보, 경향신문, 연합뉴스 보도에 따르면 조희대 대법원장 탄핵소추안 가결을 둘러싸고 정치권의 대립과 당내 갈등이 지속되고 있다. 국민의힘은 국회 본청 앞 집회와 열흘간 약 360㎞를 걷는 대구 출발 국토대장정 출정식 등 장외 투쟁에 돌입했다. 장동혁 국민의힘 대표는 “오늘 열두 척의 배를 가지고 전장으로 나가는 심정”이라며 삼권분립 수호를 강조했고, 무소속 한동훈 의원도 민주공화정의 헌정 체계가 파괴되고 있다고 주장하며 헌재의 신속한 기각을 촉구했다. 반면 더불어민주당 김남희 의원은 페이스북을 통해 탄핵 추진 과정에서 숙의와 국민 설득 노력이 부족했다며 공개 사과하고, 당내 일부 강경파의 무책임한 정치적 행태를 비판했다. 야당 측의 장외 여론전과 헌재 촉구가 이어지는 가운데 당정 지지율 하락 등 정치적 파장이 이어지고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "국회서 대법원장 탄핵 규탄 집회… 한동훈 “저질 민주주의에 헌정 무너져”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/19/MZTGENZQMUZWMYJSGZRDCNLDMQ/",
+     "published": "12/19 17:30"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "민주당 김남희 “이제 와서 책임 돌려”···‘조희대 탄핵 추진’ 당내 강경파 비판",
+     "url": "https://www.khan.co.kr/article/202612191311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 13:11"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "조희대 탄핵에 이순신까지 소환한 장동혁···“열두 척의 배로 전장에” 탄핵 반대 국토대장정 참석 등 장외 여론전 계속",
+     "url": "https://www.khan.co.kr/article/202612191206001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 12:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국회서 '曺탄핵 규탄' 만민공동회'…韓 \"민주공화정 파괴 안돼\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219051200001",
+     "published": "12/19 17:06"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김민석 \"어려운 시기…DJ 같은 지혜·단단함으로 문제 해결\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219051300001",
+     "published": "12/19 16:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김상욱 울산시장 \"대법원장 정치적 비판과 탄핵은 구별돼야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219047900057",
+     "published": "12/19 15:35"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "민주당 전남광주시당 당원대회…대법원장 탄핵 결의",
+     "url": "https://www.yna.co.kr/view/AKR20261219042100054",
+     "published": "12/19 14:00"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "대학가 대법원장 탄핵 규탄 학생총회 확산",
+   "summary": "조선일보, 경향신문, 연합뉴스에 따르면 국회의 조희대 대법원장 탄핵소추에 대한 대학가의 반발과 규탄 움직임이 빠르게 확산하고 있다. 고려대 학생총회가 참석자 98.4%의 찬성으로 규탄 결의안을 의결하고 정돈된 성숙한 모습을 보여준 데 이어, 연세대는 오는 22일 대법원장 탄핵 규탄 학생총회 개최를 확정했다. 서울대, 이화여대, 성균관대, 한양대 등에서도 총회 소집을 위한 연서명 인원을 채우거나 서명 절차를 진행 중이다. KAIST와 GIST 등 과학기술원 총학생회도 시국선언 성명을 내고 국회가 이토록 중대한 결정을 내리기까지 충분한 숙의와 국민 설득 과정을 거쳤는지 물으며 민주적 절차 조성을 촉구했다. 대학 학생들은 국회의 탄핵 결정을 비판하는 한편, 사법 공백을 최소화하기 위해 헌법재판소가 공정하고 신속하게 심리할 것을 요구하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "새벽 3시 보여준 민주주의, 쓰레기 한점 남기지 않았다",
+     "url": "https://www.chosun.com/national/national_general/2026/12/19/IA2QXX4C4JF7JI5JCF2JZ4WNIA/",
+     "published": "12/19 14:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "연세대·중앙대, 학생총회 날짜 확정… 서울대·이화여대도 소집 요건 충족",
+     "url": "https://www.chosun.com/national/national_general/2026/12/19/223XD7FK55GV7KGPP3DWEMISWA/",
+     "published": "12/19 17:13"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이화여대·성균관대·중앙대도 ‘대법원장 탄핵 규탄’ 학생총회 추진···GIST도 시국선언",
+     "url": "https://www.khan.co.kr/article/202612191449001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 14:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "고려대 이어 연세대도 ‘대법원장 탄핵소추 규탄’ 학생총회 개최키로",
+     "url": "https://www.khan.co.kr/article/202612190851001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 08:51"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이화여대도 학생총회 소집 요건 충족…대법원장 탄핵 안건 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261219046700004",
+     "published": "12/19 15:22"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "영화 '듄: 파트 3' 달라이 라마 관련 발언 여파 중국 시사회 취소",
+   "summary": "조선일보와 경향신문 등에 따르면 할리우드 영화 '듄: 파트 3'의 의상 디자이너 재클린 웨스트가 주인공 의상을 티베트의 정신적 지도자인 달라이 라마의 복장에서 영감을 받아 제작했다고 발언한 후, 중국 내 사전 시사회가 연달아 취소됐다. 베이징, 상하이, 광저우 등 주요 도시의 IMAX 극장 상영이 통보 없이 취소되고 예매 환불조치가 내려졌으며, 오는 12월 31일 예정된 중국 내 정식 개봉 역시 불투명해진 상황이다. 현지 소식통에 따르면 중국 영화 당국은 이번 발언을 정치적 금기선인 '레드라인'을 넘은 것으로 간주하여 상영 취소를 명령했다. 중국 정부는 티베트 자치권을 주장해온 달라이 라마를 분리주의자로 지정하고 강하게 경계해왔으며, 현재 중국 SNS 웨이보에서도 이와 관련된 디자이너 발언 및 상영 취소 논의 차단 조치가 시행되고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'듄3', 中 개봉 취소되나..\"티모시 의상, 달라이 라마에 영감\" 발언 후폭풍 [Oh! 차이나]",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/19/GAYGMOJXMI3TQOLBHBTGGMDFMI/",
+     "published": "12/19 17:06"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
+     "url": "https://www.khan.co.kr/article/202612191602001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 16:02"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "뉴욕 지하철 폭행 사망 재키 량 추모 물결",
+   "summary": "조선일보, 경향신문, 연합뉴스 보도에 따르면 지난달 미국 뉴욕 지하철에서 10대 청소년들의 폭행으로 사망한 중국계 남성 재키 량의 장례식이 뉴욕 브루클린에서 개최되어 수백 명의 추모객이 모였다. 이번 사건은 아시아계 이민자 사회에 큰 충격을 가져왔으며 소년범 처벌 강화와 아시아계 대상 증오 범죄 근절을 촉구하는 목소리가 높아지고 있다. 세계적인 그룹 방탄소년단(BTS)도 공식 SNS를 통해 슬픔에 잠긴 이들에게 위로를 전하며 “그 누구의 생명도 무분별한 폭력으로 희생되어서는 안 된다”고 강조했다. 앞서 BTS의 리더 RM 역시 고인을 추모하는 이미지를 게시하며 애도의 뜻을 표한 바 있다. 현지 시민들은 분향소 인근에서 피켓을 들고 무분별한 폭력 근절과 사법적 대응을 촉구하는 추모 물결을 이어가고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“우리 모두가 재키”… 뉴욕 지하철 폭행 희생자 장례식에 추모 물결",
+     "url": "https://www.chosun.com/international/us/2026/12/19/75YLHK3LZJCAJDSRUUOUJOWVOE/",
+     "published": "12/19 10:40"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "BTS, ‘뉴욕 지하철 사망’ 재키 량 추모 “누구의 생명도 무분별한 폭력으로 희생 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612191559001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 15:59"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "BTS, 재키량 추모 \"누구의 생명도 무분별한 폭력으로 희생 안돼\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219048400005",
+     "published": "12/19 15:40"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "White House Pressure Campaign to Reinstate Nvidia CEO",
+   "summary": "NBC News reported that attorneys for artificial intelligence chipmaker Nvidia revealed new details regarding an extraordinary pressure campaign by the Trump administration to reinstate its co-founder and CEO, Jensen Huang. This disclosure comes amid mounting congressional scrutiny over mainland Chinese entities accessing Nvidia's advanced AI chips in recent years. In a related political analysis newsletter, NBC News noted that the administration cannot escape the ongoing Nvidia controversy, while also highlighting the factors behind recent Democratic midterm victories in two red states as Commerce Secretary Howard Lutnick testified before the Senate.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+     "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+     "published": "Dec 18, 7:56 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
+     "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+     "published": "Dec 18, 5:00 PM ET"
+    }
+   ],
+   "title_ko": "백악관의 엔비디아 CEO 복귀 압박 공세",
+   "summary_ko": "NBC 뉴스는 인공지능 칩 제조사인 엔비디아 측 변호인들이 스캔들에 휩싸인 공동 창업자이자 CEO인 젠슨 황의 복귀를 위해 트럼프 행정부가 벌인 이례적인 압박 공세에 관한 새로운 세부사항을 공개했다고 보도했습니다. 이번 공개는 최근 중국 본토 기업들의 엔비디아 첨단 AI 칩 접근을 둘러싸고 의회의 조사가 심화되는 가운데 나왔습니다. 관련 정치 뉴스레터 보도에서 NBC 뉴스는 상원 청문회에 출석한 하워드 루트닉 상무장관 소식과 함께 행정부가 엔비디아 논란에서 벗어나지 못하고 있으며, 공화당 우세 지역 2곳에서 민주당이 거둔 중간선거 승리의 배경도 주목받고 있다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Focus Groups Analyze Democratic Midterm Gains in Deep-Red States",
+   "summary": "NBC News reported on focus groups organized by Syracuse University alongside research firms Engagious and Sago, which examined why certain voters in deep-red states backed Democratic Senate candidates. The discussions analyzed Trump supporters in Kansas who voted for Democratic Senator-elect Adam Hamilton and irregular voters in South Carolina who backed Democratic Senator-elect Annie Andrews. According to the reporting, deep frustration with President Donald Trump and the nation's trajectory united disparate voting groups behind Democrats in the midterm elections.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+     "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
+     "published": "Dec 19, 12:11 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
+     "url": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
+     "published": "Dec 18, 4:00 PM ET"
+    }
+   ],
+   "title_ko": "포커스 그룹 분석: 공화당 텃밭에서 나타난 민주당의 중간선거 약진",
+   "summary_ko": "NBC 뉴스는 시라큐스 대학교와 리서치 기업 인게이지어스 및 사고가 주최한 포커스 그룹 조사 결과를 다루며, 전통적 공화당 텃밭 유권자들이 민주당 상원의원 후보를 지지한 배경을 보도했습니다. 분석에 따르면 캔자스에서는 트럼프 지지자들이 민주당 애덤 해밀턴 당선인에게 표를 던졌고, 사우스캐롤라이나에서는 비정기적 투표층이 애니 앤드루스 당선인을 선택했습니다. 보도에서는 도널드 트럼프 대통령과 국가의 운영 방향에 대한 극심한 좌절감이 서로 다른 유권자 집단을 중간선거에서 민주당 지지로 결집시켰다고 설명했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Federal Judge Orders Reinstatement of Canceled Grants in Opposing States",
+   "summary": "NBC News reported that a federal judge directed the Trump administration to restore part of roughly $7 billion in federal grants targeted for cancellation in states that voted against Donald Trump in 2024. The judicial order followed remarks from a Department of Energy official acknowledging that the grant cancellations were based solely on the political identity of the affected states. The Energy Department, however, has repeatedly denied allegations that the terminations were driven by political bias.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Judge orders Trump administration to reinstate grants targeting blue state",
+     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+     "published": "Dec 18, 8:09 PM ET"
+    }
+   ],
+   "title_ko": "연방 법원, 트럼프 행정부의 블루스테이트 지원금 취소에 복원 명령",
+   "summary_ko": "NBC 뉴스는 연방 판사가 2024년 대선에서 도널드 트럼프를 지지하지 않은 주들을 겨냥해 취소되었던 약 70억 달러 규모의 연방 지원금 중 일부를 복원하라고 트럼프 행정부에 명령했다고 보도했습니다. 이번 판결은 에너지부 관계자가 해당 지원금 취소가 오로지 해당 주의 정치적 성향에 근거해 내려졌다고 밝힌 이후 나온 것입니다. 반면 에너지부는 정치적 편향에 따라 지원금을 선별해 취소했다는 주장을 반복해서 부인해 왔습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Administration Demands Pre-Publication Review for Jack Smith's Book",
+   "summary": "NBC News reported that a senior Trump administration official informed former special counsel Jack Smith and his publisher that he must obtain pre-clearance prior to publishing his memoir. The Justice Department official stated that Smith is barred from sharing book drafts without explicit permission. Additionally, the department's acting second-in-command cautioned that the former special counsel could face legal action if he fails to submit his manuscript for federal review in advance of publication.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump administration claims Jack Smith needs DOJ permission to publish book",
+     "url": "https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434",
+     "published": "Dec 18, 6:32 PM ET"
+    }
+   ],
+   "title_ko": "트럼프 행정부, 잭 스미스 전 특검에 회고록 사전 승인 요구",
+   "summary_ko": "NBC 뉴스는 트럼프 행정부 고위 당국자가 잭 스미스 전 특별검사와 그의 출판사에 회고록 출간 전 사전 승인을 받아야 한다고 통보했다고 전했습니다. 법무부 관계자는 스미스가 사전 허가 없이 출판사와 초안을 공유하는 것조차 금지되어 있다고 밝혔습니다. 아울러 법무부의 대행 서열 2위 관리는 전직 특별검사인 스미스가 출간 전 원고를 제출하지 않을 경우 소송을 당할 수 있다고 경고했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Luigi Mangione Sentenced to 35 Years for UnitedHealthcare CEO Murder",
+   "summary": "NBC News reported that Luigi Mangione received a 35-year federal prison sentence for the murder of UnitedHealthcare CEO Brian Thompson. The victim's family described the handed-down punishment as deeply disappointing. During the hearing, Mangione departed from his prepared text, telling the court that an \"evil line of reasoning\" pushed him to assassinate Thompson because he believed the healthcare insurance industry had amassed excessive power prior to the 2024 shooting.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
+     "published": "Dec 18, 8:09 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+     "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+     "published": "Dec 18, 6:44 PM ET"
+    }
+   ],
+   "title_ko": "유나이티드헬스케어 CEO 살해범 루이지 만조네, 징역 35년 선고",
+   "summary_ko": "NBC 뉴스는 루이지 만조네가 유나이티드헬스케어 CEO 브라이언 톰프슨을 살해한 혐의 등으로 연방 법원에서 징역 35년형을 선고받았다고 전했습니다. 피해자의 유족은 이번 선고 결과를 두고 깊은 실망감을 나타냈습니다. 만조네는 재판 과정에서 준비된 원고를 벗어나 건강보험 업계가 과도한 권력을 쥐게 되었다고 판단해 범행을 저질렀다며, 한 \"사악한 추론의 선\"이 자신을 2024년 살인으로 이끌었다고 법정에서 진술했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Special Forces Soldier Convicted of Wire Fraud over Maduro Capture Bets",
+   "summary": "NBC News reported that U.S. special forces soldier Gannon Ken Van Dyke was found guilty of wire fraud in a Manhattan federal court for betting on the operation targeting Venezuelan leader Nicolás Maduro. Van Dyke participated in the military mission and generated more than $400,000 on the prediction platform Polymarket using advance knowledge of the raid. While jurors convicted him on the wire fraud charge, they cleared the soldier of four other criminal counts.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+     "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+     "published": "Dec 18, 6:42 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+     "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+     "published": "Dec 18, 5:43 PM ET"
+    }
+   ],
+   "title_ko": "마두로 체포 작전 베팅한 특수부대 군인, 통신사기 혐의 유죄 판결",
+   "summary_ko": "NBC 뉴스는 미국 특수부대 군인 개넌 켄 밴 다이크가 니콜라스 마두로 베네수엘라 지도자를 겨냥한 군사 작전에 베팅한 혐의로 맨해튼 연방 법원에서 통신사기 유죄 평결을 받았다고 보도했습니다. 체포 작전에 직접 참여했던 밴 다이크는 폴리마켓에서 관련 임무에 베팅해 40만 달러가 넘는 수익을 올렸습니다. 배심원단은 그에게 적용된 5개 혐의 중 통신사기 혐의에 대해서는 유죄 결정을 내렸으나 나머지 4개 혐의에 대해서는 무죄를 선고했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Rihanna Testifies Before Grand Jury on Gunfire at L.A. Residence",
+   "summary": "NBC News reported that music icon Rihanna delivered testimony before a Los Angeles grand jury regarding a terrifying shooting at her residence. She recounted that gunfire came dangerously close to her, revealing that she stood only inches away from a bullet hole during the attack. The singer's testimony was delivered in June, months after multiple gunshots were fired into her property, while separate coverage indicated the suspect reportedly used ChatGPT to plan the incident.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Rihanna testified she was inches from bullet hole in shooting of her L.A. home",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/rihanna-testified-was-inches-bullet-hole-shooting-l-home-rcna615402",
+     "published": "Dec 18, 4:53 PM ET"
+    }
+   ],
+   "title_ko": "리한나, LA 자택 총격 사건 관련 대배심 증언",
+   "summary_ko": "NBC 뉴스는 가수 리한나가 로스앤젤레스 자택에서 발생한 총격 사건과 관련해 LA 대배심에 출석하여 증언했다고 보도했습니다. 그녀는 사건 당시 총알이 자신에게 매우 위태롭게 근접했으며 탄흔에서 불과 몇 인치 떨어진 곳에 있었다고 증언했습니다. 이번 증언은 총격으로 가족들이 위협을 겪은 지 수개월 뒤인 6월에 이루어졌으며, 용의자가 챗GPT를 활용해 범행을 계획했다는 내용도 보도에 포함되었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Pentagon Reviews Military Plans for Potential Operations in Cuba",
+   "summary": "ABC News reported that top Pentagon leaders convened to evaluate and update plans concerning potential military action directed at Cuba. The meeting was headed by Defense Secretary Pete Hegseth's chief of staff, Rick Buria, and included leaders from U.S. Southern Command and Joint Special Operations Command. Officials discussed multiple operational options while stressing that an intervention is not imminent. The planning occurs alongside diplomatic efforts and plans to deploy additional troops for exercises at Guantanamo Bay.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
+     "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+     "published": "Dec 18, 11:51 PM ET"
+    }
+   ],
+   "title_ko": "미 국방부, 쿠바 대상 잠재적 군사 작전 계획 점검",
+   "summary_ko": "ABC 뉴스는 국방부 고위 관리들이 쿠바를 겨냥한 잠재적 군사 작전 계획을 검토하고 갱신하기 위해 회의를 진행했다고 미국 관리들의 말을 인용해 보도했습니다. 릭 버리아 국방장관 비서실장이 주재한 이번 회의에는 남부사령부와 합동특수작전사령부 지휘관들이 참석했습니다. 당국자들은 다양한 방안을 논의했으나 군사 행동이 임박한 징후는 아니라고 선을 그었으며, 외교적 해결 여지가 남아 있는 가운데 관타나모만 훈련을 위한 추가 병력 파병도 계획되고 있습니다."
+  }
+ ]
+}
