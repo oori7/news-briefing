@@ -1,0 +1,453 @@
+{
+ "id": "2026-12-20-am",
+ "date": "2026-12-20",
+ "slot": "am",
+ "collected_at": "2026-12-20 05:30 KST",
+ "window": "12/19 17:40 ~ 12/20 05:30 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 본점 지방 이전 추진에 노조 반발 및 긴급 논의 착수",
+   "summary": "한국은행 본점의 지방 이전 추진을 둘러싸고 한은 내부의 반발과 논란이 확산하고 있다. 중앙일보는 한은 노동조합이 정부를 향해 민주주의적 절차가 맞는지 의문을 제기하며 지방 이전에 대한 공개 토론을 촉구했다고 전했다. YTN은 본점 이전 강행 소식에 충격을 받은 한은이 지도부 회의를 소집하고 전 직원을 대상으로 한 긴급 토론회를 열어 내부 의견을 공유했다고 보도했다. 아울러 YTN은 고위당정협의회에서 한은 이전 문제가 주요 안건으로 논의될 가능성이 제기되고 있다고 전했다. 이번 사안은 제공된 기사 발췌문 중 대다수가 기사 제목 수준의 정보만 확인되었으나, 정부와 정치권의 이전 추진 움직임에 맞서 한은 노조와 직원들의 강한 문제 제기와 내부 토론 등 대응이 본격화되고 있음을 보여준다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "한은 노조, 정부에 “이게 민주주의 절차 맞나…지방 이전 공개 토론 촉구”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YdG93SFB4bzA3LXpndTFieWVhWElkanpWb0xyVnRCaFVseVJncU1pQnhET1VLU3hyeW9vQkRjS01qeG5MSmNRZjh2ZnJoNkQwYXpkRjNB?oc=5",
+     "published": "12/19 19:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "단독 한은, 이전 강행에 '충격'...지도부 회의에 전 직원 토론회",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4ei1yN28yZllrRUh3TXJNSWE5eTUtU2VSWVgyZ3FrQ3lBcTRfRXlWMTdpQl9YTmR1c25qcmN0WnRlaURoREsySzhjV29raWt5UHZNZFpfekJfdW1uU0E?oc=5",
+     "published": "12/19 22:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "오늘 고위당정협의회...한국은행 이전 논의 가능성",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3SC1LR19KRlNhMUlLVmVlaU1mcmR3ZmNRaWlrcVpqUnhrYUc4NmxBQ3FLRDU2WXNVTHkxamhaSTI1WE9JTDZCSGVMbEE3UWIyMGpQTDF0Vi1DWmhocnc?oc=5",
+     "published": "12/20 00:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "단독 한은, 전 직원 대상 긴급 토론회...'지방이전' 의견 공유",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JUlF2bDZjVU5KOWIycU53SlN4ZXZ4LTlQa2hfSnJEV2NiVGFSc1ZNbEdRcTRMa1JXY2VTTnp2SkRfalpMdkw2T1V3X3hvcnRYRnJtczR3cG1GLThvWmc?oc=5",
+     "published": "12/19 20:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[단독] 한은, 이전 강행에 '충격'...지도부 회의에 전 직원 토론회",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DQURaQmcwcHlneWtoc09zSkQwX3EzTTg0M3hwTmh3ZlpLcElyd01pN21wS1EweFFuTmdaZ2tvY294eEN4ZGkxbGFFM1RteW1zMGMyWWpyd1Q1bm1EdS16OWJaSVhQc2dENzc0bi10UQ?oc=5",
+     "published": "12/20 00:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "중국, 한국·미국·EU산 합성고무 반덤핑 관세 5년 연장 결정",
+   "summary": "중국 정부가 한국, 미국, 유럽연합(EU)산 기능성 합성고무에 부과해온 반덤핑 관세를 5년 연장하기로 했다. 경향신문과 연합뉴스에 따르면 중국 국무원 관세세칙위원회는 상무부의 재심 조사 결과를 반영해 오는 20일부터 5년간 반덤핑 관세를 추가 부과한다. 상무부는 관세를 폐지할 경우 덤핑과 국내 산업 피해가 재발할 우려가 있다고 판단했다. 적용 세율은 한국산 12.5~24.5%, 미국산 214.9~222.0%, EU산 14.7~31.7%로 기존과 동일하다. 한국 업체별로는 금호폴리켐 12.5%, 롯데베르살리스엘라스토머스 21.1%, 기타 업체 24.5%가 매겨진다. 대상 품목인 EPDM 고무는 내구성이 우수해 자동차 부품 등에 널리 쓰이는 원료다. 중국은 2020년 12월 관세를 처음 부과한 후 자국 업계의 요청에 따라 재심을 거쳐 연장을 확정했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "중국, 한·미·EU산 합성고무 반덤핑 관세 5년 연장···한국산 최고 24.5%",
+     "url": "https://www.khan.co.kr/article/202612191855001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 18:55"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장",
+     "url": "https://www.yna.co.kr/view/AKR20261219057100083",
+     "published": "12/19 18:38"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "국내 반도체 대형주 주가 전망을 둘러싼 증권가 시각차",
+   "summary": "삼성전자와 SK하이닉스 등 국내 반도체 대표 대형주의 향후 주가 및 업황 전망을 두고 엇갈린 분석이 나오고 있다. 한국경제는 SK하이닉스 연구원 출신 이주완 애널리스트의 전망을 인용해 메모리 가격이 내년 1분기에 정점을 찍고 고대역폭 메모리(HBM) 역시 향후 2~3년 내에 공급과잉에 직면할 수 있다고 전했다. 일각에서는 주가가 과거 고점에 도달하려면 상당한 시일이 걸릴 수 있다는 충격적 전망까지 내놓았다. 반면 한국경제의 다른 분석 기사에서는 마이크론 실적 발표 이후 주가가 출렁였으나 가이던스 실망보다는 메모리 호황의 지속 가능성에 주목해야 한다는 반론을 전했다. 아울러 2028년 공급과잉에 대한 시장 일각의 우려는 아직 시기상조라는 증권가 시각도 함께 다뤘다. 본 이슈는 기사 제목과 짧은 문구 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
+     "url": "https://www.hankyung.com/article/2026121904797",
+     "published": "12/19 21:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
+     "url": "https://www.hankyung.com/article/2026121893046",
+     "published": "12/19 20:53"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한미정상회담 개최와 경제·안보 협력 및 안보 비용 논란",
+   "summary": "미국에서 열린 한미정상회담을 두고 성과에 대한 호평과 안보 비용 청구에 대한 우려가 엇갈렸다. 경향신문은 더불어민주당이 핵추진잠수함, 원자력, 조선 분야 등 양국의 경제·안보 협력을 구체화했다고 평가한 논평을 전했다. 민주당은 양국 정상 간 신뢰를 바탕으로 실질적 성과를 이끌었다고 본 반면, 당 일각에서는 도널드 트럼프 미국 대통령이 무역적자와 주한미군 주둔 비용 문제를 결부시킨 점을 강하게 비판했다. 김용민 의원은 페이스북을 통해 \"주한미군은 미국이 대한민국에 일방적으로 베푸는 시혜가 아니다\"라고 지적했다. 한편 한겨레는 양국 정상이 라이브러리 바에서 즉흥 회담을 가졌고 핵잠과 전작권 논의에 속도를 냈으나 트럼프 대통령이 새 청구서를 내밀었다고 전했으며, 중앙일보와 연합뉴스 등은 제목과 전문가 반응 일부만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 “피스메이커 역할 뒷받침…한미동맹 황금기 열 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nYzA1R1FEQndFMmZxeUs0dVVYWEpzTHh1anF6RTd3NlZYcF82RTFoWEJOUjdsR1hxWEtaUV9fSjlTeXozZnVGN3hIenNfbEU1c2xObFdB?oc=5",
+     "published": "12/19 23:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5",
+     "published": "12/19 23:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
+     "published": "12/20 01:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "민주당, 한·미 정상회담에 “핵잠·원자력·조선 등 경제·안보 협력 구체화” 평가",
+     "url": "https://www.khan.co.kr/article/202612192052001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 20:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美전문가 \"트럼프, 또 거래주의…북미회담 재개는 김정은 결정\"",
+     "url": "https://www.yna.co.kr/view/AKR20261220002500071",
+     "published": "12/20 04:45"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[한미정상회담] 李대통령 \"한반도 평화 위한 피스메이커 역할 뒷받침\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219061400001",
+     "published": "12/19 22:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[한미정상회담] 與 \"핵잠·원자력·조선 등 경제·안보 협력 구체화\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261219052751001",
+     "published": "12/19 20:43"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한미정상회담 뒤 \"역사적 합의 차근차근 이행\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLXY0cHBja3dtN3F4UjhOY2otV0Rod055SWdRbDF6UGdoUnVFNHlGZlVXS2xvVzk3U2dkd1hURXBMdzBoS3dxVW51Y3FEZXUxcUpnZUZVeXAzMWx2aXc?oc=5",
+     "published": "12/19 22:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵안 가결 후 대학가 시국선언과 정치권 역풍",
+   "summary": "조희대 대법원장 탄핵소추안 가결 이후 거센 후폭풍과 함께 학계 및 정치권의 갈등이 심화하고 있다. 조선일보는 탄핵 가결 이후 대통령과 여당의 지지율이 급락하는 등 역풍이 불면서 사법개혁 동력이 흔들리고 지도부 책임론이 제기된다고 보도했다. 아울러 고려대에서는 학생총회가 열려 참석자 2201명 중 2166명이 탄핵 규탄 결의안에 찬성하며 숙의 민주주의를 보였다고 전했다. 서울대와 중앙대 등에서도 반대 시국선언이 이어지는 반면 찬성 목소리도 나와 찬반이 대립하고 있다. 중앙일보는 이 대통령 모교인 중앙대의 규탄 총회 예고와 국회 규탄 만민공동회, 도심 곳곳의 찬반 집회 상황을 제목 등으로 전했다. 연합뉴스 기사 일부에서도 주말 도심 집회 소식이 언급되며 탄핵을 둘러싼 정국 갈등이 격화되는 양상이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "대법원장 탄핵 역풍... 김민석부터 위태롭다",
+     "url": "https://www.chosun.com/politics/2026/12/20/QP7NSEM7J5GPLJATUU6UD4A5YI/",
+     "published": "12/20 05:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "자식뻘 MZ에 경고장 받고도 부끄러움 모르는 운동권黨",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/20/AQ4IHEQNNNCN7GGSCHTDMJIXKY/",
+     "published": "12/20 03:00"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘李대통령 모교’ 중앙대, 21일 대법원장 탄핵 규탄 학생총회 연다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKNExxZFlqQU11bkV4UG01SVZDN3doVGViNGlQcUZqQkxuTVNTTEdicERScDM3NjRXVWlsUVMyN0hianRoTldqd2s2WkRCSGVmSVNNcHZ3?oc=5",
+     "published": "12/19 22:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "국회서 ‘曺탄핵 규탄’ 만민공동회‘…한동훈 “민주공화정 파괴”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoS2ZVNDZraEh5SHFya0R5ZV9uUkxtOVlrVmFENFBBbXpsTDF1dzZYUS1kbzBfSXVieWdEZFdKRzZISkptdGFXT1RidGdPRGVJS29GdzF3?oc=5",
+     "published": "12/19 19:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대법원장 탄핵에 갈라진 서울…곳곳서 찬반 집회",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qTHg3NTdteG9UMjdEaXdFWE1qeUE2ekptUUF4X2JfQmZfVVNfaGN4VGdFNmx2elZJVEtmd0xqSmh1dG5kOEpvTDJiNDZ5bU1VRS04RVpn?oc=5",
+     "published": "12/19 18:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한동훈 “저질 민주주의에 민주공화국 헌정 체계 무너져” ···도심서 조희대 탄핵 찬반 집회",
+     "url": "https://www.khan.co.kr/article/202612191828001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/19 18:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 대구 국토대장정·서울 시민문화제…탄핵반대 주말 여론전(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261219033701001",
+     "published": "12/19 21:40"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "중앙대, 21일 '조희대 탄핵' 학생총회…이화여대 요건 충족(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261219060300004",
+     "published": "12/19 21:20"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "종로 금은방 1억원대 귀금속 절도범, 시민 흉기 위협 후 구속영장",
+   "summary": "새벽 시간대 서울 종로의 한 금은방에서 1억원 상당의 귀금속을 훔치고 도주하던 50대 남성이 경찰에 검거됐다. 연합뉴스 보도에 따르면 서울 종로경찰서는 특수절도 및 준강도 혐의로 50대 남성 A씨에 대해 구속영장을 신청했다. A씨는 19일 오전 3시 30분께 종로구 종로3가의 금은방에 침입해 금팔찌 등 귀금속을 훔쳐 달아난 혐의를 받는다. 특히 도주 과정에서 자신을 붙잡으려 제지하던 시민들을 흉기로 위협했으며, 경찰은 범행 20분 만에 A씨를 현행범으로 체포했다. 중앙일보와 YTN 역시 A씨가 1억 원 상당의 귀금속을 훔친 뒤 흉기를 휘두르며 시민을 위협해 검거되었고 구속영장이 신청된 사실을 보도했다. 이들 매체 중 일부는 제목 위주로 사실관계가 확인되었으나 핵심 범행 정황과 경찰의 영장 신청 사실이 일치했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "종로 금은방서 1억 상당 귀금속 훔친 50대 검거…시민 위협도",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFAtNDI1T2VuRHZodVppeFVOOFppcm5sZTRXWWNtbTZOZVk0VHJBclFYckctUUNlLTlJRGh3MEtfd05PXy0zX1JxUjVNLW92NmN0STJn?oc=5",
+     "published": "12/19 21:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "경찰, 종로 금은방서 1억원어치 훔친 50대…구속영장 신청(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261219059351004",
+     "published": "12/19 23:24"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "종로 금은방서 1억원어치 훔친 50대 체포…도주중 흉기 위협까지",
+     "url": "https://www.yna.co.kr/view/AKR20261219059300004",
+     "published": "12/19 20:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[단독] 종로 금은방서 귀금속 훔쳐 달아나다 흉기 위협...50대 검거",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xZUJNakxiNUlaTnYwbG13c0RhT1dST1dDOHRmNmZjZ0xnaWhRMndlZGs5SDRhS3VvMEhBS0xoVGxFaDg5QlNXdkZDSWZ5SWZBZ2Z1dkJySmdLdzY2Ri1XcmN0a0w5VzB1T0NldjAySQ?oc=5",
+     "published": "12/20 01:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "새벽 금은방 진열대 부수고 귀금속 훔친 50대 구속영장",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UVjhUSEM5amlVQ3lnUHl0VGVScXM2cUJ6SlJiLUpTLU40T0NKZ19WbXUtRVkxZXI0bWZfYXVrQUNlb0k4Ry1BRHJ1SEFBMHNmQ3JneEtMTDNCNU1CaWc?oc=5",
+     "published": "12/20 00:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "단독 새벽 금은방 털고 시민 위협...체포 당시 CCTV 확보",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3QnZrV0ttMzlFMWhMc1d4c2VQa1U0RU80QzBGUzBzckpna0tyVmE1cnpMVURWZVp6TEtxbGxhU2lhWEItQU1uSE9UODNfOWloblZHZWRGSFNxaldoN3c?oc=5",
+     "published": "12/19 19:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "스완지시티 엄지성, 2경기 연속 골로 두 자릿수 공격포인트 달성",
+   "summary": "잉글랜드 프로축구 챔피언십 스완지시티의 공격수 엄지성이 2경기 연속 득점포를 터뜨리며 시즌 두 자릿수 공격포인트를 기록했다. 연합뉴스에 따르면 엄지성은 19일 영국 웨일스에서 열린 프레스턴 노스 엔드와의 리그 22라운드 홈 경기에 선발 출전해 전반 32분 논스톱 슈팅으로 선제골이자 시즌 6호 골을 터뜨렸다. 이로써 엄지성은 지난 찰턴전에 이어 2경기 연속골을 넣었으며 올 시즌 정규리그 성적을 6골 4도움으로 끌어올렸다. 그러나 팀은 후반 동점골을 내주며 1-1로 비겼고 최근 3경기 연속 무승을 이어갔다. 조선일보 역시 엄지성이 두 자릿수 공격포인트를 달성했으나 팀의 무승부로 빛이 바랬다는 기사 요약을 실었으며, 중앙일보는 엄지성의 연속골 및 공격포인트 달성 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "\"미쳤다!\" 국가대표 윙어 엄지성 2연속 득점포…6골-4도움 '두 자릿수 공격포인트' 달성, 스완지 시티는 1-1 무승부",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/20/MFSTCZBWGQZTKNBSHAZWKZRQHA/",
+     "published": "12/20 02:57"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4UEdEQU5BdzNyNWt0YUpmNDYwM1B3ZC1VUUZKQmFUdlY1N09SMzM5N3RaQzNISVhISWt1bnNsdWdUdTZ0bkcwVy1KdFhReTJzZTdXV2RR?oc=5",
+     "published": "12/20 00:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+     "url": "https://www.yna.co.kr/view/AKR20261219061800007",
+     "published": "12/19 23:51"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "호르무즈 해협 유조선 연쇄 폭발과 사고 원인을 둘러싼 공방",
+   "summary": "호르무즈 해협에서 유조선 폭발 사고가 잇따르며 긴장이 고조되는 가운데 공격 원인을 둘러싼 주장이 엇갈리고 있다. 연합뉴스에 따르면 이란 이슬람혁명수비대(IRGC)는 호르무즈 해협에서 규정을 위반한 유조선 4척이 원유를 옮겨 싣던 중 폭발했다고 발표하며 관련 영상을 공개했다. 또한 선적에 상관없이 법 위반 행위에 대해 조치하겠다고 경고했다. 반면 다른 연합뉴스 보도에서는 이란이 선박 피해 원인을 기뢰 충돌로 돌리고 있으나 이는 근거가 희박하다고 AFP통신을 인용해 전했다. 분석 결과 기뢰 피해 징후가 없고 실제로는 드론이나 미사일 공격일 가능성이 제기됐다. 전문가들은 대체 항로의 안전성에 대한 불안을 키우려는 의도로 보았다. YTN도 기뢰 충돌 주장의 근거가 부족하고 드론·미사일 공격 가능성을 다룬 제목을 보도했다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+     "url": "https://www.yna.co.kr/view/AKR20261220001400079",
+     "published": "12/20 01:40"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"호르무즈 선박 피폭, 기뢰라는 이란 주장 근거 희박\"",
+     "url": "https://www.yna.co.kr/view/AKR20261219057300079",
+     "published": "12/19 19:11"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"호르무즈 기뢰 충돌 근거 희박\"...실제는 드론·미사일 공격",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82YXg3SUtxbEY1Y2VDQml5YjBwQXZwZlUtOEJtbmtVdGFEV2dCMlNKVjlZbWtnSDZSZlZCNDhXNXo0Zy1yeWRwWWI5NGYxV0pQRkE4TF9VQjZzdDNxTXc?oc=5",
+     "published": "12/19 19:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "How Walmart Shifted Its Public Image Across America",
+   "summary": "CNN reported on how public perception of Walmart has changed across the United States. Only headlines are available for these reports, which examine why Americans have moved past their previous dislike of the retail giant and how the company managed to establish itself as a trusted neighborhood store throughout the country.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Americans have moved on from hating Walmart. Here’s why",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
+     "published": "Dec 19, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How Walmart became America’s trusted neighborhood store",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcnRjM2toMlBLNW0wWHhSSWpIUTJnRklNZDRNYkYxWU5pNnBFVTdGaVNOOFhKcG5zMExfSWkwTUpjSkU1MlVsYzNEQVF3aERPeDFndXN5OWQtZm5PT0NwWnFSRGY1bk1kUTl0Vko4SXZMLUVRcmZTRVZoc2IzWGc3RXdCbmEwODhoZlVXV1ZjSHIyRjY1anlISkxOUVQ1azg0S3BqUjdsTXdjUWlLdDZKVHRzV0ZRUUVHTmtPb2xSZEcxRFVuSDBIUGVKLWdraDY5c0JrSEpqUFZpVFczMllvdWdCNHVXcEZLMmxtWFNwTXJqOG5JcEE?oc=5",
+     "published": "Dec 19, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "월마트의 미국 내 대중적 이미지 변화",
+   "summary_ko": "CNN은 미국 전역에서 월마트에 대한 대중의 인식이 어떻게 변화했는지 보도했습니다. 해당 보도들은 제목만 확인된 상태로, 미국인들이 이 대형 유통업체에 대한 과거의 반감을 접게 된 이유와 월마트가 전국적으로 신뢰받는 동네 매장으로 자리 잡게 된 과정을 다루고 있습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Holiday Food Drives See Surging Demand Amid Inflation",
+   "summary": "CNN covered the growing economic strain on families during the holiday season. Based on the confirmed headline, dozens of people were seen lining up for a food drive as ongoing inflation continues to weigh heavily on individuals and households throughout the festive period.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Dozens line up for food drive as inflation weighs on holiday season",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXdpbU8welMxakphdGRFVUd6TXdHSmRwNHpWZTNoX1BqekZlUnlISVdvSEd3YUpKdVRJM0FScGUtVXNRZ1BhbWVCT2VoSkl3b3VNbjhOUC0teHdUNTN5MFIxb0h5c0VPVXNvVXMtZG5oZzhfVU4xbjB2Y182bmFKMVJ0MDBUZzZpTWwzUm5ubw?oc=5",
+     "published": "Dec 19, 1:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "인플레이션 속 연말 무료 급식 지원 수요 급증",
+   "summary_ko": "CNN은 연말연시 기간 동안 가계의 경제적 부담이 가중되고 있는 상황을 다루었습니다. 확인된 기사 제목에 따르면, 지속되는 인플레이션이 연말 시즌에 큰 부담을 주는 가운데 수십 명의 사람들이 무료 식료품 지원을 받기 위해 줄을 섰습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Amazon Super Saturday Kicks Off Last-Minute Holiday Shopping",
+   "summary": "CNN highlighted holiday retail developments, focusing on Amazon's Super Saturday shopping event. According to the available headline, the promotion features last-minute gift ideas and purchases guaranteed to arrive in time for Christmas.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Amazon’s Super Saturday sale has last-minute gifts that still arrive by Christmas",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFNRNmZjQS0wNGFTSVRqZHFsUXltWElOMmR1ZTZBaWhCNlA5NWRUcEtkUjQ4NDNfV3hveG5hM2o5V2t1Qm9OZXk2M0ZKQTZnS0pVSlY0bDlYSU9mbHRoSlVJOURWWWItSVB1UXB3eVRMR1FTa3ozOXZJSDZtcExNWFIwOXQ0Zw?oc=5",
+     "published": "Dec 19, 9:30 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "아마존 슈퍼 새터데이 세일로 막바지 연말 쇼핑 개시",
+   "summary_ko": "CNN은 아마존의 '슈퍼 새터데이' 쇼핑 행사에 초점을 맞춰 연말 유통 동향을 전했습니다. 확인된 제목에 따르면, 이번 할인 행사에는 크리스마스 전까지 배송이 보장되는 막바지 선물 품목들이 포함되어 있습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Faces Scrutiny Over Taiwan Comments",
+   "summary": "CNN reported on Donald Trump's remarks concerning Taiwan's political status. As only the headline is confirmed, the piece questions whether Trump recently referred to Taiwan as being part of China.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Did Trump just call Taiwan part of China?",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjF4eHFYVFJpaDVvQzlyY2FBWl8wQWlHQWdzalhkSC1HLUxGNjFiR2RjX1I3Zm1zY0lBQjNSUVVXaTd0X3Y0TTA2dFZDZnMtekJpbnlRNjNXeE5aRFNPbkluZFE3bU5WYjd2WHNDbnR0VFFoazlhQ3JuUW1GVGpVS3Nna211WmppMmNWZ3NaUmhjRGxQVXFSRTczRGpsUQ?oc=5",
+     "published": "Dec 19, 11:52 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프의 대만 관련 발언에 쏠린 이목",
+   "summary_ko": "CNN은 대만의 정치적 위상과 관련한 도널드 트럼프의 발언을 보도했습니다. 제목만 확인된 기사로, 트럼프가 최근 대만을 중국의 일부라고 지칭했는지에 대해 의문을 제기하고 있습니다."
+  },
+  {
+   "section": "정치",
+   "title": "White House Divided Over Epstein File Veto",
+   "summary": "CNN reported on internal divisions within the White House following a veto concerning the Epstein files. Only the headline is available, which notes that the decision split officials, with some voicing concern that Donald Trump was unprepared for the resulting political fallout.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbTR0ZEJPNlhvR2tzR1g5Mi1zdG1pSmpESDgwa3R3REFvaXJfUFRHaWZ6WWNqWFZ1cWtTS3VXS2Y4aG43SzRoZ3B1LXZ1Y2wzTk4zVjhWbl9rbjByZXp6UmpxSFZkbC0ycHpfYUt2UnQzcnBSUTVIY0t4YUJwU0Zybw?oc=5",
+     "published": "Dec 19, 5:02 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엡스타인 관련 거부권을 둘러싼 백악관 내부 갈등",
+   "summary_ko": "CNN은 엡스타인 파일 관련 거부권 행사 이후 발생한 백악관 내부의 분열을 보도했습니다. 제목만 확인된 이 기사는 해당 결정으로 인해 당국자들 사이에 이견이 생겼으며, 일부는 도널드 트럼프가 그에 따른 정치적 후폭풍에 대비하지 못했다고 우려하고 있음을 전했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Luigi Mangione Federal Sentencing and State Murder Case",
+   "summary": "CNN reported that Luigi Mangione received a 35-year federal prison sentence, examining what this outcome could mean for his pending state murder prosecution. In a related dispatch, the network also reviewed video footage capturing Mangione just moments before and after the killing of a CEO. Both reports are verified by their headlines.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Luigi Mangione was federally sentenced to 35 years. Here’s what that may mean for his state murder case",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlhvVUtoVHRjcWRNUVluNDVpOE9vS0VTOWtSd1dtXzcwdjFTNWE2VlRXZEdybDF3WE1kX1Z4NVM3OHNPdG95MkFWeXBKV2JVdVRzX0lpNzJzbVlqSjN1UFp4RlhxVVV4RmpQeTNaREdaRnU1MFNkY0U5Ym1ld2JnSld2dzk?oc=5",
+     "published": "Dec 19, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Videos show Mangione moments before and after CEO’s killing",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTIwc1g1Uy1JaDdhNzh6R1ZsWDBncFNHSnpRNTljWUZmZk4wNGdOdmZTaE02bTI2UFNDLUxydFVKZ3dlNi0wOG9TSDFXanQyR2dhMkdfNXhaZ2U4NXVKRWNWWm9neTVLZzRFc1k1QmFmdkxkNG1EU2Q3MzJRRFd2ZGZsYUdsY1ZObEpMdWV5VGlGVmRQRmdsQTdmTy1NbnNTM3c?oc=5",
+     "published": "Dec 19, 7:31 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "루이지 만조네 연방 징역 35년 선고 및 주 살인 혐의 재판",
+   "summary_ko": "CNN은 루이지 만조네가 연방 법원에서 징역 35년을 선고받았다고 전하며, 이번 판결이 그가 직면한 주 살인 혐의 재판에 어떤 영향을 미칠지 다루었습니다. 아울러 관련 보도에서는 CEO 피살 직전과 직후 만조네의 모습을 담은 영상을 조명했습니다. 두 보도 모두 제목만 확인된 상태입니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "'Dunesday' On Track to Break Box Office Records",
+   "summary": "CNN reported on the commercial performance of the cinematic release known as 'Dunesday.' Only the headline is available, stating that the film is currently on track to smash box office records.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘Dunesday’ on track to smash box office records",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmZkdOazFaNW5SMXg3NjdtYTNObzBGdXhpcVB0MUQyWV9DYVoteVd4b0czQl95QjhzRGh5NFF2cW90MjBRaW1jVVh1N2ltbDExN00zdGZRZVpVYzJHa2xyMU5yYjlCVk1pc2dacURjRWhfRExQTWlaTWZkT2xzXzQ?oc=5",
+     "published": "Dec 19, 1:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "'듄스데이' 흥행 신기록 달성 전망",
+   "summary_ko": "CNN은 '듄스데이'로 불리는 영화 개봉작의 상업적 흥행 성과를 보도했습니다. 확인된 제목에 따르면, 이 영화는 현재 극장가 흥행 기록들을 갈아치울 궤도에 올라 있습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Romania Accuses Russia of Drone Strikes on Black Sea Commercial Ships",
+   "summary": "ABC News reported that Romanian President Nicusor Dan held Russia responsible for drone strikes on three commercial ships in Romanian waters, part of recurring incidents since October that have caused deaths and disappearances. Dan asserted that \"without a doubt, the drones that hit the commercial ships yesterday are Russian drones sent from the Crimean Peninsula,\" citing their flight paths and debris from prior strikes. Romania's Defense Ministry also noted its F-16 fighters downed a drone entering national airspace, while Moscow consistently denies involvement.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+     "published": "Dec 19, 1:02 PM ET"
+    }
+   ],
+   "title_ko": "루마니아, 흑해 상선 3척에 대한 러시아 드론 공격 규탄",
+   "summary_ko": "ABC 뉴스는 니쿠쇼르 단 루마니아 대통령이 자국 영해에서 발생한 세 척의 상선에 대한 드론 공격 배후로 러시아를 지목했다고 보도했습니다. 이는 지난 10월 이후 다수의 사망자와 실종자를 낸 해상 사건들의 연장선상에 있습니다. 단 대통령은 드론의 비행 궤적과 과거 공격 파편 조사를 근거로 \"상선을 타격한 드론은 의심할 여지 없이 크림반도에서 보낸 러시아 드론\"이라고 밝혔습니다. 루마니아 국방부 또한 F-16 전투기가 자국 영공에 진입한 드론을 격추했다고 전했으나, 러시아 측은 관련 혐의를 거듭 부인하고 있습니다."
+  }
+ ]
+}
