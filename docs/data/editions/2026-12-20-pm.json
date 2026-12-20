@@ -1,0 +1,544 @@
+{
+ "id": "2026-12-20-pm",
+ "date": "2026-12-20",
+ "slot": "pm",
+ "collected_at": "2026-12-20 17:43 KST",
+ "window": "12/20 05:30 ~ 12/20 17:43 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다."
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 지방 이전 논란과 당정 갈등",
+   "summary": "한국은행 본점의 지방 이전을 둘러싸고 정치권의 공방이 거세지고 있다. 조선일보는 임광현 대통령 비서실장이 고위 당정청협의 등에서 한국은행을 향해 공공기관 지방 이전이라는 대의와 큰 뜻에 동참해 달라고 촉구했음을 전했다. 반면 국민의힘은 이를 금융 시장 신뢰를 무너뜨리는 행위이자 법적 근거가 부족하고 국가 경제에 막대한 비용을 초래하는 처사라며 즉각적인 백지화를 요구했다. 아울러 중앙일보와 한겨레는 이 대통령이 한은과 야당의 반발을 겨냥해 비판적 발언을 내놓은 기사의 제목만을 확인했다. 중앙일보는 공공기관 이전을 주장해놓고 이제 와서 빠지려 하느냐는 취지의 대통령 언급을, 한겨레는 이전 반대에 나선 국민의힘을 향해 집권 경험이 있는 정당으로서 국민을 생각해야 한다고 지적한 대통령의 발언 제목을 각각 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "임광현, 한은에 “공공기관 지방 이전 대의에 동참해 달라”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/MSVEQVICZVHVNAJFHGCVHWUQFM/",
+     "published": "12/20 16:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국힘, 한국은행 지방 이전에 “나라 경제 건 도박” “자해 행위”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/5LFLHN24LBG2NJXLMGPEVWQ6BI/",
+     "published": "12/20 13:58"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "임광현 대통령 비서실장 “한은, 지방 이전이라는 큰 뜻에 동참하길”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/20/MVSTOOBYHBQTOZJVGM2WIYRZMU/",
+     "published": "12/20 17:02"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 “한은, 공공기관 이전 주장해놓고 이제와 ‘나만 빼고’?”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XN01aVFVlRlNwdm1abVNjSmlZRjNZN2N4TzByQ3BEdm4wN1BUWnZlWlhrN3Y3dGdQb3lfYnQ2S3A0aVFoOFA2cmEwSU9ZTG1tdUlhdDZ3?oc=5",
+     "published": "12/20 10:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, ‘한은 이전 반대’ 국힘에 “집권까지 했던 당인데 국민 생각 좀”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oRkcwVjc5aU5fMUJJMjBNS3YycFpFbzFZVVdHUEVpNEdMdFludHlmRmdtcU9GUS1mLTE2anpCS0NUQ2dVaU9tODZUOXVxOUNkMVYwVUpNbzktWXNGZm5ibU5yMGo3VERQLW5BbTN6M0VSTFZY?oc=5",
+     "published": "12/20 16:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한은 꼭 서울에 있어야 하나…금융중심지론 vs 균형발전론 ‘팽팽’",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EX0VtZ0poWGZBR2N6b2U2N0JsNVdNNzN3UFYtM1hDWTVjT0kxWkZ6Tmw4Z3VpbS1jX1pxQUFFendSZWVKT2swcEZyWXlvVm1fUjliM3d3VXpGU0RJQk9SSm9fOERQZ0hpaUlBdnViSWlaQQ?oc=5",
+     "published": "12/20 16:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한은 이전 논란, 충분한 협의 없는 속도전이 반발 키웠다",
+     "url": "https://www.khan.co.kr/article/202612201703011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 17:03"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
+     "url": "https://www.yna.co.kr/view/AKR20261220043200001",
+     "published": "12/20 17:26"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "앤스로픽, 클로드 통한 외부 AI 모델 연구개발 제한",
+   "summary": "앤스로픽이 자사 인공지능 모델인 클로드를 활용한 타사 및 외부 연구진의 AI 개발을 제한하기로 결정했다. 조선일보는 앤스로픽이 중국의 기술 추격을 막고 무단 학습을 방지하기 위해 클로드의 연구개발 기능을 제한했으며, 반도체에 이어 알고리즘까지 통제가 확대되며 기술 독점 비판이 나온다고 전했다. 경향신문은 앤스로픽이 클로드 오퍼스 차기 버전부터 사전학습 관련 연구를 차단한다고 보도했다. 샘 맥캔들리시 책임자는 \"클로드가 안전장치 없이 위험한 모델을 구축하거나 인간이 통제할 수 없는 지능 폭발에 이용되는 것을 원치 않는다\"고 설명했다. 다만 경향신문은 이러한 조치가 선두 기업의 사다리 걷어차기가 될 수 있다는 지적과 자사 연구에는 미적용된다는 점을 짚었다. 한겨레는 사다리 걷어차기 논란을 다룬 기사의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "中 추격 막으려… 美, AI 반도체 이어 알고리즘까지 빗장",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/20/26JBDMEHPVHZ3DCYHHBBA3FE5U/",
+     "published": "12/20 17:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "中国の追い上げ阻止へ…米国、AI半導体に続きアルゴリズムも制限",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/20/BDPHPQ3HO5BV5JLLSV6ZMWDIRQ/",
+     "published": "12/20 17:00"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "앤트로픽, 클로드 활용한 타사 AI 개발 제동…사다리 걷어차나",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQkcyYmFSVlNhd2NxSndpVTR2djYzNnp6WHFIamMxR3Jjb1RLTnNfTHVlWlRDQmlTZlpFYWZzUEVpcnNZRnNjNThnRUM2cDlIUlZYQTZjdmxvQTNyZHFubg?oc=5",
+     "published": "12/20 16:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“중국 막아야” 앤트로픽, 클로드 활용한 AI 연구 차단…“권위주의적 통제” 비판도",
+     "url": "https://www.khan.co.kr/article/202612201629001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 16:29"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "내년 실손보험료 8~9% 인상 추진과 가계 부담 가중",
+   "summary": "내년도 실손의료보험 보험료가 전 세대 평균 8~9% 수준으로 인상될 전망이다. 경향신문은 보험사들과 금융당국이 내년도 실손보험료 인상률 막바지 작업을 진행 중이며, 보험업계가 매년 1조 원 이상의 적자가 발생하는 현실을 들어 보험료 인상이 불가피하다는 입장을 취하고 있다고 전했다. 손해보험업계의 누적 적자 규모가 10조 원을 넘어서고 위험손해율이 100%를 초과하는 상황에서, 보험사들은 법규상 최대치 수준의 인상을 요청한 것으로 알려졌다. 또한 손보사들이 올해에 이어 자동차보험료 인상까지 검토하고 있어 가계의 보험료 부담이 한층 누적될 것이라는 우려를 덧붙였다. 한편 한국경제는 숨 쉬는 것 빼고 다 오른다며 내년 실손보험료가 8~9% 오를 것으로 보인다는 기사의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "내년 실손보험료 8~9% 오를 듯…자동차보험료 인상도 검토",
+     "url": "https://www.khan.co.kr/article/202612201431001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 14:31"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"숨 쉬는 것 빼고 다 오른다\"…내년 실손보험료 8∼9% 오를 듯",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aTjc5RHRRTlRRSTZGcFN4ZEZmZEQ0OWhXeHgxV0xzYk5hNVBpWWlZclpQWFo2YW4yazMxR2IxSlNMaFdlQjlFaW1tdXZHVkhUODBqYWdyYjFjdw?oc=5",
+     "published": "12/20 11:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이 대통령 순방 종료 및 방미 외교 둘러싼 여야 공방",
+   "summary": "이 대통령이 방미 및 순방 일정을 마무리하고 귀국길에 올랐으나, 여야 간의 외교적 평가를 둘러싼 논란이 이어지고 있다. 중앙일보는 정점식 의원이 회담 준비 대신 골프를 언급하며 정부를 비판한 내용과 함께, 한미정상회담을 두고 '국격 녹인 대참사'라는 비판과 '파탄을 바라느냐'는 반박이 맞붙으며 여야 공방이 벌어졌다는 기사의 제목만을 전했다. 또한 중앙일보는 이 대통령이 미국과 페루 순방을 마친 뒤 귀국길에서 동행 기자단과 소통했다는 소식의 제목을 보도했다. 한겨레 역시 한미정상회담을 마친 이 대통령이 플로리다 습지 공원을 산책하며 순방 일정을 마무리했다는 소식과 함께, 트럼프 대통령에게 황금빛 골프채를, 멜라니아 여사에게 봉황 비녀를 선물했다는 내용의 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "정점식 “李대통령, 골프가 아니라 회담 준비했어야…호구 외교”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qVE85cFVQZzE4OElINGNLSmkwbmVRR0VMQlFLWi05MlA0dHBnMDZFMG5nQi1ReE05a1YzX0dBbXBTSnVvTnJ0Qm9SaW80Q3hUa0lBQzV3?oc=5",
+     "published": "12/20 10:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“국격 녹인 대참사”“파탄 바라나”…李·트럼프 회담에 여야 공방",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHNE9MMVNTVVRMd205MFdZWnRZMlF6S2hNWjZaX05jLXF3aGI3YndFS1l5QVNmY0VFUWsyOS1jNWltaUoydlJBNUVpSFF6MS1naVRwMUF3?oc=5",
+     "published": "12/20 11:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령, 美·페루 순방 마치고 귀국길…동행기자단과 소통도",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsejVUMmF5TEl4MVdYTnpTcnJ2WmFiTlBSQUpzRDM5cU9xVmJobzJwR1c2U2pSTUxYLXRZUDEtUFNUbDJfd2ZjTFZRUFdwbDVwWDkxTmpR?oc=5",
+     "published": "12/20 11:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한-미 정상회담 마친 이 대통령, 플로리다 습지 공원 산책…순방 마무리",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5",
+     "published": "12/20 10:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 트럼프에 ‘황금빛 골프채’…멜라니아엔 봉황 비녀",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPR0gwWGUzbl9KV3FpSDBPWjBLXy1EWGJVTjZseVdLeWRrLUF4NHl1TFk0R2tCdVBpYWg5WHZucENTamtwYkM3b2lYd25iUmlqVkRaTVl1NHRpUEg3ZG5SNXJMeDFEaVJLVDFr?oc=5",
+     "published": "12/20 11:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 사교공간 ‘라이브러리 바’ 함께 앉은 한·미 정상…한국 기자 질문에 “아주 인상적”",
+     "url": "https://www.khan.co.kr/article/202612201606001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 16:06"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
+     "url": "https://www.khan.co.kr/article/202612201542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 15:42"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한미정상회담 등 순방 마치고 귀국길 올라",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTWNtbnhyQWdxczBldTFHX180Z0RQLUZhTEVpVkd3R0xTcVhORzExVE4wX24tbGZ6M25adzU4MUJ3amlQOUlDLWluZ0UtdnhrakhwZ3JaYkpxeUxJZGFwcUtPTExZMm16cWVPNzg2XzVGN3k5Q3c?oc=5",
+     "published": "12/20 11:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 대리인단 구성과 정치권 대립",
+   "summary": "조희대 대법원장 탄핵소추안 처리를 둘러싸고 여야의 대치가 법률 대리인단 구성과 취소 결의안 추진으로 이어지고 있다. 조선일보는 민주당이 탄핵 심판을 맡을 국회 측 법률 대리인단으로 한동수, 서상범 등 9명을 발표했으며, 전직 헌법재판관을 배제하고 국민 상식에 기반해 사법 카르텔을 타파하겠다는 입장을 밝혔다고 전했다. 반면 국민의힘 김기현 의원은 이를 정치적 보복으로 규정하며 국회 차원의 결자해지를 위해 탄핵소추 취소 결의안 발의를 추진하고 있다고 보도했다. 중앙일보의 경우 민주당이 한동수, 서상범 변호사 등 9명의 대리인단을 발표했다는 소식과 함께 국회 측 변호인단에 헌법재판소 출신이 단 한 명도 포함되지 않았다는 기사의 제목만을 확인했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“국회가 결자해지” 野김기현, 탄핵소추 취소 결의안 추진",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/3URTMS2N5NE3NKOCYSVCE4NGWY/",
+     "published": "12/20 13:28"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "與 김의겸 “조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/WRMTUTXHLJHNZONMPMTR46VONY/",
+     "published": "12/20 12:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "민주당, 탄핵 대리인단에 前 민주당 윤리심판원장 한동수·서상범 발표",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/20/DOLEMC4CZBF4DIWXNWMWX2GUYE/",
+     "published": "12/20 10:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "민주당, 曺 탄핵 대리인단에 한동수·서상범 등 9명 발표",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtRlgzN193blFIQjZtbUw5d1B5NTU2X2pRemVTZ2IwZzN2THZKd2hyMVdEMVFqclpJM19jOUd3LUF0THpVUEVCLU54OWlYYmdxTHNDQ1lR?oc=5",
+     "published": "12/20 10:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘조희대 탄핵’ 국회 측 변호인단…헌재 출신은 한 명도 없다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15YVVqcTk2YTVlUmpqNndfWGFBVE9LYXVMYWcyczc2TVNhaXloZGYwZTJrUGxSSDFCTHRhWnRzb1FtaWhDV3ZYX1hNcUVGM1d5Si1Dd0lR?oc=5",
+     "published": "12/20 14:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MUg0anQ2bGh3eDZlU1hnd2Zjd2xtamZZWE13OTV2MUZmNld5MzNFSllYOUc1eG5hcUFyQUZHWnJVZDBTV1BFSkxZNU5CRGwwVW5XWlVTaTVRRWh3TE96QXd5ZXY0MXlTX2RSbUNweElwQXBa?oc=5",
+     "published": "12/20 16:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "조희대 측 21일 탄핵심판 답변서 제출…헌재가 인정한 적 없는 ‘탄핵소추권 남용’ 최대 쟁점 되나",
+     "url": "https://www.khan.co.kr/article/202612201622001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 16:22"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "조희대 측 내일 첫 답변서 제출…'탄핵소추권 남용' 전면에",
+     "url": "https://www.yna.co.kr/view/AKR20261220033600004",
+     "published": "12/20 14:56"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "조희대 대법원장 탄핵 규탄 대학가 학생총회 전국 확산",
+   "summary": "조희대 대법원장 탄핵소추안 가결에 반발해 대학가에서 학생총회 소집과 규탄 결의가 잇따르고 있다. 경향신문은 고려대가 학생총회에서 98.4%의 찬성으로 탄핵소추 규탄 결의를 채택한 데 이어 중앙대, 부산대, 서울대, 연세대 등 전국 대학들로 학생총회 움직임이 확산되고 있다고 전했다. 부산대 총학생회는 약 8년 만에 학생총회를 소집하며 외부 정치 세력의 참석을 사양한다고 밝혔고, 경기 지역에서도 중앙대 다빈치캠퍼스를 비롯해 단국대, 가천대 등이 설문조사와 총회 소집을 추진하고 있다고 보도했다. 이와 함께 삼권분립수호대학생연합의 국회 앞 집회 예고 소식도 전했다. 한편 한겨레와 연합뉴스는 고려대 학생총회를 기점으로 탄핵 규탄 총회가 전국적으로 확산 조짐을 보인다는 기사의 제목만을 확인했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5",
+     "published": "12/20 17:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "고려대 이어 줄줄이 광장으로…‘탄핵 규탄’ 학생총회 번지는 대학가",
+     "url": "https://www.khan.co.kr/article/202612201625001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 16:25"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "경기지역 대학들도 잇따라 ‘조희대 탄핵’ 관련 집단행동",
+     "url": "https://www.khan.co.kr/article/202612201408001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 14:08"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "부산대, 8년 만에 학생총회 소집…조희대 대법원장 탄핵 규탄",
+     "url": "https://www.khan.co.kr/article/202612201344001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 13:44"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'대법원장 탄핵소추 규탄' 대학 학생총회 전국 확산 조짐",
+     "url": "https://www.yna.co.kr/view/AKR20261220044800051",
+     "published": "12/20 17:31"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이번 주 줄줄이 학생총회...대학가 '탄핵 반발' 확산",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHODFieEhXT3ZtQk95NFVyZzRxZnBkTjhMNXF3VTRESFJ1aWJMZ0lST25xcmNmemJrbWxnd3NhR29KX0twQ3BnSjBKOXV0aG9pM1ZMVXd1WnM2Ukt5Z2VmUWc5aU5MVGZzd3pBLWdXVQ?oc=5",
+     "published": "12/20 15:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "중앙대·부산대 이어 연세대·서울대로...'대법원장 탄핵' 반발 확산",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XX1FtSHlFZFl3Tm1mQS0yV2o2b2FZS0RndzF3ZmVzbGw1V1JvdC1OZG1vTFZlcUJqSnk5Wm83VmdGeWRiYUlHUFdjNkRjbXdSdktOUnVMYy1RYllYSmc?oc=5",
+     "published": "12/20 16:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "부산대도 내일 학생총회 소집...탄핵 규탄 논의",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRGZxeFRuV2hLOV9LU0dObUdSdHEtQU9HWlhOT2xiOW1oVHNLZ1VMMV9vVC1Lb1ZhY3VQWWZWdXRldzFLTHNBVEFsMW85M0JRSW9LWWlIN2pMYUpBc0NZZDFBb3ZLTlI3VHRjTmlFVmtzVGl6MFE?oc=5",
+     "published": "12/20 12:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "프로농구 한국가스공사, 선두 정관장 꺾고 5연승 질주",
+   "summary": "프로농구 대구 한국가스공사가 선두 안양 정관장을 꺾고 5연승을 달렸다. 연합뉴스는 20일 안양에서 열린 경기에서 가스공사가 정관장을 99-92로 제압했다고 전했다. 이날 경기에서 케베 알루마가 23점을 올리고 2년 차 김민규가 개인 최다인 22점을 기록하며 승리를 이끌었으며, 신인 가드 이주영도 13점 7어시스트로 두 자릿수 득점 행진을 이어갔다. 정관장은 부상과 복통으로 인한 주전 공백 속에 3연패에 빠졌다. 강혁 가스공사 감독은 젊은 선수들이 집중력을 발휘해 달리는 농구를 선보였다고 자평했다. 조선일보 역시 가스공사가 3쿼터 역전 후 4쿼터를 장악하며 정관장을 잡고 5연승을 거뒀다는 경기 리뷰를 보도했다. 한겨레는 이주영과 김민규의 활약으로 선두를 꺾고 5연승을 달렸다는 기사의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[KBL리뷰]'대어 잡았다' 가스공사, 선두 정관장 잡고 5연승 질주…3쿼터 짜릿 역전 이후 4쿼터 장악, 정관장 '부상악재'에 3연패",
+     "url": "https://www.chosun.com/sports/basketball/2026/12/20/GM2TIMRZMU4WIZTFGY2TOODEME/",
+     "published": "12/20 17:33"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "가스공사, 이주영·김민규 맹폭 5연승 신바람…선두 정관장 꺾어",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FY09xVS1WaklQaWUxMDRuYzJkZXVnSkp4Nklvek0wTVItYkJ0dDBtOTI4aUtsRWRTMWp4VlVnZ3J5ZThKcWdRRFVEN0hNSDhHbThpaV80b2JLLWZ3amFRUGJMeDJESi1PVmc?oc=5",
+     "published": "12/20 17:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"경험 쌓이면 더 좋아질 것\"…젊은 피 활약에 웃는 가스공사",
+     "url": "https://www.yna.co.kr/view/AKR20261220043600007",
+     "published": "12/20 17:19"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김민규 22점·이주영 7어시스트…프로농구 가스공사 5연승 질주",
+     "url": "https://www.yna.co.kr/view/AKR20261220039300007",
+     "published": "12/20 16:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[프로농구 안양전적] 한국가스공사 99-92 정관장",
+     "url": "https://www.yna.co.kr/view/AKR20261220039000007",
+     "published": "12/20 16:09"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "상임이사국 거부권에 막힌 차기 유엔 사무총장 선출과 대행 체제",
+   "summary": "유엔 안전보장이사회가 상임이사국 간의 이견으로 차기 사무총장 선출에 실패해 임시 대행 체제로 전환된다. 경향신문은 안보리가 11차례 비공개 예비투표를 진행했으나 5개 상임이사국 모두의 동의를 받은 후보가 나오지 못했다고 보도했다. 코스타리카 출신 레베카 그린스판 후보가 많은 지지를 얻었으나 미국과 러시아의 반대에 부딪혔고, 미국이 지지한 후보 역시 영국의 반대로 무산되었다. 이에 따라 안보리는 현 구테흐스 사무총장의 임기 종료 후 가이아나 출신 캐서린 폴러드 사무차장을 임시 수장으로 제안하기로 합의했다. 유엔이 사무총장 대행을 두는 것은 1961년 이후 65년 만이다. 한편 중앙일보는 강대국 거부권에 발목이 잡혀 유엔 창설 81년 만에 수장을 뽑지 못했다는 기사의 제목만을 확인했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "강대국 거부권에 발목잡힌 유엔…창설 81년만 수장 못뽑았다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DSkZCVHREQm5RNTZ1dmZlZ09CQTB4cmpmX2ZvbWhETnpLb2lRWXY0QkRYY01XZHF1Ylhjb1RIQWkyelRESWJNTF8xT2RtenRSNldZNG13?oc=5",
+     "published": "12/20 16:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "상임이사국 거부권에 막힌 유엔 수장 선출···1961년 이후 첫 임시 대행 체제",
+     "url": "https://www.khan.co.kr/article/202612201653001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 16:53"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "정치",
+   "title": "JD Vance Heckled by Attendees at Turning Point USA Event",
+   "summary": "Vice President JD Vance faced heckling during his speech to conservative activists at Turning Point USA's AmericaFest in Phoenix. NBC News reported that Vance urged the audience to 'keep the faith' amid the jeers, marking a confrontational scene at an event hosted by a group that had previously signaled support for his presidential ambitions. CNN carried headlines detailing that the heckling came from attendees, with one report asserting that the jeers were coordinated by supporters of far-right figure Nick Fuentes, while also examining broader sentiment among young conservatives toward Vance's potential presidential run.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Vance heckled in speech before conservative activists",
+     "url": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+     "published": "Dec 19, 6:47 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+     "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+     "published": "Dec 19, 4:24 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5",
+     "published": "Dec 19, 6:21 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "JD Vance heckled by attendees during speech at Turning Point USA's 2026 AmericaFest",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXk1c1JFa3ZUbEtTZHRSZk5WSEJ1UWg0MGY5eWpyNGhVSUJjWVpNQm1yX1lEWE8zZVZ1OG9BeHJSQ0xMNzhReC1sRmJGcEZxeWVmTjZVb21VVHlFdTA5YVZoektoUG1DNjBMOWtwYXhtUFNWTF9xdUxFTmZnUlc1OERCMjcwLUtYcHJNSXNBdEM4ZzFOMGJJY25xZ0xrRHd0cEpMdHl2UGdUUkMtMUR3?oc=5",
+     "published": "Dec 19, 5:14 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How do young conservatives feel about Vance for president?",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
+     "published": "Dec 19, 3:39 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+     "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+     "published": "Dec 19, 7:45 PM ET"
+    }
+   ],
+   "title_ko": "JD 밴스, 터닝포인트 USA 행사에서 청중의 야유 받아",
+   "summary_ko": "JD 밴스 부통령이 피닉스에서 열린 터닝포인트 USA의 '아메리카페스트' 행사에서 보수 활동가들을 상대로 연설하던 중 청중의 야유를 받았습니다. NBC 뉴스는 밴스 부통령이 야유 속에서도 청중에게 계속 믿음을 지켜달라고 촉구했으며, 그의 대선 출마를 지지해온 단체의 행사에서 이러한 대립적인 순간이 발생했다고 전했습니다. CNN은 참석자들의 야유 소식을 전하는 한편, 해당 야유가 극우 인사인 닉 푸엔테스 지지자들에 의해 조직된 것이라는 보도와 함께 밴스의 대선 출마에 대한 젊은 보수층의 반응을 짚는 기사 제목을 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "House Speaker Mike Johnson Votes to Override Trump Veto",
+   "summary": "Information on this topic is limited to a confirmed headline from CNN, which reported on why House Speaker Mike Johnson voted to override Donald Trump's veto. The excerpt provides no further details regarding the specific legislation involved, the timing, or the broader background behind the speaker's decision.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Why Mike Johnson voted to override Trump's veto",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFlhSnNrbGkyMFI1Z2V0OTdLZl92WmQyQ2NWaEd6ajQ3YVZmNTFFeTYxWnpTYkE3NDBvRTFJLXpSVW44dVo5RGExWDZGOHEwcUl4NUJ6QmRURDQ0ZWx2RXpCVHpySHVrUnFiQmtlcE1zWlBGQnNLR0gtaHRCUm43YzhTZk5UbmdRdFdFSkRQYkNTbDlrLXF0RkFhWmxJby1NNTlVUjNnNFRPWnUz?oc=5",
+     "published": "Dec 19, 8:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마이크 존슨 하원의장, 트럼프 거부권 무효화에 찬성표 던져",
+   "summary_ko": "이 사안에 대한 정보는 마이크 존슨 하원의장이 도널드 트럼프의 거부권을 무효화하기 위해 찬성표를 던진 이유를 다룬 CNN의 기사 제목만 확인된 상태입니다. 발췌문에는 해당 법안의 구체적인 내용이나 시기, 하원의장의 결정 배경에 대한 추가 세부 사항이 포함되어 있지 않습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Winter Storm Threatens Holiday Travel Rush",
+   "summary": "A major winter weather system is creating challenges for travelers ahead of Christmas week. NBC News reported that a powerful cross-country storm system is threatening to disrupt the busy holiday travel rush across the United States. Meanwhile, ABC News reported that the Department of Transportation anticipates the busiest holiday air travel period in two decades, warning travelers that messy winter conditions could trigger widespread delays and cancellations.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Powerful storm system threatens holiday travel rush",
+     "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
+     "published": "Dec 19, 7:13 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+     "url": "https://abcnews.com/video/139061427/",
+     "published": "Dec 19, 8:51 PM ET"
+    }
+   ],
+   "title_ko": "겨울 폭풍, 연말 연휴 여행 성수기 위협",
+   "summary_ko": "크리스마스 주간을 앞두고 강력한 겨울 기상 악화가 여행객들에게 차질을 빚고 있습니다. NBC 뉴스는 미 전역을 관통하는 강력한 폭풍 시스템이 연휴 성수기 이동을 혼란에 빠뜨릴 위협을 가하고 있다고 보도했습니다. 한편 ABC 뉴스는 교통부(DOT)가 20년 만에 가장 붐비는 연휴 항공 여행 시즌이 될 것으로 예상하고 있으며, 궂은 겨울 날씨로 인해 지연이나 결항이 발생할 수 있으므로 여행객들의 주의를 당부했다고 전했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Four Charged in Deadly Florida Campsite Shooting",
+   "summary": "Authorities have brought charges against four men in connection with the fatal shooting of 19-year-old Florida State University student Carey Vinson. According to NBC News, Vinson was killed while on a camping trip on November 22. Law enforcement had initially stated that charges would not be filed because it was uncertain who opened fire, but investigators later made new arrests and formally charged four individuals on Friday.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "4 charged in deadly campsite shooting of Florida State student",
+     "url": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
+     "published": "Dec 20, 2:16 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "New arrests in connection with deadly campground shooting",
+     "url": "https://www.nbcnews.com/nightly-news/video/new-arrests-in-connection-with-deadly-campground-shooting-275599941780",
+     "published": "Dec 19, 6:43 PM ET"
+    }
+   ],
+   "title_ko": "플로리다 캠핑장 총격 사망 사건으로 4명 기소",
+   "summary_ko": "플로리다 주립대학교에 재학 중이던 19세 케리 빈슨의 총격 사망 사건과 관련해 남성 4명이 기소되었습니다. NBC 뉴스에 따르면 빈슨은 지난 11월 22일 캠핑 도중 총에 맞아 숨졌습니다. 당초 경찰은 누가 먼저 발포했는지 불분명해 기소하지 않을 것이라고 밝혔으나, 이후 새로운 체포를 단행하며 금요일에 4명을 공식 기소했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Ohio Supreme Court Upholds Youth Gender Care Ban",
+   "summary": "The Ohio Supreme Court ruled to uphold a state law restricting gender-affirming medical care for minors, overturning an appellate decision that had declared it unconstitutional. As reported by ABC News, House Bill 68 bans puberty blockers, hormone therapy, and transition surgeries for patients under 18, and bars transgender females from participating in female scholastic sports. In a 6-1 ruling, the majority held that care 'must be legal to perform' under state authority, a outcome the American Civil Liberties Union condemned as devastating.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+     "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
+     "published": "Dec 19, 6:04 PM ET"
+    }
+   ],
+   "title_ko": "오하이오주 대법원, 미성년자 젠더 치료 금지법 유지 판결",
+   "summary_ko": "오하이오주 대법원이 미성년자를 대상으로 한 젠더 치료를 금지하는 주 법률을 유지하며, 해당 법을 위헌으로 판단했던 하급심 판결을 뒤집었습니다. ABC 뉴스 보도에 따르면 하원 법안 68호는 18세 미만 환자의 사춘기 억제제, 호르몬 치료, 성전환 수술을 금지하고 트랜스젠더 여성의 여성 학교 스포츠 참가를 금지합니다. 대법관 다수는 6대 1 판결을 통해 특정 치료를 받기 전 '합법적으로 수행될 수 있어야 한다'고 판단했으며, 소송을 맡은 미국민권연맹(ACLU)은 이에 대해 충격적인 판결이라며 반발했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NBA Penalizes Milwaukee Bucks for Salary Cap Circumvention",
+   "summary": "Details on this development are confined to a single confirmed headline from CNN. The network reported that the Milwaukee Bucks were fined $15 million, stripped of two first-round draft picks, and general manager Jon Horst received a suspension following a league investigation into salary cap circumvention. The excerpt contains no additional background or details about the specific violations.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2lCSGVXMHBYYU43NW1tS3EzcThVRjdRcTdsa1kyODJsa18zMzlCbGdpNUt1VGhEMk9yN2RVb3dzeUFVdXRKcDRRbUJreThkNWc5SU9XX21DNjU5cGJ6Q3pnY3RYSmxVZ2RZLWpnc0FFOHdDN2U0anJUMWZ2SnhfS3F5RUJtaXZaZ3FWYXo5TQ?oc=5",
+     "published": "Dec 19, 10:46 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "NBA, 샐러리캡 위반 혐의로 밀워키 벅스에 중징계",
+   "summary_ko": "이 소식의 세부 내용은 CNN의 기사 제목을 통해서만 확인되었습니다. CNN은 밀워키 벅스 구단이 샐러리캡 규정을 우회한 혐의로 1,500만 달러의 벌금을 부과받고 1라운드 신인 지명권 2장을 박탈당했으며, 존 호스트 단장은 자격 정지 처분을 받았다고 보도했습니다. 발췌문에는 구체적인 위반 정황이나 추가 배경이 포함되어 있지 않습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Miami Defeats Texas Tech in College Football Playoff",
+   "summary": "Coverage of this game is limited to a confirmed headline from CNN. According to the title, Miami overcame controversial refereeing decisions and late-game deficits to defeat Texas Tech in the College Football Playoff. The excerpt does not provide the final score, statistics, or specifics regarding the disputed calls.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oSU90WjFaM05zVm1pTEVHSmFHRHhWMVlJUXNVMVNENnJLOGZYX3VFRWthWXhGZjJFblhTU1pIQ1diTUpNaXYxOHEwcnpCZmFOdzk5RUJtaHBob0d0ajhPaGQ4bDZoRm9RMVAwV1VR?oc=5",
+     "published": "Dec 20, 12:25 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마이애미, 텍사스 테크 꺾고 대학 풋볼 플레이오프 승리",
+   "summary_ko": "해당 경기에 대한 내용은 CNN의 확인된 기사 제목에 한정되어 있습니다. 제목에 따르면 마이애미는 논란이 된 심판 판정과 경기 후반의 열세를 극복하고 대학 풋볼 플레이오프에서 텍사스 테크를 꺾고 승리했습니다. 발췌문에는 최종 점수나 경기 기록, 논란이 된 판정의 구체적 내용은 포함되어 있지 않습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Thousands Protest in Israel Against Prime Minister Eisenkot",
+   "summary": "Thousands of anti-government demonstrators rallied across Israel on Saturday night. NBC News reported from Tel Aviv that the gathering was the largest demonstration seen since newly appointed Prime Minister Gadi Eisenkot took office earlier in the month. Meanwhile, CNN headlines indicated that former Prime Minister Benjamin Netanyahu, now out of office, is taking his opposition campaign against Eisenkot's newly established administration to the streets.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "published": "Dec 19, 6:39 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEluTUh1SnJva2NUQVB2MEVmZFcwZ2lGYzY3Q2J5Skh2THVLY1Y2ZzlRSW1UX0ZPWEhwS20wdnNKS3dWcmJtN1R2UFUyZDJSQ1Q1cVRxQmNqa21iNHVFVzA4VTYxWG9MVnoyR0tSMThRVUR0b0Q3eFE3NTlWbEVEQ3U2UVBoSDNYeTcxWUwwMlFaa2Z5THc?oc=5",
+     "published": "Dec 19, 6:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Netanyahu takes campaign against Eisenkot’s new government to the streets",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzJ3SGhPWEdVY1FsYjVWZDV3d2ZfbldEeDNDTGtTMUVycUNSY0xTeVlwdWFtekZmdFU0c1RhSFNEYzJTOWhwc1ZBRXdwX3pEYlZYa2h4b2JhTkJGUDEzRTNGLURDa0NFSmVjaHBDOFgwcWZ4dzJuWHNheVplNE40ZUF4cjVFd1g0RXJ6UVZicUZSUmVTMGF2SVNJbmhMRW9kcmtZVFdVaGpDZnhWd3c?oc=5",
+     "published": "Dec 19, 6:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "이스라엘, 아이젠코트 총리에 반대하는 수천 명 규모 대형 시위",
+   "summary_ko": "토요일 밤 이스라엘 전역에서 수천 명의 반정부 시위대가 집회를 열었습니다. NBC 뉴스는 텔아비브 발 보도를 통해 이달 초 가디 아이젠코트 신임 총리가 취임한 이래 이번 집회가 최대 규모의 시위라고 전했습니다. 한편 CNN은 기사 제목을 통해 총리직에서 물러난 베냐민 네타냐후가 아이젠코트의 새 정부를 겨냥한 반대 투쟁을 거리로 이끌어내고 있다고 보도했습니다."
+  }
+ ]
+}
