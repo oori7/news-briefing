@@ -1,0 +1,545 @@
+{
+ "id": "2026-12-21-am",
+ "date": "2026-12-21",
+ "slot": "am",
+ "collected_at": "2026-12-21 05:50 KST",
+ "window": "12/20 17:43 ~ 12/21 05:50 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 지방 이전 추진 논란과 노조 및 정치권 반발",
+   "summary": "조선일보는 이재명 대통령이 대구와 세종에서도 한은의 독립적 업무 수행이 가능하다며 국토 균형 발전을 위한 지방 이전에 강한 의지를 보였다고 전했다. 정부 역시 금융기관 이전의 상징성을 내세우고 있으나, 한은 노조는 일방적 결정에 반발하며 철회 촉구 집회를 열었다. 한겨레는 청와대가 이를 시대적 소명이라 규정하며 계속 추진할 뜻을 내비쳤다는 제목의 기사를 내보냈다. 중앙일보는 당정이 원활한 이전을 위한 법 개정을 거론한 소식과 함께, 국민의힘에서 의대 증원 논란과 판박이라 비판하고 정부는 계속 추진한다는 입장을 전하는 기사 제목을 보도했다. 아울러 중앙일보는 사설 제목을 통해 한은 지방 이전이 충분한 숙의 없이 강행할 일인지 의문을 제기했다. 발췌문에는 구체적인 본문 없이 제목만 확인된 보도가 다수 포함되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李 “한은 독립적 업무, 대구·세종서도 가능”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/21/3FVQW5DK3ZDFZC2S6B56NIPNAQ/",
+     "published": "12/21 00:55"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "당정 “정년연장 영향 종합점검”…한은 이전엔 “원활 이전 위해 법 개정”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rRXdsVmU1WEZYYnhMLUViQTRxNlFQWkV1dEUxSTU3WVlsUlJvQ3ZVcHg0TTVOcTNiQzZRMzdVQVdTdEpuampuRnRDbndmQUtiR0tVU3N3?oc=5",
+     "published": "12/20 19:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한은 이전에 국힘 “尹 의대 2000명 판박이” 정부 “흔들림 없이 추진”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWjVBal8zcXNYckN2cjhiOHVsbHBiUHNpS1ktUzFoRmJQN1YwYUpoeDdhaDdQMl9ybXhnN19UUVh0MV92OUNxcUhlbnV0ZXA2UFB0dl9n?oc=5",
+     "published": "12/20 18:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[사설] 한국은행 지방 이전, 충분한 숙의 없이 강행할 일인가",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU0tqUlZEUlo4UXRkOHpFdmx2LXFYeGljbThlckFnOWktcFlvbW91eUM4RkU1QUZWLURkUXRNaUtrcWFjcVdPWF9MS04zTFExRVRMdnR3?oc=5",
+     "published": "12/21 00:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "청와대, 한은 이전 논란에 “시대적 소명, 흔들림 없이 추진”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIeDEwNmxaQjR2MjBCeG9RRl9FLU5zXzBPcWVQdmVEakZ2VzRYZ2lMb3pUYkU0bzFpZUFxUnZsLXdtSzI4a0Q3QUdMRlRoS1pWZ1hWNHVuMUFTY2Z6aHdleEg4bWhaNUg5NUNYaUNRaWhTUUhH?oc=5",
+     "published": "12/20 17:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“한은의 독립적 업무수행, 지방서 안 되는 것 아냐”",
+     "url": "https://www.khan.co.kr/article/202612202224005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 22:24"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "6년 전엔 ‘이전 대상 제외’였는데…집단 반발 부른 ‘속도전’",
+     "url": "https://www.khan.co.kr/article/202612202154015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 21:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
+     "url": "https://www.hankyung.com/article/2026122012991",
+     "published": "12/20 18:27"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정년 연장 논의 본격화와 당정 상생고용추진단 구성",
+   "summary": "한국경제는 당정이 상생고용추진단을 꾸려 정년 연장에 따른 상생 지원책을 마련하고 종합 점검을 실시해 청년층과 고령층의 상생 방안을 찾기로 했다고 전했다. 중앙일보와 한겨레 역시 제목 보도를 통해 당정과 당정청이 정년 연장의 영향을 점검하고 숨고르기에 들어가며 상생고용추진단을 출범시킨다는 소식을 알렸다. 한편 한겨레는 2036년 정년 연장 대상자가 61만 명에 이를 것으로 예상되는 상황에서 청년 의무고용 비율 상향에는 공감대가 필요하다는 제목의 기사를 전했다. 이번 사안과 관련해 중앙일보와 한겨레의 기사들은 상세 본문 없이 제목 위주로 확인되었으며, 당정 차원에서 고용 충격을 줄이기 위한 협의 기구를 구성해 대책을 마련하려는 움직임이 핵심 내용으로 다뤄졌다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "당정청, 정년연장 숨고르기 …“상생고용추진단 꾸려 영향 점검”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieHFxYU56R09rSWtRXzRkNW9iRkgtUWpSV293Q0YwcWwtZ0VDOC1jMG5IVnY3cVFyb1BfRnY2SzUxWS1Ba09hcXFnM29TYVl0cnF3TU1n?oc=5",
+     "published": "12/21 00:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "2036년엔 61만명이 정년연장 예상…청년 의무고용 상향엔 “공감대 필요”",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tWFRtSkVNNHZaa0NJdVdLZHYzVTZzWTNRSW9IRHFMTGg2dmluWXJWa3FzU3YwdnMtcHJrdUFwcGxFSERCNWVjRktMOWhCeWlqSGMtczRSNVNHYkFibXhCbDJpNzA?oc=5",
+     "published": "12/21 01:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "당정, 정년 연장 ‘상생고용추진단’ 꾸린다",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cTZ3WWUwMXJYTW1TeTlwano2OFdVaFpjMy0xc1BlSzJOYUxCSi1vX3NuYkc2ay1qeXVMN0NkZURwMmhCS3JBVFJyMDhKVGdFQzZBRXpqSTVZbFBMREFCQnlVY1hxU0NKaXc?oc=5",
+     "published": "12/20 20:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 당정 \"정부, 상생 고용추진단서 정년연장 상생지원책 마련\"",
+     "url": "https://www.hankyung.com/article/2026122013677",
+     "published": "12/20 19:11"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 당정 \"정년연장 종합점검…청년·고령층 상생 방안 마련\"",
+     "url": "https://www.hankyung.com/article/2026122013667",
+     "published": "12/20 19:11"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261220050751001",
+     "published": "12/20 20:29"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "내년 실손보험료 8~9% 인상 전망과 자동차보험료 부담",
+   "summary": "경향신문은 보험업계와 금융당국의 조율을 거쳐 내년 전 세대 평균 실손보험료가 8~9% 오를 것으로 전망된다고 전했다. 손해보험업계는 2021년부터 누적 적자가 10조1400억 원에 이르고 위험손해율도 매년 100%를 초과해 인상이 불가피하다고 주장하며 최대 한도인 25% 수준의 인상을 요청했다. 이번 인상이 확정되면 실손보험료는 3년 연속 오름세를 이어가게 된다. 아울러 대형 4개 손보사의 적자가 1500억~2000억 원으로 추정되는 자동차보험료의 추가 인상도 검토되고 있어 가계 부담이 누적될 것으로 보인다. 한국경제 역시 제목을 통해 내년 실손보험료가 8~9% 오르고 4세대 상품은 두 자릿수 인상이 예상되며 자동차보험료 추가 인상 여부도 주목받고 있다는 내용을 보도했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "실손보험료 내년에도 오른다…8∼9% 인상 전망",
+     "url": "https://www.khan.co.kr/article/202612202110025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 21:10"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
+     "url": "https://www.hankyung.com/article/2026122013001",
+     "published": "12/20 18:27"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추 추진과 대학가 규탄 움직임",
+   "summary": "조선일보는 김민석 더불어민주당 대표가 대법원장 탄핵을 민주주의의 성장통이라 규정하며 정당성을 강조했으나, 지지율 하락과 대학가의 반발 여론 속에 당내 우려와 책임론이 제기된다고 전했다. 아울러 조선일보와 중앙일보는 30여 개 대학 총학생회가 23일 국회로 규탄 행진을 예고하고 학생총회를 소집하는 등 탄핵을 정치 보복으로 규정하며 반발하고 있다고 전했다. 한겨레는 김 대표가 탄핵 심판 과정에서 국민 여론이 바뀔 것이라 언급한 내용과, 헌법재판소 탄핵 심판 양측 대리인단이 구성을 마치고 답변서 제출과 재판관 회의를 시작한다는 소식을 제목으로 전했다. 연합뉴스도 기사 목록을 통해 초유의 대법원장 탄핵 심판 본안 심리가 시작된 가운데 대학가의 탄핵 규탄 행진이 확산되고 있음을 알렸다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "역풍에 당황한 與 “탄핵은 민주주의 성장통”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/21/ORQ3YAN36FBIPFS6NMGPVLQBCM/",
+     "published": "12/21 00:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "大学総学生会連合、23日に大法院長弾劾訴追糾弾行進",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/21/XR5E2DC4K5DIDOVA6EULQKQVH4/",
+     "published": "12/21 00:54"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "30개 대학 총학 “대법원장 탄핵은 정치 보복…23일 국회로 행진”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XcnczZzE5NGllUzV5VkFSOHc3TXJGMXNiRWJBaGx6VE0yZWRzY1RWLTlDeWhuVWJXdlR1b3c3cl9tZVpkTTNDOEdtUUtRRy1ZdUNzT2p3?oc=5",
+     "published": "12/20 22:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "직접 나선 김민석 “탄핵 심판서 국민 여론 변화할 것”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zQnVMdFpZVUc2VXVISFFCN3FLbFM0bHFZN3F4Nzh5UGx1M2YwRmpod3pnNHlHTWdjYWdGdmdqVk45aVhlZTcyaUx6WFV6NDM4YVRXQjZtdFBwTGJncWU2VEUyYjAtOE5UTmx1VmY2aXpGSGpy?oc=5",
+     "published": "12/20 21:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵심판’ 양쪽 대리인단 구성 마쳐…21일 첫 답변서 제출·재판관 회의",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVUNobE05N0c3MVpWTmhsR1VmTDlKRjdiVVRLR0pIMk9Id1JoX2M2Rm1ZUDVWWV9ZWHJhN3RPazktQVFfUkhBOUEyZVh6WDljUTkyX0wxdm9VbDZmamk1bzZZakRyVDF5dW4xQkxzWE1yQQ?oc=5",
+     "published": "12/20 23:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5",
+     "published": "12/21 01:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김민석 “탄핵은 대한민국 민주주의 성장통”",
+     "url": "https://www.khan.co.kr/article/202612202251005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 22:51"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "전국 대학 총학생회 \"탄핵은 정치 보복…23일 국회로 행진\"",
+     "url": "https://www.hankyung.com/article/2026122012421",
+     "published": "12/20 18:25"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "마러라고 한미 정상회담 결과와 경제·안보 청구서 논란",
+   "summary": "조선일보는 18일 열린 정상회담에서 정부가 원자력 추진 잠수함 등 안보 협력을 기대했으나, 무역 적자 해소 요구와 주한미군 철수 압박을 확인하며 빈손으로 마무리했다고 전했다. 한겨레는 제목을 통해 이재명 대통령이 트럼프와 1시간 비공개 회담을 가졌고 '라이브러리 바'에 초대받았다는 소식을 알렸다. 또한 대미 투자 선물보따리에도 불구하고 트럼프가 무역적자를 6차례나 언급했으며, 핵잠수함과 원자력 논의의 동력은 살렸으나 안보 청구서가 불어날 수 있다는 우려를 제목으로 다뤘다. 아울러 한겨레는 홍준표 전 시장이 트럼프 별장에 소환되어 청구서를 강요받는 것이 정상회담이냐며 비판한 발언을 제목으로 보도했다. 한겨레 기사 대부분은 상세 본문 없이 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "선물 주고 청구서 받은 ‘마러라고 회담’",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
+     "published": "12/21 00:56"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 트럼프와 1시간 비공개 회담… ‘라이브러리 바’ 초대 받아",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqcWRhRk9id043UjBBSFRQaTVGaDJuUjhERjV5T0ZJMXhPMWFuQWNReTdISVV1MEFSZU1Oako2dTM1TGdfS19adG5HME0yWkVKU29MbGNES0JHMUlEaHpQamptX0RSRzFzYjBN?oc=5",
+     "published": "12/21 01:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83VTFLX0hKTkxoa0lnRFA4WXA2and6bU5IRDB4VnRoMjh1Zm1zbTdUdk5rV3RfS2lEcHhQQldwZ1pVbmZna2FlY096Y3l1TzFYQUU2QVlOZGJFMFhyc205VWFldnBldE9uZ282ZmlVVXVIR05L?oc=5",
+     "published": "12/20 21:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한-미 정상회담, 핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5",
+     "published": "12/20 23:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "대미투자 ‘선물보따리’에도…트럼프 “무역적자” 6차례나 언급",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5",
+     "published": "12/21 01:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, 직접 이 대통령 마중…현관 앞에서 즉석 기자회견",
+     "url": "https://www.khan.co.kr/article/202612202230005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 22:30"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, 안보 현안 올려놓고 ‘청구서 외교’",
+     "url": "https://www.khan.co.kr/article/202612202224035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/20 22:24"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "이 대통령, 트럼프 바에서 소시지 먹으며 대화…'황금 골프세트' 선물",
+     "url": "https://www.hankyung.com/article/2026122013061",
+     "published": "12/20 18:26"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "롯데리아 매장 탈의실 불법 촬영 사건 경찰 수사",
+   "summary": "연합뉴스는 서울 마포경찰서가 롯데리아 매장 탈의실에서 여성 직원들을 몰래 촬영한 혐의로 해당 매장의 남성 직원을 수사하고 있다고 보도했다. 경찰은 지난 6월 말 피해자 측 고소장을 접수한 뒤 구체적인 범죄 사실을 확인하는 중이다. 한겨레는 해당 매장 여성 탈의실에서 7년간 불법 촬영이 이어졌으며 점주는 이를 은폐하고 본사는 방치했다는 의혹을 단독 제목으로 다뤘다. 한국경제와 YTN도 제목을 통해 경찰이 탈의실에서 여성 직원을 불법 촬영한 30대 남성 직원을 수사하고 있다는 소식을 보도했다. 연합뉴스 기사 외에 한겨레, 한국경제, YTN 보도는 구체적인 사건 경위 본문 없이 제목 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZcndmT3lmOE1tVVVjU0Z2ZjZWdUFaeWtKWnJrZzhSX2JvQmFHOWF4SXV3bG9JbWw2dlk0V1BWcFQwalZpT3VjZ3pSeTE4blVTbjZ6NTBsY0psRVFRc0xNc0xqeVpPS0JLRDJobWpWdlRudw?oc=5",
+     "published": "12/21 01:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "롯데리아 여직원 '불법 촬영'…탈의실 노린 '30대 남성' 수사",
+     "url": "https://www.hankyung.com/article/2026122014527",
+     "published": "12/20 21:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "마포서, 롯데리아 탈의실 불법촬영 혐의 직원 수사중",
+     "url": "https://www.yna.co.kr/view/AKR20261220054600004",
+     "published": "12/20 20:58"
+    },
+    {
+     "outlet": "YTN",
+     "title": "경찰, '롯데리아 탈의실 불법촬영' 직원 수사",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TbTY5NnFOQzQxSjdrUnZPTEpUS1lTcW5hVGNjOHh0elBMZkd2Q2U3bXZUZ0JDdjBrX3lFWkY1bWpuSFF0N1AzY2tKaFQxVURDN2tJcDFqSWZCc2dLX2c?oc=5",
+     "published": "12/21 01:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "외야수 김호령 키움 히어로즈 FA 이적",
+   "summary": "조선일보는 키움 히어로즈가 외야수 김호령과 4년 총액 최대 55억 원에 FA 계약을 맺었다고 보도했다. 김호령은 통산 타율 2할5푼 수준이지만 뛰어난 수비력을 인정받아 대형 계약을 맺었으며, 정철원 트레이드와 고종욱·함덕주 영입에 이어 4년 연속 최하위를 벗어나려는 키움의 전력 보강 차원이다. 반면 홍창기를 100억 원에 영입했던 전 소속팀 KIA 타이거즈는 김호령의 이적과 박민의 보상선수 유출로 전력 누수를 겪게 됐다. 조선일보는 이번 계약으로 다음 FA 시장의 외야수 김지찬 몸값도 주목받고 있다고 전했다. 또한 김호령은 3월 20일 광주 개막전부터 친정팀을 상대하게 된다는 일정도 함께 전해졌다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'100억' 홍창기 영입했는데...KIA 플러스 보다 마이너스 아닌가, ‘55억’ 김호령+‘유틸리티’ 박민 공백 어쩌나",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/21/MI4GGMJSMMZGCYJSGBRDKZLDGA/",
+     "published": "12/21 05:14"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'통산 2할5푼인데 55억이라니' 우승팀 중견수는 대체 얼마를 줘야하나?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/21/MQZTQMZRHA3TGYRXHE4WKNLGGM/",
+     "published": "12/21 01:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'55억 전격 이적' 김호령, 개막전부터 친정 광주 간다…'100억' 홍창기·'308억' 구자욱은 언제?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/21/MU4TGOLEMQYWKYJUMIYDKZJWGM/",
+     "published": "12/21 01:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'와' 롯데와 트레이드 성사! 이 때부터 심상치 않았다…1억→12억→55억 폭풍 영입, 꼴찌-꼴찌-꼴찌-꼴찌 탈출할까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/21/MFTDKY3BMI2TANRSGU3TOY3CGU/",
+     "published": "12/21 01:11"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국 상원 의원과 보좌진 간 성관계 금지 규칙 승인",
+   "summary": "연합뉴스는 미국 연방상원이 상원의원과 모든 상원 직원 간의 성적 관계를 금지하는 규칙 개정안을 만장일치로 승인했다고 전했다. 공화당 케이티 브릿 의원과 민주당 애덤 시프 의원이 공동 발의한 이번 개정안은 자신의 사무실 직원뿐 아니라 의회 내 모든 직원을 대상으로 규정을 엄격히 적용한다. 최근 하원에서 의원들이 보좌진 관련 성비위로 잇따라 사퇴한 파문이 배경이 되었다. 한겨레와 한국경제, 중앙일보 역시 제목 보도를 통해 성비위 논란에 대응해 미 상원이 의원과 보좌진 간 성적 관계를 금지하는 규칙을 승인하거나 추진하며 칼을 빼들었다고 전했다. 연합뉴스 외 타 매체는 본문 내용이 거의 확인되지 않고 제목 위주로 보도되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "성비위 논란에 칼 빼든 美상원…의원·보좌진 성관계 금지 추진",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ybThBYUs0bXZORUh2N2NqSlpGeVJQbkVyaV9OTVdWdlplSi02amo4MDA4YkstR19MOXRoUnVfUW9Fa1ZjYkRHME5WV1ZKbWxRY0hCQnJn?oc=5",
+     "published": "12/20 20:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미 상원, 의원·직원 간 ‘성적 관계 금지’ 규칙 만장일치 승인",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94VkhCVHI5cGhNTGdNV3ROVHd1NnJqSjUxT0R2aDlYRDk3Zkd2N3I1Q2F5bThLbWFGWGZLNVVfdjNuSDAtZU1XNGtRSmprbWpuSWNlYkNXSklrd0tTbGZ5N2FKa2xmX3dFVFRuRjF0Zw?oc=5",
+     "published": "12/21 01:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
+     "url": "https://www.hankyung.com/article/2026122014237",
+     "published": "12/20 20:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "잇단 성비위 파문에…美상원, 의원·보좌진 간 성관계 금지",
+     "url": "https://www.yna.co.kr/view/AKR20261220051200009",
+     "published": "12/20 19:59"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Congress Tightens AI Chip Export Controls Amid Scrutiny of Administration",
+   "summary": "Following investigations into Nvidia's advanced AI chips reaching China despite federal trade curbs, ABC News reported that the Senate unanimously passed three export control measures overnight to restrict the transfer of sophisticated computing chips to foreign adversaries. The House is expected to vote on similar bills shortly. The legislation was advanced independently after being stripped from a defense policy package. According to NBC News, Sen. Tim Scott raised concerns over whether Commerce Secretary Howard Lutnick provided the full truth during a Banking Committee hearing regarding chip smuggling to China, pledging ongoing inquiries into the Nvidia situation. CNN also aired lawmakers' reactions, highlighting Sen. Andy Kim's call for Lutnick to leave office before the new year and noting China's stance on chip technology.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+     "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+     "published": "Dec 20, 10:13 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sen. Andy Kim on Commerce Secretary Lutnick: 'I hope he's out of that job before the start of the new year'",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JelgyNGQ3bjloblF3bmR1YjNfNDlSNDNQRFFSSk1xbVFzOFVkcklfSkh3XzJJenppWmFpODVhaEpxbVNteXQ1cldaRUZYbHhwQVB6UENCNVViakZ6T0s2TDZzTXIteDlELUo1ZXFTY3NsNFFC?oc=5",
+     "published": "Dec 20, 10:45 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The State of US Foreign Policy, Israel’s Next Steps, China’s View on Chips",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGZVU05KNnVYVnpRUlluYmd6bW52ekRGQ0pRRXVJWkpIWEk0MU16c0RXMWlfdEkwZHNqQktCcE1LczZrUUNGdy1DdENBX3k1MTZnUDZodEhlTUZYNDJaQmF4Q2Qzd1N5UktGQmFra2Vrb21OUFpLLVBPTDV3clpTaU1iV2pRSnp4UUQ5TTdFdGxtUFJvNUI3X253UHZaaHpN?oc=5",
+     "published": "Dec 20, 1:57 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+     "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+     "published": "Dec 20, 3:21 PM ET"
+    }
+   ],
+   "title_ko": "미 의회, 엔비디아 중국 반도체 유입 논란 속 AI 수출 통제 강화 법안 통과",
+   "summary_ko": "엔비디아의 첨단 AI 반도체가 수출 제한에도 불구하고 중국으로 유입되었다는 조사 결과가 나온 뒤, 미 상원이 외국의 적대국으로 첨단 인공지능 칩이 공급되는 것을 차단하기 위해 3건의 수출 통제 법안을 만장일치로 통과시켰다고 ABC 뉴스가 보도했습니다. 하원도 조만간 유사한 법안을 처리할 예정입니다. 한편 NBC 뉴스에 따르면 팀 스콧 상원의원은 하워드 러트닉 상무장관이 청문회에서 중국으로의 반도체 밀반출 문제에 대해 전적으로 진실을 말했는지 의문을 표하며 조사를 이어가겠다고 밝혔습니다. CNN 역시 앤디 김 상원의원이 새해가 오기 전 러트닉 장관의 사임을 촉구한 발언과 반도체에 관한 중국의 입장 등 관련 논란을 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Major Cyberattack Strikes Grocery Chain Ahead of Holidays",
+   "summary": "According to CNN, which confirmed only headline information, a major grocery chain has been hit by a severe cyberhack right before the Christmas holiday season. No further operational details or impact assessments were provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Nightmare before Christmas as cyberhack hits major grocery chain",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOG9HTmZmOTBPNzBlM3JGOHJCOWt2TkUxb3daNzA2X0F0b2xqTms4MlJEMUs5cl9wal9rUUlvVlFvWjNPajFxY2hlTWJYOHNDR2tMWTZBWHg4YzhZdFozOTRXa3hQb2RtZEVHX3RndkMxbnRWZlI2UlQ5ZjRaLTI0c1Iwd1JVZDRuWW1lNjFaMHRiN19M?oc=5",
+     "published": "Dec 20, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연말 대목 앞두고 대형 식료품 체인 사이버 공격 피해",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 크리스마스 연휴를 앞두고 대형 식료품 체인이 대규모 사이버 해킹 피해를 입었습니다. 발췌문에는 구체적인 피해 규모나 운영 관련 세부 사항은 포함되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Bettor Loses Life Savings on Sports Betting While Retaining VIP Status",
+   "summary": "According to CNN, based on confirmed headline details, a gambler lost his entire fortune placing sports bets, leaving him with only his VIP perks on the DraftKings betting platform. Additional context regarding the individual was not detailed in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "He lost everything betting on sports — except for VIP perks at DraftKings",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZF9qUUJsMTBHV0Y2NEhVUzZoejE2emdMOVJNYUdibHoyZkhxcTBkOFN0UFl1NXFpMk1YTmRITWFBdEJjQ29ZRER3RnpTcXB0WDR6OEdGOXZMVjlta1BKS1Zoc1llTEZoQVM4aGRzU2lvYTBRYkpPSkdSU0xhUQ?oc=5",
+     "published": "Dec 20, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "스포츠 베팅으로 전 재산 탕진한 이용자와 드래프트킹스의 VIP 혜택",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 한 도박 이용자가 스포츠 베팅으로 전 재산을 잃었으며 남은 것은 드래프트킹스 플랫폼의 VIP 혜택뿐이었습니다. 해당 인물이나 경위에 관한 추가 정보는 발췌문에 제시되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Senate Renews Surveillance Powers as Annual Defense Authorization Measure Fails",
+   "summary": "NBC News and CNN reported that the Senate successfully passed a short-term renewal of the controversial Foreign Intelligence Surveillance Act (FISA) surveillance program and sent it to President Donald Trump, even as debate persisted over privacy protections. However, both NBC News and ABC News noted that the proposed annual defense policy legislation failed to advance. ABC News reported that the $1.15 trillion defense funding bill was defeated 56-42, falling short of the required 60 votes and putting an end to a 65-year streak of passing the NDAA. Democratic lawmakers predominantly opposed the measure because it lacked provisions restricting military actions against Iran, though Democratic Sen. Jack Reed broke ranks to vote for it and expressed concern regarding military pay increases.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+     "url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+     "published": "Dec 20, 10:12 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Senate successfully passes college sports overhaul and key surveillance bill at the 11th hour | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPazBiYi1HOVltb1ZfajR5VENLQ2VEVG9sY3k2TVYxTlI3UDMza2N3a25SY0JJeE9xNEJCeTdBc203S2tNdWdLQnhONlRGbFptZU50THgzZDdrNHM0TG82N042OUYyckpsRzNUb05IYTJTNkx4ZktoWTZTaHVhWU9KVW53Z3VXQQ?oc=5",
+     "published": "Dec 20, 3:48 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
+     "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
+     "published": "Dec 20, 10:55 AM ET"
+    }
+   ],
+   "title_ko": "미 상원, FISA 감시 권한은 연장했으나 연례 국방수권법(NDAA)은 부결",
+   "summary_ko": "NBC 뉴스와 CNN은 사생활 보호 논쟁 속에서도 미 상원이 논란이 된 해외정보감시법(FISA) 프로그램을 단기 연장하여 도널드 트럼프 대통령에게 전달했다고 전했습니다. 그러나 연례 국방 정책 법안은 처리되지 못했습니다. ABC 뉴스에 따르면 1조 1,500억 달러 규모의 국방 예산안은 56대 42로 부결되어 가결 정족수인 60표에 미치지 못했고, 65년간 이어져 온 국방수권법(NDAA) 통과 기록이 깨지게 되었습니다. 민주당 의원들은 대이란 군사 작전을 제한하는 조항이 없다는 이유로 법안에 반대했으나, 민주당 잭 리드 의원은 당론을 깨고 군 장병 급여 인상 문제 등을 언급하며 찬성표를 던졌습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Lawmakers Clash Over Jeffrey Epstein Transparency Law and Presidential Veto",
+   "summary": "NBC News reported on congressional fallout surrounding the release of Jeffrey Epstein files. Sen. Tim Scott stated he could only speculate on why President Donald Trump vetoed the Epstein measure, explaining that his vote to override the veto was aimed at rebuilding trust and answering to his constituents. Meanwhile, Rep. Thomas Massie rejected Trump's assertions that the new transparency legislation is unconstitutional. Massie also addressed pushback over his claims regarding the presence of embarrassing information concerning Melania Trump in the files, while introducing a follow-up bill to force the Justice Department to release additional records related to Epstein.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+     "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
+     "published": "Dec 20, 9:16 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Thomas Massie dismisses Trump’s attacks on the new Epstein files law",
+     "url": "https://www.nbcnews.com/politics/congress/thomas-massie-trump-epstein-files-veto-override-rcna615611",
+     "published": "Dec 20, 11:33 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Thomas Massie defends comments that the Epstein files are ‘embarrassing’ for Melania Trump",
+     "url": "https://www.nbcnews.com/meet-the-press/video/thomas-massie-defends-comments-that-the-epstein-files-are-embarrassing-for-melania-trump-275615301691",
+     "published": "Dec 20, 10:02 AM ET"
+    }
+   ],
+   "title_ko": "의원들, 엡스타인 파일 법안에 대한 트럼프 거부권 행사 두고 공방",
+   "summary_ko": "NBC 뉴스는 제프리 엡스타인 관련 파일 공개 법안을 둘러싼 의회 내 반응을 보도했습니다. 팀 스콧 상원의원은 도널드 트럼프 대통령이 해당 법안에 거부권을 행사한 이유를 추측할 수밖에 없다면서, 유권자들의 뜻을 따르고 신뢰를 회복하기 위해 거부권 무효화 표결에 동참했다고 설명했습니다. 한편 토머스 매시 하원의원은 투명성 법안이 위헌이라는 트럼프 대통령의 주장을 일축했습니다. 매시 의원은 파일 내에 멜라니아 여사와 관련된 부끄러운 내용이 들어있다는 자신의 언급을 변호하는 한편, 법무부의 추가 파일 공개를 강제하는 후속 법안을 추진했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "New York Doctor Ousted for Administering Unapproved Research Drugs to Pregnant Women",
+   "summary": "According to NBC News, a physician was terminated after dozens of pregnant patients at St. John's Episcopal Hospital in Queens, New York City, were subjected to experimental medications without their knowledge or consent over roughly two years. At least 46 pregnant women were treated under the research study. New York City Mayor Zohran Mamdani indicated that those receiving the unapproved experimental treatments were predominantly Black women.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "New York doctor fired after pregnant patients allegedly given drugs without consent as part of research study",
+     "url": "https://www.nbcnews.com/news/us-news/doctor-fired-pregnant-patients-drugs-rcna615613",
+     "published": "Dec 20, 3:12 PM ET"
+    }
+   ],
+   "title_ko": "임산부에게 동의 없이 연구 약물 투여한 뉴욕 의사 해고",
+   "summary_ko": "NBC 뉴스에 따르면 뉴욕시 퀸스의 세인트 존스 에피스코팔 병원에서 약 2년 동안 최소 46명의 임산부 환자에게 본인의 인지나 동의 없이 임상 연구용 약물이 투여되어 담당 의사가 해고되었습니다. 조란 맘다니 뉴욕시장은 해당 실험 약물을 투여받은 환자의 대다수가 흑인 여성들이었다고 밝혔습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Actor Timothée Chalamet Urges Implementation of AI Guardrails During SNL Appearance",
+   "summary": "Headlines confirmed by CNN report that actor Timothée Chalamet used the closing segment of his hosting gig on Saturday Night Live to advocate for artificial intelligence guardrails. Chalamet emphatically voiced concern about the risks of AI during the program, though further commentary was not outlined in the provided text.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
+     "published": "Dec 20, 11:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Timothée Chalamet on AI guardrails: ‘We don’t all want to f***ing die’",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0VpeFZNNFoxcU43cHZ2cDFFbG5ZeEU4UVBBQ1RycG1uSVNHdW5MYjdXbWU2ck1ORUlCcjhYOHBaSWl3QWVoNFd5QTZ3Vjk0blAxZEdidDM5Z1FEeFpRMW5QbThCa1MxcXdNNlVWNFJqb0lLNktXYUMzTENFRV9HX3A3UjNZcnIxR2JRbXV3OVpfeGZ4THhXandxLWNmZ1NNT01fWFZTdlc?oc=5",
+     "published": "Dec 20, 11:13 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLV96TURoZUZNajhsOHJzVGhMOWpndkwyWlV5dlFXcExFRmJRVkc1UC1TWW42MjFWb2NTX0ZDQkh0ZmI4ZHRxc2dNcl9OT2FIeGlCSDhiN2V6Q0NsM0syMi1PMVA2SUNuX2RSTE1TUWV5ZmI0NVBQdV9hbklEcXJRYUxWd0xmUEszTjd3Z2NHZjdVbHdZaHc?oc=5",
+     "published": "Dec 20, 12:05 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "배우 티모시 샬라메, SNL 출연 중 인공지능 안전장치 촉구",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 배우 티모시 샬라메가 '새터데이 나이트 라이브(SNL)' 진행을 마무리하는 과정에서 인공지능의 안전장치 마련을 공개적으로 촉구했습니다. 샬라메는 방송 중 AI 위험성에 대한 강력한 우려를 표명했으나 발췌문에 추가 세부 내용은 주어지지 않았습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Casualties Reported Following Large-Scale Hezbollah Protest in Beirut",
+   "summary": "CNN confirmed in breaking news headlines that Hezbollah orchestrated its largest anti-government rally to date in Beirut. The demonstrations subsequently turned violent, resulting in reported fatalities of between one and two individuals, according to evolving coverage details in the provided extracts.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5",
+     "published": "Dec 20, 12:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+     "published": "Dec 20, 12:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "베이루트에서 열린 대규모 헤즈볼라 반정부 집회 도중 사상자 발생",
+   "summary_ko": "제목만 확인된 CNN 보도에 따르면, 헤즈볼라가 레바논 베이루트에서 주도한 최대 규모의 반정부 시위 도중 충돌이 발생해 1명에서 2명가량의 사망자가 발생했습니다."
+  }
+ ]
+}
