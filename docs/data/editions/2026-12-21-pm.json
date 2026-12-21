@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-21-pm",
+ "date": "2026-12-21",
+ "slot": "pm",
+ "collected_at": "2026-12-21 17:59 KST",
+ "window": "12/21 05:50 ~ 12/21 17:59 KST",
+ "note": "해외: Gemini 사용 중단(실행당 요청 상한 16회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다.",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "단일종목 레버리지 ETF 상장폐지 논의",
+   "summary": "조선일보, 중앙일보, 연합뉴스 등은 금융감독원이 거래량이 급감한 단일종목 레버리지 상장지수펀드(ETF)의 상장 폐지를 검토하고 있다고 전했다. 이찬진 금융감독원장은 단일종목 레버리지 ETF 도입을 후회한다고 언급하며, 이번 조치가 일반적인 ETF 제도 개선 및 일부 소규모 상품 정리를 위한 차원이라고 밝혔다. 이 원장은 “삼성전자와 SK하이닉스의 1일株価騰落率의 2倍に連動する単一銘柄レバレッジ商品の一部について、上場廃止とする案が議論されている”고 설명했다. 금융당국은 관련 상품의 투자자 피해 보완 방안을 마련할 계획이며, 내년에도 가계대출 총량 규제 기조를 유지할 방침이라고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "금감원 “단일종목 레버리지 상폐 검토 아냐…일부 좀비 ETF가 대상\"",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/GIYTEMBZMUYTSNRTMRRDAYTDHA/",
+     "published": "12/21 17:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "이찬진 “레버리지 ETF 지금도 후회... 일부 상품은 상장폐지 논의”",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/NNS2FAC7VBC4VMGPIRSV3TWUPA/",
+     "published": "12/21 17:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "イ・チャンジン金融監督院長「レバレッジETF、今も後悔…一部商品は上場廃止議論」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/21/2FXWSVV3ERANTPJJNHHPVJHRLQ/",
+     "published": "12/21 17:19"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "이찬진 “단일종목 레버리지 ETF 상장폐지 논의”…거래대금 급감",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZnBWeURZWVJIQlZlalJLRWJ0SkhNektjR29fMTFVbkZ6RVRLVENRM0dMbzJzbC16czJHUFgwOUJoVU12Qll6LUtUWGNLS3cweHpTaWFn?oc=5",
+     "published": "12/21 15:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "이찬진 \"단일종목 레버리지 ETF 도입 후회…일부 상폐 논의\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261221092851002",
+     "published": "12/21 17:14"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국 대중국 반도체 수출통제법 통과",
+   "summary": "경향신문, 한겨레, 중앙일보 등은 미국 상원이 중국을 겨냥해 대폭 강화된 반도체 수출 통제 법안인 '수출 통제 현대화법'을 만장일치로 통과시켰다고 보도했다. 이 법안에는 동맹국에도 미국의 대중국 반도체 장비 수출통제 이행을 의무화하는 '매치법'이 포함되어 있어, 네덜란드 ASML이나 일본 도쿄일렉트론 등의 장비 판매 및 기존 장비의 유지·보수에도 제동이 걸릴 전망이다. 궈자쿤 중국 외교부 대변인은 이에 대해 “미국이 국가안보를 지나치게 광범위하게 적용해 수출 통제와 불법적 제재를 남용하는 것에 단호하게 반대한다”고 반발하며 주권과 권익을 수호하기 위한 단호한 조치를 취하겠다고 밝혔다. 이번 조치로 인해 중국에 제조시설을 둔 국내 반도체 기업들과 소부장 업체의 경영 불확실성이 커질 것이란 우려가 나온다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "美 국방수권법 좌초에도 살아남은 ‘반도체 5법’…韓도 영향권",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QSXpkV3JEQmoyczNPUUV0cmg0eWd3ZmNoblV2WHJfVUhiUjhHNEprb3p6c1NVUl96bldCZnNoNlEwWnVrVEJVZmVBcUhCck5NRllaUVd3?oc=5",
+     "published": "12/21 06:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5",
+     "published": "12/21 14:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중국, 미 반도체 수출통제법 통과에 “단호하게 반대···주권·이익 지키겠다”",
+     "url": "https://www.khan.co.kr/article/202612211651001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/21 16:51"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 대중 ‘반도체 규제 강화 5종’ 상원 통과···“동맹국도 이행 의무화” 한국 기업 불확실성 커지나",
+     "url": "https://www.khan.co.kr/article/202612211600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/21 16:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221145300083",
+     "published": "12/21 17:16"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 국방수권법 65년 만에 좌초 위기...대중 반도체 규제법은 통과",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFM0dUU1JOc3BiOFk4d2ROSkhQUVN5elNZbkppdGNMaVk2ODMtTlhubVNmTFJnSlp1cllHZWJsaDB4NmMtN205aEVxbXdla1JGZlc1clVUYmVKbTNTc1VfZGxkSUZmZFRnUXNHVTdkRQ?oc=5",
+     "published": "12/21 10:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵심판 및 법원 반발",
+   "summary": "조선일보와 중앙일보는 국회 법사위에서 노경필 법원행정처장과 더불어민주당 의원들이 조희대 대법원장 탄핵 자료 제출 문제를 두고 정면충돌했다고 전했다. 노 처장은 국회의 자료 요구를 직권남용이라며 거부했고, 국민의힘은 탄핵에 반대하며 회의에 불참했다. 조 대법원장 측은 이해충돌 논란이 있는 재판관 기피를 검토하며 헌재에 각하를 요구하는 답변서를 제출했다. 한편 천대엽 대법원장 권한대행은 사법 공백 최소화를 위해 전원합의체 심리를 진행하고 법관 정기 인사를 예정대로 시행하되, 정책적 판단이 필요한 법원장 인사는 보류하여 국민의 재판받을 권리를 보장할 방침이라고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "與 “계엄 때 회의록 내라”... 법원행정처장 “직권남용”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/",
+     "published": "12/21 11:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조희대 측, 김상환 헌재소장·오영준 재판관 기피 논의",
+     "url": "https://www.chosun.com/national/court_law/2026/12/21/ZQ35CFKR5BGNHJ4AMXOPOY65EE/",
+     "published": "12/21 16:31"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "[속보] 대법원장 권한대행 “전원합의체 심리 진행 가능…법원장 인사 유보”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/21/PFOA6LRZQZCPLEGPNQHYYEICGA/",
+     "published": "12/21 16:49"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한동훈 “나쁜자들이 무식하기까지”…與 ‘사법부 회의록 요구’ 때렸다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PS2dhVk1iX0NZRDh5SVBVNVZjWDVSS2ZLQkUzN2NsLXdDcFF2cmx2TFYtel9ieUpTaXBtZG8tRlY5OE56bTdHaXpEbmR1OWZ0SjhnSkJn?oc=5",
+     "published": "12/21 14:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "검은 넥타이 매고 모인 판사들…‘조희대 탄핵 유감 표명’ 논의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rNy1BekZ4UFFzWDIwMno1SUEycFkyOGpBdFV6enF6RkNOR2NXVVNnLVpVZEE4SElya1dfVWhxNDRReGxOU181d0RQOFJmUU0yWWUwMHd3?oc=5",
+     "published": "12/21 10:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 조희대 측, 김상환 헌재소장·오영준 재판관 기피 논의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Odmd1b0RfOEczY29SS3lCamdEdWhnNHljT3Y4MWxySENSRU9sc2lrdzQzdTZaWWMta1FXU0V2R3ZSNVk4ZzVTeGNpNjNLcXNacnVoX293?oc=5",
+     "published": "12/21 16:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 측 “탄핵소추 목적, 헌법수호 아냐”…130쪽 답변서 낸다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoZUljQWJuYzF0YWU0Ykk0Q2tOWXlEN3ZNVGs5MFB2T2tuTXlnUWx1R3JtTWdORW9lb0pNTG1qVlViSzFQVXFtNnFaVDhTd3JCYlI2cGF3?oc=5",
+     "published": "12/21 09:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대, 헌재에 132쪽 답변서 제출 “직무정지 효력 정지 필요”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBINFRvTTR4TVpnUE0zUms5ZlpNV2QzSGhDZzE5ejRPNDM0UzJJckZTTjNWYXZaQnd5WWZKYVA4M3RjZk14X0w0Y2d4YWg2cmZLTDlIX2NR?oc=5",
+     "published": "12/21 14:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 지지율 하락 및 국정 현안",
+   "summary": "중앙일보와 한겨레는 5박 9일간의 해외 순방을 마치고 귀국한 이재명 대통령의 국정 지지율이 리얼미터 조사 결과 4주 연속 하락해 취임 후 처음으로 20대인 29.3%를 기록했다고 보도했다. 순방 후 공항 환영 행사에는 한준호 의원 대신 행안차관이 참석했다. 청와대는 그동안 조희대 대법원장 탄핵과 거리를 두었으나 지지율이 20대 하락하자 “엄중하게 본다”는 입장을 밝혔다. 오세훈 서울시장은 “한미동맹 골든타임 놓쳐…李, 국민 앞에 직접 설명해야”라고 지적하며 대통령의 직접 설명을 촉구했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령, 순방 마치고 귀국…공항엔 한준호 대신 행안차관",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUUJxOEZVa2lPOXVRWEhvNk05VFVqVjFhNmE4c0o1Vkl1eXotOWRYT0w3UzdpUEo0RE5xYk9IMWk0V1hhQkRzamJWTmZNM2Q5OU9odDBB?oc=5",
+     "published": "12/21 08:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 지지율 29.3%, 4주 연속 하락… 취임 후 첫 20%대 [리얼미터]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmc1RpbHgzdjBPRnZ5eGh3aUNuc1RFNzZtem12R2tZMG9CWHFrZGs0ejlwQ0tqc3QwQUNmTFRxeHFGUUx6Wjd4RXkyVUhrQkJzOFlDWmJn?oc=5",
+     "published": "12/21 07:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "曺탄핵 거리두던 靑…李지지율 20%대 하락에 “엄중하게 본다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TMks4WFNGYWl0VnREYnBmcGh4bjBsV3BKNlpiS2tPTmoxbWRYbVZNdmg3YlJVaXlrVDc2RS1TR1RISDFzTlZSX2pXUEFZaGlWSlBwckpB?oc=5",
+     "published": "12/21 13:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "오세훈 “한미동맹 골든타임 놓쳐…李, 국민 앞에 직접 설명해야”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ldzZEdG53S1BJZ1MtOE4zZUZlMmhkWGFrdDgwWVY5TU1IZXhHdmpEWEdCNVRzaFBVX293eU9tVnF0b2xlamQzNWZidUZ3QjlaTFg2Q0Z3?oc=5",
+     "published": "12/21 11:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 5박9일 순방 마치고 귀국…환영행사에 한준호 불참",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5",
+     "published": "12/21 10:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNEh6ZWwzbTBYNzJiS1FzY3MyeFl6Z1FNMndGRHdzM29kdjhzdTJFSENGdzdfcXpPZDhsamFCY3FBMk1KYkJZelB6cnJZX2NMbjQxQWpsTkR1RFdxYi1rYVozS0ZCU1F6bGc?oc=5",
+     "published": "12/21 10:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "취임 한준호에 “등장하자 플래시 세례”…정부 ‘홍보 영상’ 보니",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcEhzUmlNS1ZSTGNvTlpESVUyeVpwa2FzTXhsLW1GOTJNZ2VhcWRzeHpfa1pWanNYaUZDZHRqXzFBVlNGVHNCWVFwUTNEaEhDZmxqSlBvVVI0Z08zdWxwbHFDQ0tVbVIxSWtIeEYyVkc0dw?oc=5",
+     "published": "12/21 16:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 지지율 29.3%로 추락…조희대 탄핵에 “당과 사전 소통 없었다”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUUxtelNmSUhSQ1NMUHlYZmlDUkliWUxfQUJlb0VXb3lyZWlPNS0wUG5zVC1RWmlQTG5vV3Z1TkhKaGFWXy1UWVpVU1IxWGlSOHZCcDU5dzRrTl96MGlzanIzbExDbEdUaU1vLWp2Y0xTUUNJ?oc=5",
+     "published": "12/21 16:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "대학가 AI 부정행위 적발 및 재시험 소동",
+   "summary": "조선일보, 중앙일보, 한겨레는 최근 대학가와 학교 현장에서 인공지능(AI)을 악용한 부정행위가 잇따라 적발되어 대책 마련에 나섰다고 보도했다. 교육부와 학교 현장에 따르면 올해 AI로 출결 증빙서류를 위조한 초중고 학생이 730명 적발되었으며, 고려대학교는 교수진이 함정 문제를 출제해 AI 부정행위를 저지른 응시생 164명을 적발했다. 중앙대학교에서도 기말고사 과정에서 AI 부정행위가 적발되어 학교 측이 무작위 재시험을 치르기로 결정하는 등 혼선이 빚어졌다. 당국은 진료 사실 확인 시스템 도입 및 나이스 내 위조 판별 AI 체계 구축 등을 통해 단속을 강화할 방침이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "AI로 출결 증빙서류 위조한 ‘출결냥이’...올해만 730명",
+     "url": "https://www.chosun.com/national/education/2026/12/21/VWO5B4BHIJC5FB7OIKOHE7CATI/",
+     "published": "12/21 17:08"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "AI 부정행위 판치자 ‘함정 수사’ 나선 교수들... 고려대서 164명 적발",
+     "url": "https://www.chosun.com/national/incident/2026/12/21/2E22YOHMGJEX7CQSA43TREKRXU/",
+     "published": "12/21 17:06"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[단독] 중앙대 기말고사서 AI 부정행위 적발…“무작위 재시험 칠 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSQ1VSN0pBRWp1ZDdaaGxhUDVMU2dSeElfRlVlYkhkQUNsQjk1eTdlWWFzVFNmVUQzVXhBXzlfeGlLWnhodjN0WjhqbmhfZy1aS19jLXVn?oc=5",
+     "published": "12/21 10:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "시험 답안이 수업 방식과 딴판…중앙대 ‘AI 부정행위’ 적발, 무작위 재시험",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qTUFjaEotRXVhSlRqMWFSa00ycFRpc29Zcmsta1BOOFdkMWpPa0g1ZWU0cllacm9US1UtbEc3dlZXUnBRNFA3b3pzaFNIakhSVU8wQ293?oc=5",
+     "published": "12/21 14:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "중앙대서 인공지능 부정행위 적발…일부 학생 재시험",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DNTBleldSaDN3ZTRKR1dPSldkM1dQc3lQWHFWZV9Tb0luMzFrMjVVYm9aOVFoQm1KZlg4dkpCNy1ZclljbFVkM1BFZFFodmFpS0I0SkxGSXRYazhyczY1a1EyWVJ6T1phdTh0anRSdHQtZw?oc=5",
+     "published": "12/21 17:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "AI로 병원진단서 위조해 출결조작…올해만 208개 중고교서 적발(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261221093151530",
+     "published": "12/21 17:18"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "허경환 결혼 및 2세 소식 발표",
+   "summary": "조선일보, 중앙일보, 한겨레, YTN 등은 개그맨 허경환이 비연예인과의 결혼 소식과 함께 혼전 임신 사실을 깜짝 발표했다고 보도했다. 허경환은 자필 편지를 통해 소중한 사람과의 새로운 출발과 함께 가장으로서의 책임감 있는 모습을 약속했다. 동료 연예인들과 KBS 공채 동기 박성광 등이 단톡방 대화 내용을 공개하며 축하를 보냈고, 과거 무당의 예언 영상이 화제를 모으는 등 대중의 뜨거운 관심이 쏟아지고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "프사는 예비신부? 태명? '아기돼지 눈길'..허경환, 혼전임신 발표 후 'KBS 단톡방' 등장 [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/G5RTCMZQGQZWKN3GMQ2WMMRSGY/",
+     "published": "12/21 17:30"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "허경환, 결혼·임신 발표 한달 전 들켰다..무당 “새신랑 기운 느껴져” 예언 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/HBSGIMJUME4DGZJVG42WEMRXGE/",
+     "published": "12/21 17:26"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "허경환, 혼전임신·결혼 깜짝 발표…“참 설레고 벅찬 마음”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hOWRBNkt5d3Z5bnN2RHM3bGhyRlplMnhYaUFNamZHXzlGUXJES0VfdTh0OURPSnlyWXJ2YXlFUHVTdDhKdHVLWkJNWEMySlFGRHFwSWhR?oc=5",
+     "published": "12/21 14:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5",
+     "published": "12/21 17:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "개그맨 허경환, 결혼·2세 소식 깜짝 공개",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNC01MGFUWGhMUFUxWC1oQ090X3ZkLS1XZ3JqSDdJbkZRa2d0bVBJRWRmOFZpXzhyRE1SeV8ydTBlXzhBeTRfZzliOGx6Q2pyd281VjRVTzdKWUZyYkE?oc=5",
+     "published": "12/21 17:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "영화 '신병 더 무비' 언론시사회",
+   "summary": "조선일보 등은 영화 '신병 더 무비: 군병원에 귀신이 산다'의 언론·배급 시사회가 개최되어 오는 30일 개봉을 앞두고 있다고 전했다. 민진기 감독은 방송 20년 차 만에 첫 영화 연출을 맡게 된 소감을 밝혔으며, 기존 시리즈 출연진인 김민호에 더해 새롭게 합류한 류경수와 첫 연기에 도전하는 트와이스 유정연 등이 참석해 작품에 대한 기대를 높였다. 영화는 군병원을 배경으로 미스터리한 사건을 다루며 기존 팬들에게 선물 같은 작품이 되는 것을 목표로 한다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[SC현장] \"류경수·유정연도 세계관 합류\"…'신병 더 무비', 드라마 이어 스크린도 흥행할까(종합)",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/21/GUYWINDCGY3WEMJYHE2TMZTCG4/",
+     "published": "12/21 17:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'신병 더 무비' 류경수 \"새 캐릭터로 합류, '신병'은 매력적인 여행지 같았다\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/21/GRQWCNLCGYZTOMRSHEYTMYTGGI/",
+     "published": "12/21 17:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'신병 더 무비' 김민호 \"'어벤져스5'·'듄:파트3'·수지와 경쟁? 우린 트와이스 정연 있어\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/21/GJSGGYJTMU3TCNRWGAYTSZBXGI/",
+     "published": "12/21 17:36"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'신병 더 무비' 민진기 감독 \"난 데뷔 20년 차 신인 감독…'신병' 시리즈 영화로 선보여 기뻐\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/21/GQ4DGZDGMFRGIYRWME2WGYJYMI/",
+     "published": "12/21 17:27"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'신병 더 무비' 유정연, 연기 첫 도전 \"좋은 배우들과 호흡 맞추며 많이 배워\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/21/G44GIMDBGEZDQZDEGVQTMNTDGM/",
+     "published": "12/21 17:16"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "영화 'GTA6' 중동 판매 금지 및 주요 국제 동향",
+   "summary": "조선일보와 중앙일보는 국제 및 사회적 이슈들을 보도했다. 이란과 이라크가 폭력성과 선정성을 이유로 게임 'GTA6'의 판매를 금지했으며 요르단도 규제를 검토하는 등 중동 지역 내 게임 제재가 확산되고 있다. 키즈 크리에이터 헤이지니는 중고 거래 플랫폼에서 아동 도서를 구매하려다 사기 피해를 당한 사실을 유튜브를 통해 공개했다. 그 외에 멕시코 대통령이 베트남 공산党 총서기장과 악수하는 사진 배경에 이재명 대통령이 앉아 있는 모습이 포착된 사연과, 캐나다 기체와 러시아 조종사와 관련된 미국의 경비행기 실종 미스터리 등이 보도되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "携帯電話と李在明大統領…メキシコ大統領はなぜこの写真を投稿したのか",
+     "url": "https://www.chosun.com/jp/video-jp/2026/12/21/WEIFBZCZANASPCRJUDZ2GGZHQM/",
+     "published": "12/21 07:30"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "중동서 GTA6 금지 잇따라…이란·이라크 퇴출, 요르단은 검토",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/21/HAYGKNZQMRSDGNJZMRRTSMRUGE/",
+     "published": "12/21 17:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「労働搾取」物議のヘイジニ、中古取引詐欺被害も「子どもの本で…」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/21/BDDRB2HZE5DVLNT7N2EJW3GVNE/",
+     "published": "12/21 17:24"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘노동 착취 논란’ 헤이지니, 중고거래 피해까지 겹악재..“애기 책으로 사기를”",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/MFRGKZTEGQ4TONJQHBSWEMBTMU/",
+     "published": "12/21 17:24"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "기체는 캐나다, 조종사는 러시아에…美 경비행기 실종 미스터리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLb2JSaWlxdTh0WG9wOGE4NzV2VVFNektZRlB4ZVQySy1LMUhEWUl6NG9CbEFXbTRhTVp4RkxjRXg1TDBhOFdTdUo5YzMtMjB5MTM5TG93?oc=5",
+     "published": "12/21 07:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "붉은 소파에 배 깔고 누운 바다사자…美가정집 마당에 나타난 사연",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tcU4yZTRzdm5ackhxUXJiR084Z2c4dEJwQzhveGg0dEJSTHVhOVV1Rll4YVhJZ2NPUVpQVTR3SmxkbUx5TWZBdFgxRVlUeEpNQzNWYXVR?oc=5",
+     "published": "12/21 05:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“월 330만원 건설 일자리”라더니…러 전장 끌려간 동남아인들",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90VDcwcXZYR0ExWnBoNnZ1VEJSTXh3X0ExY2k1S0xKYU15M3BNMm5NNy1CUzMtRlY3cDJhSWhJcW9xYklJSWFsSmtzUURMeG82X1JPaE9B?oc=5",
+     "published": "12/21 05:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“日, G20서 다카이치 자리 시진핑 가까이에 배치 美에 요청”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jWS1XallrUnozaDBNR2I1ZTV3cDFMcUR1TTdZbEhhQmFSWnNCbUpWNFN5T3k2ZkFhWUQ5SlY2NjY3ZHNzb2tSUEtiZFBpaXBmMXFYTW93?oc=5",
+     "published": "12/21 14:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Closing arguments expected in trial for gunman of racist mass shooting at Buffalo supermarket",
+   "summary": "Closing arguments expected in trial for gunman of racist mass shooting at Buffalo supermarket CNN",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Closing arguments expected in trial for gunman of racist mass shooting at Buffalo supermarket",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmlLYmpfWGlhWF96eFZpX3R0RXVUSXFEMzBFNXF6R0NLb0tabjRzR3h1Y1I5ak44X3FQZl9wZTk5U0NqX3Vwc1NEN3BZLWNFRE1ybWdVZFJsQUY5R1k5cGNpY2dxUUwwRnlHZXBlTWxxMDUxOVdWOVEtQVdhWVl6aGRTTzNOdU1INm1tSA?oc=5",
+     "published": "Dec 21, 3:49 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
+   "summary": "Renowned actor Lance Henriksen has died at 86",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
+     "url": "https://abcnews.com/Entertainment/wireStory/actor-lance-henriksen-star-millennium-aliens-dies-86-139085236",
+     "published": "Dec 21, 3:38 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "This NFL team could beat anybody. Their toughest opponent? Injuries.",
+   "summary": "The Detroit Lions own a share of the lead in the NFL’s toughest division. They also lost yet another star to injury. Can they hold up as the postseason looms?",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "This NFL team could beat anybody. Their toughest opponent? Injuries.",
+     "url": "https://www.nbcnews.com/sports/nfl/nfl-opponent-detroit-lions-minnesota-vikings-rcna615738",
+     "published": "Dec 21, 1:26 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  }
+ ]
+}
