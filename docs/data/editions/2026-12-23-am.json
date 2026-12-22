@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-23-am",
+ "date": "2026-12-23",
+ "slot": "am",
+ "collected_at": "2026-12-23 05:41 KST",
+ "window": "12/22 17:54 ~ 12/23 05:41 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국 반도체 수출 통제법 통과 및 뉴욕 증시 여파",
+   "summary": "조선일보는 미국 의회의 대중국 반도체 수출 통제 법안 통과로 인공지능 관련주와 반도체 장비 및 제조업체 주가가 급락한 반면, 중국의 희토류 수출 제한 보복 전망에 희토류 관련주가 상승하는 등 뉴욕 증시에서 업종별 희비가 엇갈렸다고 보도했다. 연합뉴스 역시 대중 수출 통제 강화 여파로 미국 기술주가 크게 휘청이며 반도체지수가 장중 6%대 급락세를 기록했다고 전했다. 한국경제는 사상 최강 수준의 수출 통제 법안이 만장일치로 통과됨에 따라 미·중 무역 휴전 기조가 흔들리고 증시의 산타랠리가 조기 종료될 수 있다는 우려를 제기했다. 또한 중국이 희토류와 차량용 반도체 수출을 제한하는 반격 카드를 꺼낼 가능성이 대두되는 한편, 네덜란드와 일본 등 동맹국들의 반발로 인해 글로벌 공급망에 심각한 충격이 발생할 수 있다고 다뤘다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "米半導体輸出規制法案可決、NY株に明暗",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/23/D7UBATO72BGPFLNQ5CG35PIKXA/",
+     "published": "12/23 01:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+     "url": "https://www.chosun.com/international/international_general/2026/12/23/MU4DSYRRGZRTINRTGA3DAYZUGU/",
+     "published": "12/23 01:32"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영의 개장전 요것만]",
+     "url": "https://www.hankyung.com/article/202612236515i",
+     "published": "12/23 00:18"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+     "url": "https://www.hankyung.com/article/202612226420i",
+     "published": "12/22 21:47"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대중 수출통제 강화에 美기술주 휘청…반도체지수 장중 6%대↓",
+     "url": "https://www.yna.co.kr/view/AKR20261223006800072",
+     "published": "12/23 05:19"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대중 칩통제법 서명도 거부권도 부담…침묵하는 트럼프의 딜레마",
+     "url": "https://www.yna.co.kr/view/AKR20261223001200071",
+     "published": "12/23 01:35"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美 칩통제법에 글로벌 파장…中 보복 예고, 유럽·日 강력 반발",
+     "url": "https://www.yna.co.kr/view/AKR20261223002000071",
+     "published": "12/23 01:32"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발",
+     "url": "https://www.yna.co.kr/view/AKR20261223000300009",
+     "published": "12/23 00:01"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부 2027년 경제정책방향 및 3대 민생프로젝트 발표",
+   "summary": "경향신문은 정부가 'K자 양극화' 완화를 위해 내년 주거·일자리·금융 분야에 50조 원을 투입하는 '3대 민생프로젝트' 중심의 '2027년 경제정책방향'을 발표했다고 보도했다. 이에 따라 공적주택 21만 8천 호 공급, 공공일자리 20만 개 확대를 포함한 239만 명 규모의 일자리·교육 지원, 서민금융 생활안정자금 공급 및 채무조정 등이 추진된다. 이형일 부총리 겸 재정경제부 장관은 브리핑에서 \"내년 경제정책을 민생 중심으로 전환한다\"고 강조했다. 한겨레도 양극화 대응에 50조 원을 투입해 일자리 창창출과 전 국민 교육 크레딧 지급을 추진한다고 전했으나, 구조적 해법으로는 부족하다는 전문가들의 지적을 함께 전했다. 경향신문 기고문은 이번 프로젝트가 미국 뉴딜 정책처럼 소득·금융·주거 안전망을 구축하려는 취지라고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "[사설] “양극화 대응에 50조”, 속도 높이고 근본대책도 마련을",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Vc3NkbVYxWUdKcGlBMzFNTnJvRGU5dlVaTTN1QUg5RFVFNTNsZ2hGLVQ3LXFNSnFmRmV5d1lTaWpTUnRMSnowWVZZMTdNNUpUMndrLVF6dUxONmJYYkpZUFNBaXdscDgyS0E?oc=5",
+     "published": "12/22 18:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "내년 공공·민간 일자리 239만명에 기회…전국민 교육 크레딧 지급도",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85RTIyZks2ald0NkdPTzVjUVdZM3pRVUExb2oyZjNMV2hRVDM1cVlFcXdNZ2ZiSmh2NzcwLVVXckVoQ29lZmZQR0xXTmdBNmJmU2NnN052SzlWR0FnVlhWTXpJVmpQLUxYTXV3VVZua3N5QQ?oc=5",
+     "published": "12/22 20:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[기고]성장의 온기 민생으로 퍼져야…민생프로젝트의 길",
+     "url": "https://www.khan.co.kr/article/202612222126005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 21:26"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘3대 민생’ 50조 투입…‘공적주택 21만호’에 30조5000억",
+     "url": "https://www.khan.co.kr/article/202612222102015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 21:02"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "보편형 임대, 중위소득 200%로 완화…공공일자리 20만개 확대",
+     "url": "https://www.khan.co.kr/article/202612222048015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 20:48"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "3.9% 성장에도 일자리·소비 반등세 미미할 듯",
+     "url": "https://www.khan.co.kr/article/202612222048005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 20:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "내년 '민생중심·양극화 완화' 집중...3대 민생 프로젝트 추진",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50X2lTRlg0aTZGelR3VmRONjBBNlBFYkJCZUlCZlAxcUlLaW05VjhHMkRoYTNpeUVScjgyNlh5QWcySE1UTzUxOC16WmRUMm4wVFk4dkxOQ19fSk9iMlI5ckk4UWNQSHl3ZmlCc3ZMeHpsMjFtbWc?oc=5",
+     "published": "12/22 18:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "SK하이닉스, 미국 실리콘밸리에 AI 반도체 검증 시설 구축",
+   "summary": "조선일보는 SK하이닉스가 미국 캘리포니아주 산호세 실리콘밸리에 인공지능(AI) 메모리 반도체 성능을 검증하는 연구 시설을 구축한다고 보도했다. 이 시설은 엔비디아나 AMD 등 글로벌 빅테크 기업의 그래픽처리장치(GPU)를 활용해 차세대 메모리 반도체의 성능을 직접 테스트하는 실증용 데이터센터 형태로 운영될 예정이다. SK하이닉스는 실제 AI 서비스를 가동하는 환경에서 반도체를 검증함으로써 고객 맞춤형 AI 반도체 연구개발 및 기술 협력을 대폭 강화할 방침이다. 해당 매체의 일문 보도에서도 실리콘밸리 연구시설을 거점으로 메모리와 GPU 간의 통합 성능 평가에 나설 것이라고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[단독] 하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
+     "published": "12/23 05:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "【独自】SKハイニックス、米シリコンバレーにAI用半導体検証施設構築へ",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/23/3E2N6HQQHFA2TLKTGKEFHYJZ64/",
+     "published": "12/23 05:00"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대학가 조희대 대법원장 탄핵 규탄 결의 및 신촌 집회",
+   "summary": "조선일보는 서울대와 서강대 등 주요 대학 학생들이 국회의 조희대 대법원장 탄핵소추안 가결을 규탄하는 학생총회를 개최하고 관련 결의안을 각각 가결했다고 보도했다. 단국대, 이화여대, 경희대 등에서도 재학생 정족수를 확보한 뒤 민주적 표결을 거쳐 규탄 결의를 이어갔다. 중앙일보와 한겨레는 서울대 학생총회에서 95.9%의 압도적인 찬성률로 규탄 결의안이 가결되었으며, 서강대 역시 91%의 찬성표를 얻어 통과되었다고 구체적인 수치를 전했다. 또한 조선일보는 전국 22개 대학 총학생회가 연대하여 신촌에서 서강대교를 거쳐 국회의사당까지 5,000여 명 규모의 대규모 행진 및 집회를 개최하며 일반 시민들의 참여도 허용하기로 했다고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울대 ‘曺 탄핵 규탄’ 결의... “여기, 우리가 박종철이다”",
+     "url": "https://www.chosun.com/national/national_general/2026/12/23/TVKDEUEBJJAEJMHDRLIGD2PG74/",
+     "published": "12/23 00:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "단국대·이화여대·경희대도 학생총회 개회... 대법원장 탄핵 규탄 결의",
+     "url": "https://www.chosun.com/national/national_general/2026/12/23/SU4XHJ56GVFP3GCO7NEFT6QMBI/",
+     "published": "12/23 00:13"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "22개 대학 5000명 신촌~서강대교~국회 행진… 시민 참여도 허용",
+     "url": "https://www.chosun.com/national/national_general/2026/12/23/XGSFATD6WZEWXELXTLKMXRGF7Y/",
+     "published": "12/23 00:44"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "서울대 학생총회서 ‘曺 탄핵 규탄’ 결의안 가결…찬성률 95.9%",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQ2tNRDB5a0w1OUw5OUxzNTc5UEZWU0NOSUhnbVdsOUp4Zl84V0k0X0VfTW1JX01MTkppeE1vZWhiN3d5ekJPQXgwbk82eVZHRmNWOTBR?oc=5",
+     "published": "12/23 00:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서강대, ‘대법원장 탄핵 규탄’ 결의안 통과…91% 찬성",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSb2NqaFcxMlgtd1RfZ0hKNTJ6aGwyb3VuazN3QlBRMVljaXBhZ2Vac1RuVVpzSlRMZ2NaMUFzb0RRMDVIb2ZFVnNidGs3VmJ1Zkl2S2pHaTNsaHI5b1BEZEIyV2Z5LVVQWmlDTmRkQlJCUQ?oc=5",
+     "published": "12/23 01:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 서울대 학생총회, ‘조희대 탄핵 규탄’ 가결···찬성률 95.8%",
+     "url": "https://www.khan.co.kr/article/202612230005001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 00:05"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의(종합3보)",
+     "url": "https://www.yna.co.kr/view/AKR20261222181553004",
+     "published": "12/23 04:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "오늘 '조희대 탄핵 규탄' 전국 대학생 총궐기 집회",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94MFdIWGh4S3NRRHlBSU9aN25DYnlrYU9CeUwzTXE5YWtHRUdaN1NROTVzSURYOWhSQkN4UjNEU0t2cGotM1hvSjE1R0NRNTcweHMybHRXWUxaZ3NrVmc?oc=5",
+     "published": "12/23 01:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵심판 입증계획 제출 및 위헌 공방",
+   "summary": "조선일보와 중앙일보는 국회가 탄핵심판 증인으로 전·현직 대법관들과 이재명 대통령 파기환송심 판사를 신청하자, 조희대 대법원장 측이 사법권 독립 침해를 이유로 \"그 자체로 위헌\"이라며 강하게 반발하고 있다고 보도했다. 한겨레는 조 대법원장 측이 대법관 제청 공문 원본 문서송부촉탁을 신청하고 국회 측 역시 헌법재판소에 입증계획서를 제출하며 치열한 법리 공방이 예고되었다고 전했다. 경향신문은 조 대법원장 측이 직무정지에 대한 효력정지 가처분 신청과 헌법재판관 기피 신청을 검토 중이라고 전하며, 그간 수용 사례가 없거나 극히 드문 가처분과 기피 신청에 대해 헌재가 어떠한 판단을 내릴지 주목된다고 설명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“모든 국가기관은 사법권 독립 지킬 의무” 조희대측, 답변서에 尹 탄핵 결정문 인용",
+     "url": "https://www.chosun.com/national/court_law/2026/12/23/OZAFPDFUANDANKSWMPMKZIIDHU/",
+     "published": "12/23 00:44"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대법관들 증인대 세운다는 與…조희대 측 “그 자체로 위헌”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9scV9qVjFfY0EzTEpyakYyeDQzd2EyYUprV1pxXzg1VTVnR2ZiTC1KNU8wYUY1b1gzTGgxaGRhU21aV3Bzd3VaajVxTkwwVVJLb28wWjJR?oc=5",
+     "published": "12/22 18:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대법관 증인대 세운다는 여당…조희대 측 “그 자체로 위헌”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zYURiVnFkazJVd25JeGh4cFQ1bTA3ZjFTVmQycmlXazhlOXlWVFVhcGlLdV9SeHM4bVlGdWlwdXpfLVUwS2hOYndiNnBXWFpnUm5QRWpR?oc=5",
+     "published": "12/23 00:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 쪽 “대법관 제청 공문 원본 문서송부촉탁”…국회 쪽도 입증계획 헌재 제출",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNXRSWWtub2FBMGpLRGQtdXJhazRRcElkelFJakdGU2c4UHdRcWdkU2RENWxXVFRQWkFHc3RabWNfM3RtRF93aTJtQnZIOUJsdk55Y3lwLS15NG9wcVR4N0pkMHVWUndORnhuNjhDelYwdw?oc=5",
+     "published": "12/22 18:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘전례 드문’ 효력정지 가처분·재판관 기피…헌재 선택은",
+     "url": "https://www.khan.co.kr/article/202612222051005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 20:51"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국회 탄핵소추단, 입증계획·증거목록 헌재에 제출",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82dEVCNmRPYTR0TDBSRVJ3YXdrV0VwSEVUZ1dVS1hjUzFfYVlNbzNGN2xhNG4tdVFoaTRoN1duQ0hhdlZKMUxYcXV6Qk4tWGkycUVoNzFqbndlNEpnRVAwRVFfTXd6SlhmX1dLWWFRaw?oc=5",
+     "published": "12/22 18:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국회 탄핵소추단, 입증계획 헌재 제출...대법관 증인 신청",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOHZwbEtScmVCMmkxTGhhMGE0dDNTZzB0NWg5RGlyZlc0TlBvZ19CSnJnNGtfSklSc1ppNG9BdEtJbzlzbDVjTE9tWWItTW1fVksxaXlxYXFITjFDNldUSXZkNnkwUDJuT2dkMUZMOGlLYlQ1cmc?oc=5",
+     "published": "12/23 02:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "조희대 측 \"비상계엄 위헌 여부 심사...탄핵도 한계\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91NUJRX192YWc4c0V2RGEyQXpOc2NvWDBuNkN0REQyV0E2WmRCR1FjelBvTkZkbE1URXVFN2ZmRFZkZjZZb0RaTTBsUG8zUEQwemU1TTg0ZV9mY2d3R3c?oc=5",
+     "published": "12/22 21:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "충남 서천 규모 3.6 지진 발생 및 중대본 가동",
+   "summary": "한국경제와 연합뉴스는 22일 오후 11시 58분경 충남 서천군 동쪽 9㎞ 지역에서 규모 3.6 지진이 발생했다고 보도했다. 당초 기상청은 규모 4.2 지진으로 속보를 냈으나 이후 3.6으로 하향 조정했다. 중앙일보와 연합뉴스에 따르면 한밤중 집이 통째로 흔들렸다는 등의 진동 신고가 전북 26건, 충남 18건 등 전국에서 총 52건 접수되었다. 이에 행정안전부는 즉각 중앙재난안전대책본부 비상 1단계를 가동하고 지진 위기경보 '경계' 단계를 발령했다. 한준호 중대본부장은 23일 새벽 제1차 회의를 주재하고 산업·교통·원전 등 주요 기반시설 피해 유무를 신속히 점검하고 추가 지진에 대비한 비상 태세를 유지하라고 지시했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“집 통째로 흔들려”…충남 서천 동쪽서 규모 3.6 지진 발생",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TejFDVkFJYTZfNVRJUWEzaHEwVWtmNDJockJyemduTFA5WkRIR2p4WER6V1dhQm5zeDJST1pXMnBRVWpudFBsZ1c3VnV1dzc0QVUzdTh3?oc=5",
+     "published": "12/23 00:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 기상청 \"충남 서천 동쪽 지진 규모 3.6으로 하향조정\"",
+     "url": "https://www.hankyung.com/article/2026122365137",
+     "published": "12/23 00:09"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "url": "https://www.hankyung.com/article/2026122265067",
+     "published": "12/23 00:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한밤중 서천 지진에 중대본 1단계 가동…흔들림 신고 52건",
+     "url": "https://www.yna.co.kr/view/AKR20261223007100530",
+     "published": "12/23 05:35"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222186952530",
+     "published": "12/23 00:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[2보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222186951530",
+     "published": "12/22 23:59"
+    },
+    {
+     "outlet": "YTN",
+     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nQm1jSV9CajNsbDZjQWdUZDloRE5GYXhjcUluQjZzN2lGVjVCS0t4WlRpM1FpTnJVbnZWQXJkeUlQbkVxd1JHMzl0WExxNng4SVA4Ql9CbE5saWx2Nnc?oc=5",
+     "published": "12/23 03:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "충남 서천 규모 3.6 지진...\"일부 피해 가능성\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54N2swQ0J0cWJMWG9tV3Q5ZHJ5cUNHSDZiQXdzOXJUdFZpNXVuS0l2VnhuTEpMeXFNX2NlUkZpbDNNelJvSGRPUkhINEJIcHRjUnFXUUxmOG5HbnppcEE?oc=5",
+     "published": "12/23 01:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "뉴진스 민지, 배우 전문 매니지먼트사 위탁 통한 연기 도전",
+   "summary": "경향신문과 한국경제는 걸그룹 뉴진스의 민지가 배우 전문 매니지먼트사에 위탁되어 본격적인 연기 활동에 나선다고 보도했다. 소속사 어도어는 민지가 어도어 소속 아티스트임은 변함이 없으나, 보다 체계적인 연기 지원을 위해 전문 회사와 논의 및 관련 업무 위탁을 진행하고 있다고 밝혔다. 중앙일보 역시 어도어가 민지의 배우 활동을 도와줄 여러 전문 매니지먼트사와 미팅을 갖고 있다고 전했다. 한편 어도어가 밝힌 팀 향후 방향에 따르면 뉴진스는 해린과 혜인 2인 체제로 내년 상반기 컴백을 목표로 준비 중이며, 하니는 솔로 아티스트로 나서고 민지는 연기라는 새로운 도전에 나설 예정이다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "뉴진스 민지, 배우 활동 나선다…어도어 “전문 매니지먼트사 논의”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SMnJNRkxpWWV0MHVoYjRVTzRoR09MQ2NDaHROcklFVFdrSnlmaFlHUWo4ckNsMjdoejRGdFdnVFN4cEhPUFZfY1lrMkZjNVdFblpzTjR3?oc=5",
+     "published": "12/22 20:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "어도어 “뉴진스 민지 연기활동, 배우 전문 매니지먼트사에 위탁”",
+     "url": "https://www.khan.co.kr/article/202612222020001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 20:20"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+     "url": "https://www.hankyung.com/article/202612226376H",
+     "published": "12/22 19:45"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프 재단, 백악관 인접 적십자 부지 헐값 매입 논란",
+   "summary": "연합뉴스와 조선일보는 도널드 트럼프 미국 대통령 관련 민간 재단이 백악관 인근의 100년 된 미 적십자사 본부 단지를 시세에 훨씬 미치지 못하는 2,500만 달러에 매입하기로 합의해 특혜 논란이 일고 있다고 보도했다. 공개 입찰 없이 진행된 이번 계약에 대해 미국 적십자사 측은 정부와 사전 대화가 없었다며 실망감을 표하고 거래의 법적 근거에 의문을 제기했다. 트럼프 대통령은 임대 수입 부재 등 정부 부담을 줄이고 백악관 웨스트윙 및 단지 확장과 대통령 도서관·박물관 건립을 위한 결정이라고 주장했으나, 야당인 민주당 하킴 제프리스 의원은 이 매각을 \"부패한 셀프 거래\"로 규정하며 국회 차원의 계약 저지를 예고했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "백악관 공간 확장 추진하는 트럼프… 국유지 헐값 매입 논란",
+     "url": "https://www.chosun.com/international/us/2026/12/23/W6YGEPOOKFA4HBJUSGTZWM2MHE/",
+     "published": "12/23 05:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 '백악관옆 금싸라기 땅' 손에 넣나…헐값 매입 논란(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261222138552009",
+     "published": "12/23 04:46"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "SpaceX Starship Achieves Historic Double Catch Mission",
+   "summary": "SpaceX successfully executed a double catch of its Starship rocket and spacecraft in Texas, which the firm designated as the \"first full recovery of an orbital launch system\" in history, ABC News reported. The booster was recovered first, followed roughly 22 hours later by the spacecraft, caught by mechanical launch pad arms. NBC News described the maneuver as a dramatic demonstration of full reusability for the launch platform. Both outlets noted the achievement's importance for potential future flights, while Elon Musk celebrated the milestone on X.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Watch: SpaceX scores its first double catch of Starship",
+     "url": "https://www.nbcnews.com/video/watch-spacex-scores-its-first-double-catch-of-starship-275740741685",
+     "published": "Dec 22, 3:03 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "SpaceX completes historic 'double catch'",
+     "url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890",
+     "published": "Dec 22, 3:31 PM ET"
+    }
+   ],
+   "title_ko": "스페이스X 스타십, 역사적인 '더블 캐치' 달성",
+   "summary_ko": "ABC 뉴스에 따르면 스페이스X는 텍사스에서 스타십 로켓과 우주선을 회수하는 '더블 캐치'를 성공적으로 실행했으며, 사측은 이를 역사상 \"궤도 발사 시스템의 첫 완전 회수\"라고 밝혔습니다. 부스터가 먼저 회수되었고 약 22시간 후 우주선이 발사대 기계식 팔에 잡혔습니다. NBC 뉴스는 이 기동이 발사 플랫폼의 완전한 재사용성을 보여준 극적인 성과라고 설명했습니다. 두 매체 모두 향후 재비행 가능성을 언급했으며 일론 머스크는 X를 통해 이 성과를 축하했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "AI Chip Export Controls Impact Tech Markets",
+   "summary": "NBC News reported that strict new export regulations directed at advanced artificial intelligence semiconductors rattled global financial markets, driving tech equities downward on Tuesday. The market drop was partly fueled by concerns over retaliatory actions from international trading partners. According to the reporting, Dutch semiconductor manufacturing giant ASML, the most valuable company in the European Union, ranks among the firms facing significant exposure to potential losses stemming from the newly instituted trade restrictions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "New export controls put global AI chip industry on edge, rattling markets",
+     "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+     "published": "Dec 22, 11:17 AM ET"
+    }
+   ],
+   "title_ko": "AI 칩 수출 규제, 글로벌 기술 시장 강타",
+   "summary_ko": "NBC 뉴스는 고성능 인공지능 반도체를 겨냥한 엄격한 새 수출 규제가 글로벌 금융 시장을 뒤흔들며 화요일 기술주 하락을 이끌었다고 보도했습니다. 무역 상대국들의 보복 조치에 대한 우려도 시장 하락을 부추겼습니다. 보도에 따르면 유럽연합 내 시가총액 1위 기업인 네덜란드 반도체 장비 대기업 ASML이 이번 수출 제한 조치로 인해 큰 타격을 입을 수 있는 대표적인 기업으로 꼽혔습니다."
+  },
+  {
+   "section": "경제",
+   "title": "AI Chatbots and Agents Emerge as Consumer Shopping Tools",
+   "summary": "CNN published coverage indicating that American consumers have turned to artificial intelligence chatbots and agents as secret shopping tools. Beyond the headlines detailing the adoption of AI chatbots and agents by shoppers in the United States, no additional textual reporting or context was provided in the available excerpt. As only the article titles have been confirmed, detailed particulars regarding how these tools are utilized or their broader market ramifications remain unspecified in the provided source material.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Americans have a secret shopping weapon: AI chatbots",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+     "published": "Dec 22, 7:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Americans have a secret shopping weapon: AI agents",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QU3ZBbTZkdVZIRHctby13ZHdlb3h3aEdOc3Qyb19MWHl4YkhMaVQwa2QySlFxczZlR1EyVGY2SDZhdXNQUDJ2QmVCZjRKWkRuUjFZLVNJeEFKU0F5WFRWSDdkNWJYQlpqeXdNV1BvMzZxUHlCNktj?oc=5",
+     "published": "Dec 22, 7:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "소비자들의 쇼핑 무기로 떠오른 AI 챗봇과 에이전트",
+   "summary_ko": "CNN은 미국 소비자들이 인공지능 챗봇과 에이전트를 비밀 쇼핑 무기로 활용하고 있다는 기사를 보도했습니다. 미국 쇼핑객들의 AI 챗봇 및 에이전트 도입을 알리는 헤드라인 외에 제공된 발췌문에는 구체적인 본문 내용이나 배경 정보가 포함되어 있지 않습니다. 제목만 확인된 기사이기 때문에, 해당 도구들의 구체적인 활용 방식이나 시장에 미친 영향 등 세부 사항은 명시되어 있지 않습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Meets Israeli Prime Minister Eisenkot at Mar-a-Lago",
+   "summary": "President Donald Trump prepared to hold his first in-person meeting with Israel's new Prime Minister Gadi Eisenkot at Mar-a-Lago to discuss bilateral relations and the ongoing war involving Iran, ABC News and NBC News reported. NBC noted the talks followed a deadly U.S. strike in Iran and domestic protests against Eisenkot. ABC detailed that agenda topics include West Bank stability, a Gaza peace framework, and preventing Iranian nuclear acquisition, with Trump noting he and Eisenkot were \"all on the same wavelength.\" CNN also confirmed the meeting.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
+     "url": "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626",
+     "published": "Dec 22, 7:30 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump Meets Israel’s New Prime Minister Amid Tensions Over Iran",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFBZZkVjZ0xQenFhSTVDczM2VUY4RVhoLXJSSDdaMlN5WG15U2RzYjk1VDVIUUxkSm1mSnNKOTdndE5CWW1oVVNmMU5TdkpSXzlyQV94VkFIUGdEaTVWNVgyOXB2NWsyVVhmQlI0dW5WYW5tMWhyUGdhMWxnU2U3dWdFMVZCazlIUnVEQXh2WTBRRnJoZDM1TGJOMFlCZw?oc=5",
+     "published": "Dec 22, 10:21 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump to have first face-to-face meeting with new Israeli PM Eisenkot",
+     "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+     "published": "Dec 22, 5:12 AM ET"
+    }
+   ],
+   "title_ko": "트럼프, 마러라고에서 이스라엘 신임 총리 아이젠코트 회동",
+   "summary_ko": "ABC 뉴스와 NBC 뉴스는 도널드 트럼프 대통령이 양국 관계와 대이란 전쟁을 논의하기 위해 마러라고에서 가디 아이젠코트 이스라엘 신임 총리와 첫 대면 회담을 가질 예정이라고 보도했습니다. NBC는 이번 회담이 사망자를 낸 미국의 이란 공습과 아이젠코트 정권 반대 시위 속에 열린다고 전했습니다. ABC는 논의 의제로 서안지구 안정, 가자 평화 구상, 이란 핵 억제가 포함되며 트럼프가 아이젠코트와 \"모두 같은 주파수에 있다\"고 평가했음을 덧붙였습니다. CNN도 회동 사실을 확인했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Controversy Surrounds Sale of Red Cross Headquarters to Trump Library",
+   "summary": "NBC News reported that President Donald Trump announced an agreement to transfer the Washington, D.C. headquarters of the Red Cross to his presidential library foundation, arguing it provides additional space for the White House. While the General Services Administration maintained the legal validity of the transaction, Democratic lawmakers pledged to contest the transfer. CNN addressed the development by publishing headlines characterizing the real estate transfer as a hostile takeover raising serious corruption concerns. No additional details were supplied.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
+     "published": "Dec 22, 11:43 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3WnQteWFvMXhFX2g3SWlYVzhyNThNeFBGb3ZkSFJTQV9FeUVDSTNPNEpHTXBpZUVIeS1PS3ZXbkxoVnZWQ084bzVENnVRbmJVOW5GS2loQU90SnpORHViTEN4M1c2WldVSXpBUjllNFhmNGdrN3dKTGQ4VQ?oc=5",
+     "published": "Dec 22, 1:45 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says he’s turning Red Cross HQ into a White House extension — by selling it to his library foundation",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
+     "published": "Dec 22, 12:12 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "적십자사 본부 건물의 트럼프 도서관 재단 매각 논란",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 백악관 공간 확충을 이유로 워싱턴 D.C.에 위치한 적십자사 본부를 자신의 대통령 도서관 재단에 매각하기로 합의했다고 발표한 내용을 보도했습니다. 연방총무청은 매각의 적법성을 주장했으나 민주당 의원들은 이에 맞서 저지하겠다고 밝혔습니다. CNN은 이번 부동산 이전을 부패 의혹을 촉발하는 적대적 인수로 규정하는 기사 제목을 보도했으나, 제공된 발췌문에는 그 이상의 세부 내용은 포함되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Winter Storms Cause Significant US Holiday Travel Disruptions",
+   "summary": "NBC News reported that heavy snow, flooding, and severe weather threatened holiday travel during peak flight periods, leaving tens of thousands of residents without electrical power. Flight cancellations and heavy highway disruptions hit the Pacific Northwest, with stranded vehicles and transit blockages around Seattle-Tacoma Airport. Meanwhile, CNN published headlines confirming that dozens of cars were stranded in snow across the San Bernardino Mountains. The bad weather collided directly with what federal officials projected to be exceptionally busy travel days.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Storms threaten to delay travelers heading home for the holiday",
+     "url": "https://www.today.com/video/storms-threaten-to-delay-travelers-heading-home-for-the-holiday-275716165890",
+     "published": "Dec 22, 8:54 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+     "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+     "published": "Dec 22, 6:11 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Dozens of cars stuck in snow in San Bernardino Mountains",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMklhajZTUmp4QjFaX1I1N0x1dG93bDZJbnQ0d3FjUFV3b01tNnEzNl9hQTVScm40WlhYbXRKRDYwdzJuNWZxelM1SDgtb3lEV1g5VGpMcUh6eVRNUUVyamNTcUowV04wc3A3V0MyN0RnbXBFejljLWdRc0tTblJ6RklIRUMtZWhHRzlBYXhBVUJqd2JuNmVKcHJma21JS21YZEN2aHU0WWhhVUxPUkV3?oc=5",
+     "published": "Dec 22, 6:10 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Dozens of cars stuck in snow in San Bernardino Mountains",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZnhOeDZNY3Q0aGZmNFd2ZXpCS2F4VV8zM2dpMkNWVmtYaGpzRlF1cE5NQXdPbWtUZmVwdjdrbERHMXgtX0VwYU5BS1VMSE1aU0ZocUN3clF4TlZzMTB3SzRBSW9WcUViRVowTDl5SGZxQVk1aDJnWWFiYUpkQU9yUmtweWlpa1RCb2UwbzBqQmxadks1RExWRkV2MVBKek1ncTJtMEhtRXlYbmti?oc=5",
+     "published": "Dec 22, 6:21 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Dozens of cars stuck in snow in San Bernardino Mountains",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeks5NWFUYnF3UVlvOW9nR3g5aTBWLUJyNHVsaE1iWG10bjFWejRQQmxmZzhtNFNFYWFHOUN0SnJYajk3YmtOR05oZVZXQS16R1NTY19hS0VNUnpYY3Q2MmtzdExKLTVMLXMtNlFvUkQwcG5kWUhHYXZLd2E0VHFDWnp5NXI1TUlBZXZaendsWnMwQng3M1plMDFxLURRRDZFdTFkVmR6a2VUQQ?oc=5",
+     "published": "Dec 22, 6:08 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "겨울 폭설로 미국 연말 여행길 대규모 차질",
+   "summary_ko": "NBC 뉴스는 폭설, 홍수, 기상 악화가 항공기 이용 성수기 기간의 연말 여행길을 위협하며 수만 가구의 전력을 끊었다고 보도했습니다. 태평양 북서부에서는 항공편 결항과 극심한 고속도로 정체가 발생했고, 시애틀-타코마 공항 주변에서 차량과 버스가 고립되었습니다. 한편 CNN은 샌버너디노 산맥에서 수십 대의 차량이 눈 속에 갇혔다는 제목의 보도를 내보냈습니다. 이번 기상 이변은 당국이 예상한 기록적인 이동 혼잡 시기와 정면으로 겹쳤습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Maradona's Doctor Receives Prison Sentence",
+   "summary": "CNN reported via headline that a physician responsible for treating soccer icon Diego Maradona received a ten-year prison sentence in connection with the athlete's death. Because only the headline was confirmed in the provided excerpt without further reporting details or investigative background, specific facts regarding the legal findings, the physician's identity, and the exact judicial venue remain absent from the available text.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Maradona’s doctor sentenced to 10 years in prison over soccer legend’s death",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZ19ITUdwVnRtZGp4aXZnY0JoeVJPbHFqYWlyT2NBR1BRZW5UN3ZYQ0FrcW5Dbl9fMk1mMG55ZzZQS3VSQWk4X1lkV1RHdzY3M01ma0Y2QTB6Q3hPNEJZMWp0LTJOYWtmWGVKNi1Wb3pqMmR6YmFGTjdkZXA?oc=5",
+     "published": "Dec 22, 10:47 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "마라도나 주치의, 사망 관련 징역 10년 선고",
+   "summary_ko": "CNN은 축구의 전설 디에고 마라도나의 사망과 관련해 그의 주치의가 징역 10년형을 선고받았다는 제목의 기사를 보도했습니다. 제공된 발췌문에는 추가 취재 내용이나 수사 배경 없이 헤드라인만 확인되었기 때문에, 법적 판단의 구체적 근거, 의사의 신원, 해당 재판부와 같은 세부적인 사실관계는 본문에 포함되어 있지 않습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Deadly US Strike in Iraq Sparks Geopolitical Fallout",
+   "summary": "ABC News reported that a drone strike in Iraq resulted in the deaths of three Iranians and one Iraqi, amid ongoing maritime and military friction between the U.S. and Iran following stalled negotiations. An oil tanker, identified as the MT Trident 9, was also targeted by a drone strike in Iraqi territorial waters. In response to the regional conflict, CNN reported that Iraq's prime minister instructed the United States not to use Iraqi territory as a launching pad for attacks directed against neighboring nations.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUFBNUEJpMG5aUDEtaWZrNndXZDlLYkNQN0Rtejh2U3F0eDJ1elZZWGNOazNSSDM2X0luek9TaHBBbmgyMHFvMkZQVzdTZFZ5cDJOcXZDY050eVlWTDlUS21vQ19WSEI4ZU9NdDJpLVdRUDhOS0JuVWZtOVY?oc=5",
+     "published": "Dec 22, 10:38 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Iraqi PM tells US not to use country for attacks against neighbors after lethal drone strike",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVl9vVEN2emtibzNaMF9aSkxmNnl5MXl3eU5EN2ZRaTZoRnNaRk1zUDFsanVYYWtxb01RZUdJelRia2NmYkx2aUVsN3luYUdUODloTDNHckFISnhEYzRyN2pEQnF4bUlETG9CNzduYzF5UzdJSTJ2TnFoWlBxZDZCcUZn?oc=5",
+     "published": "Dec 22, 10:38 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "published": "Dec 22, 9:35 AM ET"
+    }
+   ],
+   "title_ko": "미국의 이라크 내 치명적 공습과 후폭풍",
+   "summary_ko": "ABC 뉴스는 미-이란 협상이 교착된 가운데 이라크 내 드론 공습으로 이란인 3명과 이라크인 1명이 사망하고 해상·군사적 마찰이 이어지고 있다고 전했습니다. 이라크 영해에서는 MT 트라이던트 9호로 확인된 유조선이 드론 공격의 표적이 되기도 했습니다. 이러한 역내 갈등과 관련해, CNN은 이라크 총리가 미국 측에 이라크 영토를 이웃 국가를 공격하는 발판으로 삼지 말 것을 요구했다고 보도했습니다."
+  }
+ ]
+}
