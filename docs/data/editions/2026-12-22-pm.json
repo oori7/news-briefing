@@ -1,0 +1,414 @@
+{
+ "id": "2026-12-22-pm",
+ "date": "2026-12-22",
+ "slot": "pm",
+ "collected_at": "2026-12-22 17:54 KST",
+ "window": "12/22 05:38 ~ 12/22 17:54 KST",
+ "note": "해외: Gemini 사용 중단(사용 가능한 무료 모델 없음). 요약 없이 언론사별 최신 기사만 표시합니다. / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미 하원 반도체 수출통제법 통과와 중국의 반발",
+   "summary": "미국 하원이 대중국 반도체 수출통제 법안을 만장일치로 통과시켰다. 경향신문은 2026년 수출 통제 현대화법이 최종 통과되자 중국 상무부가 \"패권 남용\"이라 규정하며 일방적 행동 고집 시 단호한 조치로 맞서겠다고 경고했음을 전했다. 중국 측은 이번 조치가 시장 원칙을 거스르고 글로벌 인공지능 반도체 산업과 공급망을 훼손할 뿐 아니라 타국 주권을 침해한다고 비판했다. 한편 중앙일보는 해당 법안 가결로 삼성전자와 SK하이닉스 등 국내 기업 영향권 및 중국 공장 장비 반입에 비상이 걸렸다는 제목의 기사를 전했으며, 한겨레와 한국경제는 각각 미 하원의 만장일치 가결 소식과 워싱턴 현지의 현실론을 다룬 제목의 기사를 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "美하원도 반도체 수출통제 법안 만장일치 가결…삼전닉스 영향권",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSGxhMTFiUFh0Mk1aVnBuWmRvS2JUY3BpTDJJU0tDZlhGVnEtN0xueURacjBtR0ZUaVVFMjM4a0xhSWZCTGowQVdxODRQVXVJS3drM1R3?oc=5",
+     "published": "12/22 06:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "젠슨 황 사태 후폭풍, 삼성·SK하이닉스까지…中공장 장비 반입 ‘빨간불’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWVVrdHRCQncwdG5SeUFtN3ZiNFpFY0tkZ2dTejk1dWx1WjBPeXlkbjVfT1Q3RXpGTW5oc09GaERKeWEtS0tNbThOdjJDQTA1OWxQN29B?oc=5",
+     "published": "12/22 11:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미 하원도 ‘중국 겨냥’ 반도체 수출통제법 통과…만장일치",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkI3RDJmdnFEcWZwYmdUbVdjTmV5azN1V3U1cGc3b2w1eTlFQUhMYmJ6NDBPbEdSWE03TmZxbC12YVNHem9MQXNIN2ZjQWdNYUlTVDFGZHZkMmdETFQwcEhHamtUZERKSG1JZWhGREpaOHd1WGhKak5DWWxURHhmejF3?oc=5",
+     "published": "12/22 08:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중 상무부, 미 수출 통제 현대화법 통과에 “일방적 행동 고집하면 반격”",
+     "url": "https://www.khan.co.kr/article/202612221654001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 16:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 의회 만장일치로 中 반도체 옥죄기…고개 드는 현실론 [이상은의 워싱턴나우]",
+     "url": "https://www.hankyung.com/article/202612226009i",
+     "published": "12/22 17:07"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 의회 만장일치로 반도체 수출통제 강화 의결했지만…고개드는 '현실론'[워싱턴나우+]",
+     "url": "https://www.hankyung.com/article/202612225918i",
+     "published": "12/22 17:05"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부 2027년 경제정책방향 발표 및 민생 프로젝트 추진",
+   "summary": "정부가 2027년 경제정책방향과 3대 민생 프로젝트를 내놓았다. 경향신문은 정부가 주거에 35조 원, 공공일자리에 11조 5000억 원 등을 투입해 서민 지원을 확대하기로 했으나, 보편형 공공임대의 입주 기준 완화로 저소득층이 소외될 수 있는 등 근본적인 불안 해소에는 한계가 있다는 전문가 우려를 전했다. 연합뉴스는 대한상의, 한경협, 중견련 등 경제계가 성장과 민생 안정을 함께 도모한 점을 환영하며 석유화학·철강 등 주력 산업 경쟁력 지원과 규제 합리화를 당부했다고 보도했다. 조선일보 역시 재계의 긍정 평가와 주력 산업 고도화 지원 요구를 다루었으며, 한겨레는 민생 중심 전환을 다룬 제목의 기사를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "재계, 2027년 경제정책방향 긍정평가…석화·철강 지원 확대 주문",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/22/GIZTANJWMYYWCZLGG5QWGZJSGY/",
+     "published": "12/22 17:40"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘성장’에서 ‘민생’으로 옮겨간 무게추…“국민 삶 나아졌나 돌아봐야”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QdmxsSTJfZ25BSC1mZ1FxQ2VoV3U1YmNtdGVzTzVvRVVHemtmN1c2YXQ4NjZzSkZlQV9iaExNTjJpSDRwb1llN2g0NUZjQVF2RVUtSTFnRVVpSENxSzVFckVVNnRUejVyZWpMVEtuM1hwdw?oc=5",
+     "published": "12/22 16:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[2027 경제정책]돈 더 풀어 주거·일자리 늘린다지만 근본 대책은?",
+     "url": "https://www.khan.co.kr/article/202612221743001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 17:43"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222137001003",
+     "published": "12/22 17:25"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"패러다임 전면 전환…민생 개선·양극화 완화 집중\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222069951001",
+     "published": "12/22 17:05"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "국내 증시 코스피·코스닥 2%대 급락세 마감",
+   "summary": "국내 주식시장에서 주요 지수들이 큰 폭으로 떨어지며 장을 마쳤다. YTN은 코스피가 2%를 웃돌며 하락해 2.21% 내린 5,173선에서 마감했다고 전했다. 아울러 코스닥 지수 역시 장중 1%대 약세를 보인 데 이어 2%가량 떨어지며 양대 지수 모두 동반 부진을 기록했다고 덧붙였다. 이번 이슈는 코스피와 코스닥의 장중 하락 및 종가 속보를 전한 YTN의 짧은 기사 발췌와 제목 위주로 구성되어 구체적인 하락 원인이나 세부 거래 내역 등 상세한 배경 지식은 확인되지 않은 제목 중심의 기사들로 확인된다.",
+   "sources": [
+    {
+     "outlet": "YTN",
+     "title": "코스피, 2% 넘게 하락 마감...코스닥도 2%가량 약세",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGYmpUWEJTd01CRi1hU29wTXd1MVdwWWxKcFczM2h0UFk5QTlDNTNucFY5Wk1XYVB0d01TUF9VRTZIV0lRb0VSRGxSaVF3ZUE2YkZJZTZRTVNaWWJPZUNNdlRQTFE4M3BuOXpHVUNYaw?oc=5",
+     "published": "12/22 16:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 코스피, 2.21% 내린 5,173선 마감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ibVJyLWR0SlNKbnZFZWwyUElCSU9OSWJ3RVJ3NUFZcVdrRXI2RmhGSzdsZVhDMDlyY0VQeS1hSUJxRm9LcW1ncnRvS2pjWGVaRE1wZGJmQm42aWxCZkNuOFZpcW5WNTVaMU9BS3RDRQ?oc=5",
+     "published": "12/22 15:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 장중 2%대 하락...코스닥도 1%대 약세",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SUTEybmVzSUJTSmZLR3lhLWJtcjEwMFRHbXJrVGI1VkRaRlJLQXlQaVZURGZuVUlpTDgyc3FSS2dkUlZ5Nm5EaXFUUzJPYXBtaC1XMmVfVmtvaVNsQkZ5T182YjAzS3JRenE4RnY4VXJSYm1lNHc?oc=5",
+     "published": "12/22 14:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 2%대 하락 마감...코스닥도 2%가량 약세",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYZEpDRGlXV3l4d0xGbndreklTY3Zqc0pmdDJGZjRIUXpBdGUteDF3Vk1mNmgyaTdmaWpjQzVPMlFhZHd5X2xsR3NqZXA3d01LbF9qTjd2OHFidWg0eGc?oc=5",
+     "published": "12/22 16:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피, 2.21% 내린 5,173선 마감",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PU3VYTEV3NENjbHI0ZXZRQkQyaUcyem5wajU3Ny13SFBVMUgzM2l3TUFDUnoyOVRUdWJlbXBaS09lOTdjR0ZsVENPc0VTX0V4RGtQZXZyLU42OXgxQjNvcE1icEV2OGFlTmJoTUUtaDZ4V3VyQWc?oc=5",
+     "published": "12/22 15:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 여파와 정치권 및 대학가 공방",
+   "summary": "조희대 대법원장에 대한 탄핵 추진을 둘러싸고 대학가와 정치권에서 거센 파장이 일고 있다. 조선일보는 더불어민주당 이언주 의원이 대학가의 탄핵 규탄 여론을 들어 당내에서 처음으로 탄핵소추 철회를 요구했으나 강경파의 반발과 부딪히며 당내 갈등이 이어지고 있다고 전했다. 중앙일보는 연세대 학생총회에서 2780명 중 2714명의 찬성으로 탄핵 규탄 결의가 가결된 속보와 함께 김민석 민주당 의원이 소통 부족 지적을 받아들였다는 소식을 보도했다. 한겨레도 연세대 학생총회의 밤샘 끝 탄핵 규탄 결의 소식을 전했으나 상세 본문 없이 제목 위주로 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이언주, 與 의총서 첫 ‘탄핵 철회론’… 강경파 “그만하라”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/22/WWQXXRWL4VDCND3Y3S7M25P6VA/",
+     "published": "12/22 17:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김민석, 대학가 曺탄핵 규탄에 “소통 부족 지적 겸허히 받아들여”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CZW1HLUJjLXJGQnNkN1VlWFoySWh6WU83N2dQZTRyTk9RdE15ZUtJUTVrbnlnRXdyU0ZmT2diampZS3p2bUJhMkdiR2wtbUtQYjJnNlNn?oc=5",
+     "published": "12/22 09:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보]연세대 학생총회, 2780명 중 2714명 찬성…탄핵규탄 결의 가결",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWUFVNUJ1UEh1N1pzaWVqUDJCZEtDTUl5Unc2aE92WEctdW5ublN0d2Nxd3c2Nm1oR0hnSklLaVpyamRXMXdzQk1mUXFfdEdiS09EYVRB?oc=5",
+     "published": "12/22 06:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "민주당 의총서 ‘조희대 탄핵’ 충돌…이언주 “사태 걷잡을 수 없이 커질 듯”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10NTd6ZmdjVm52NGZaTm5LZnBnbVBEZE5jUndFTm1oUjNwUGhDRm5VRGpSUXFteVB0QkxoV25CZVdiblMyUUM3RmljN1dTdkVoLUZrSE53?oc=5",
+     "published": "12/22 16:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5",
+     "published": "12/22 06:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "민주 이언주 “조희대 탄핵 반대 못 해 반성…사태 걷잡을 수 없이 커질 듯”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BaFFwQzRSb1V4d2ZoTy1LNWxfaXhxeF85SlNhTGU2ZU1lOE9rRlA3OXZqUXdKc3RfYjRNMjhxcFNCNUx3aWJTamZQLV8zaGN4TUppaU42M3R1QzRiTlI3UW9Uc0huTDUtMDh6TWItQmpjc1h5?oc=5",
+     "published": "12/22 17:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "대학생 총궐기 하루 앞두고 “원하는 방식으로 소통” 안간힘 김민석…탄핵 철회엔 선 그어",
+     "url": "https://www.khan.co.kr/article/202612221739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 17:39"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 국힘, 탄핵소추안 처리 뒤 첫 본회의서 필리버스터",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52SENtOTNyb0dPZ012UC13RnpsaUJTcDk3NEdXbzhIT3RWeVl4SlhVVmNYY1lQd2duZ0s2VjBPUTZQMHpaTUlaX1g4MTVCbVZyQzZycHJlVHZqYTYxbXlsNEoyWm1MNnAzbGJpQXBGNA?oc=5",
+     "published": "12/22 14:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한준호 행안부 장관 본회의 출석과 고발 사건 경찰 이첩",
+   "summary": "한준호 행정안전부 장관의 본회의 출석과 각종 의혹 제기를 둘러싸고 여야 갈등과 수사가 이어지고 있다. 중앙일보는 한 장관이 국회 본회의 신임 인사에서 무거운 책임감을 언급하자 야당 의원들이 거짓말이라 외치며 거세게 항의했고, 국민의힘 의원들은 지역구를 찾아가 비판 집회를 열었음을 전했다. 또한 중앙일보와 한겨레는 한 장관의 학력 이력 누락과 보도 무마 청탁 의혹 등 4건의 고발 사건이 중대범죄수사청에서 경찰로 이첩되었다는 소식을 보도했다. 다만 상세한 수사 진행 상황이나 본회의장 내부 전말 등은 제목 및 단신 위주로만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "한준호, 본회의 신임 인사 “무거운 책임감”…野의원들 면전서 “거짓말” 외치며 항의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qVmZOZzU4UjIyNGI3eHplVWFTbWgtaVJSWWlYdFdVMVd6RlFLTERTQUc5WEFxZlhMYWdOQTItc1laVXBTMWhidTdKVUV0cU9zbmlBOV93?oc=5",
+     "published": "12/22 15:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“고양 먹칠말라” “거짓 의혹 마흔가지”…한준호 지역구 달려간 국힘 의원들",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HalNNRXI2VW1IYVJ1cXNWeEpucm9nNGdpVFlqTFUyZE8zYWpSdVZEVkVDU1FiZ05hX1EwLXZlSGNCcHBvUlRlZVduMTdTeXhGclk3QTdB?oc=5",
+     "published": "12/22 10:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "졸업 이력 누락부터 보도 무마 청탁 의혹까지…한준호 고발 4건 경찰로",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TUzVYWXRYbTltSHpUbDRHdDR1Q2dnU0lKeldycXNmMjZYekRfR2lhVlR5SXlDSmJZS2JNR2hEUDVIQXYxSzJLVWlHdm05ZjBuckpBbXl3?oc=5",
+     "published": "12/22 11:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 중수청, ‘한준호 고발사건’ 4건 모두 경찰 이첩",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yVVNnWTUxWnFaNW9DRUI4X0RLVENKTjB5VzJoQWxuM1dMdlM0X1lEWFZqdDlEMlhTOTZJV0M2emgzLW1DeGVoVmtnX1FiQm9NU29hWm1laUF3SmZLZ3dSRDRxQ2NpQ3BKZk45dlpxem9GUQ?oc=5",
+     "published": "12/22 10:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한준호 단상에 서자 “거짓말장관!”…고성·야유에 본회의장 아수라장",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOGh3MjNic1RNV3ZBQXBnN0lyU3RYNDlBaUp2SGQwUVFUTVdCM1U5U3E1ZDg5N3BpbEhFNTRhQ3B2LWtzLTVqdDVZQWVjQ3h1eG1XV24yOXpKNlBSZzhkWlBCUkpMeF9TRGRsWmFNcVNYbVZ6?oc=5",
+     "published": "12/22 15:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한준호, 국회 본회의 인사 때 국힘 “거짓말, 거짓말” 외쳐···국무회의서 이 대통령 첫 공식 대면",
+     "url": "https://www.khan.co.kr/article/202612221642001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 16:42"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한준호 행안부 장관 국회 본회의장서 인사",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNFJ5M1Z3eUFuODl6anpXLS1nNHdWRm1Gb25wSmcwWGlZU2FjUjc3Nng4OW5pRUNpTWh2Q21xUXBFZHpqamx3eG5JY1ZrbzdlTGJ1OHpRdklka1NwUjJWS2tKT2JmM0pqeFJXc1FhbDg2QnVqUXc?oc=5",
+     "published": "12/22 14:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "대법원장 탄핵 규탄 대학생 총궐기 및 신촌 교통 통제",
+   "summary": "조희대 대법원장 탄핵을 규탄하기 위한 전국 대학생들의 대규모 집회와 도심 행진이 예고됐다. 경향신문은 30여 개 대학 총학생회가 모인 공동행동이 23일 오후 5시 신촌에서 총궐기대회를 열며, 5000여 명이 신촌에서 여의도 국회의사당역까지 행진할 예정이라고 전했다. 이에 따라 서울경찰청은 오후 2시부터 9시까지 신촌 연세로 일대 교통을 전면 통제한다. 조선일보 또한 연세로 및 행진 구간의 교통 통제 방침을 보도했으며, 중앙일보와 한국경제는 집회로 인한 오후 연세로 통제와 도심 행진 예고를 전한 제목 중심의 속보 기사로 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘대법원장 탄핵 규탄 행진’ 맞아 신촌 교통 통제 예정",
+     "url": "https://www.chosun.com/national/national_general/2026/12/22/TYXMRC3WLFDTXKOYMURMXSRRPU/",
+     "published": "12/22 17:23"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] ‘曺탄핵규탄’ 집회로 내일 오후 2시부터 연세로 교통통제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QY3Y5NXVzTlQ1cFNuRktDc0xRa2I2WFRQMTR3aV9OdkpLTDVRWG81TWlPNWM2Q1gzWnZvNW02MkNhbldibWl6bFM0WUlIazZZMkc1SmpB?oc=5",
+     "published": "12/22 17:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "내일 대학생 총궐기대회로 신촌 연세로 7시간 교통통제",
+     "url": "https://www.khan.co.kr/article/202612221710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 17:10"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] '曺탄핵규탄' 집회로 내일 오후 2시부터 연세로 교통통제",
+     "url": "https://www.hankyung.com/article/2026122260537",
+     "published": "12/22 17:17"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] '탄핵규탄' 대학생들, 내일 오후 8시부터 신촌∼국회 행진",
+     "url": "https://www.hankyung.com/article/2026122260507",
+     "published": "12/22 17:16"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'曺탄핵소추 규탄' 대학생들, 내일 오후8시부터 신촌∼국회 행진",
+     "url": "https://www.yna.co.kr/view/AKR20261222167100004",
+     "published": "12/22 17:34"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] '曺탄핵규탄' 집회로 내일 오후 2시부터 연세로 교통통제",
+     "url": "https://www.yna.co.kr/view/AKR20261222162700004",
+     "published": "12/22 17:07"
+    },
+    {
+     "outlet": "YTN",
+     "title": "경찰 \"내일 대학생 총궐기 관련 연세로 일대 통제\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXSWlvZTl6YUhDZnFvTnJPNVpGYjZhS21IdFJhbTg0Q3dnclp5UUtVRjUwbkltRDNhdU9yNkdEMVlLVE1zVkZSbTlPenZIa1A1S2xFLXFabVFYaUltTWc?oc=5",
+     "published": "12/22 17:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "영화 '실연당한 사람들을 위한 일곱 시 조찬모임' 시사회 개최",
+   "summary": "영화 '실연당한 사람들을 위한 일곱 시 조찬모임'이 언론 시사회를 열고 개봉 준비에 나섰다. 조선일보는 백영옥 작가의 소설을 바탕으로 임선애 감독이 연출한 이번 작품이 30일 개봉한다고 전했다. 이 영화는 이별의 상처를 지닌 이들이 아침 모임에서 서로를 보듬는 내용을 담았으며, 배우 수지와 이진욱이 주연을 맡았다. 조선일보에 따르면 주연 배우 수지는 첫 영화 기획 참여 소감과 함께 \"이별에 정답은 없어\"라며 시간의 치유를 강조했고, 배우 이진욱은 사랑에 이별까지 포함된다는 생각을 밝혔다. 한국경제는 시사회 소식을 종합한 제목의 기사로 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[SC현장] \"이별에 정답은 없어\"…'실조찬' 수지X이진욱, 겨울 최적화 멜랑꼴리 이별 영화(종합)",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/22/GA2GKNRQMNRDOZJSMQZDAMDGG4/",
+     "published": "12/22 17:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'실조찬' 이진욱 \"사랑은 이별까지 포함된 것\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/22/MQYTENRWMYZTEYRZHE2GGYJQGM/",
+     "published": "12/22 17:33"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'실조찬' 수지 \"이별 극복하는 방법? 정답은 없어..시간 해결해주는 것\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/22/HEZTSYRTMJQTIM3GGA2DCYRTGM/",
+     "published": "12/22 17:24"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'실조찬' 수지 \"첫 영화 기획 참여..누구보다 좋아하던 원작 잘 표현하고파\"",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/22/HAYDGYZUMJQWGZLGGQYDQNTDGA/",
+     "published": "12/22 17:24"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"잘 끝내는 게 뭘까\"…실연당한 수지·이진욱이 던진 질문 '실조찬' [종합]",
+     "url": "https://www.hankyung.com/article/202612225972H",
+     "published": "12/22 17:26"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 군사개입 검토 관측과 국제사회 반발",
+   "summary": "미국 트럼프 행정부의 쿠바 군사개입 가능성이 제기되면서 외교적 파장이 커지고 있다. 경향신문은 멕시코 셰인바움 대통령이 개입은 결코 좋은 결과를 가져오지 못한다며 무력 행사와 에너지 봉쇄에 반대하고 대화를 촉구했다고 전했다. 중국 외교부 또한 유엔 헌장 위반이라며 제재 중단을 요구했다. 한편 경향신문은 미군이 관타나모 기지에 해병대를 증원하고 수송기 운항을 늘리는 등 군사작전을 저울질하고 있으며, 지도부에 망명을 제안했으나 디아스카넬 쿠바 대통령은 생지옥을 맛보게 될 것이라며 강하게 맞섰다고 전했다. 미 정치권에서도 장기전 우려가 잇따르고 있다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "셰인바움 “쿠바 군사개입 반대”···트럼프 겨냥해 “개입으로 좋은 결과 난 적 없어”",
+     "url": "https://www.khan.co.kr/article/202612221648001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 16:48"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, 쿠바 군사개입 저울질···미 정치권 “끝없는 전쟁 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612221632001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/22 16:32"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+   "summary": "The head of the American Red Cross says the organization plans to meet with the White House following a report that its century-old Washington headquarters will be sold to President Donald Trump's library foundation",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Red Cross says it will meet with White House following report its HQ will be sold",
+     "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501",
+     "published": "Dec 22, 3:34 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Nike dumps Kevin Durant after nearly 20 years together",
+   "summary": "Nike dumps Kevin Durant after nearly 20 years together CNN",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Nike dumps Kevin Durant after nearly 20 years together",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2VfV3ZzVnJWMk1SUnpxVTlvWE5HTHlqYlAtazJjZk5mUFNWdmFMVlp4RDRSemtTdkJmM3ZqbktaWUh2RzVxWXV4Q3E1VV9Ed2dfMEVQY2NIdE1NTkU4ck00cnpiS1ZZMXJNUXZ2VFN2ZUVCSjVyVHJtZ0dNdlBvcXd4N3JUWkxQa3p3MmZiZy1ENDFoSlpFZEIxdw?oc=5",
+     "published": "Dec 22, 2:12 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "8 gifts for sports fans",
+   "summary": "Shop eight sports gifts from New Era’s holiday gift shop, including team hats, cozy sweatshirts, game-day apparel and accessories for kids.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "8 gifts for sports fans",
+     "url": "https://www.nbcnews.com/select/shopping/new-era-sports-gifts-rcna615618",
+     "published": "Dec 21, 10:53 PM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  }
+ ]
+}
