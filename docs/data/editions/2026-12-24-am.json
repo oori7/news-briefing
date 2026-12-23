@@ -1,0 +1,523 @@
+{
+ "id": "2026-12-24-am",
+ "date": "2026-12-24",
+ "slot": "am",
+ "collected_at": "2026-12-24 05:38 KST",
+ "window": "12/23 17:54 ~ 12/24 05:38 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "정부, 2차 공공기관 지방 이전 계획 발표…174개 기관 대상",
+   "summary": "경향신문과 조선일보는 정부가 수도권 집중 완화와 균형 성장을 목표로 174개 공공기관 및 임직원 약 3만5000명의 지방 이전 계획을 발표했다고 보도했다. 세종에는 한국은행과 예금보험공사 등이, 부산에는 코트라와 해양 관련 기관이 배치되며 국책은행은 서울에 잔류한다. 홍지선 국토교통부 장관은 \"금융시장과 연계가 필요한 국책은행은 서울 배치를 결정했다\"고 설명했으며, 한성숙 국무총리는 균형성장의 핵심 동력이 될 것이라고 밝혔다. 한편 한겨레는 한은의 이전 시기가 협의를 통해 결정되는 가운데 노조가 강력히 반발하고 있음을 전했다. 경향신문은 1차 이전 지역의 생태계 보강에 초점을 맞췄으나 나눠먹기식 배치라는 한계와 함께 세종·전북은 기대감을 보인 반면 경남·제주는 반발하는 등 지자체 간 희비가 엇갈렸다고 덧붙였다. 조선일보는 법령 개정과 내부 반발로 실제 이전까지 난항이 예상된다고 분석했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "韓銀 세종, 농협 전북… 174개 기관 지방 보낸다",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/24/P7W7XV46NJFTNNZE6FVFWL43X4/",
+     "published": "12/24 00:45"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한은 ‘이전 시기’ 협의 통해 결정…노조 “정부가 뒤통수 쳤다”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PTnZKM011RFVZWG9LSm9ibG9rVlFIMXBhWk5ZaFhPOE0wUzFHVjVOMmh0eHBGYXFJWUI1dDNqdVU0TkJRVWdRdC1kZDRqOHExakpDZ2xGSThULWtBaWRmbFVsTEhWc211WU4tX1RvVzBSdw?oc=5",
+     "published": "12/24 01:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한은, 세종으로…농협·코트라 등 174개 공공기관·3만5000명 ‘대이동’",
+     "url": "https://www.khan.co.kr/article/202612232108005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 21:08"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘1차 이전 지역’ 산업 생태계 보강 초점…집적효과 극대화 과제",
+     "url": "https://www.khan.co.kr/article/202612232054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:54"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "기대 부푼 세종·전북, 침울한 경남·제주",
+     "url": "https://www.khan.co.kr/article/202612232052015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "금감원·3대 국책은행 모두 서울에 남아…노조 영향력·정치적 입김 등 ‘뒷말 무성’",
+     "url": "https://www.khan.co.kr/article/202612232052005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "공공기관 아닌 농협·수협·새마을금고 이전…“근거 뭐냐” 반발",
+     "url": "https://www.khan.co.kr/article/202612232051005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:51"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "한은 직원 1000명 모였다…세종 이전 반발에 삭발까지",
+     "url": "https://www.hankyung.com/article/2026122391117",
+     "published": "12/23 20:46"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미국 11월 PCE 물가지수 예상치 상회…금리 인상 전망 고조",
+   "summary": "경향신문과 중앙일보는 미국 11월 개인소비지출(PCE) 가격지수가 전년 동월 대비 3.8% 상승해 시장 전망치인 3.7%를 웃돌았다고 보도했다. 변동성이 큰 에너지와 식료품을 제외한 근원 PCE 가격지수 역시 전년 대비 3.4% 올라 예상치를 상회했다. 조선일보는 미국의 근원물가 상승률이 3년 만에 최고 수준을 기록하면서 연방준비제도가 내년 1월에 기준금리를 추가로 인상할 가능성이 커졌다고 밝혔다. 한국경제는 PCE 물가 상승과 더불어 3분기 GDP 성장률 잠정치가 4.3%를 유지하는 등 견조한 경제 성장과 소비 지출이 이어짐에 따라 연준의 긴축 기조가 장기화될 수 있다고 전했다. 또한 중앙일보와 한국경제는 속보를 통해 11월 PCE 물가의 지표 수치를 신속히 전달했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/24/4DOJUNC6JRFVRG76AIOFDDZE74/",
+     "published": "12/24 00:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ONVdocmtBWlBHdG5IR29LQUtFZ2M1ajFGU2VfY1U2eTVhRV9DRkJkMVRBdmFYdUh5dVAxUmVhelBBNXUxM1U0emxURUV1d3JIWlFCWEhn?oc=5",
+     "published": "12/23 22:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 11월 PCE 가격지수 3.8%↑···예상 웃돌아",
+     "url": "https://www.khan.co.kr/article/202612232253001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 22:53"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美 11월 근원 PCE 3.4% 상승…추가 금리 인상 가능성 여전",
+     "url": "https://www.hankyung.com/article/202612239198i",
+     "published": "12/23 22:55"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
+     "url": "https://www.hankyung.com/article/2026122391967",
+     "published": "12/23 22:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261223183551072",
+     "published": "12/23 23:52"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美 11월 PCE 물가 전년 대비 3.8%↑…근원물가는 3.4%↑",
+     "url": "https://www.yna.co.kr/view/AKR20261223183500072",
+     "published": "12/23 22:41"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
+     "url": "https://www.yna.co.kr/view/AKR20261223183000072",
+     "published": "12/23 22:33"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "피치, 한국 국가신용등급 'AA-' 유지…성장률 전망 발표",
+   "summary": "경향신문과 한국경제는 국제 신용평가사 피치가 한국의 국가신용등급을 기존과 같은 'AA-'로 유지하고 등급 전망도 '안정적'으로 유지했다고 보도했다. 피치는 인공지능이 주도하는 반도체 수출 호조와 탄탄한 성장세를 긍정적으로 평가하며 올해 한국 경제성장률을 3.8%, 내년은 3.7%로 전망했다. 또한 피치는 한국은행이 내년 상반기에 두 차례 금리를 올려 기준금리가 3.75%에 도달한 뒤 동결될 것으로 내다봤다. 반도체 실적 호조에 따른 세수 증가로 통합재정수지가 개선될 것으로 예측하면서도, 한국경제는 피치가 \"재정흑자는 일시적\"이라며 중장기적 세수 둔화 가능성을 지적했다고 전했다. 한편 2028년에는 성장률이 2.5%로 낮아지고 생산가능인구 감소 등으로 잠재성장률은 1.9%에 머물 것이라고 경향신문은 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "피치, 한국 국가신용등급 ‘AA-’ 유지",
+     "url": "https://www.khan.co.kr/article/202612232111001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 21:11"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "피치 \"韓 재정흑자 일시적\"",
+     "url": "https://www.hankyung.com/article/2026122391871",
+     "published": "12/24 02:10"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "피치, 한국 국가신용등급 'AA-' 유지…등급 전망 '안정적'",
+     "url": "https://www.hankyung.com/article/202612239110i",
+     "published": "12/23 20:52"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 피치, 韓 신용등급 'AA-' 유지…내년 금리 3.75% 전망",
+     "url": "https://www.hankyung.com/article/2026122390927",
+     "published": "12/23 20:16"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대법원장 탄핵 규탄 대학생 총궐기 및 시국선언 개최",
+   "summary": "조선일보와 경향신문은 더불어민주당의 조희대 대법원장 탄핵소추에 반발해 전국 대학생들이 국회 인근에 집결해 총궐기 대회를 개최했다고 전했다. 조선일보는 24개 대학 학생 8500여 명이 신촌에서 국회까지 행진하며 삼권분립 수호와 헌정 질서 파괴 중단을 촉구하는 시국선언을 진행했다고 보도했다. 한겨레와 중앙일보는 대학생과 시민 5000명이 행진을 펼쳤으며 참가자들은 특정 인물의 옹호가 아닌 삼권분립 문제를 지적했다고 전달했다. 경향신문과 한겨레는 여의도 본집회가 이어지며 밤 10시 기준 집회 참가자가 8500명으로 늘어났다는 소식을 속보로 전했다. 참가자들은 구호를 외치며 민주주의의 올바른 방향성과 헌법적 가치 수호를 강력히 주장했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“대한민국 민주주의, 바른 길 가고 있나” 대학생 총궐기 행진",
+     "url": "https://www.chosun.com/national/national_general/2026/12/24/OOBCV6GL2VARRERBKEDWE65G7U/",
+     "published": "12/24 00:45"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“민주주의는 그런 게 아닙니다”…대학생 5000명, 국회로 행진",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kbEFjZHF4YVlEV1YzeW1leVdrV1U0ck1wMC1hblp0Q0RXNkxJRXNsYTltRm9FcnZfNy1oTjlWUGVLOWwxRTZKeUpSR2tqa3RGdTZnbnh3?oc=5",
+     "published": "12/23 20:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "대학생·시민 5천명 국회로 행진…“조희대 옹호 아닌 삼권분립 문제”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVjdrS0pSZ2ltQ3kyWGhlY0hJT3pZampFZHc1UVhkWmpIR3hRX080bmlDUm1obnF5Z1BTWWtIVk1MeFlmZTA5MVE4dTc1aDhWNHp2OEQ4QmtwWThkeE4wbXk5OWJIdC1DVHhCMXBpa0ROdw?oc=5",
+     "published": "12/23 22:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국회 앞 ‘탄핵 규탄’ 집회 시작…“밤 10시 기준 8500명”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRzE4bE5Xck95TGxCMFF4eVkzVTg3Y3JQTjNyLWpfZzEyeGN3RmZVb254NFZGZUxmd2hweVZQaDNtVk1WcmJsaU1hNDU5cXdqTEx0aTU0SXpnd2Vpd0NhZVFFOXluUnFoN2ZYTkVDajhidw?oc=5",
+     "published": "12/23 22:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]대학생들, 여의도 집결 후 본집회 열어···참가자 8500명으로 늘어",
+     "url": "https://www.khan.co.kr/article/202612232209001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 22:09"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘민주주의 길’ 묻는 청년들에 정치가 답하라",
+     "url": "https://www.khan.co.kr/article/202612232108025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 21:08"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 국회 앞 탄핵규탄 대학생집회 종료…별다른 충돌 없어",
+     "url": "https://www.hankyung.com/article/2026122392087",
+     "published": "12/23 23:05"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261223181051004",
+     "published": "12/24 00:12"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "장동혁·한동훈 징계 가처분 첫 심문…당내 갈등 심화",
+   "summary": "경향신문과 한국경제는 한동훈 무소속 의원이 국민의힘을 상대로 제기한 제명 징계 효력정지 가처분 신청의 첫 심문이 열렸다고 보도했다. 장동혁 국민의힘 대표는 법정에 직접 출석해 당원게시판 사건을 \"심각한 범죄 행위\"라고 규정하며 가처분이 기각될 것이라고 주장했다. 반면 한 의원은 심문에 불출석한 채 청와대 앞에서 1인 시위를 벌였으며, SNS를 통해 장 대표 측이 \"진흙탕 싸움 장외전\"을 유도하고 있다고 비판했다고 경향신문은 전했다. 중앙일보는 두 인사 간의 갈등이 격화되는 상황을 전했고, 한국경제는 징계의 정당성을 둘러싼 공방 속에 연내 결론이 나오기 어려울 것이라 내다봤다. 경향신문은 법원의 결정에 따라 재징계 추진이나 본안 소송, 당내 퇴진론 등이 이어지며 갈등이 지속될 것으로 전망했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "파국 치닫는 장동혁·한동훈…“드루킹 조작” “국힘 나치정당”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQlQ4REVkRnZEb0Y2SWlMLWNNbTNOcnVvVzRKS2NQLUgxQkNMUEtIX2tnYi1CemdpUFphaVBhNXpQS2lMakQzNjBUWS1yWVNpak16ZEJR?oc=5",
+     "published": "12/23 17:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘한동훈 제명 효력정지 가처분’ 첫 심문 임한 장동혁 “심각한 범죄 행위…기각될 것”",
+     "url": "https://www.khan.co.kr/article/202612232047005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:47"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"한동훈, 정치를 해서는 안 된다\"…법정에 선 장동혁 '분노'",
+     "url": "https://www.hankyung.com/article/2026122390397",
+     "published": "12/23 19:46"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "헌법재판소, 대법원 확정판결 사상 첫 취소 결정",
+   "summary": "조선일보와 경향신문은 헌법재판소가 대법원의 확정판결과 결정 2건을 취소하는 역사상 첫 판결을 내렸다고 보도했다. 경향신문에 따르면 헌재는 녹십자가 제기한 재판소원 사건에서 동일 사안에 대해 형사와 행정 재판의 결론이 다름에도 이유를 밝히지 않은 대법원의 심리불속행 기각은 재판청구권을 침해한 것이라고 판단했다. 헌재는 \"이 사건에서 심리불속행 기각을 하는 건 공정한 재판의 이념을 도외시한 것\"이라며 취소 결정을 내렸다. 아울러 참고인 압수수색 영장 사본 교부 관련 결정도 취소하며 해당 형사소송법 조항에 헌법불합치 결정을 내렸다. 한겨레와 경향신문은 이번 결정으로 사법 체계의 변화가 예고됐으나, 그동안 재판소원을 4심제라며 반대해온 대법원의 구체적인 재판 재개 절차는 아직 미정 상태라고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "대법원의 확정 판결, 헌재가 취소",
+     "url": "https://www.chosun.com/national/court_law/2026/12/24/5KVXK56B5BDUTK6HAP5UGXTAKY/",
+     "published": "12/24 00:45"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5",
+     "published": "12/23 22:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 대법원 판결 첫 취소…재판소원 2건 인용",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HMTljU1NrOTgzQjFIVEhYTDdXRlhhcUpwZU16dGh6aXRMZjRrSnJjQ0Y3UGlLbGpHd08xNGlCWDFDazFpWVlJWF9EOUZWY2pENzQ3dk9HLU9qQU1Eb2tzTHNnYXpwNXlXQlJkZDRkakx1QQ?oc=5",
+     "published": "12/23 21:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재가 대법원 확정 판결 ‘취소’했다",
+     "url": "https://www.khan.co.kr/article/202612232108015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 21:08"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "첫 재판취소 나왔지만…대법 후속 절차는 ‘미정’",
+     "url": "https://www.khan.co.kr/article/202612232049025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "기본권 침해 따진 헌재…‘위헌’ 법률 전제로 한 재판도 “취소”",
+     "url": "https://www.khan.co.kr/article/202612232049015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:49"
+    },
+    {
+     "outlet": "YTN",
+     "title": "헌재 재판소원 첫 인용...\"대법 확정판결 취소\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3bjNqa291cC1VUm95RE5LdE5JWWdpTFMxb0RHaFJtVUV4enE1WlJOWTEzUkQzYUczRjZ4YlZFVWFhelJTUlR4WEFhT1lRUlRCTDM5SkR6QUVER3RHUnVMQ2ttNXYtX3dVZFNnSjVRdw?oc=5",
+     "published": "12/24 01:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "헌재 재판소원 첫 인용...\"대법 확정판결 취소\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xM241OXRKUndMWUMtNlZHUUIxWjA1UFd0dUllc0l1TnJacFl6WkZxeWNNQWhnT0lwaVZndE5YdTQxaTVHZzkya2ItY3VjdThLalZCRTJ6RG9zcXBsNlF4d1piQnJOZWYtbnplVC0xaUZpN2tLd1E?oc=5",
+     "published": "12/24 01:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NC 김주원, 10년 310억원 KBO 역대 최고액 다년계약",
+   "summary": "조선일보와 경향신문은 프로야구 NC 다이노스가 유격수 김주원과 10년 총액 310억 원 규모의 비FA 다년계약을 체결했다고 보도했다. 경향신문에 따르면 연봉 252억 원과 옵션 58억 원으로 구성된 이번 계약은 KBO리그 역대 최대 규모다. 최근 구자욱이 세운 308억 원과 노시환의 307억 원 기록을 경신했으며, 계약 조건에는 2027시즌과 2028시즌 종료 후 포스팅 시스템을 통해 메이저리그에 도전할 수 있는 조항이 포함되었다. NC 측은 김주원의 우수한 경기력과 성장 가능성을 높게 평가했다고 설명했다. 조선일보는 김주원이 2년의 기간이 남아있었음에도 계약을 성사시켰으며, 이로써 KBO 최고액 계약 역사를 새롭게 썼다고 전했다. 김주원은 책임감을 갖고 팬들의 기대에 보답하겠다는 소감을 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "구자욱 308억 이렇게 빨리 깨지다니 \"2년이나 남았는데…다른 팀 갈 생각 없었다\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/24/GVSWKN3DGI2DCYTFHAYDSNJXGI/",
+     "published": "12/24 01:13"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "キム・ジュウォン310億ウォン、KBO新記録…ク・ジャウク天下20日・ノ・シファン3位",
+     "url": "https://www.chosun.com/jp/sports-jp/2026/12/24/FCEQGXFHEJCIVG4VV7YY73QFWY/",
+     "published": "12/24 01:10"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "진짜 미쳤다! ‘307억’ 노시환이 벌써 3위라니…‘308억’ 구자욱도 20일 천하, 김주원 310억 KBO 새 역사",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/24/ME2DGM3DGMZTCNRZGJRTMZBTHE/",
+     "published": "12/24 01:10"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "NC, 유격수 김주원과 ‘10년 총액 310억’ 비FA 다년계약",
+     "url": "https://www.khan.co.kr/article/202612232027001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 20:27"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "우크라이나·러시아, 성탄 휴전 직전 공방전 격화",
+   "summary": "연합뉴스에 따르면 우크라이나와 러시아가 성탄 휴전을 불과 몇 시간 앞두고 대규모 미사일과 드론 공격을 주고받으며 난타전을 벌였다. 러시아의 키이우 공습 등으로 최소 17명이 사망했으며 고층 아파트와 수력발전소 댐 등 주요 인프라가 파손되어 정전과 단수 피해가 발생했다. 우크라이나 역시 자체 개발한 신형 탄도미사일 FP-7으로 러시아군 기지를 타격했다고 밝혔다. 젤렌스키 우크라이나 대통령은 레오14세 교황과 통화를 갖고 희생자에 대한 애도에 감사를 표하는 한편 포로 교환과 휴전에 관한 의견을 나눴다고 연합뉴스와 YTN이 보도했다. 젤렌스키 대통령은 짧은 교전 중단이 긴장 완화의 토대가 될 수 있음을 강조했다. 미국의 중재로 합의된 48시간의 성탄 휴전을 앞두고 크렘린궁은 상대가 수용할 경우 휴전이 유지될 것이라고 전했다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "젤렌스키, 교황과 통화…\"러 공격 피해 애도에 감사\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224003300109",
+     "published": "12/24 03:35"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261223035751009",
+     "published": "12/24 02:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "젤렌스키, 교황과 통화...\"러 공격 피해 애도에 감사\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55bk9lNklmSXpvcUVSV0J0REptX3Y1VXJfTFV2c3NqVWVyUnRYY0l5aXQ3c3BlaC11LVJJcFlOdFFZeVM4RVh0dVFxdG9wdXNuS1VURGE5LW9YZjdkR2tiUmVoRldRX0k1VXlpbkRQYWhrMkhDakE?oc=5",
+     "published": "12/24 04:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "러-우크라, 성탄 휴전 직전까지 난타전...18명 사망",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RUnI5S0lQMlRmWVJfWVEwdG84dWpiQlBjUzhEZHZDVGdhcEc3NjRReEZNQ1B0dVBqVTRHVG5EcVFjODlqcHRTOTlyVVUyalBLaHFuTVZNeFNoTHlXSEJ2VEF1Rk9pbUlJY0RlSTNsTm1GSnJlM1E?oc=5",
+     "published": "12/24 03:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Trump Warns Chip Smuggling Bill Could Hurt Economy",
+   "summary": "CNN reported that Donald Trump has raised concerns regarding a bill recently approved by Congress that aims to crack down on chip smuggling. According to the outlet, Trump argues that this legislation could end up damaging the national economy. Since only headline-level information is available in the provided text, further details about the proposed bill and his specific arguments remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
+     "published": "Dec 23, 8:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 반도체 밀수 단속 법안이 경제에 악영향을 줄 수 있다고 경고",
+   "summary_ko": "CNN은 도널드 트럼프가 의회를 통과한 반도체 밀수 단속 법안에 대해 우려를 표명했다고 보도했습니다. 해당 매체에 따르면 트럼프는 이 법안이 결국 국가 경제에 손상을 입힐 수 있다고 주장합니다. 보도에서는 헤드라인 수준의 정보만 확인되었으므로, 해당 법안의 구체적인 조항이나 트럼프의 세부 주장 등에 대한 상세 내용은 확인되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "SpaceX Completes Historic Double Catch",
+   "summary": "ABC News reported that SpaceX has achieved a major milestone in space exploration by successfully completing a historic double catch. For the first time, the company managed to recover both the Starship super heavy booster and the spacecraft for future reuse. SpaceX referred to this accomplishment as \"the holy grail of rocketry,\" highlighting the historic nature of retrieving both key components of the vehicle during a single mission.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: SpaceX completes historic ‘double catch’",
+     "url": "https://abcnews.com/video/139144349/",
+     "published": "Dec 23, 11:38 AM ET"
+    }
+   ],
+   "title_ko": "스페이스X, 역사적인 '더블 캐치' 성공",
+   "summary_ko": "ABC 뉴스는 스페이스X가 최근 시험에서 역사적인 더블 캐치를 성공적으로 마쳐 우주 탐사의 주요 이정표를 달성했다고 보도했습니다. 스페이스X는 최초로 스타십 슈퍼 헤비 부스터와 우주선을 동시에 회수하여 재사용할 수 있게 되었습니다. 스페이스X는 이 성과를 \"로켓 공학의 성배\"라고 칭하며, 단일 미션에서 두 핵심 부품을 모두 회수해 낸 역사적 의미를 강조했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Iran War Threatens US Borrowing Cost Relief",
+   "summary": "CNN reported that expected reductions in borrowing costs for 2026 have been jeopardized following the outbreak of war with Iran. Initial projections anticipated financial relief in the form of lower interest rates; however, the conflict introduced new economic uncertainty. Because only headline-level information is provided in the report, specific details regarding how the war impacts borrowing rates remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
+     "published": "Dec 23, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "이란과의 전쟁으로 미국 차입 비용 완화 전망 불투명",
+   "summary_ko": "CNN은 이란과의 전쟁 여파로 2026년에 예정되었던 대출 금리 부담 완화 전망이 위협받고 있다고 보도했습니다. 당초 금리 인하를 통한 재정적 부담 완화가 기대되었으나, 분쟁 발생으로 인해 새로운 경제적 불확실성이 조성되었습니다. 제공된 기사에서는 제목 수준의 정보만 확인 가능하므로, 전쟁이 차입 비용에 미치는 구체적인 영향에 대한 세부 정보는 확인되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Judge Blocks Trump Plan to Deport Somali Refugees",
+   "summary": "CNN reported that a federal judge has issued a temporary order blocking the Trump administration's initiative to deport Somali refugees from the United States. The ruling halts the planned removal process while legal challenges are considered. Because only headline-level information is available from the report, specific details regarding the judge's reasoning and the scope of the injunction remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEZLVkx4aE9VVmN1VzBWcTNkb1lrMHZOX2FlSGNSRXpYeURTVjJSenQ1ejg1SElaOENuOV9wc1ZMWmp6NFdod1R2aFJ5UU9HakZic3hXNWlrUnhxTktuR0hjZklpQmNtUTJfNU1kRlJLQzMtSXVXd1lZWGxZYS1kdU5GcnJJLUNlOElITFlmX2U?oc=5",
+     "published": "Dec 23, 2:37 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "법원, 소말리아 난민 추방하려는 트럼프 행정부 계획 일시 중단",
+   "summary_ko": "CNN은 연방법원 판사가 소말리아 난민을 미국에서 추방하려는 트럼프 행정부의 계획을 일시적으로 중단하는 명령을 내렸다고 보도했습니다. 이번 판결로 법적 검토가 진행되는 동안 예정되었던 추방 절차가 중지됩니다. 제공된 기사에는 헤드라인 정보만 포함되어 있어 판사의 판결 사유나 금지 명령의 구체적 범위 등 세부 사항은 확인되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Impact of DOGE NIH Cancer Research Funding Cuts",
+   "summary": "ABC News reported on the severe impact of funding freezes imposed on the National Institutes of Health's cancer research initiatives by the Trump administration. Enlisting Elon Musk to reduce federal workforce size, the administration laid off thousands of scientists and medical staff. This created painful delays for patients like Richard Schlueter, who was informed his experimental immune cell treatment would be delayed up to ten weeks. \"We have your cells,\" his program administrator told him, but administrative cuts stalled the trial. Democrats have vowed to investigate these freezes.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "'Every minute counts': How the DOGE cancer research cuts left some in dire straits",
+     "url": "https://abcnews.com/US/minute-counts-administrations-cancer-research-cuts-left-dire/story?id=138984325",
+     "published": "Dec 23, 9:05 AM ET"
+    }
+   ],
+   "title_ko": "정부효율부(DOGE)의 NIH 암 연구 예산 삭감이 가져온 파장",
+   "summary_ko": "ABC 뉴스는 트럼프 행정부가 국립보건원(NIH)의 암 연구 프로젝트 예산을 동결하면서 발생한 심각한 여파를 보도했습니다. 행정부는 일론 머스크를 동원해 연방 인력을 감축하며 수천 명의 과학자와 의료진을 해고했습니다. 이로 인해 임상시험 중이던 암 환자 리처드 슈루터는 세포 치료가 최대 10주 연기된다는 통보를 받는 등 큰 차질을 겪었습니다. 프로그램 담당자는 \"당신의 세포를 확보하고 있다\"고 전했으나 정부의 동결 조치로 치료가 멈췄습니다. 민주당은 해당 예산 동결 조치에 대한 조사를 추진하겠다고 밝혔습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Christmas Winter Storm Snarls US Holiday Travel",
+   "summary": "NBC News, CNN, and ABC News reported on a massive Christmas winter storm disrupting travel across the United States. NBC News highlighted canceled flights, power outages for 120,000 Texas residents from tornadoes, blizzards in the Midwest, and rain in New York. CNN tracked the storm's nationwide impacts. ABC News detailed New Jersey Governor Mikie Sherrill declaring a state of emergency, closing state offices, and warning that Christmas Eve travel would be \"especially difficult\" while reassuring children about Santa's safety.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Winter storms wreak havoc on holiday travel",
+     "url": "https://www.today.com/video/winter-storms-wreak-havoc-on-holiday-travel-275787845877",
+     "published": "Dec 23, 9:59 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+     "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100",
+     "published": "Dec 23, 6:35 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Tracking the winter storm impacting holiday travel across the US",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5",
+     "published": "Dec 23, 11:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "State declares state of emergency ahead of holiday storm",
+     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+     "published": "Dec 23, 12:55 PM ET"
+    }
+   ],
+   "title_ko": "크리스마스 겨울 폭설로 미국 연휴 이동 대혼란",
+   "summary_ko": "NBC 뉴스, CNN, ABC 뉴스는 미국 전역의 연휴 이동에 큰 혼란을 일으킨 대형 크리스마스 겨울 폭풍을 보도했습니다. NBC 뉴스는 항공편 취소, 텍사스 토네이도로 인한 12만 가구 정전, 중서부 대폭설, 뉴욕 일대의 강우 및 강풍 소식을 전했습니다. CNN은 폭풍의 전국적 영향을 추적 보도했습니다. ABC 뉴스는 뉴저지주 미키 셰릴 주지사가 비상사태를 선포하고 주 정부 사무실을 폐쇄했으며, 성탄절 이브 이동이 \"특히 어려울 것\"이라 경고하는 한편 산타클로스의 안전을 아이들에게 안심시켰다고 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Tributes Pour In for Hollywood Legend Clint Eastwood",
+   "summary": "NBC News and CNN reported on the death of legendary Hollywood actor and filmmaker Clint Eastwood at age 96, prompting widespread tributes across the film industry. NBC News highlighted reflections from friends and co-stars who remembered his artistry and humility, quoting director Steven Spielberg who said, \"As time goes by I will miss him more and more.\" Meanwhile, CNN covered reactions from major stars sharing memories of what made Eastwood such an iconic figure in American cinema.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
+     "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
+     "published": "Dec 23, 6:16 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Hollywood’s biggest stars on why Clint Eastwood was so special",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREk4ZnN2RENyMkRJOHNscFB3RFRkSDNMTlpRZzNYUHZOS29tVTdnM3NVQ1h3TW92V0RtdkJIRzZkcHlXckEyeFBzeFVELWwwTnlqTEZFNVk0ZFEzMWVVMWNQUEQ4eUZ1dk9KakVmMDFuNjlfQTZOUGtsR25tcktiOFlyT3RVR0ZrVkVqbC1UdW5ORmgycGlvVUxsbXczMHQxcGdZb0tkNUtEVjVLVXdTSTFZSy1pdVM2R1VhOEFJVnQ?oc=5",
+     "published": "Dec 23, 7:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "할리우드 전설 클린트 이스트우드 추모 물결",
+   "summary_ko": "NBC 뉴스와 CNN은 96세를 일기로 세상을 떠난 할리우드의 전설적인 배우이자 감독 클린트 이스트우드의 소식을 전하며 영화계 전반의 추모 물결을 보도했습니다. NBC 뉴스는 이스트우드의 예술성과 겸손함을 기리는 동료들의 회고를 전하며, \"시간이 흐를수록 그가 더욱 그리워질 것\"이라는 스티븐 스필버그 감독의 추모사를 소개했습니다. CNN 또한 주요 톱스타들이 이스트우드를 특별한 인물로 만든 이유와 추억을 공유했다고 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Ceasefire",
+   "summary": "CNN reported that Russia launched a deadly military attack in Ukraine just hours prior to a scheduled Christmas ceasefire. The strike took place despite expectations of a temporary cessation of hostilities for the holiday. Because only headline-level information is available from the report, specific details concerning casualties, locations, and the status of the ceasefire remain unconfirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5",
+     "published": "Dec 23, 7:58 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkxLeW9Td3o5NFoxX0NWV09GeTQ0SDUwT2xIVUNzTm9UaVV5X0pPMEZkQVNMN3loYXctTHpveGRtZjJuNmpaRHNLSVozRnN5LVNLb2NQWDFPeGtoWWlEU1Q3dWFZYWF6TEM2TThEYVBuZE1FLVBjWHk4aVBIbzhhM1BBMlhzbVFWWTdieWdaOXNLbWc?oc=5",
+     "published": "Dec 23, 7:58 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러시아, 크리스마스 휴전 직전 우크라이나 공격",
+   "summary_ko": "CNN은 러시아가 우크라이나에서 예정된 크리스마스 휴전 시각을 불과 몇 시간 앞두고 치명적인 군사 공격을 감행했다고 보도했습니다. 이번 공격은 명절을 맞이한 일시적 적대 행위 중단 기대에도 불구하고 발생했습니다. 해당 보도에서는 제목 수준의 정보만 제공되었으므로, 인명 피해 규모나 공격 지역, 휴전 유지 여부 등 구체적인 세부 정보는 확인되지 않았습니다."
+  }
+ ]
+}
