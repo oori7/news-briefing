@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-23-pm",
+ "date": "2026-12-23",
+ "slot": "pm",
+ "collected_at": "2026-12-23 17:54 KST",
+ "window": "12/23 05:41 ~ 12/23 17:54 KST",
+ "note": "해외: Gemini 사용 중단(실행당 요청 상한 16회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "공공기관 2차 지방 이전 계획 발표와 기관별 반발",
+   "summary": "조선일보는 정부가 발표한 2차 공공기관 지방 이전 계획과 관련해 각 기관과 지자체의 반응을 보도했다. 국토교통부는 충북에 16개 기관을 이전해 약 1만 명의 임직원이 유입될 것이라고 밝혔다. 그러나 경남도는 6개 기관 배정에 반발하며 수용 거부 가능성을 내비쳤고, 농협중앙회 노조는 전북 이전 계획에 대해 농업인 지원 약화를 이유로 철회를 촉구했다. 또한 코트라 부산 이전 계획에도 노조가 바이어 접근성 저하를 주장하며 시위에 나섰으며, 세종으로 이전하게 된 예금보험공사 부서장들은 서울과 멀어져 금융위기 대응이 늦어질 것이라고 반대 성명을 냈다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "농협중앙회 노조 “본사 이전 정책, 농업인에게 등 돌리는 일”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/23/MYZTEYZRMJQWKMZXHFRTQODDG4/",
+     "published": "12/23 17:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“대한민국 수출 사망”… 코트라 부산 이전에 근조화환 보내고 시위 나선 노조",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/23/OZ4EXCQGIFFWPHCV6PJNROTNVI/",
+     "published": "12/23 17:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“충북에 한국공항공사·대한체육회 온다”... 국토부, 2차 공공기관 이전 계획 발표",
+     "url": "https://www.chosun.com/national/regional/chungcheong/2026/12/23/D3R6XFWT7VHMVGP5525UFLDLS4/",
+     "published": "12/23 14:40"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "2차 공공기관 이전 6곳 배정에 “330만 도민 홀대… 납득 안 되면 ‘수용 거부’\"",
+     "url": "https://www.chosun.com/national/2026/12/23/IP6VGR3PTZBHXMIHAVTJJHPGZE/",
+     "published": "12/23 17:32"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "예보 부서장들, 세종 이전에 반발…“금융위기 대응 늦어져 국민 부담 커질 것”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/23/VUY7NZYQGNHPFGSFOYAI5QP65I/",
+     "published": "12/23 17:11"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "預保の部門長ら、世宗移転に反発「金融危機対応遅れ国民負担増」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/23/H6ERTG577VAGRIKTUQQPL5UGNM/",
+     "published": "12/23 17:11"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“우리가 왜 내려가”…공공기관 지방 이전, 대상 기관 반발 확산",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaFBmVUVYR1A2VHFtZWNrN0lUMk5nME1jdGF1N0cxdXhWamdqSHBoMlhJc3pIallJdE5JMXR2WW1LeHo0MW9ES0VteTBLS1o5MlRWMWx3?oc=5",
+     "published": "12/23 16:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“몸에서 심장 분리하는 격”…‘지방 이전’ 운명 갈린 금융권",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01LUdscGI1cUJhQzhNMXJPQ0g4YXNnVnp5YTJHU0JOdVFFQlViTFUwV24tNmJOMlB0SVhjQ3hPZVdZVWZ3bHJxOE9CZjRDWDhLNzRxdk93?oc=5",
+     "published": "12/23 16:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "실손보험료 평균 9.2% 인상 발표",
+   "summary": "중앙일보와 한겨레는 가입자 3500만 명에 달하는 실손보험료가 내년에 평균 9.2% 오른다고 전했다. 이는 5년 만에 가장 큰 폭으로 인상되는 것이다. 언론사들은 가입자들이 부담해야 할 실손보험료의 인상 폭과 대상 규모에 대해 간략히 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "실손보험료 또 오른다...내년 평균 9.2% 올라 5년 만에 최대 폭",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JbXkxMW51cGVLdVJiX0lOUkdmV0R4eF9GZFhsQnk3TnRQV2Z0bEl5Qy16VU9lSktvUEVzRkdjdGt4Vlp6dWhHcDQxMlpoeDRVWHVpbExB?oc=5",
+     "published": "12/23 16:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "가입자 3500만 실손보험…내년 평균 9.2% 오른다",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
+     "published": "12/23 15:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한화시스템, 제주도에 1조 원대 우주산업 메가프로젝트 투자 협약",
+   "summary": "조선일보, 경향신문 등은 한화시스템이 제주도와 손잡고 2032년까지 1조 원 규모의 투자를 단행해 위성 제조 및 관제 시설을 구축한다고 전했다. 이번 협약은 기존의 업무협약을 격상한 것으로, 위성 생산부터 지상국과 데이터 활용까지 아우르는 완결형 밸류체인을 구축하는 것을 목표로 한다. 한화시스템은 하원테크노캠퍼스를 거점으로 생산 시설을 확충하고 독자 위성 양산 체계를 마련할 계획이며, 제주도는 제도 개선과 행정 지원을 통해 지역 우주산업 생태계 활성화를 뒷받침할 방침이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "위성 생산부터 지상국까지...한화, 제주에 우주산업 1조원대 투자",
+     "url": "https://www.chosun.com/national/regional/2026/12/23/X573J7XQVZB2LMYDVVMIXFU2CY/",
+     "published": "12/23 17:08"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "衛星生産から地上局まで…ハンファシステム、済州に1兆ウォン投資",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/23/FFIIVYH4E5GYZAWNV4ODJURIPU/",
+     "published": "12/23 17:08"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "제주도·한화시스템 손잡고 ‘1조원대 우주산업 메가프로젝트’ 추진",
+     "url": "https://www.khan.co.kr/article/202612231654011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 16:54"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵소추 규탄 및 여야 대치",
+   "summary": "조선일보와 중앙일보는 조희대 대법원장 탄핵 추진을 둘러싼 정계와 대학가의 갈등을 보도했다. 국민의힘은 대법원장 탄핵소추 취소 결의안을 당론으로 제출하고 본회의 상정 법안에 대한 필리버스터에 돌입하는 등 상임위 일정을 거부하며 반발하고 있다. 충북대 총학생회는 탄핵소추안 가결에 따른 학생 의견을 수렴하기 위해 학생총회를 개최하기로 했다. 아울러 여론조사 기관 KSOI의 탄핵심판 전망 조사와 진중권 전 동양대 교수 등의 반응도 함께 다뤄졌다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "국힘, 曺 탄핵 취소 결의안 제출...올해 마지막 날까지 필버 돌입",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/23/NJS5Q3AETZDUHKOQ7IDIUS7Z3E/",
+     "published": "12/23 14:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "충북대 총학, ‘조희대 대법원장 탄핵 규탄’ 학생총회 연다",
+     "url": "https://www.chosun.com/national/regional/chungcheong/2026/12/23/EZUNDEB5R5DIPFCCJGUHJNRXDI/",
+     "published": "12/23 14:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김어준 “대학생 논리에 핵심 빠졌는데 찬양…진짜 나쁜 어른들”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zb05TdWhuZnRIVU5Fak1TaHptOXFCeWU5d2pQOGh6VXhMRFNuSnJNZVpUU3V3NldjdERDdzJ6RFE2aGtUM3VhbDlMMXVGQUw3aWJJZXZ3?oc=5",
+     "published": "12/23 12:37",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "진중권 “집단성명 좋아하던 진보 교수들 침묵…인지부조화 ‘멘붕’”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZ3VRb3UzSkl1WlNmRUd2MHdxNlZVVndSOUpiaTBNNWFuSUpfZXM1eVZFbzVody1vN1p6Ml92VUJva1N6cUVEcFd0TVgySlRtOWpyWHZB?oc=5",
+     "published": "12/23 13:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 탄핵심판 전망…기각·각하 63.5% 파면 26.1% [KSOI]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWV96SHItdXBTSHVnX1AzbXJDVFA3d3REUmVURlUxSlVqX3dURzItOThmcjYtc255Z0xyalRNbmFwM3JPN1NfV2hwbloySk1vVWo1bnFR?oc=5",
+     "published": "12/23 10:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "이준석이 주목한 ‘연세대 이준석’…“너무 잘해, 걱정할 건 李뿐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WT1hCTEQ0TDgwTXc5S053Q0k3eEdfbVdrZjh0RktFbW1SOV9NVDd1Qk5WdnNXODFrWjVpU1prbzhvc20zc3pHWmJBdHBja2JDLWtaU3ZB?oc=5",
+     "published": "12/23 07:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李지지자 빗발친 항의전화에 ‘李모교’ 중앙대 총학 “반복전화 자제”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oYmxDVG9mVXRGRUtNYlhoWDRRbFNEcTN3TnRxcUlpZDJCWXg0OGtiQ3J4MGVJV0ItWnJyTFB3RDNSWGFmZ2pTVlo0QWR6SF9od1Vucnl3?oc=5",
+     "published": "12/23 16:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "고3 나는 ‘탄핵 규탄’ 시국선언 동의하지 않습니다 [왜냐면]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJSHNWUkNLZEdrZzRsb3FWa0VKVzRKdmZ1THNXalNaazFjdFpJalBfZHJLMVR5VmZSaTBEU0lvZGZBOWNBbURNekoxT0xtdmtGcm53bFJvUm8tRjBMUDdneGJoX24tbXc?oc=5",
+     "published": "12/23 15:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "일선 법원 판사들의 대법원장 탄핵소추 반발과 판사회의 잇따라 개최",
+   "summary": "조선일보, 한겨레, 경향신문은 조희대 대법원장 탄핵소추 및 직무 정지 사태와 관련해 전국 각급 법원 판사들이 잇따라 반발하고 있다고 전했다. 서울중앙지법 판사들은 임시 전체판사회의를 열어 헌정사상 초유의 사태에 깊은 우려와 유감을 표명하고 재판 독립 수호 의지를 밝혔다. 이 회의에는 총 217명이 참석해 186명이 찬성했다. 이 밖에도 춘천지법 강릉지원과 광주지법 등 일선 법원 판사회의에서도 대법원장 탄핵소추가 재판 독립을 침해한다는 입장을 채택했으며, 대법원장 탄핵소추 이후 일부 법관들이 사직서를 제출하기도 했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울중앙지법 “대법원장 탄핵소추·직무정지에 깊은 우려와 유감\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/23/F3TSXSLTOVGKFL2DO52MIFLZBQ/",
+     "published": "12/23 16:53"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "춘천지법 강릉지원 판사들도 “대법원장 탄핵소추, 재판 독립 침해”",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DZHhuMlRNNXo2QnNvTnRwR0RvalJQZFYwaDE0Q0pDcmtMUVBONUNzSW5EX3N3VUg1NXlob1Nzd1ZKSjBFUTZTTTFzWVoxcFBfQzFjQWZFNV9MNVVHSDI1cFgwZw?oc=5",
+     "published": "12/23 15:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "광주지법 판사회의도 “대법원장 탄핵소추, 깊은 우려와 유감”",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42MnVsc1RyTl81bnhYdTlxc25SaUJUcXpfaEU0a1ZfSEkybzMyUHlfeEl2V29lZExhUjhIZjFWVUUxQ3RkdHkzMDh5NzVGeHlySlFPYVI1X3RkWmpsWnYwNA?oc=5",
+     "published": "12/23 16:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘전국 최대 지법’ 서울중앙 판사들 “대법원장 탄핵소추·직무정지 깊은 유감”",
+     "url": "https://www.khan.co.kr/article/202612231736011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 17:36"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "광주지법 판사들, 대법원장 탄핵에 “깊은 우려와 유감”",
+     "url": "https://www.khan.co.kr/article/202612231545001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/23 15:45"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 중앙지법 판사들 \"초유의 대법원장 탄핵·직무정지 깊은 유감\"",
+     "url": "https://www.hankyung.com/article/2026122386127",
+     "published": "12/23 16:57"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "서울중앙지법 전체판사회의 \"曺탄핵소추·직무정지 깊은 유감\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261223099051004",
+     "published": "12/23 17:14"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'전국 최대' 중앙지법 판사회의...서울고법 판사 첫 사직",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jOUFoRko0SXVCQlM4X1ZHQ2tFV29ScGdxTHFsNEVBdThjSXAzV25qdFZwVWFSb18zcF84UG1uUDJicUJhNWM3SHM2VTcyRmdndWNoTDNnazhVajlqNlNQenUyTnpzYWp0QVJNQUhabw?oc=5",
+     "published": "12/23 14:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "충남 서천 규모 3.6 지진 발생",
+   "summary": "중앙일보, 한겨레, YTN 등은 충남 서천에서 규모 3.6의 지진이 발생했다고 전했다. 이는 올해 발생한 지진 중 가장 큰 규모로 기록됐다. 이번 지진으로 인해 아파트 고층이 흔들리고 잠에서 깜짝 놀라는 등 전북 지역을 비롯해 50여 건의 흔들림 신고가 접수되었으며, 거의 모든 사람이 진동을 느낄 수 있는 수준이었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“아파트 19층 ‘쿵’ 흔들렸다” 잠 자다가 깜짝…한밤 서천 흔든 지진",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTzdKODBWSmJ4RXR6MXpzSjZrRW1Zb1JZSHBXMGcxeDFsa1N1dnIzaENVSWl0Y2s1MVM2S2xEZzVfdkNvWGFJQ2E2cTBiMlV5RmQ3S3Jn?oc=5",
+     "published": "12/23 10:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "충남 서천서 규모 3.6 지진…올해 가장 큰 규모",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSVQxRDNSMUpyNVhTRmt0OHJ1Vzg2T3hVNDlFbnV4V29HX3hmVV9NNjE5Y1VrTV9NZGxVR3lJbW5MQV9VcXhLcjNESWVKUjMzZHhhTWlISUlTNzQ4SkFJSnI1MUp3bml4bVYwdGxieWRlUQ?oc=5",
+     "published": "12/23 06:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "충남 서천 규모 3.6 지진에 전북 등 흔들림 신고 50여건",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85dUJZakJLNFdxdGk1RmZWRDhrcE5yd0dkYTZCUjVGUVBMU0wwREJ6S2RqT2E5aDBJekFLYVlNclVrcHRWMkJ6a1pkTkFEeERBV25maVlCbjUyckV1WEZsUDZiTjVtNEkyb1E?oc=5",
+     "published": "12/23 09:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "서천 규모 3.6 지진 \"올 들어 가장 강해\"...거의 모든 사람 느낄 진동",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ILV9QU3pBZE5IQnRkQW1XaDJvdVMzM3NfWVdFSlprS1htZ2tPS2RzYi03aFpFb01odnBOSnNLOUdrRUs3M1oxM0MzUk90QWFYUU5vVDk3czVuZDdtRFNCODMzemtvZEVqekJUQzJUUQ?oc=5",
+     "published": "12/23 06:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NC 다이노스 김주원, 10년 310억 원 비FA 다년계약 체결",
+   "summary": "조선일보, 중앙일보, 한겨레 등은 NC 다이노스가 유격수 김주원과 10년 총액 310억 원 규모의 비FA 다년계약을 체결했다고 전했다. 이 계약은 연봉 252억 원과 옵션 58억 원으로 구성되며 KBO리그 최고액 기록을 경신했다. 김주원은 2027년 및 2028년 시즌 후 메이저리그 포스팅 자격을 얻게 된다. 언론은 이번 계약으로 인해 선수들의 몸값이 300억 원을 넘어서는 등 시장 과열과 재정적 부담에 대한 우려도 함께 제기되고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "국대 유격수, 10년 310억 충격 계약...슈퍼스타 김도영, 비FA 다년계약하면 500억도 부족할까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/23/ME2GMYLGGNSTKNRSGEYDQNRVGU/",
+     "published": "12/23 17:40"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'307억→308억→310억' 도미노 경신…'2회 MVP' 김도영, KIA 다년계약 꺼내면 시작점은 400억?",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/23/GM4GEMDCHE3WMZBTHBSWEYRSGY/",
+     "published": "12/23 17:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "20홈런도 못치는데도 308억, 310억 충격딜...너도나도 300억, '과열 거품' 어떻게 감당할 것인가",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/23/G44GGODEGU4DGOBUMQZGMN3EGU/",
+     "published": "12/23 17:17"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김주원 10년 310억…NC와 프로야구 사상 최고 계약",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSHlTTkU2blBWZk44MzR3VUxMMFA3RXlOa0lfYU5GUjVHZ2hYc0xrRTN6OFpMdUdfMl9pa3Fmaks2REZ2aV8wdm02UkpUYXJGRGxjaXZ3?oc=5",
+     "published": "12/23 13:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "NC, 김주원과 10년 최대 310억원 계약…KBO 신기록",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KNzJqNFVwLWxJVWo3SHZURUxSWTZMdGlWclQ4NVcxRHpPaDlwaWdBbGh3RUpwNGQ3MXp2cE1iR1ptSkZKbHlsSmlFdmo3Y1lubHNSckNmb200X2dMWTZTYV9FNFo5NEk?oc=5",
+     "published": "12/23 13:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "할리우드 거장 클린트 이스트우드 향년 96세 별세",
+   "summary": "조선일보, 중앙일보, 한겨레, 연합뉴스 등은 미국 영화계의 전설적인 감독이자 배우인 클린트 이스트우드가 96세를 일기로 별세했다고 전했다. 언론들은 그가 '석양의 무법자' 등 영화사에 큰 발자취를 남긴 거장이었다며 할리우드와 전 세계의 애도 물결을 보도했다. 또한 생전 환경 운동가로서 자연 보존에 깊은 애정을 보였던 그의 마지막 모습과 행적도 함께 조명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'별세' 클린트 이스트우드, 생전 마지막 여기서 포착됐다..'뭉클' [Oh!llywood]",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/23/MI2TCZDCMVQWGOLCMIYGGOJVMI/",
+     "published": "12/23 17:44"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 할리우드 큰별 졌다…클린트 이스트우드 96세 별세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkTF9NZ3ladGhSM3JfczBVMW9YajV5QVBLTHpma0dWcUlUanZhN1g1VmNRWDIxUkRyV0EwWHJ0WlhfbWI4V1J5X1ZiRHFEcTBnSDRZZGhn?oc=5",
+     "published": "12/23 10:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "석양의 무법자 떠났다…거장 이스트우드 96세 별세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zWEhTcWY2TEFGRGhOSnFpMnExRDI4dzk2dG9Pc0RoRGdRcUstb01jLTcxZ1ZReHpPWjF5QzJWQlV3YktIazZBUnJseVh0VEJwbUVROTJn?oc=5",
+     "published": "12/23 14:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘할리우드 큰 별’ 지다…클린트 이스트우드 별세",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTEdpaGJSc1A2dHdnQUQ4Y0daNnh3alFDZWdUNk9fZ3B4RXZ2RXJVVDhacUFSQmd5enh5YV8ySld2Vm9KcE92Rm5YcHRRTWtFa1g1VXVuR3IzVEszc1FvR3NOZmlmeEtyalpVaXB5OVpfTGw0dmRlVVVtVmVsRnJrWURn?oc=5",
+     "published": "12/23 17:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"클린트 이스트우드, 이름 자체가 영화\" 할리우드 애도 물결",
+     "url": "https://www.yna.co.kr/view/AKR20261223151700009",
+     "published": "12/23 17:16"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+   "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+     "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
+     "published": "Dec 23, 3:13 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Kyiv’s National Opera plays on despite onslaught of attacks",
+   "summary": "Kyiv’s National Opera plays on despite onslaught of attacks CNN",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Kyiv’s National Opera plays on despite onslaught of attacks",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aV0UzbjIxbXRDMFJIekY2Q3hmTWtlWlFucUlBNXRhcmxrRFNfUVBDODdiZmc3OGJMdGdYbGM5Z3AtOEpvdDN6Y29SaDM3TWN5eEtxTWNyRG5PVnpfamNScXVXMElUOHVsMjhXZlBqeTdQWTNSaVVUSUFJTQ?oc=5",
+     "published": "Dec 23, 2:17 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+   "summary": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+     "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+     "published": "Dec 22, 8:54 PM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  }
+ ]
+}
