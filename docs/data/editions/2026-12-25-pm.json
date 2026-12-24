@@ -1,0 +1,573 @@
+{
+ "id": "2026-12-25-pm",
+ "date": "2026-12-25",
+ "slot": "pm",
+ "collected_at": "2026-12-25 00:37 KST",
+ "window": "12/24 05:38 ~ 12/25 00:37 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미·중 무역전쟁 휴전 6개월 연장 합의",
+   "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다고 조선일보와 경향신문 등이 전했다. 내년 1월 10일 끝날 예정이던 휴전은 7월 10일까지 이어지며, 양국은 경제적 불필요한 차질 방지와 안정적 관계 발전을 도모하기로 했다. 도널드 트럼프 미 대통령은 추가적인 긴장 고조를 피하게 될 것이라고 평가했고, 중국 신화통신과 상무부도 경제와 세계 경제에 확실성과 안정성을 가져다줄 것이라고 확인했다. 다만 미국 의회를 통과한 대중국 반도체 수출통제 법안과 중국의 희토류 수출통제 카드가 변수로 남아 있어 양국 간 갈등이 완전히 해소된 것은 아니라는 분석이 나온다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "뉴욕증시, 美·中 무역 휴전 연장에 일제히 상승 출발",
+     "url": "https://www.chosun.com/international/international_general/2026/12/24/MFQWEZRWMUYDAMJZGE3DIYRVMQ/",
+     "published": "12/24 23:59"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미·중 ‘무역 휴전’ 6개월 연장",
+     "url": "https://www.khan.co.kr/article/202612242137005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:37"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중국 전문가 “반도체 수출 통제 땐 중국 반드시 반격”",
+     "url": "https://www.khan.co.kr/article/202612242113025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:13"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "레임덕 위기 트럼프, 4연임 여부 시진핑…최악은 피했다",
+     "url": "https://www.khan.co.kr/article/202612242113015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "관세는 휴전, 반도체는 전쟁…美·中 불안한 6개월 휴전",
+     "url": "https://www.hankyung.com/article/202612241514i",
+     "published": "12/24 19:13"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+     "url": "https://www.yna.co.kr/view/AKR20261224176000009",
+     "published": "12/24 23:44"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "공공기관 지방 이전에 노조·지자체 반발",
+   "summary": "정부의 제2차 공공기관 지방 이전 계획 발표를 두고 노조와 지자체의 반발이 이어지고 있다고 언론들이 전했다. 한국은행 노조가 사상 첫 파업 채비에 나섰고, 농협·수협·산림조합·새마을금고 등 협동조합 중앙회 노동조합과 체육공단 노조 등도 정부의 지방 이전 계획 철회를 촉구하며 공동 대응에 나섰다. 경향신문 등에 따르면 여당 내부에서도 충분한 사전 조율 없이 군사작전처럼 정책을 밀어붙였다는 비판과 함께, 일부 지역구 의원들은 배정된 기관 수의 형평성이 결여됐다며 공개적으로 불만을 표출했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "이 대통령 “공공기관 독립성, 소재지 따라 결정되는 것 아냐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WUUxkLVZGal9WTi1nTl93bFFWNHBlc2JDdVpvZnVLZHdNYXNMMExYa3p5SW1kdk1yXzlSV2pXVFhicXVfUlc0WjdPQVRvNGRJVl90VWt3?oc=5",
+     "published": "12/24 14:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로 확전",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DX2RxN05NeFFUVTVhZ2gxVlI2YU44VzRONDN4OGlSNWNha1RLSGhFMC1tUGJoZXRMX2FDVnRFdlFYd1BBbURyeVV6eDlvb0g1Z1A5MXR6V19RaDM3M0RtSEE4RGpTblhlYWVYTXlUTzdmdw?oc=5",
+     "published": "12/24 14:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
+     "url": "https://www.khan.co.kr/article/202612242122015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:22"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "체육공단 노조, 정부 지방 이전 계획 철회 촉구…\"자체 기준 어긴 이중잣대\"",
+     "url": "https://www.hankyung.com/article/202612241508i",
+     "published": "12/24 18:57"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261224081152002",
+     "published": "12/24 19:29"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"공공기관 이전, 국가 생존 위한 시대적 과제\" [현장영상+]",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84T2FYaGxSc0pNN3FfaXJfdmZFQ3V2TDZUTjM2alVHb2hMVlJySUllUXZjMlZ5dXFuUUlxWGNERnFWRVNhci1XUGtERkppSkNwUWhWemdUUVYzNkpKLTR3MzB6RmdVYjZwV1I5ZkZCYw?oc=5",
+     "published": "12/24 14:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "지방 이전에 거세지는 반발...노조 공동 대응 논의도",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85REdEemRaVEtLdTVSOE5maDBVeDVTX2JWRndHS1VvaWxlclBrckJhUHQ2bEVhNkZ2aFpiYlljNTduQVZsNDhQbUxWVjhkSUhmTWZGdUVHMm9VdTZrWWtUNWJCZE1XNnlHRmdOa0RxUQ?oc=5",
+     "published": "12/24 18:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은 노조 \"정부와 전면전\"...예보·농협 등도 반발 확산",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LZFpQbEY0NkgwcDY5MGRUdzdjVFp1MmpRTjJNLXU3R2ZKQ0pHemliMU9Mek5uU2YwNHc2ZkNZZ2FpcHRBWVV4V2FZXzlQdHJ2QmFfYUR2LVNzN21mU3c?oc=5",
+     "published": "12/24 11:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "국민연금, 국내주식 투자 비중 축소",
+   "summary": "국민연금이 한시적으로 적용했던 전략적 자산배분(SAA) 허용범위 확대 조치를 종료하고 국내 주식 투자 비중을 조정한다고 한국경제와 연합뉴스 등이 전했다. 국민연금 기금운용위원회는 회의를 열어 내년 1월부터 국내 주식 SAA 허용범위를 ±4.0%포인트로 변경하는 안건을 심의·의결했다. 이에 따라 올해 한시적으로 높였던 국내 주식 비중 상한은 낮아지게 된다. 한편 기금위는 한시적 전략적 환 헤지 비율 조정 조치는 내년 12월 말까지 1년 연장하기로 했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+     "url": "https://www.hankyung.com/article/2026122416391",
+     "published": "12/24 22:37"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+     "url": "https://www.hankyung.com/article/2026122416421",
+     "published": "12/24 22:36"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국민연금, 내년 국내주식 비중 상한 24.8%…환헤지 1년 연장(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261224170851530",
+     "published": "12/24 21:10"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장",
+     "url": "https://www.yna.co.kr/view/AKR20261224170800530",
+     "published": "12/24 20:36"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대학가 조희대 대법원장 탄핵 규탄 확산",
+   "summary": "조희대 대법원장 탄핵소추를 규탄하는 대학가의 움직임이 확산하고 있다고 경향신문 등이 전했다. 고려대에서 처음 결의안이 가결된 이후 건국대, 성균관대, 한양대 등 전국 20개 대학이 학생총회에서 탄핵소추 규탄 결의안을 채택했다. 대학생들의 국회 행진 등 집회가 이어지자 여당 내에서는 청년층과의 소통 실패와 오만한 모습에 대한 성찰과 함께 당혹스러운 반응이 나왔다. 더불어민주당 지도부는 헌법재판소의 절차를 지켜보며 대응하겠다는 입장이지만, 탄핵소추 철회 및 당내 쇄신을 요구하는 목소리도 제기되고 있다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "‘내란 규탄’ 울렸던 국회 앞에서 ‘탄핵 규탄’…착잡한 민주당",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRG9xQUZObmJOeFlwUW4tOGlpc3g3cnRPX21yOENxSFZnUExneThLVGJNNktGTDlxd0NaN2Rzd3RkaG1vSWYxUENjQXE4cHdCUWctMnhoTkJFSDhmZWlQSlRma2RpQUdmMXVKRnE5eExxME45?oc=5",
+     "published": "12/24 16:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵 “기각돼야” 56%, “인용돼야” 31% [NBS]",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FUWljOHBTNG9PTXk1d1pTM2ZELS1YSXhNM3NZWGRmNF96RlI5OTFKTUhPNTFhdk5Ub0ZTaGVFT2tWNENGeEJFT205Q2FEQWh1ZE1oS1J0WlRvZzdlbWJOSzVoZmtWb0Z6MWc?oc=5",
+     "published": "12/24 14:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "대학 공동행동 측 “정치권 답 들을 때” 여당과 대화 열어둬",
+     "url": "https://www.khan.co.kr/article/202612242127005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:27"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "대학생들 시위에 “충격 그 자체” 여 의원들 당혹·자괴감",
+     "url": "https://www.khan.co.kr/article/202612242124015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:24"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"여당 내부 위기감 확산\"…외신도 '대학생 탄핵 규탄' 집중 조명",
+     "url": "https://www.hankyung.com/article/2026122415607",
+     "published": "12/24 20:36"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "대구·경북 대학 6곳 '탄핵 규탄' 학생총회…도심 행진도 계획(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261224141551053",
+     "published": "12/24 21:34"
+    },
+    {
+     "outlet": "YTN",
+     "title": "2년 만에 '과잠' 입고 거리로...\"대법원장 탄핵 규탄\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aR29ERktFeEFIaU9ZaWwzcVdEdmxjRW4xNnZxN3pIa09vWEhSQmllVmRSdG9XWFZXMi1Obzl2UUxvZFNHZ1lXWVRaM2t6V2tKdkZLZTdINmFvWU9VYUl6b1VnVkJQb25IYlBwWDNGdw?oc=5",
+     "published": "12/24 06:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "외신도 대학생 규탄 주목...\"반대 목소리 확산\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfUjk2VHNpOVhNYkcwMGZGV2lqX3NFdnpDTTRONklFcHRIR2lhcjFwQ3EyWnBzNTBIcmVmZzd5X1l6cUo4RzAyb3dvU0ZpWkVKZy1zNkdOcUxiSDY0dFE?oc=5",
+     "published": "12/24 22:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "윤석열 '명태균 여론조사 수수' 무죄 확정",
+   "summary": "대법원이 정치브로커 명태균씨로부터 대선 여론조사를 무상으로 제공받은 혐의로 기소된 윤석열 전 대통령에게 무죄를 확정했다고 조선일보, 경향신문 등이 보도했다. 재판부는 윤 전 대통령이 부담해야 할 여론조사 비용을 명씨가 대신 부담하고 그 결과를 제공하기로 하는 합의가 있었다고 보기 어렵다고 판단했다. 명씨가 자신의 정치적 영향력 확대를 위해 자발적으로 여론조사를 실시해 제공했을 뿐이라는 것이다. 이로써 앞서 김건희 여사에 이어 윤 전 대통령 부부의 명태균 관련 여론조사 수수 혐의는 모두 무죄로 결론 났다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "김건희 이어 윤석열도 ‘명태균 여론조사’ 무죄 확정",
+     "url": "https://www.chosun.com/national/court_law/2026/12/25/GFRDKWZN4VBNFF7GYOMCGLWTOU/",
+     "published": "12/25 00:35"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김건희 이어 윤석열도 ‘명태균 여론조사 수수’ 무죄 확정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUTFTY2pYcXdaUjVTR002dS1ubUpEbS16NVVsdF85MHp4Q2h5OWhaY2g0ZWpwdkcxaU4zZm04UEpmMTVWZzdQTVRONFdoWGxLay1tSzd3?oc=5",
+     "published": "12/24 11:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "윤석열, ‘명태균 무상 여론조사 수수’ 혐의 무죄 확정",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ac2Judl92UF9UX2pBYzRmY2Z2M05UR1VXQTJ2a2d5WWZXZnM5c3FNOWEwazY0QWNtenpyWVlNUjNBNHlBZzFyVFRrQUxLdV9CQkJ4amFPUjl0UVJXU05oZFJZWEczbHE2ZUFXbW9obEF4dw?oc=5",
+     "published": "12/24 20:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘명태균 게이트’ 김건희 이어 윤석열도 ‘무죄’ 확정…오세훈은?",
+     "url": "https://www.khan.co.kr/article/202612242112005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:12"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "최태원·노소영 재산분할 9440억 확정",
+   "summary": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 이혼 소송에서 대법원이 최 회장이 노 관장에게 9440억원을 지급하라는 판결을 확정했다고 조선일보와 경향신문 등이 전했다. 대법원은 최 회장 측의 재상고를 기각하며 파기환송심 판결을 그대로 유지했다. 이로써 지난 2017년 최 회장의 이혼조정 신청으로 시작되어 세간의 관심을 모았던 양측의 법정 공방은 9년 만에 최종 마무리됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "성탄 이브에 끝난 ‘세기의 재산분할’",
+     "url": "https://www.chosun.com/national/court_law/2026/12/25/O7DD3Q7QXFGI7EL2MKY7BRJ6CE/",
+     "published": "12/25 00:35"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "최태원, 재산분할 9440억 현금 지급…노소영 “어디 쓸까 고민”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVnZlcm1iZC1JOG9TZFV4eC1sWVdFcDM2Qk9JZW9tT1kzN05sUTZFLWVuTGZ4SVFTRS1HNEVYMzFVeXRkVnJGLVZPZ3pzbDRxV0JFRXRB?oc=5",
+     "published": "12/24 15:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대법 “최태원, 노소영에 재산분할 9440억 지급” 확정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MaEJ3MzNWTVhrbE0zRU9hRmt2N3ZnQjZYd2ppc19uLURTM2lVRERnRmxGSzVfSWNmRFFXdlpiVXMxcG8zeHBKN01pT1I4WEU5YXBZRVpB?oc=5",
+     "published": "12/24 10:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROU5sRkNaMVZELTJoVnBMQ1R6VWt0MjVJcVdwZzFWaThwOHk4TE9EeHZtaEVJTjJXRThuWG42TDYxak5qYXU5YzJOQnVQakhQUWdHU2dGbVR0LVhSNHA3YjhGNU13bkZieG5iUDZlNHJIZw?oc=5",
+     "published": "12/24 20:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이혼 재산분할금 ‘9440억원’ 확정…최태원, 노소영에 즉각 지급",
+     "url": "https://www.khan.co.kr/article/202612242111035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:11"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 최태원, 노소영에 재산분할금 9,440억 지급 확정",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sOXhYaS0zUUc1MHdXaW9KOF9GcmhRWFVhcG9sLUYyRGJNSnhQbURycjRLWGU1UmxrNTI2ZnowNm10T0JpdlVDeDVhM3ZaR0ZldEo2emdSRGhOTEtBRVE?oc=5",
+     "published": "12/24 10:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"최태원, 노소영에 9,440억 지급\"...9년 법정 다툼 마침표",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oNUJGUVE3ZGZEM2R1aXgtUGtHRkpKZy1zWmVjejR6d25HbzZzT0VvSmJYSE15NXJnVS1ReWlkUHhrVGp0bEU5UEgtbDJRUm9SeXV6V0ZCZm5XZGw4aUE?oc=5",
+     "published": "12/24 23:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "아이유, 악플 공세에 SNS 댓글창 폐쇄",
+   "summary": "가수 아이유가 최근 사회관계망서비스(SNS)의 댓글창을 폐쇄했다고 중앙일보, YTN 등이 전했다. 아이유의 SNS에는 학생들을 위한 간식을 요구하는 '선결제' 요구 글을 비롯해 정치적 성향을 공격하는 댓글 등 선을 넘는 악플 공세가 이어졌다. 일부 매체와 평론가들은 이를 두고 도를 넘는 인민재판식 공격이라는 지적과 함께 비판의 목소리를 냈으며, 결국 아이유 측은 댓글 기능을 비활성화하며 소통창구를 닫았다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“학생들 위한 간식” 요구에 결국…아이유 SNS 댓글창 닫았다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tQVl1ZHBSOThpLS05NjhoZHl1ZmFVd0p0LVhJVjFsMGg5TUhRYnNwUWhwc1BxZFVFNUhKVFJnTGdKbVBZeDRfMlNVaHNEM2tpYndYZ0x3?oc=5",
+     "published": "12/24 06:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "결국 댓글창 닫은 아이유…진중권 “민주당과 똑같은 인민재판”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTTJuYzZOQ2VmbWxxT2lYckZLZzVlOVpFZV9FMlltQ0ZmX1pkMzRQV2VHVHFtZ2tpNUtERmtLSXptUHQ3OVBRUDFaTjcxVXhTXzFXd3VR?oc=5",
+     "published": "12/24 14:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "아이유, ‘좌이유’ 선 넘는 공격에 SNS 댓글창 폐쇄",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ONkxaYlBPNmhGTVBBZnRiUHZ3aE5qalRUSnVoNUMxZFBFQW1BRXdKcWFseUdDQldheVl6ZGNvWnpoRDUyOWJ4eldoajJab0szc0YwZzBfQ1NoRkI1dEZrQjRYelFLNkRKRFFKVXhybXVxQQ?oc=5",
+     "published": "12/24 16:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'선결제' 요구에 정치적 댓글까지…아이유, SNS 댓글창 닫았다",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90eVoybEhxYmJXQkhqVml4YW5KSklJQ3pJMlZsWkdweVJwd2t0d2x3WjhmMjJUYkhVLVVEYURRNkE0djF5OUpnbVhVTVNmWHF2UW5sT2xVYjR2QlRJSHc?oc=5",
+     "published": "12/24 09:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "\"이번엔 왜 안 쏘냐\"...아이유 SNS 댓글 창 비활성화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9taGRKbk9zLU4ycEI0dTMwVGdXRHlZWkd5aFcxTFk1SjRJZTVlM2lUdVF5Z1F6b2lQc0xkYV9fNnBVYVBiS0szbzVTeDlKbVVEcmJnWE1EaHZZWWp0Z3c?oc=5",
+     "published": "12/24 23:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "러시아·우크라이나 성탄절 휴전 및 공방",
+   "summary": "러시아와 우크라이나가 48시간의 성탄절 휴에 돌입했으나 양측이 서로 합의를 위반했다고 주장하며 공방을 벌였다고 연합뉴스 등이 보도했다. 휴전 발효 직전까지 러시아의 대규모 공습으로 우크라이나에서 민간인 사망자가 발생하는 등 타격이 컸다. 우크라이나 측은 이번 휴전을 새해까지 2주간 중단없이 이어가자고 제안했으나, 크렘린궁은 합의된 세 차례 휴전 외에 다른 결정은 없다는 입장을 밝혔다. 양측은 휴전 개시 이후에도 상대의 포격과 드론 공격 등 위반 사례를 연이어 주장하고 있다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLTNuWUh3QlNBWWNKUzZ3WkhhcmxveURQZGczX3BlTm92VzhTYUNNWEZYZ0ZSMHN0UmJnY2lRdl8wUV8zTFJRQ1IwenZ1NzctZEZDV2RGZGttcHhUckNXckJfUDF2elVJUUhyY3ln?oc=5",
+     "published": "12/24 20:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "폭탄·드론 주고받고…러·우크라, 48시간 ‘성탄 휴전’",
+     "url": "https://www.khan.co.kr/article/202612242101005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/24 21:01"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+     "published": "12/24 21:42"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "불안한 성탄 휴전…러 \"우크라, 휴전 합의 위반\" 주장",
+     "url": "https://www.yna.co.kr/view/AKR20261224162400109",
+     "published": "12/24 19:17"
+    },
+    {
+     "outlet": "YTN",
+     "title": "러·우크라 성탄 휴전...서로 합의 위반 주장",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfYXBvQld0ZVB5U2pDYjd3dmIyT2ZxV0h5OFQySHVxSGxwaEhZN0hkbVB0cFhDQkgtc3dUbmpCUUpScVZHN2tEQ1RxWTJLTUlzWVdNeDA0WlhxT3Q1N2c?oc=5",
+     "published": "12/24 22:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "US and China Extend Trade Truce",
+   "summary": "President Donald Trump announced a six-month extension of the trade truce between the United States and China, pushing the expiration date to July 10. According to NBC News, this decision arrives while Trump evaluates a congressional bill seeking stricter controls on advanced AI chip exports to China following a recent Nvidia scandal. CNN confirmed the overall six-month agreement extension between both nations. NBC News also noted that Congress recently passed legislation aimed at tightening these technology export restrictions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S., China extend trade truce as Trump weighs AI chip export bill",
+     "url": "https://www.today.com/video/u-s-china-extend-trade-truce-as-trump-weighs-ai-chip-export-bill-275840069526",
+     "published": "Dec 24, 9:12 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump announces extension of Chinese trade deal",
+     "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
+     "published": "Dec 23, 7:40 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US and China extend trade truce by another six months",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
+     "published": "Dec 23, 4:41 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국과 중국, 무역 휴전 6개월 연장",
+   "summary_ko": "도널드 트럼프 대통령은 미국과 중국 간의 무역 휴전을 6개월 연장하여 만료일을 7월 10일로 미룬다고 발표했습니다. NBC 뉴스에 따르면 이번 결정은 엔비디아 스캔들 이후 중국으로의 첨단 AI 칩 수출을 엄격히 제한하는 의회 법안을 트럼프 대통령이 검토하는 가운데 나왔습니다. CNN 역시 양국 간 6개월 무역 휴전 연장 소식을 전했습니다. NBC 뉴스는 의회가 칩 수출 통제를 강화하는 법안을 통과시켰다고 덧붙였습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Megaspeed Faces Criminal Charges in Singapore",
+   "summary": "Singaporean prosecutors are preparing to file criminal charges against Megaspeed International, according to NBC News. The company is at the epicenter of a major scandal involving Nvidia Chief Executive Officer Jensen Huang and his alleged relationship with a woman suspected of being a Chinese intelligence asset. CNN similarly reported that former Nvidia customer Megaspeed is set to confront criminal proceedings in Singapore. NBC News noted that the legal filings by prosecutors in Singapore are scheduled to be formally presented on Monday.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Megaspeed is facing criminal charges in Singapore",
+     "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+     "published": "Dec 24, 7:40 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
+     "published": "Dec 24, 7:31 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "메가스피드, 싱가포르에서 형사 고발 직면",
+   "summary_ko": "NBC 뉴스에 따르면 싱가포르 검찰은 메가스피드 인터내셔널을 상대로 형사 고발을 준비하고 있습니다. 이 회사는 젠슨 황 엔비디아 최고경영자(CEO)와 중국 정보 자산으로 의심받는 여성과의 스캔들 중심에 서 있는 기업입니다. CNN 또한 엔비디아의 전 고객사인 메가스피드가 싱가포르에서 형사 처벌에 직면해 있다고 보도했습니다. NBC 뉴스는 싱가포르 검찰의 법적 절차가 월요일에 공식 제출될 예정이라고 덧붙였습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Christmas Dinner Costs Rise 43% Since 2019",
+   "summary": "Only the headline was confirmed for this news item. CNN briefly reported that the estimated cost of preparing a Christmas dinner has risen by 43% since 2019. Because the provided excerpt contains no detailed article text or background context beyond the headline, further specifics regarding price factors, itemized food inflation, or additional reporting from other news outlets could not be included in this summary.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Christmas dinner costs have risen an estimated 43% since 2019",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2haanVBSTBIQkgwWV85amZtamdVODZTOXBOaHFkZ3MzWU9rbTRIOUJVbV9kMndaWmpJejc0MTZ1X1otSUp0OEFRcWFIdHlOVWlRMjdiY1JXYzF3Zm44bG92QTdHTVV4WkVDVE5hdVZHVElleGJqRVpNNE1yM3duUFAxZlZEb2tGY3dwMVFTUzBTSklkamtVZ2V6VEJmbVBvNFJISWtLdkYwWVByVnpPVmJueUQyRnhfcVlNQi1B?oc=5",
+     "published": "Dec 23, 5:49 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국 크리스마스 만찬 비용 2019년 이후 43% 상승",
+   "summary_ko": "이 기사에 대해서는 제목 정보만 확인되었습니다. CNN은 크리스마스 저녁 식사 준비 예상 비용이 2019년 이후 43% 상승했다고 짧게 전했습니다. 제공된 발췌문에는 제목 외에 세부 기사 본문이나 배경 설명이 없으므로, 가격 변동 요인이나 추가적인 보도 내용은 포함되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Scrutiny Over Trump Library Red Cross Deal",
+   "summary": "CNN reported that a federal judge dismissed a lawsuit attempting to block Trump's presidential library in Florida, while also noting legal questions regarding the sale of the American Red Cross headquarters to Trump's library foundation. ABC News reported that incoming Democratic committee chairs, led by Representative Rosa DeLauro, are demanding investigations and records preservation. DeLauro plans a hearing with GSA chief Ed Forst, criticizing the deal for being \"negotiated behind closed doors with no congressional oversight.\"",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "US judge dismisses lawsuit to block Trump’s presidential library in Florida",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSGJ0YkhCT3VvczdDU2lMY1BuYVh1VXBxSXBITDBpNjBOZDJnWktwLVhDTmcwVUlWQm5oVlFWd2IxX24tN0JfVjZhT245aTFoUllIQTZES2hiREU4dy1CalVIR3BsZDJ1U25tbHVxWFp4ZTk4YkM5dXV0UXUyMmZzU2t0SGszVzFBUWVV?oc=5",
+     "published": "Dec 24, 3:07 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Legal questions surround sale of Red Cross HQ to Trump’s library foundation",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDRobVp1OTF4NUdvVHhBUW5EUWZYMWFGQ0xoQjBVdXZyajFMTlZCNHgyM0I3WFVPcjlPWG9XcHVKbUhxUWlkcS1zZzR4SjJVX2pnWTJjdHNBNE1VS3ZkbUNSYTB2RGtXc2JvZ0lsc2l3S0wzaDFKOHd4d1FvaTdVeXZzZVNvMEl4alFYcVg0MmZxckVPLTJscmI3cnNVQVJWOGEtRFB0WjR2Tkw1SHQza0ZjQXFzZXo1NXM4cVhaSHl5d1dUWWNFZVBpVHo?oc=5",
+     "published": "Dec 23, 5:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Incoming Dem chairs call for investigation into Trump's Red Cross building deal",
+     "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+     "published": "Dec 23, 4:12 PM ET"
+    }
+   ],
+   "title_ko": "트럼프 도서관 재단의 적십자사 건물 매각 계약 조사 착수",
+   "summary_ko": "CNN은 판사가 플로리다주 트럼프 대통령 도서관 건립을 막으려 한 소송을 기각했다고 보도하는 한편, 트럼프 도서관 재단에 대한 미국 적십자사 본부 매각을 둘러싼 법적 의문도 조명했습니다. ABC 뉴스는 로사 드로로 하원의원을 비롯한 민주당 상임위원장 당선인들이 조사를 요구하며 기록 보존을 촉구하고 있다고 전했습니다. 드로로 의원은 이 계약이 \"의회의 감시 없이 밀실에서 협상되었다\"고 비판하며 연방총무청(GSA) 청장과의 청문회를 계획 중입니다."
+  },
+  {
+   "section": "정치",
+   "title": "Judge Pauses Somali Refugee Deportation Plan",
+   "summary": "According to ABC News, U.S. District Judge Myong Joun temporarily halted the Trump administration's policy to mass deport Somali refugees through January 8. The ruling follows a lawsuit from advocacy groups arguing the directive violates the Constitution. Secretary of State Marco Rubio had ordered that non-permanent resident Somalis be subject to deportation, impacting over 4,400 vetted refugees. The judge issued the temporary pause to preserve the status quo and allow adequate time for legal briefings and court deliberation.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Judge pauses administration's efforts to deport Somali refugees",
+     "url": "https://abcnews.com/US/judge-pauses-administrations-efforts-deport-somali-refugees/story?id=139151769",
+     "published": "Dec 23, 3:55 PM ET"
+    }
+   ],
+   "title_ko": "법원, 소말리아 난민 추방 계획 일시 중단 명령",
+   "summary_ko": "ABC 뉴스에 따르면 미 연방법원 명 준 판사는 소말리아 난민을 대거 강제 송환하려던 트럼프 행정부의 정책을 1월 8일까지 일시 중단시켰습니다. 이번 판결은 해당 지침이 헌법을 위반했다고 주장하는 시민단체들의 소송에 따른 것입니다. 마르코 루비오 국무장관은 영주권을 취득하지 못한 소말리아 난민 4,400여 명을 추방 대상으로 지정했으나, 판사는 현 상태를 유지하고 법적 서류 검토 및 심리를 진행하기 위해 중단 명령을 내렸습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Winter Storm Causes US Travel Chaos",
+   "summary": "NBC News reported that a severe holiday storm system brought intense snowstorms to Minneapolis and devastating tornadoes to Texas before moving toward the East Coast. CNN highlighted widespread travel disruptions affecting millions of holiday travelers, with headline coverage emphasizing the desire for on-time flights amidst the severe weather. CNN also featured aerial footage showing the destruction left behind by the Texas tornado. NBC News confirmed the dangerous system continues to threaten large portions of the eastern United States.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
+     "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
+     "published": "Dec 24, 8:06 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Winter storm disrupts holiday travel across parts of US",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXVNYTlZanNyNjZRR1A2VHhzQnZNdjh4V0luWGtlVXNrenhMR0F5MVdxZDdFQ1J4VXJpUDRrS2lBanhjSkR5d1hMejBiWmNvOW15cTdfSDdYVXhuaTZBdlJ6V3p5MFBVZXRSY0RFVWFyNFJKMHBaWGdwN0lrQ00tdjQta2RSdVBUa1dJb0RBSFpHMkpqMEVhRHBTV0FSdFUyb092c0J3WEVjWUxIbFd2Vg?oc=5",
+     "published": "Dec 24, 4:30 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Bird’s-eye-view shows the destruction left behind from deadly Texas tornado",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVFNORGpPdUQ3SXRCNjRWd1BveXpBTlI3QWhaaUpxa2ZZSkt6aHduZXVtOF9aZXBUdFpkMHVJZmtRYy1VeGNsZ1oxamlmR25GMGwwa1V0VC0xQVpKMzNORVhwNkdicnZIbDE2TDdoREQ1RzB5YVU3dEpjX2FmSWZmSGk0bHA0TXVUc3lROVpuTmxUM015X1pXUzQ4REM1UU93OGU4aGNKalFKSkR2aHhmWS00SEh1QQ?oc=5",
+     "published": "Dec 23, 6:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "All Americans Want for Christmas is An On-Time Flight",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWRDSUVBdmZuMWFjSlFBOUpUY1lOUll4c3FVQXpwWHhRd3Zac2JRRXYzRmxESXN3V2N4UExrb2gyVlVNSlVacDluSUo3LU9VQ0lObmtpOUJfQnlkb2N1cFpnR1VoWGo4OGJ6ZUV5S2hKWlFnV2lnWWV4RUV1VWtHRmFUNTFEc2d3S1FWSzBQQmdLejA?oc=5",
+     "published": "Dec 23, 4:10 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Strong winter storm threatens travel for millions",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aRU9wbXBzd0VuVVVmTU1qQlVERHlWd1BTV19mUmxoNVh2elctdGlZRk10UXFVLUlBa3ZWU190RmlfcXNfMDZuSW52NWNxSno0RFdyVUhVUHJpS054QVRMMWgwM0FrRjNPMUFZUVpR?oc=5",
+     "published": "Dec 23, 8:29 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "겨울 폭풍으로 인한 미국 내 연휴 이동 대혼란",
+   "summary_ko": "NBC 뉴스는 미니애폴리스의 폭설부터 텍사스의 토네이도에 이르기까지 강렬한 겨울 날씨를 동반한 대형 폭풍 시스템이 미 동부 해안으로 이동하고 있다고 보도했습니다. CNN은 헤드라인을 통해 악천후 속에서 정시 운항을 바라는 연휴 이동객 수백만 명의 심각한 교통 혼잡을 집중 조명했습니다. 또한 CNN은 텍사스 토네이도가 남긴 파괴 현장의 상공 촬영 영상을 전했으며, NBC 뉴스는 위험한 폭풍이 동부 지역 상당 부분을 지속해서 위협하고 있다고 확인했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NFL and NBA Duel on Christmas Day",
+   "summary": "NBC News reported that the NFL and NBA will compete for sports viewers during the Christmas holiday weekend. Both professional leagues have scheduled prominent, high-profile matchups starting on Christmas Eve and continuing through the end of the weekend. With major games lined up across both basketball and football, fans will have extensive coverage options. Because only NBC News provided details on this broadcast rivalry, reporting focuses entirely on the scheduled lineup of heavy-hitting games for the holiday season.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Watching the NFL and NBA this Christmas weekend? We got you covered",
+     "url": "https://www.nbcnews.com/sports/nfl/nba-nfl-christmas-packers-bears-knicks-spurs-guide-results-rcna616170",
+     "published": "Dec 24, 6:07 AM ET"
+    }
+   ],
+   "title_ko": "크리스마스 연휴 맞붙는 NFL과 NBA 방송 대결",
+   "summary_ko": "NBC 뉴스는 NFL과 NBA가 크리스마스 연휴 주말 동안 스포츠 시청자를 두고 맞대결을 펼칠 예정이라고 보도했습니다. 두 프로 스포츠 리그는 크리스마스 이브부터 주말 끝까지 주요 빅매치들을 집중 배치했습니다. 농구와 미식축구 전반에 걸쳐 대형 경기가 예정되어 있어 팬들에게 다양한 볼거리를 제공합니다. 이번 방송 대결에 관한 세부 정보는 NBC 뉴스에서만 제공되었으며, 연휴 시즌 경기 라인업에 보도가 집중되었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Ukraine-Russia Christmas Ceasefire and Violations",
+   "summary": "NBC News reported that Ukraine and Russia commenced a temporary U.S.-brokered Christmas ceasefire following deadly Russian strikes that killed at least 20 Ukrainian civilians. ABC News noted that while both nations alleged frontline ceasefire violations during the initial 48-hour truce, the overall agreement largely appeared to hold. Russia claimed hundreds of Ukrainian violations, while Ukraine reported Russian drone strikes and attacks on infrastructure. Additionally, CNN reported via headline that a downed drone crashed near civilians.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+     "url": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933",
+     "published": "Dec 23, 7:10 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Drone shot down over Ukraine crashes near civilians",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1RKMUpMOG95S09Mb2Y4OGF1bHRLTktSZFhEYXVRcE4xRjNrYmNBcTNvSFhUN1oteVZuY0N0cnU5TGFXS3ZMX09US1VEalBHaVVHMEJ1NjlfeUdtT0FjczFNZWF2c19yeDRlT1lmMU1ObnNXcVNmaVZtQXdTOUxvc3dRVkVvc1VGSzdxWl9wY1RhOGs1b3l4QURBN2VsOVRweFJ3b0h2TG1iT3pTcm53?oc=5",
+     "published": "Dec 23, 3:46 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+     "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+     "published": "Dec 24, 9:02 AM ET"
+    }
+   ],
+   "title_ko": "우크라이나-러시아 크리스마스 휴전 발효 및 위반 주장",
+   "summary_ko": "NBC 뉴스는 최소 20명의 우크라이나 민간인을 숨지게 한 러시아의 치명적인 공격 이후 미국 중재로 양국이 임시 크리스마스 휴전에 들어갔다고 보도했습니다. ABC 뉴스는 첫 48시간의 휴전 기간 동안 양국 모두 전선에서의 위반을 주장했으나 전반적인 협정은 대체로 유지되는 것으로 보인다고 전했습니다. 러시아는 우크라이나의 수백 건에 달하는 위반을 주장했고, 우크라이나는 러시아의 드론 공격과 기간시설 타격을 보고했습니다. 아울러 CNN은 드론 격추 후 민간인 근처에 추락했다고 헤드라인으로 전했습니다."
+  }
+ ]
+}
