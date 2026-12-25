@@ -1,0 +1,434 @@
+{
+ "id": "2026-12-25-am",
+ "date": "2026-12-25",
+ "slot": "am",
+ "collected_at": "2026-12-25 09:01 KST",
+ "window": "12/25 00:37 ~ 12/25 09:01 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 중앙일보 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "뉴욕증시 산타 랠리 첫날 일제히 상승",
+   "summary": "조선일보는 미·중 무역 휴전 6개월 연장 합의와 산타 랠리 기대감에 힘입어 뉴욕증시 3대 지수가 일제히 상승 마감했다고 보도했다. 대형 기술주가 강세를 보였으나, 도널드 트럼프 미국 대통령이 대중 반도체 수출 통제 강화 법안에 서명하겠다는 방침을 밝히면서 엔비디아와 AMD 등 반도체 관련주는 약세를 나타냈다. 이로 인해 다우, S&P500, 나스닥 지수는 올랐으나 필라델피아반도체지수는 0.90% 하락했다. YTN은 뉴욕 증시 3대 지수가 상승 마감하며 본격적인 \"산타 랠리\"가 시작되었다고 전했다. 이번 상승세는 연말 시장에 대한 기대감을 높였으나, 미국의 수출 규제 법안 예고가 반도체 종목의 발목을 잡으며 지수별 차별화 양상을 보였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "サンタ・ラリー初日、ダウ0.86％高…半導体株はトランプ氏発言で安い",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/25/O45VJWA775AVHP2OJS4KRFCLY4/",
+     "published": "12/25 07:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘산타 랠리’ 첫날 다우 0.86% 상승… 트럼프 수출 규제법 서명 예고에 반도체주는 약세",
+     "url": "https://www.chosun.com/economy/int_economy/2026/12/25/2TL7GTVA3VHD3DYHUOUKIXACCM/",
+     "published": "12/25 07:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "NY株、サンタラリー初日に主要指数そろって上昇…半導体株は軟調",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/25/ONPAPSJM2JEEXCORXWUGV2TRKM/",
+     "published": "12/25 07:28"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "뉴욕증시, ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
+     "url": "https://www.chosun.com/international/international_general/2026/12/25/HFQTSNTBGQ2WGZTBMFSDGMZSMQ/",
+     "published": "12/25 07:28"
+    },
+    {
+     "outlet": "YTN",
+     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUWxVcFp3TjI2MzFXekJMY3pLX1NOanZXR0c3UFhuaWZRVHp1WmhlQWNOYWdOZ2JEUk52UG9KUGRnRENDQXlqcUJkaTkyYjlvR0FsbXdDRnhhODE4THc?oc=5",
+     "published": "12/25 06:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "산타 랠리 첫날 맞은 뉴욕 증시 동반 상승 마감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4SlZiQjJsM3lKOVdDX3ZBSTNZeEZhaTZBVF9SMlFzck5jcV8zTExvUUZDYk9kc1RyZktjTVdHSnNDNXladlhRM1g1N2tuOVNZUC1TQmtoWWxqVHFaNXc?oc=5",
+     "published": "12/25 06:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "뉴욕 증시 3대 지수 상승 마감...'산타 랠리' 시작",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NbUhYWWVQWDkyUEpGZEprOE1ETTBLbUdtb2VvRU1ldk9BVlB6b2pPUTN1RERaS3lBcXl4eFRBcmV6NWpKcW1EMW0xYXoybVNkT2Q5eGRRclA1UVM1WFE?oc=5",
+     "published": "12/25 07:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "트럼프 대중국 반도체 수출통제법 서명 예고 및 중국 반발",
+   "summary": "경향신문은 트럼프 미국 대통령이 대중국 반도체 수출통제 강화 법안에 거부권을 행사하지 않고 서명하겠다고 밝히자 중국이 강력히 반발하며 보복을 예고했다고 보도했다. 주미 중국대사관은 미국에 무역·기술의 무기화를 중단하고 법안 절차를 보류하라며 \"단호한 조치\"로 대응하겠다고 성명을 발표했다. 해당 법안은 첨단 반도체의 중국 판매를 차단하고 동맹국에도 동일한 규제를 요구해 한국과 EU 기업에도 영향을 준다. 연합뉴스는 트럼프 대통령이 법안 서명 의사를 밝히면서도 세부 사항은 대통령에게 달려있다고 말해 행정부 재량을 시사했다고 전했다. 양국이 무역 휴전을 6개월 연장했으나 법안 시행을 둘러싼 갈등은 계속될 전망이다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발",
+     "url": "https://www.khan.co.kr/article/202612250859001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 08:59"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "주미 중국대사관, 트럼프 칩 통제법 서명 의사에 “단호한 대응”",
+     "url": "https://www.khan.co.kr/article/202612250845001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 08:45"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “칩 통제법에 거부권 행사하지 않을 것”",
+     "url": "https://www.khan.co.kr/article/202612250821001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 08:21"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사",
+     "url": "https://www.yna.co.kr/view/AKR20261225014900071",
+     "published": "12/25 08:13"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"칩통제법 서명\" 中 \"단호대응\"…휴전연장 하루만에 갈등(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261225003651071",
+     "published": "12/25 07:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWlc3akdmTU5CNFNmaWNjbkVYOFZJS3ZWTUFhVThtNGNPNUMwa3M3NnloTEMxeDg4RDl1U1Z6WVQzNmRoU1d2Q2pCNEEyQnFsTEdQWnVDaHZGVlNGcVE?oc=5",
+     "published": "12/25 08:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프 \"대중국 반도체 수출통제 강화법안에 곧 서명\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRVRwckJBRThYRG5odTNDSjZDRnFhcUF3ZUJGaG5NUVZVZWlCUXlaRm9KSnREYTE2SW5MR2F6ZUo3ME9CX2VFMkU4MkllcVRyTFZGQV9qMVVkRHlpLWc?oc=5",
+     "published": "12/25 03:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "친환경차 세제 혜택 축소 및 하이브리드 개소세 감면 종료",
+   "summary": "경향신문은 새해부터 친환경차 구매 시 제공되던 세금 혜택이 대폭 줄어든다고 보도했다. 2009년 도입된 하이브리드차 개별소비세 감면 혜택은 17년 만에 종료되어, 연동되는 세금을 포함해 대당 약 100만원의 부담이 늘어나게 된다. 전기차 역시 개별소비세 감면 한도가 올해 300만원에서 내년 200만원으로 축소되며, 취득세 감면 한도 감소 및 법안 통과 지연에 따른 감면 공백 우려도 제기되고 있다. 정부가 전기차 구매보조금 예산을 4000억원 늘렸으나 지원 대상 차량 수도 13만대 증가해 개별 차량에 돌아가는 보조금 체감 효과는 크지 않을 것으로 분석됐다. 정부의 정책 기조가 구매 지원에서 생산 지원으로 이동함에 따라 소비자가 체감하는 혜택은 한층 줄어들 것으로 보인다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "하이브리드 감면 끝, 전기차도 깎인다…친환경차 ‘세제 혜택’ 새해부터 뚝",
+     "url": "https://www.khan.co.kr/article/202612250600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 06:00"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대법원장 탄핵소추 규탄 대학가 비상학생총회 확산",
+   "summary": "조선일보는 카이스트 학부 총학생회가 조희대 대법원장 탄핵소추 규탄을 위한 비상학생총회를 소집하는 등 대학가 대응이 주목받고 있다고 전했다. 경향신문은 대법원장 탄핵 국면을 계기로 침체되었던 학내 여론이 결집하고 있으며, 인천대와 연세대 미래캠퍼스 등에서는 탄핵 규탄과 함께 교수 임용 논란 및 장관 사과 요구 등 학내 현안도 안건으로 다뤄지고 있다고 보도했다. 또한 대학생들이 특정 진영 논리에 갇히지 않고 헌법적 가치와 법치주의 원칙을 일관되게 요구하고 있다고 분석했다. 연합뉴스는 부산대, 국립부경대, 동아대 등 부산 지역 대학가에서도 학생총회가 개최되거나 연서명이 추진되는 등 대법원장 탄핵소추안 가결에 대응하는 움직임이 전국 대학 30여 곳으로 확산하고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘曺 탄핵소추 규탄’ 카이스트, 28일 비상학생총회 연다",
+     "url": "https://www.chosun.com/national/regional/2026/12/25/JGN7LF3PHVC3JDOWRY5YZTGYIQ/",
+     "published": "12/25 08:56"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "시들어가던 학내 여론, 탄핵 정국 계기로 ‘꿈틀’···총학생회도 ‘부활’ 날개",
+     "url": "https://www.khan.co.kr/article/202612250600071/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 06:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유",
+     "url": "https://www.khan.co.kr/article/202612250600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 06:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산",
+     "url": "https://www.yna.co.kr/view/AKR20261224059300051",
+     "published": "12/25 07:20"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "금감원 서울 잔류 및 금융권 인사 이동",
+   "summary": "조선일보는 이찬진 금융감독원장이 금감원의 서울 잔류와 대규모 조직 확대, 수석부원장의 NH농협금융지주 회장 이동 등을 성사시키며 현 정권 실세로서의 입지를 다졌다고 보도했다. 금융위원회와 한국은행의 세종시 이전이 확정된 상황에서 직원들의 희망대로 금감원 서울 잔류를 끌어내며 대형 현안을 해결했다는 평가다. 그러나 조선일보는 금융지주 지배구조 개선을 요구해 온 금감원의 수석부원장이 피감 기관인 금융지주 회장으로 옮겨가는 상황에 대해 이해충돌 논란이 불거지고 있다고 전했다. 아울러 금융권 일각에서는 이번 인사를 두고 금감원이 이중 잣대를 적용하고 있다는 비판이 제기되고 있다고 함께 지적했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "金融監督院ソウル残留、ナンバー2はNH農協金融会長へ…実力者ぶり示すイ・チャンジン",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/25/3JJ6OGHNWJCE7BDFPZCIRTIZGI/",
+     "published": "12/25 08:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "금감원 잔류에 2인자는 NH지주 회장行… ‘실세’ 입증한 이찬진",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/25/GQ4TCZRRGYYWMYLEG43TGODGMI/",
+     "published": "12/25 08:00"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "전남 진도 해상 화물선 충돌 및 해양오염 방지 총력",
+   "summary": "경향신문과 연합뉴스는 25일 오전 전남 진도군 동거차도 남쪽 해상에서 4천t급 화학물 운반선과 7천t급 석유제품 운반선이 충돌하는 사고가 발생했다고 보도했다. 사고 선박에는 각각 17명, 18명이 탑승해 있었으나 다행히 인명 피해는 발생하지 않았다. 다만 충돌로 석유제품 운반선의 유류탱크에 구멍이 뚫리면서 벙커C유가 해상으로 유출됐다. 이재명 대통령은 사고 보고를 받은 후 \"가용한 자원을 총동원해 해양오염 확산 방지에 총력을 다하고 이에 임하는 인원의 안전에도 유의하라\"고 관계 부처에 지시했다. 한준호 행정안전부 장관 역시 긴급 지시를 통해 방제 자원을 즉시 투입하고 어민 피해 예방 및 방제 인력 안전에 만전을 기할 것을 당부했으며, 목포해경 등 관계기관이 방제 작업에 총력을 기울이고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "한준호, 진도 해상 화학물·석유제품 운반선 충돌에 “피해 최소화” 지시",
+     "url": "https://www.khan.co.kr/article/202612250809001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 08:09"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령, 진도 인근 선박 충돌 사고에 “해양오염 확산 방지 총력” 지시",
+     "url": "https://www.khan.co.kr/article/202612250707001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 07:07"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "진도 동거차도 해상서 화물선끼리 충돌…벙커C유 유출(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261225008651054",
+     "published": "12/25 08:57"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한준호, 진도 해상 선박 충돌에 \"피해 최소화\" 긴급 지시",
+     "url": "https://www.yna.co.kr/view/AKR20261225012800530",
+     "published": "12/25 07:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령, 진도 해상 선박 충돌에 \"오염확산 방지…안전 유의\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225010000001",
+     "published": "12/25 07:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "진도 해상서 화물선 상호 충돌...\"다친 사람 없어\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwZGRoWVpkVm45eVhucUxpWTJVSG1yNEJoMklndTN4WVZVNnFhRkFWdjlpNjUtY3NXdnpaZ2lJM1gwZGY0bmRJNHpzUHRDblRFc19Rd3lOc3JNNzFNQWc?oc=5",
+     "published": "12/25 08:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "서태지 12년 만에 은퇴설 부인 및 부모님 요양 고백",
+   "summary": "조선일보는 12년째 정규 앨범 공백기를 가져 온 가수 서태지가 일각에서 제기된 은퇴설을 직접 부인했다고 보도했다. 서태지는 자신의 SNS에 글을 올려 12년 동안 새 앨범을 내지 못하고 활동이 지연된 내정 및 사정을 털어놓았다. 그는 기억을 잃어가는 부모님을 직접 돌보며 간병하고 있는 달라진 가정 환경으로 인해 작업이 늦어졌다고 설명했다. 그는 은퇴설을 부인함과 동시에 음악에 대한 지속적인 의지를 내비쳤으며, 향후 신곡을 작업할 수 있는 환경이 조성되면 앨범을 발표하겠다는 뜻을 전했다. 아울러 팬들에게는 현재 상황을 신곡 발표를 위한 잠정 휴식기로 이해해 달라고 당부했다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "12年新作なしのソ・テジ、引退説否定…記憶失う両親を介護",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/25/CLLSIIJVNFGULCLBZTVJS73RH4/",
+     "published": "12/25 08:25"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'12년째 새 앨범 無' 서태지, 결국 은퇴설 입 열었다…기억 잃어가는 부모님 직접 돌봐 [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GZRGIZJVMIYWIYRXMMZTGYJUGE/",
+     "published": "12/25 08:25"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프 쿠바 공격 시사 및 중남미 기상 대란",
+   "summary": "연합뉴스는 도널드 트럼프 미국 대통령이 쿠바에 대한 군사작전 실행 여부를 몇 주 안에 판단하겠다고 언급하며 군사적 압박을 이어가고 있다고 보도했다. 중간선거 이후 레임덕 상황과 이란 전쟁 교착 속에서 쿠바 정권 축출을 정국 반전의 계기로 삼으려 한다는 관측이 나오는 한편, 명분 부족과 정치·법률적 리스크에 대한 우려도 함께 제기된다. 한편 연합뉴스와 YTN은 남미 지역이 '슈퍼 엘니뇨'로 인한 심각한 기상 대란을 겪고 있다고 전했다. 브라질 아마존 일대 호수가 가뭄으로 바닥을 드러내 비상사태가 선포된 반면, 파라과이, 페루, 에콰도르 등지에서는 강 수위 상승과 폭우로 인해 \"곳곳에 물난리\"와 산사태, 이재민이 발생하며 극단적인 기후 피해가 확산하고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "과연 쿠바 때릴까…레임덕 접어든 트럼프의 리스크 저울질(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261225003951071",
+     "published": "12/25 07:53"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한쪽은 말라가고 한쪽은 잠기고…슈퍼 엘니뇨에 멍드는 남미",
+     "url": "https://www.yna.co.kr/view/AKR20261225007300087",
+     "published": "12/25 07:12"
+    },
+    {
+     "outlet": "YTN",
+     "title": "슈퍼 엘니뇨에 남미 피해 확산...곳곳에 물난리·가뭄",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QMFdPUzVobEFVN21IMFFxYnVDNW9kTGg1WjFndk5USmE2eFR2N09fTmhJTW1OS0xJYWpURm4yMjFzazhKME1oQmpRNkFodTBoVXdBSlVfZC1xdkd5SkE?oc=5",
+     "published": "12/25 07:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프, 쿠바 공격 여부에 \"몇 주 안에 판단 내리겠다\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJWnhzVzJOcjdHTzBUVEdlZmZBaVQtOW42Y19Db0cwdmFaUlZFbXFlb05vYWZyTnRGX2pxZFR1TS1LUklJZGJkSXgtWmpCeG55UXVvVTYyYzUzS29JVXc?oc=5",
+     "published": "12/25 07:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Trump to Sign Advanced Chip Export Controls Bill Despite Reservations",
+   "summary": "NBC News reported that President Donald Trump stated he would not veto and plans to sign sweeping export controls passed unanimously by Congress, despite having reservations. CNN also reported on Trump's intention to sign the bill restricting advanced chip exports. ABC News detailed that the legislation curbs China's access to powerful computing chips following news that Nvidia's AI chips reached China, noting Trump admitted the bill \"can cause lots of problems\" even as a US-China trade truce was extended through July 2027.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump tells NBC News he won't veto chip export controls bill",
+     "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+     "published": "Dec 24, 1:45 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump will sign sweeping export controls bill despite reservations",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "published": "Dec 24, 12:38 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says he’ll sign bill restricting export of advanced chips",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+     "published": "Dec 24, 1:15 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+     "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
+     "published": "Dec 24, 5:07 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 우려 속에서도 첨단 칩 수출 통제 법안 서명 의사 밝혀",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 우려에도 불구하고 의회가 만장일치로 통과시킨 전면적인 수출 통제 법안에 거부권을 행사하지 않고 서명할 것이라고 보도했습니다. CNN 역시 트럼프 대통령이 첨단 칩 수출을 제한하는 법안에 서명하겠다는 뜻을 밝혔다고 전했습니다. ABC 뉴스는 엔비디아의 AI 칩이 중국으로 유입되었다는 사실이 드러난 후 통과된 이번 법안이 중국의 고성능 컴퓨터 칩 접근을 제한하며, 미·중 무역 휴전이 2027년 7월까지 연장된 가운데 트럼프 대통령이 해당 법안이 \"많은 문제를 야기할 수 있다\"면서도 서명 의사를 밝혔다고 상세히 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Dutch Court Orders Meta to Stop Selling Smart Glasses",
+   "summary": "CNN reported that a Dutch court has ordered Meta to halt sales of its smart glasses over privacy infringement concerns. Only the headline and brief reporting are available.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02amlUTnM4U0JNR09reU5iTDZWRHY1VGVwalBUbmh3OExZeVJ5T3pOSmVWejY4NDFmUkVGeXRLS2p6eDU0TzcyWWY0NmJuaG9IbzBuZ1RXYmRGLTY1UXFNbnZ4M2d6LXh1TUhVd1JqbkNZQzd2eG93V3lsNFYxUQ?oc=5",
+     "published": "Dec 24, 11:25 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "네덜란드 법원, 사생활 침해 이유로 메타의 스마트 안경 판매 중단 명령",
+   "summary_ko": "CNN은 네덜란드 법원이 사생활 침해를 이유로 메타에 스마트 안경 판매를 중단하라고 명령했다고 보도했습니다. 해당 보도는 제목 등 제한적인 내용만 확인되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Asia's Fast Food Menus Differ Sharply From US Offerings",
+   "summary": "CNN published an article highlighting that fast food menus in Asia are vastly different from those found in the United States. Only the headline is confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Asia's Fast Food Menus Are Nothing Like The US",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmxqQlZPU3dVZW10dmJQejdyRmRlaTU4QmN2Tm91NmNkUWJNV0g1X1NCdlQ3YVFTSndZZWU0R0x2UFEwM1IwUEtWYkYwY2RIb1RpQU1pZDI1TWpQLVRyZlFpVVE3eXZZczdGOHhzemZKVGZMNWhsQ0lILWdfVlpyNWVvd2hfX3BMTVlEZVhvZ1JyTDRvOVZZbU50QjZ5Uk9CT0pVcQ?oc=5",
+     "published": "Dec 24, 5:03 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국과 전혀 다른 아시아의 패스트푸드 메뉴",
+   "summary_ko": "CNN은 아시아의 패스트푸드 메뉴가 미국의 메뉴와 전혀 다르다는 내용의 기사를 실었습니다. 해당 내용은 제목만 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Pentagon Appoints Hegseth Adviser to Head Religious Affairs Office",
+   "summary": "CNN reported that the Pentagon tapped an adviser to Hegseth who had previously shared racist and homophobic posts to lead its religious affairs office. Only the headline is confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Pentagon taps Hegseth adviser who shared racist, homophobic posts to lead religious affairs office",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OeW5lMWFfTDVFYmxqRzFBZnFnekpDX19sdi1NYnd4NUd6RkRHUTZ1dXRqR2ZlT0lFRkVuT3ZRenhsM05VTDdkVTI1emExWnhJQzFjYTJsUlVBN1dFM1FMNW9OTlF4anEtMWJMTndFeUltMGNBR0lUd3RRMll1QQ?oc=5",
+     "published": "Dec 24, 2:07 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 국방부, 종교 문제 담당 부서 수장으로 헤그세스 고문 임명",
+   "summary_ko": "CNN은 인종차별적이고 동성애 혐오적인 게시물을 공유했던 헤그세스의 고문이 미 국방부의 종교 문제 담당 부서를 이끌도록 발탁되었다고 보도했습니다. 제목만 확인된 기사입니다."
+  },
+  {
+   "section": "정치",
+   "title": "Federal Judge Dismisses Lawsuit Against Trump's Planned Miami Presidential Library",
+   "summary": "ABC News reported that U.S. District Judge Rodolfo A. Ruiz II tossed out a lawsuit brought by local residents against the planned 47-story Donald Trump presidential library in downtown Miami. The suit had challenged Florida's unconstitutional land transfer of a 2.63-acre parcel from Miami Dade College, but the judge ruled the residents lacked standing, calling the library plans \"very much in flux\" and any potential harm purely speculative.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
+     "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
+     "published": "Dec 24, 12:50 PM ET"
+    }
+   ],
+   "title_ko": "연방 판사, 마이애미에 계획된 트럼프 대통령 도서관 관련 소송 기각",
+   "summary_ko": "ABC 뉴스는 로돌포 A. 루이즈 2세 연방 지방판사가 마이애미 시내에 계획된 47층 규모의 도널드 트럼프 대통령 도서관 건립을 막으려던 지역 주민들의 소송을 기각했다고 보도했습니다. 해당 소송은 플로리다주가 마이애미 데이드 칼리지의 2.63에이커 부지를 기부한 것이 위헌이라고 주장했으나, 판사는 도서관 계획이 \"매우 유동적\"이며 예상되는 피해가 완전히 가설에 불과하다며 원고의 당사자 적격을 인정하지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Utah Woman Fatally Shot by Police in Oregon Store Parking Lot",
+   "summary": "NBC News and ABC News reported that 26-year-old Katherine \"Katie\" Marie Timmerman was shot and killed by an officer on December 15 outside a store in Burns, Oregon. NBC News cited state police saying an interaction escalated into a confrontation with deadly force. ABC News reported that her grieving family is seeking answers, noting she was driving from Richland, Washington, to spend Christmas with family in Utah and had simply stopped for snacks.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
+     "url": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
+     "published": "Dec 24, 10:39 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Family of woman fatally shot by a cop on her way home for the holidays seeks answers",
+     "url": "https://abcnews.com/US/constantly-crying-family-woman-fatally-shot-cop-home/story?id=139168387",
+     "published": "Dec 24, 5:57 PM ET"
+    }
+   ],
+   "title_ko": "크리스마스 귀향길에 오른 유타주 여성, 오리건주 주차장서 경찰 총격으로 사망",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 26세 여성 캐서린 \"케이티\" 마리 티머먼이 12월 15일 오리건주 번스의 한 상점 밖에서 경찰관의 총에 맞아 사망했다고 보도했습니다. NBC 뉴스는 주 경찰을 인용해 양측의 마주침이 치명적인 무력 사용으로 이어진 대치로 번졌다고 전했습니다. ABC 뉴스는 그녀가 유타주의 가족과 크리스마스를 보내기 위해 워싱턴주 리칠랜드에서 차를 타고 가던 중 간식을 사러 들렀을 뿐이라며, 유가족이 진상 규명을 요구하고 있다고 덧붙였습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NBA Prepares for Annual Christmas Day Broadcast",
+   "summary": "ABC News covered the NBA's preparations for its third annual \"Dunk the Halls\" special broadcast scheduled to air on Christmas Day. The report provides limited details beyond this announcement.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: NBA's 'Dunk the Halls' set for Christmas Day",
+     "url": "https://abcnews.com/video/139166480/",
+     "published": "Dec 24, 12:50 PM ET"
+    }
+   ],
+   "title_ko": "NBA, 연례 크리스마스 특집 방송 준비",
+   "summary_ko": "ABC 뉴스는 NBA가 크리스마스 당일에 방영될 예정인 제3회 연례 '덩크 더 홀스(Dunk the Halls)' 특별 방송을 준비하고 있다고 전했습니다. 이 안내 외에 추가적인 세부 내용은 제한적입니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Palestinians Mark Christmas Festivities in Bethlehem",
+   "summary": "CNN reported on Christmas observances in Bethlehem, noting that Palestinians celebrated the holiday and that thousands congregated in Bethlehem's Manger Square on Christmas Eve. Only article titles are available.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Palestinians celebrate Christmas in Bethlehem",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGRqLUYwRUJfcHp3Y0JqYUxmZE8zVUp4QXBiRm9RRzZwQ1BVWGpDV3Vic1phNlVmaTR2SW1rekR4N1FfUWpyeUg1dzlCY2JmcVFPZ0VleUdDUTdPUFFaeVFaaXlLVVRyVnVoM2VOWWVhR1hKUGxUZll0MEpFNTVmZk5aLTlLM2ZvUmkzZ3hNYzZ4Mlphc3FwRGNqeE4?oc=5",
+     "published": "Dec 24, 1:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Thousands gather in Bethlehem’s Manger Square on Christmas Eve",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEdGc2tsRTV2NWhQd01XZk5HZDVmbV8tdm8zb05PZVU4ZkxLNFhpZmxjZXYtdUtjMUV4ZHRUU2dRU1JQQU90UTRNMHM1M0I0NWFmNzFzX2RFeGs4Y0hwcG1PQnpxclFuR2hkM1FNbVROQ3ozelBfb0M2Ulg5X0pGY0ZlLUt3UHE3Y0tOZE82TDFIc1h1VVE?oc=5",
+     "published": "Dec 24, 4:20 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "베들레헴에서 크리스마스를 기념하는 팔레스타인인들",
+   "summary_ko": "CNN은 팔레스타인인들이 성탄절을 축하하고 성탄 전야에 수천 명이 베들레헴 구유 광장에 모였다는 소식을 보도했습니다. 해당 내용은 기사 제목으로만 확인되었습니다."
+  }
+ ]
+}
