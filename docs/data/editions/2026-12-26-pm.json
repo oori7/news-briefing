@@ -1,0 +1,518 @@
+{
+ "id": "2026-12-26-pm",
+ "date": "2026-12-26",
+ "slot": "pm",
+ "collected_at": "2026-12-26 00:38 KST",
+ "window": "12/25 09:01 ~ 12/26 00:38 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "이번 시간대에 정치 기사가 부족해 다른 분야 이슈로 채웠습니다.",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "네덜란드 법원, 사생활 침해 및 몰카 우려로 메타 'AI 안경' 판매 중단 명령",
+   "summary": "조선일보는 불법 촬영 우려로 인해 네덜란드 법원이 메타 'AI 안경'의 판매 중단 판결을 내렸으며 이를 위반할 경우 하루 1억 4000만 원씩 부과된다고 전했다. 또한 노르웨이에서는 공공장소 착용 금지를 추진하는 등 차세대 기기가 각국에서 규제 장벽에 부딪히고 있다고 설명했다. 중앙일보는 변태 안경 몰카를 막을 수 없다며 금지 조치가 내려진 상황을 보도했고, 한겨레는 네덜란드 법원이 안전장치 없는 공급 책임을 물어 판매 금지 판결을 내렸다고 전했다. 한국경제는 \"몰래 촬영 우려\"로 내년 1월 18일부터 판매 중단 및 AI 학습 활용 금지 명령이 내려졌다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/26/RCYLNGNJPZBGNN3Z5G4663VWUU/",
+     "published": "12/26 00:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“‘변태 안경’ 몰카 못 막는다”…메타 안경 금지 때린 네덜란드",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hT2prS29uN3drWjFEYnJKVERJWHVBSFdUb2xhZmk2SjNqRV9WcG9MNGN6dXByb2RaXzlaYTZhYnE4WWhVS1hWM1RweDdUb1VPX001NlJn?oc=5",
+     "published": "12/25 14:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "네덜란드 법원, 메타 AI안경 판매 금지…“안전장치 없이 공급 책임”",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeV9zQ0FwR192MnhGOFpqX0FhTWpqdmhfM0Y5eGxNZWxyRERNWWZVZ0ZGQjB3SGdfajRIdGtzYlhTb0wzbWs5VjlVSS1iSGZlazc0ODM1RXJMd2F1LWE1ZmhOd3FYbUktWlItZm81MFZrcDlQZEVtY1ZOeXRBRGxDSkZ3?oc=5",
+     "published": "12/25 09:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"몰래 촬영 우려\"…메타 AI 안경, 네덜란드서 판매 중단 명령",
+     "url": "https://www.hankyung.com/article/2026122524617",
+     "published": "12/25 19:21"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "네이버클라우드 공공기관용 서비스 해킹으로 관리자 정보 유출",
+   "summary": "한겨레, 경향신문, 연합뉴스 등은 네이버클라우드의 공공기관용 서비스에서 사이버 공격이 발생해 일부 관리자 정보가 유출됐다고 전했다. 경향신문과 연합뉴스에 따르면 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상 접근 시도가 포착되어 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다. 이번 해킹으로 NKS 구성에 필요한 일부 고객사 관리자 계정의 이메일 주소와 전화번호가 유출된 것으로 파악됐다. 네이버클라우드 측은 사고 인지 즉시 외부 접근을 차단하고 관리자 인증 수단을 파기하는 등 긴급 보안 조치를 끝냈으며 일반 서비스 이용자의 피해는 없었다고 설명했다. 아울러 \"정확한 사고 원인과 침해 경로, 정보 유출 규모 등은 관계 기관과 조사 중\"이라고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyUTNqU2NjMDhEeGRUQlMwQl9lWGNqZm9XTmxOTjM0N2c4czN4bGd6TVVtU0JaSWJ4eDdXeS1kOWh6VTJqQzN5VG5EMmtQWDhYLXFaMDBhX0p0bDNLcEFVTA?oc=5",
+     "published": "12/25 20:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
+     "url": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 21:13"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+     "url": "https://www.yna.co.kr/view/AKR20261225061400017",
+     "published": "12/25 19:48"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한화오션 거제조선소서 이동 차량 충돌로 40대 노동자 추락사",
+   "summary": "경향신문과 연합뉴스 등은 경남 거제시 한화오션 거제조선소에서 40대 노동자가 추락해 사망하는 사고가 발생해 작업이 중단됐다고 전했다. 보도에 따르면 25일 오후 3시 29분쯤 블록을 적재하고 이동하던 트랜스포터가 작업 중이던 고소차와 충돌했으며, 이 사고로 고소차 위에 있던 원청 직영 노동자 A씨가 추락했다. A씨는 부산대학교병원 외상센터로 이송되던 중 심정지가 발생해 당일 오후 6시 12분쯤 끝내 숨졌다. 사고 직후 한화오션 노조는 전사 작업 중지 조치를 내리고 비상근무 체계에 돌입했다. 한화오션 측은 관계 기관의 사고 원인 조사에 최대한 협조하고 있다고 밝혔으며 YTN도 거제 조선소에서 작업자가 추락해 사망했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "거제 조선소서 40대 노동자 추락사···작업 중단",
+     "url": "https://www.khan.co.kr/article/202612252116001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 21:16"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "거제 조선업체서 40대 근로자 추락해 숨져…작업 중단",
+     "url": "https://www.yna.co.kr/view/AKR20261225062700052",
+     "published": "12/25 20:46"
+    },
+    {
+     "outlet": "YTN",
+     "title": "경남 거제 조선소에서 40대 작업자 추락해 사망",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhM3NhbVR6b0g1ZUVjTm9OcXZvWFZmRGtqekFrZnBfS0xfTUQtaDZVUHRMSUFWS0FGQXJkTlhNeDhTYjJ1WFFGaHJYWFlnUGFramUyQlNNRS1pWDF3S1E?oc=5",
+     "published": "12/25 21:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 정국 둘러싼 정치권·시민사회 갈등",
+   "summary": "중앙일보는 조희대 대법원장 탄핵 이슈와 관련해 정치권과 시민사회의 갈등을 연속 보도했으나 본문 상세 내용이 없어 제목만 확인된 기사이다. 중앙일보는 탄핵 정국으로 인해 국민의힘 내부에서 조기 전대론이 불거지는 등 내분이 커지고 있으며, 대학가에 이어 중고생들도 교복을 입고 탄핵 반대 행진을 벌일 예정이라고 전했다. 또한 민주당 내부에서는 탄핵철회론의 절차가 논의되는 한편, 여당 강경파는 탄핵 반대 기류의 책임을 야당 지도부에 돌리고 있다고 보도했다. 아울러 조희대 탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청할 방침이라고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "‘조기 전대론’까지 불거졌다…‘탄핵 정국’ 내분 커지는 국민의힘",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01aHAyeXNqWGYxUUtHTXhMcE0xLW5oeHVTLWVMN3VpaE5lWHhoS29wbVpTSHpHa0k4QzVrZEZMMnJ4cmt1UGRmbmtkWjQwN3FzT2hVTXNB?oc=5",
+     "published": "12/25 15:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대학가 이어 중고생들도…27일 교복 입고 ‘曺탄핵 반대’ 행진",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKTWxuZnExVjR6bHgzTjBfSW5HS2xPUWZtZU93X3JtLVEyS2lEUk5lelA0T2dhRWZxemdxMi1uSVAxazJvRHZzUHhSVThCR0tIVTltNURR?oc=5",
+     "published": "12/25 17:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“탄핵 반대, 한준호 임명으로 증폭”…李에 책임 떠미는 與강경파",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfcGZqQzJRMXZMMUx5aVh5Q0pzWEFOOWdRa0tKWXQ1bjNjZk5rTmtsNjZUNDVNemUxTV9NS0cxRHA3SXl3ZHhvaXM0dktWRDNoTXNoVTZn?oc=5",
+     "published": "12/25 16:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "민주당 내부서 점화한 ‘탄핵철회론’, 구체적 절차 어떻게 될까",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SSXR6T1lTWHYzRkdnc0hoTTdlc0JWamdCTlgzejg0NE1oVGJiZ3kwNERkZ2pMUk5pZmhZd1kyZENVbktCbzRsZzhSMWxlQjJkc1hJWFZn?oc=5",
+     "published": "12/25 14:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 탄핵소추단 “헌재에 주 2~3회 집중심리 요청할 방침”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlZmtvRjl5dTdGT01Yam9NTjNKWFpCRXN1TVdRSmZONFk5cmNtbkJQUkMzc1hKdHVkS0FzbE9jR19uSXZJd1l5U1hBUFo2alkyTFE0M05n?oc=5",
+     "published": "12/25 11:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "與 탄핵소추단 “소추위원들 29일 수원에서 청년들 만날 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15YWUybkI1b0h5YmQ1SnNhblE0ZEdITGZVN1FOd0dUM2VBVXlSckV0WDBpX1JINmRHcFkxU2FzQ1RraThPcG1VMF9LaWR5dHFkbF83b2dn?oc=5",
+     "published": "12/25 16:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "한동훈, 이개호 ‘전남대 답지 못해’ 발언에 “당신들 시대 끝났다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWUwaktZVmNRbEJCOWtsQlNpcW82WjdxY2ZKZ2JrZ0VWY2oxazVsX1piWEFmNENieWhlRzhCd21tUmg5WGxPUnJKNWxxOGdwY0hFdHpn?oc=5",
+     "published": "12/25 15:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“靑심이 天심”“전남대 학생답지 못 해”…학생총회 엇갈린 반응",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HeTJzRDJFcFVaWlR3bjczZDg5WW5nMVc1bnRfMEd5S0t3cl81UkFmdUxhbm5qTG5jY21NdlVRTUpWcmxrWUYwOGlIQUNOY25Cd294b0FB?oc=5",
+     "published": "12/25 16:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "전남 장흥 단독주택 화재로 초등학생 삼남매 참변",
+   "summary": "조선일보, 중앙일보, 한겨레는 성탄절인 25일 낮 전남 장흥군의 한 단독주택에서 불이 나 어린 삼남매가 목숨을 잃는 참변이 일어났다고 전했다. 사망한 삼남매는 초등학교 4학년과 1학년 형제, 유치원에 다니는 막내딸(11세·8세·7세)인 것으로 파악됐다. 조선일보는 엄마가 문을 잠그고 장을 보러 간 사이에 화재가 발생했으며 부모와 첫째, 둘째 아이가 장애를 앓고 있었다고 설명했다. 중앙일보는 삼남매가 불길을 피해 욕실로 대피했던 것으로 추정된다고 보도했으며, 한겨레 역시 단독주택 화재로 3남매가 심정지 상태로 발견되어 허망하게 세상을 떠난 안타까운 소식을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "산타도 무심하시지…",
+     "url": "https://www.chosun.com/national/regional/honam/2026/12/26/ZLS5LQWGZFGAVDIQYX2KIR2DG4/",
+     "published": "12/26 00:35"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "불길 피해 욕실로 대피했나…성탄절 장흥 11·8·7세 삼남매 참변",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSdHpVSEpJYU9rNFNYUHdxM0hMRmVXdjhTT0JTdGROMU9XaGdJOHdGNlpKYkp1TkRiTWpVTG9sWC1oamJZZUtabHlneFNtcUJQUWU0Vjh3?oc=5",
+     "published": "12/25 15:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "장흥 주택서 불 나 초등학생 3명 사망",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96X1AxcmtTcVR5a3lZS05YY21WXzFkRERHTVQ3OHBQRnBFcEVxaklaUFdhbW50eDV3eGRHVkNUVFMtbS1qOThGRWZkWlA3X1lTNU1tRDR3?oc=5",
+     "published": "12/25 13:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5",
+     "published": "12/25 18:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "전남광주 장흥 단독주택서 화재…3남매 심정지",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uXzRuQmJ6Q3NnUmtxSUYxZ3FKZHY5LWQwRnFRWU4yZGE5UlN2dU5xXzVqNG96YlFMM3UxNlYyWWVpTVY0UmVtS2R0WU9mcmpxZU9JdWd1UnpvMGZoTk5Ibg?oc=5",
+     "published": "12/25 14:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "‘성탄절 화재 참변’ 삼남매 임시분향소 마련···영정 대신 생전 사진",
+     "url": "https://www.khan.co.kr/article/202612252057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 20:57"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "장애인·기초수급 가정 삼남매 ‘성탄절 비극’···부모 장 보러 간 사이 화재, 7·8·11세 초등생 참변",
+     "url": "https://www.khan.co.kr/article/202612251341001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 13:41"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'성탄절 비극' 화마 덮친 세 남매…분향소엔 '웃는 사진'",
+     "url": "https://www.hankyung.com/article/2026122526267",
+     "published": "12/25 22:23"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울 송파구 다세대주택 화재로 7명 부상 및 주민 대피",
+   "summary": "경향신문과 중앙일보, 한겨레는 성탄절인 25일 오후 서울 송파구 삼전동의 7층짜리 다세대주택에서 불이 났다고 전했다. 이 불은 약 2시간 만에 완전히 꺼졌으나 연기를 마신 주민 7명이 부상을 입었고 50대 남성 1명이 중상을 입었다. 거주자 23명 가운데 21명이 구조되었으며 20여 명의 주민이 옥상이나 주민센터 등으로 대피했다. 중앙일보는 퍽 하는 소리와 함께 불이 났다며 당시 상황을 전했다. 경향신문에 따르면 오세훈 서울시장은 고립된 주민이 없도록 철저한 수색을 지시하고, 피해 주민들의 주거 안정을 위해 송파구와 협력하여 임시 숙소를 확보하는 등 긴급 구호 조치를 지시했다고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "“퍽! 소리 났다” 송파구 다세대주택 화재…7명 부상·20여명 대피",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56d205Q3lSMXN5b2JOSHhfNnFKNnRDZ2ZvSTBUcmV6d24zZ3hDSTJlZ2hwUGtQZmRRYWJkcmlKNmlaR3JFWmp3RkZXUWRrS1RPNHBXOEJR?oc=5",
+     "published": "12/25 17:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울 송파구 빌라 화재…2명 병원 이송, 20여명 옥상 대피",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYRnI2QU9FSEtvMHp1ZFhJM3VsZV93YUhFQ2FTb2RpWTk4WHgxc0ZOZ0RQZDRvaXJMSGZVOW5YX25fYV91dlA2SmliTk1PT0cxb3MzOWswOHlYQkh1Sms3c2ExOWZQR0RvUl9hdjgwUWhiQQ?oc=5",
+     "published": "12/25 17:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "서울 송파구 빌라 화재, 부상자 5명 병원 이송…50대 남성 1명 중상",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41N3lEQ0JTMU9OSXp6cGtZLWtuS0N6VTlZdXMxSFN4T200WV9oOEx0WEhDQ2Zna29zRDJaYzBTV1doc0h1RDhBVzJpbHpwd0hreUdzSWI2U1pNTmhmYjZjTWFhcFVZRl9Ta0loOEh5dG1ZUQ?oc=5",
+     "published": "12/25 18:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "성탄절 송파구 다세대주택 화재···오세훈 “피해 주민에 임시 거처 신속 지원”",
+     "url": "https://www.khan.co.kr/article/202612251838001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 18:38"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]서울 송파구 화재 진화 완료…1명 중상·6명 경상",
+     "url": "https://www.khan.co.kr/article/202612251836001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 18:36"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]송파구 화재로 2병 병원 이송…초진 완료",
+     "url": "https://www.khan.co.kr/article/202612251810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 18:10"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "한성숙, 송파구 화재에 “가용 소방력·장비 총동원” 긴급지시",
+     "url": "https://www.khan.co.kr/article/202612251735001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 17:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]송파구 다세대주택 화재…“다량의 연기 발생”",
+     "url": "https://www.khan.co.kr/article/202612251729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/25 17:29"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "오현규, 튀르키예컵 32강전서 시즌 9호 골 달성",
+   "summary": "조선일보, 중앙일보, 한겨레, YTN은 축구선수 오현규가 튀르키예컵 경기에서 득점포를 가동했다는 소식을 보도했다. 조선일보에 따르면 베식타시 소속인 오현규는 튀르키예컵 32강전에서 시즌 9호 골을 기록하며 팀의 5대0 대승을 견인했다. 이 승리로 베식타시는 16강 진출을 확정 짓고 다음 라운드로 진출하게 되었다. 중앙일보, 한겨레, YTN 역시 오현규가 컵대회에서 시즌 9호 골을 폭발시키며 팀의 16강행을 이끌었다고 일제히 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[스포츠 브리핑] 오현규, 튀르키예컵서 시즌 9호골",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/26/3EZXIOGJEBGIDHVBOFZI7ZL234/",
+     "published": "12/26 00:33"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "오현규, 튀르키예컵서 시즌 9호골 폭발…팀 16강행 이끌어",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44MDFlYVdvaXFCanBaa3hiX2tvdzB3cmZ3UHRtSjhuVmFhVEMzMjhvNTZYeXBUeGxBTUcyZnpZNWxHWnZpRGNSUkVQZXdjYjhIUmdzRXd3?oc=5",
+     "published": "12/25 09:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "오현규 시즌 9호골…베식타시, 튀르키예컵 16강 진출",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FaVdPUThMSDFXbGl4RFJZaTRaTUVEblVpRkhxSGRScnZxY29TNUt1ZjYwS3RBc0lBcmVDV0h0R0d0TUhYcjVrN1oxb2piNVJ6d2k1UE9aZzc4TWJEQkRXMEV5Ymo?oc=5",
+     "published": "12/25 10:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "오현규, 컵대회에서 시즌 9호 골",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XbHFZMDRYeVFKbS1oV0lXQU80X282UWRXTm1GUUVPUFJacGhLZ25QZldTbmRLckI5TEptQVRyYWx5Rzk5eUlCdU9vd0Z5WVozbi0zRlRCNHM0UDFJVjhn?oc=5",
+     "published": "12/25 10:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "러시아, 불안한 성탄 휴전 속 대규모 추가 징집령 서명",
+   "summary": "조선일보와 연합뉴스는 러시아와 우크라이나 간의 성탄 휴전 상황과 징집 갈등에 대해 전했다. 조선일보는 러시아가 전쟁터에 보내지 않는다는 각서를 미끼로 외국 청년들을 모아 전선에 투입하고 있다고 보도했다. 연합뉴스에 따르면 성탄 휴전 이틀째에도 양국은 상대가 휴전 합의를 위반했다고 주장하며 공방을 벌였다. 이 가운데 푸틴 러시아 대통령은 내년에 28만 6천 명을 징집하는 명령에 서명했으며, 휴전 이후에도 영토 해방을 위한 공격을 계속하겠다며 휴전 확대 요청에 선을 그었다. 또한 연합뉴스는 러시아가 휴전 직전 키이우에 대규모 공격을 퍼부어 최소 17명이 사망했다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "러 “전쟁터 안 보내” 각서 미끼로 외국 청년들 모아 ‘총알받이’ 투입",
+     "url": "https://www.chosun.com/international/international_general/2026/12/26/6SJYM5IY5BAZPDKVLEUTZCVALM/",
+     "published": "12/26 00:34"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "성탄 휴전 중에도…푸틴, 내년 28만6천명 징집령 서명",
+     "url": "https://www.yna.co.kr/view/AKR20261225063300109",
+     "published": "12/25 22:02"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "러·우크라 이틀째 불안한 성탄 휴전…푸틴 '휴전 확대' 선그어",
+     "url": "https://www.yna.co.kr/view/AKR20261225057900109",
+     "published": "12/25 19:27"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Trump to Sign Bipartisan Bill Curbing AI Chip Exports",
+   "summary": "NBC News reported that President Donald Trump plans to sign bipartisan legislation passed by Congress aimed at preventing foreign adversaries from acquiring America's most advanced artificial intelligence chips. Meanwhile, CNN highlighted Trump's comments regarding reports that Nvidia chips were utilized in Iranian military drones, where he dismissed them as \"not very good chips.\" Together, these reports underscore growing government scrutiny and legislative actions surrounding U.S. microchip technology and foreign access.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+     "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+     "published": "Dec 25, 7:05 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEhjeDhhR2RQX1dFang1YW8zTEt4VE56R3ZPSDNHdzZYSVU2bV9ONU85SkJ3NXo2VTJ5MHJRZjhXOHY2YVBLc1dMQVlnU2hKcUxNOTFWM09oRjk4X25OTzhhc2lVWEdZbWxubjIzdWt3RkVLYjlBLU5uTEwzN2JMR0lkYnY?oc=5",
+     "published": "Dec 24, 8:54 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, AI 칩 수출 규제 초당적 법안 서명 예정",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 미국의 가장 강력한 인공지능 칩이 적대국의 손에 들어가지 못하도록 의회를 통과한 초당적 법안에 서명할 계획이라고 보도했습니다. 한편 CNN은 엔비디아 칩이 이란 드론에 사용되었다는 보도와 관련해 트럼프 대통령이 해당 제품을 \"그다지 좋지 않은 칩\"이라고 일축한 발언을 조명했습니다. 이러한 보도들은 미국의 마이크로칩 기술 및 해외 접근성을 둘러싼 정부의 감시와 입법 조치가 강화되고 있음을 보여줍니다."
+  },
+  {
+   "section": "경제",
+   "title": "Prediction Market Platforms Kalshi and Polymarket Face Regulatory Debate",
+   "summary": "Based primarily on news headlines due to limited available text, CNN reported on the regulatory challenges facing prediction market platforms Kalshi and Polymarket. The coverage focuses on how both platforms are currently losing the ongoing struggle regarding their legal classification, specifically whether their operations should be defined as financial trading or online gambling. This debate highlights the regulatory uncertainties surrounding emerging prediction markets.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "How Kalshi and Polymarket are losing the fight over whether they’re ‘trading’ or ‘gambling’",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1pSNVVVLUxKUG84enpyTXRxU3RONldDdVgxV3FEOUdGZHRtX3NvMDlWZVNoZGNYSXBzc0R3SzMxd3MzVGlheEVfMXlURF9RZnJuSUY3cTZBZEVyelpQUU83YlgxMlpyaUpHY2IwVVpjWnYzV29WUzVmMXlmWExtS1pHeXc2cl93bWc?oc=5",
+     "published": "Dec 25, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "예측 시장 플랫폼 칼시와 폴리마켓, 규제 논란 직면",
+   "summary_ko": "제공된 정보가 적어 주로 뉴스 헤드라인에 기반하여 작성하면, CNN은 예측 시장 플랫폼인 칼시와 폴리마켓이 직면한 규제 논란을 보도했습니다. 해당 보도는 두 플랫폼이 자사의 영업 활동을 금융 거래로 볼 것인지 아니면 도박으로 볼 것인지를 둘러싼 법적 분류 논쟁에서 불리한 상황에 처해 있다는 점에 초점을 맞추고 있습니다. 이러한 논쟁은 신생 예측 시장을 둘러싼 규제 불확실성을 보여줍니다."
+  },
+  {
+   "section": "경제",
+   "title": "Nvidia's Corporate Structure Under Scrutiny During Tech Boom",
+   "summary": "Based on limited news headlines provided, CNN published a report focusing on Nvidia's business setup during the recent technology boom. The coverage highlights how the company's unorthodox corporate structure played a dual role, functioning both as a powerful catalyst that supercharged its corporate expansion and as a severe strain that nearly broke the organization under intense pressure. No further background details were provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVDYzSE1kRFZKMzBUTHREMWRCZWFDdXBXVEFvdG1ncGJkSnlwaVNsR1lfRE5GWHZVaVQ3X29XaG02RE9RRmZHOUhibEpibF9sZjJ4V3BBN05HZ3ZpMzJzQVZlS2Q2OVFVc29lc1ZSWTFkY1dMNHY0dTd0Sm5uSFEzeU9fU1pob0ZIY0E?oc=5",
+     "published": "Dec 25, 2:18 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "기술 붐 속에서 조명받는 엔비디아의 독특한 기업 구조",
+   "summary_ko": "제공된 뉴스 헤드라인에 기반하여 보면, CNN은 최근 기술 붐 속에서 이뤄진 엔비디아의 독특한 기업 조직 구조를 다룬 기사를 보도했습니다. 보도에 따르면 엔비디아의 파격적인 기업 구조는 회사 성장을 급격히 촉진하는 강력한 촉매제 역할을 했던 동시에, 극심한 압박 속에서 조직을 거의 무너뜨릴 뻔한 심각한 부담으로도 작용하는 이중적인 역할을 했습니다. 발췌문에는 추가 상세 정보가 포함되어 있지 않습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Answers Christmas Eve Phone Calls from Children",
+   "summary": "Based strictly on the limited news headline provided, CNN published audio coverage featuring President Donald Trump participating in phone conversations with children on Christmas Eve. Because further details were omitted in the source excerpt, specific topics, locations, and context regarding these holiday exchanges remain unconfirmed beyond the central event of the president taking calls from young citizens during the festive season.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Listen to Trump’s phone calls with kids on Christmas Eve",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUwREFhNVQ4T29reEd4a2V0dkxERDVzcldCSnlLMWtzU2lNVXNINWw4UlcwVlREMXdRbEpLOV85ZHlQamRlSFdJaVhHc3NtWnJQSWdraTVUeXBfVTdEQW5wRlJ2YTd1QWxYSWtQb05ac2wtcFdmeXNRRklNUmJnZ3hINTlqVHZ6LTlGc2VobXEyaHFmXzZVeVNR?oc=5",
+     "published": "Dec 24, 7:45 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 크리스마스 이브에 어린이들과 전화 통화",
+   "summary_ko": "제공된 제한된 뉴스 헤드라인에 기반하면, CNN은 도널드 트럼프 대통령이 크리스마스 이브에 어린이들과 진행한 전화 통화 음성을 보도했습니다. 원문 발췌록에 추가 세부 정보가 포함되지 않아, 성탄절 기간 대통령이 어린이들의 전화를 받은 핵심 사건 외에 통화의 구체적 주제나 장소, 맥락 등은 확인되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Former Trump Aide John McEntee Discusses Youth Power in Politics",
+   "summary": "Based on the brief news headline provided, CNN interviewed former Trump aide John McEntee regarding political loyalty and generational dynamics. During the discussion, McEntee asserted that \"there’s no breaking from Trump\" while also emphasizing that young voters currently possess real political power. Because the available excerpt is limited to headline information, additional background details or full interview context were not included.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
+     "published": "Dec 24, 9:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프 전 보좌관 존 맥엔티, 정치 내 청년층 영향력 논의",
+   "summary_ko": "제공된 간략한 뉴스 헤드라인에 기반하면, CNN은 정치적 충성심과 세대적 역학 관계에 대해 트럼프 전 보좌관 존 맥엔티와 인터뷰를 진행했습니다. 맥엔티는 인터뷰에서 \"트럼프에게서 벗어나는 일은 없다\"고 주장하면서도 젊은 표심이 현재 실질적인 정치적 영향력을 지니고 있음을 강조했습니다. 이용 가능한 발췌문이 헤드라인 정보로 한정되어 있어 추가적인 배경이나 상세 인터뷰 맥락은 포함되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Delta Flight Skids Off Runway at Minneapolis Airport",
+   "summary": "CNN reported on an aviation incident involving a Delta Airlines aircraft at Minneapolis airport. According to the news coverage, the plane slid off the taxiway and skidded off the runway, an event that led to subsequent disruptions of airport flight operations. Because the provided reporting consists entirely of brief news headlines, further factual details regarding passenger injuries, weather conditions, or specific flight numbers were not supplied in the text.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Delta Airlines flight skids off runway",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMXE5aWljUFRjZ1pHUUZZTzdiVG5EUE8xTDlwcnM3QTY2czgxUUw2TThURS14eU5RV01yQVZHM3RKX2lScGJLeXhGVEp5dDJwQnhXTDBjd0tvb2FTYTV6WHV1dW5YTkVuUTFwa2hpMnQwWVo4WEtqTm9qRTktY1didmlSR1NCQXRCV1Y1Rm4xOHBNbzNUc1JYYm5YNGZXYU0?oc=5",
+     "published": "Dec 25, 6:14 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Delta plane slides off taxiway at Minneapolis airport, disrupting flights",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMnNQcWlJRWVlUWxXTVhncE9CWXUxN0lsUnBQQWZIR3RIalQxQ3hNczBVVm1ScmxidEg5VzVmLVR1U3p6NHp5ajFEb0xfZVBUa0pWb1c1Z3hqLWdnQ0doZUVpd2MyMkRVbVR4bUJZMV9hbkFNdUJOYy11YkREVnhlSEpYS1ZPN1o4Q1VzZWF4eXlnOXpLSmRDOFlROUlaRUFCaG5YdzdWcmNsa1pXeWtaTGlneEtCYlRLTnZHRU5pQ1VfV2FwNUE?oc=5",
+     "published": "Dec 25, 7:18 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "델타 항공 여객기, 미니애폴리스 공항 활주로 이탈 사고",
+   "summary_ko": "CNN은 미니애폴리스 공항에서 발생한 델타 항공 여객기 관련 사고를 보도했습니다. 보도 내용에 따르면 해당 비행기가 유도로와 활주로에서 미끄러지는 사고가 발생하여 공항 운항에 차질이 빚어졌습니다. 제공된 보도가 간략한 뉴스 헤드라인으로만 구성되어 있어 승객 부상 여부, 기상 조건, 특정 편명에 대한 추가적인 사실 정보는 본문에 제공되지 않았습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "British Royal Family Attends Annual Christmas Church Service",
+   "summary": "Multiple news outlets covered the British royal family's Christmas activities. ABC News and CNN detailed King Charles III joining Prince William, Kate Middleton, and their three children for the traditional church service at Sandringham, noting Queen Camilla's absence due to seasonal flu. NBC News highlighted the family's long-standing holiday customs passed down to the younger generation and reported on King Charles's annual address, in which he urged preservation of human connection amid rapid technological advancement.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Get a Close-Up Look at Royal Christmas Traditions",
+     "url": "https://www.today.com/video/how-the-royal-family-marks-christmas-with-cherished-traditions-275885637560",
+     "published": "Dec 25, 7:46 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "King Charles delivers Christmas message from his home for the first time",
+     "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+     "published": "Dec 25, 10:01 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Members of the British royal family leave church after attending the Christmas service on Friday",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHUtRUkzNVhTUXYyOFZ0UXVtNHRwMEFiWTFMTXZZdjlBWEgtSG85MkJ5bE9tV2dfZk43ck1nRnVBMFpjYU9SdE1kcGlYazRrM2NBRnpJZXc3S1NPZmhpakViamp3LTN2YnB3Q0pia2ZuQzkxTF9lM0JDWjZWMVV3ejVET01td2llVWgzUnMxT2c0a3N6dnotcndydGRSZEVXVEhQZA?oc=5",
+     "published": "Dec 25, 8:49 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "King Charles, William, Kate and kids step out for Christmas service",
+     "url": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
+     "published": "Dec 25, 10:16 AM ET"
+    }
+   ],
+   "title_ko": "영국 왕실, 연례 크리스마스 예배 참석",
+   "summary_ko": "여러 언론사가 영국 왕실의 크리스마스 행사를 보도했습니다. ABC 뉴스와 CNN은 찰스 3세 국왕이 윌리엄 왕세자, 케이트 미들턴 및 세 자녀와 함께 샌드링엄의 전통 예배에 참석했다고 상세히 전하며, 카밀라 왕비는 계절성 독감으로 불참했다고 덧붙였습니다. NBC 뉴스는 다음 세대로 이어지는 왕실의 오랜 휴일 전통을 조명하는 한편, 찰스 국왕이 연례 연설에서 급격한 기술 발전 속에서도 인간적 유대와 인류애를 지켜나갈 것을 당부했다고 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Pope Leo XIV Delivers Christmas Message on AI and World Peace",
+   "summary": "Media reports highlighted Pope Leo XIV's Christmas address alongside a review of his challenging year. ABC News and CNN focused on his \"Urbi et Orbi\" message at St. Peter's Square, where the first American pope called for an awakening of global conscience regarding artificial intelligence and lamented child suffering in conflict zones like Gaza and Ukraine. Additionally, NBC News reviewed his year, noting his visits to eleven countries, cancer diagnosis, and anti-war stances.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
+     "url": "https://www.today.com/video/pope-leo-xiv-s-2026-a-look-at-his-year-of-trials-and-triumphs-275884101827",
+     "published": "Dec 25, 7:21 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
+     "published": "Dec 25, 6:18 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Pope Leo’s ‘Wake-up call’ needed on AI during Christmas message",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxWdXM2MVpIUzJBWmhqNnkyVDI5MTdBNVNEeGFGeExkeWpIaDJacE14QjEyNExZckY2YndVelppMWVoSWFESlZTNXFEa1NkY3JscF9hWjZjanRFRjA0elJtdmdxS0lBNzEzZ1dGVElnaWZrd0xKdVJ0OXVrSVE3M1B0X3FYdUdHaS0yS1RhNDRnMlYxSHlWbEQ2dnlsVXNnamRYMXJn?oc=5",
+     "published": "Dec 25, 10:04 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza in Christmas message",
+     "url": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+     "published": "Dec 25, 7:13 AM ET"
+    }
+   ],
+   "title_ko": "교황 레오 14세, AI와 세계 평화에 관한 크리스마스 메시지 발표",
+   "summary_ko": "언론 보도들은 교황 레오 14세의 크리스마스 연설과 함께 그가 겪은 다사다난한 한 해를 조명했습니다. ABC 뉴스와 CNN은 성 베드로 광장에서 진행된 교황의 \"우르비 에트 오르비\" 연설에 초점을 맞추어, 최초의 미국인 교황이 인공지능과 관련한 전 세계적 양심의 각성을 촉구하고 가자지구 및 우크라이나 등 분쟁 지역 아동들의 고통을 탄식했음을 보도했습니다. 아울러 NBC 뉴스는 11개국 순방, 암 진단, 반전 입장 표명 등 그의 한 해를 돌아보았습니다."
+  }
+ ]
+}
