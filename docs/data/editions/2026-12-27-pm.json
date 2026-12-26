@@ -1,0 +1,513 @@
+{
+ "id": "2026-12-27-pm",
+ "date": "2026-12-27",
+ "slot": "pm",
+ "collected_at": "2026-12-27 00:18 KST",
+ "window": "12/26 08:51 ~ 12/27 00:18 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "북한 해커들의 AI 활용 5천억원대 가상자산 탈취",
+   "summary": "경향신문은 북한 해커들이 챗GPT와 제미나이 등 미국 기업의 인공지능(AI) 서비스를 활용해 타인의 얼굴을 도용하고 악성코드를 제작해 가상자산을 탈취했다고 보도했다. 미 연방수사국(FBI)은 이들의 범행에 ‘페이스스틸러’라는 이름을 붙였으며, 18개월 동안 빼낸 가상자산 규모가 4억 달러(약 5천360억 원)를 넘는다고 발표했다. 피해자의 화상통화 녹화 영상을 이용해 지인을 속인 뒤 컴퓨터를 악성코드에 감염시켜 정보와 자산을 훔친 것으로 밝혀졌다. 또한 세계 최대 가상자산 거래소 바이낸스 직원들의 컴퓨터도 해킹 피해를 입었다. 중앙일보 역시 북한 해커가 AI로 얼굴을 합성해 영상통화로 가상화폐를 탈취했다고 전했다. 미 수사 당국의 기반 시설 무력화 발표 이후에도 해킹 서버는 가동을 이어가며 추가 피해를 낸 것으로 조사됐다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "北 해커, AI로 얼굴까지 위장…영상통화로 가상화폐 탈취",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBldHlSRTJLZE80U0JCRE1Xb1BUaks1WHNSTUJ4VDMyVXppRFAwa2ZYaGJZQVFZbXBkRVNqemthU2ZONzUtbUdrTUVNTVNXRUdmM2pRWnJn?oc=5",
+     "published": "12/26 18:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "북한 해커들, 미국 AI 동원해 얼굴 도용···가상자산 5300억원 탈취",
+     "url": "https://www.khan.co.kr/article/202612261627001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/26 16:27"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미중 AI 반도체 수출통제 및 밀반출 갈등",
+   "summary": "해당 이슈는 세부 본문 없이 기사 제목만 확인된 건이다. 중앙일보는 싱가포르 법원이 인공지능(AI) 반도체의 중국 밀반출 의혹을 받고 있는 메가스피드를 기소할 예정이라고 보도했다. YTN은 미국이 반도체 수출통제법을 시행할 경우 중국이 단호하게 반격하겠다는 입장을 표명했다고 전했다. 또한 미국이 반도체 공급을 차단하고 민간 기술을 군에 투입하는 내용을 골자로 하여 중국을 겨냥한 사이버 안보 전략을 강화하고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "싱가포르, AI 반도체 中 밀반출 의혹 메가스피드 28일 기소",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xWkNVbnMtd0V4V0N2NFVwckp2U2h3U3o2SDVWN196aTU0eXJ5cG1SNmR4clZyczZTNnFOTjlyOVpCR2ltbFRIZFhTcEZISURsV3RpcUpR?oc=5",
+     "published": "12/26 12:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "중국 \"미국, 반도체 수출통제법 시행하면 단호히 반격\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5",
+     "published": "12/26 23:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "칩 막고 민간기술 군 투입...미, '중국 조준' 사이버 전략",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TT0JFRlJSTV9jVjBZOHJzMDB1aDlvR1lSRG1jOVgwdHAtU1I3ODdfWGxfVFh5V1dBM0hkNzVUQXMxVmxkenB5ODVteS1XcnpSYVNSVFFTOVNrV2UtT3c?oc=5",
+     "published": "12/26 23:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "일본 사후환급제 전환 후 백화점 면세 매출 감소",
+   "summary": "경향신문은 일본이 외국인 관광객 소비세 면세 방식을 사후 환급제로 바꾼 첫 달, 전국 백화점의 면세 매출이 418억 엔으로 지난해 같은 기간보다 17.8% 감소했다고 보도했다. 면세 매출이 감소한 것은 9개월 만으로, 구매 고객 수 역시 15.3% 줄었으며 전체 백화점 매출도 1.0% 감소했다. 현지에서 소비세 포함 금액으로 결제한 후 출국 시 세관을 거쳐 환급받는 절차가 도입되면서, 환급 수속의 번거로움과 사전 홍보 부족이 매출 감소에 영향을 준 것으로 분석됐다. 또한 제도 변경 직전 달인 10월에 면세품 구매가 집중되었던 반작용도 원인으로 제시됐다. 국가별로는 중국과 홍콩, 대만 관광객의 구매가 일제히 줄어든 반면, 한국인 관광객은 엔화 약세의 영향으로 구매액과 인원이 크게 늘어난 것으로 나타났다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "일본 면세 방식 바뀐 첫 달…백화점 면세 매출 17.8% 감소",
+     "url": "https://www.khan.co.kr/article/202612261758001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/26 17:58"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대학가·청소년의 조희대 대법원장 탄핵 규탄 시위",
+   "summary": "조선일보와 연합뉴스 등은 국회의 조희대 대법원장 탄핵소추 시도에 반발해 전국 83개 대학 총학생회가 단체 행동에 나섰으며, 동국대 학생총회에서는 97% 이상의 높은 찬성률로 탄핵 규탄 결의안을 채택했다고 보도했다. 경향신문은 고려대, 서울대, 연세대 등에 이어 동국대와 경북대 등 최소 25개 대학에서 학생총회가 예고됐으며, 중·고교생 등 청소년들도 삼권분립과 사법부 독립 수호를 주장하며 국회 앞에서 '교복행진' 집회를 벌일 예정이라고 전했다. 이들은 정당 개입 없이 자발적으로 행진을 기획했다고 밝혔다. 한편 한겨레는 대학가 학생총회 진행 과정에서 극단적인 발언과 혐오 표현이 등장함에 따라 건강한 공론장이라는 본래의 취지가 퇴색될 수 있다는 우려의 목소리를 함께 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "영하 10도 한파 속... 동국대 학생총회, ‘대법원장 탄핵 규탄 결의’ 채택",
+     "url": "https://www.chosun.com/national/national_general/2026/12/26/UGR75PO76NBERCW6UAB5IT5SFU/",
+     "published": "12/26 20:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "중·고교생들도 ‘曺 탄핵 규탄’... 오늘 교복 입고 국회 앞으로",
+     "url": "https://www.chosun.com/national/national_general/2026/12/26/5XV4RCAJINDD3GJ2HXGM3UOKDY/",
+     "published": "12/26 10:27"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“멸공” “극우”…대학가 학생총회 혐오·극단 발언에 ‘공론장’ 취지 퇴색 우려",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZckdMUzlSeG5mbjVNQWxPN3V3d1FrTUZKNWJXbzMyNl8zTmVDblNOWERDclh1a3FRUlo4RUl4aVFmRHlDUGtDRlA2ZkY3aC1mOC1qSzdDdEo1Q2UtOGZwcEhQdjFOYlhWbThJanV3aEVHdw?oc=5",
+     "published": "12/26 18:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중·고교생도 ‘조희대 탄핵 규탄’ 교복행진…1600여명 참석 의사",
+     "url": "https://www.khan.co.kr/article/202612261715001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/26 17:15"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+     "url": "https://www.yna.co.kr/view/AKR20261226052300004",
+     "published": "12/27 00:03"
+    },
+    {
+     "outlet": "YTN",
+     "title": "성탄 연휴에도 학생들 집결...동국대 학생총회·중고생 행진",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xNWI5UG95Rld6dG5ObGhybG5YMHRVR3hIOFNGLS1iLWRrYkhYQ2VDNGMxYml5SGdTcE5KZ1VRVjZrXzNKd01iZHBBaDhnTTdIcnkyc0JpSlV0Ql9TLUd4bUNtV1lTNWZRZ2ZWcnRGUQ?oc=5",
+     "published": "12/26 12:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "민주화 상징서 탄핵 규탄...\"민주주의 그런 게 아냐\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YM215TjRqZU1YOVZCbHR4b2VRR3NqUzRyUW1JQno0V1oyUldIMnZ3b2RiWE10N2ZfNUxVanIwNkRud0QtdXNodURXeWNJcV9jdng1NG5CRWxVNnJ1Z1l0M3AtWEh2bU1JSmROWHVYVQ?oc=5",
+     "published": "12/26 23:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 동국대 학생총회, '대법원장 탄핵소추 규탄안' 가결",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ETlZUdV9lY1VKNnFqUWdIb2FBZGRaSTE3WEYxTV96RXJnU1J1WmdoT25kVFFURG41T2xpY0Z3bUlFcXplYk1VaXdGX3JyMi04MUJTcWYzVm81bmVGRGc?oc=5",
+     "published": "12/26 23:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "여야, 필리버스터 철회 및 한은 세종 이전 공방",
+   "summary": "해당 이슈는 상세 기사 본문 없이 헤드라인 제목만 확인된 내용이다. 중앙일보와 한겨레 보도 제목에 따르면, 이 대통령은 국민의힘을 향해 필리버스터 철회를 요청하고 한국은행 세종 이전 반대에 대한 이유를 밝히라며 과거 춘천 이전 공약을 지적하는 공개 질의를 던졌다. 이에 대해 국민의힘은 장동혁 의원과 정점식 의원 등의 발언을 통해 이 대통령의 주장을 강하게 비판하며 대법원장 탄핵 소추에 대한 공식 입장 표명이 먼저라고 반발했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "장동혁 “李, 한은 이전 본인이 결정하고 국힘 탓…찌질한 인간”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LemNZLXZxRlNxR1FIbGlKVkFETUpwS3JIRURNT1NDb1F1ZTNFeEVrZG1NNHdrdlZpcDN2ekp6dkxjRklSVEVtclBodkZnbXN0Q1F3ODZ3?oc=5",
+     "published": "12/26 18:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李, 국힘에 “한은 이전 반대 이유 밝혀라”…野 “탄핵부터 답하라” 반발",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nNmdQNVZkZ1IwWWk0VTN4U0V6a1BwMHVoTnNJamVneVVZaUw0MWRRYkIzSGdRbUh5UmY3bEE4YUYzaHVDMGxUenRnTmE4ZVNnUGZuX1RB?oc=5",
+     "published": "12/26 20:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李 “부부싸움 해도 아이 때리진 말아야”…국힘에 필버 철회 요청",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LZmxXY19DUGRMZk5GcHNZeXdpTTNCak56TUdTaFFmQnprSFVZNkJ3U3g3d2V6T0h0Wk5iS3FnZDktRTloeTc4c0FrdEtaTEEzX3htTFdB?oc=5",
+     "published": "12/26 11:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 ‘필리버스터 철회’ 요청에…정점식 “대법원장 탄핵 입장부터”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVmE2QWdTbzQ3RXJXeDBjeXlIVU1sM2N3TWYzR3lhVzBiMTBFTEc1anpmUHN3bm5wRGY2QmQtdTE2c3NsZ0ZHT1hkQzYzaGZ4amduVEZ3?oc=5",
+     "published": "12/26 14:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWXlMOXVVY1V0WFFRZllCQnZ3RjdqR3RvY1VkUWdmeERNbk5jT1FwWnE2UGRVSGdFWXVoMTdBbnhqSXJGM2RnZUY2Ync5Sk8zdnNRU1Uzd1NUd244YjNkeFBGc2JLNmFDYjlB?oc=5",
+     "published": "12/26 16:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5",
+     "published": "12/26 12:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령, 국민의힘에 “한은 춘천 이전은 되고 세종은 왜 안 되나…납득하면 재검토”",
+     "url": "https://www.khan.co.kr/article/202612261643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/26 16:43"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261226028452001",
+     "published": "12/26 18:54"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "전북 서해안 폭설과 전국적인 한파 피해",
+   "summary": "경향신문과 연합뉴스는 전북 고창 상하 지역에 34.8㎝에 달하는 폭설이 내리는 등 전북 서해안 일대에 대설경보와 대설주의보가 발효되면서 안전사고와 교통 통제 피해가 속출했다고 보도했다. 폭설과 강풍으로 군산공항의 항공기가 결항하고 5개 항로의 여객선 운항이 전면 중단됐으며 어선 3천여 척이 피항했다. 대설경보가 발령된 고창에서는 주거용 비닐하우스 거주민들이 붕괴 위험에 미리 대피했고, 서해안고속도로에서는 차량 3대가 추돌하는 사고가 일어났다. 전북도는 재난안전대책본부 비상 2단계를 발령하고 1천200여 개 도로 구간에 제설제와 인력을 긴급 투입했다. 아울러 전남 진도에서도 눈길에 차량 10여 대가 고립되어 제설 조치가 이뤄지는 등 전국적인 강설과 한파 피해가 지속됐다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "전북 고창에 35㎝ 폭설…주민 대피하고 하늘길·뱃길 끊겨",
+     "url": "https://www.khan.co.kr/article/202612262007001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/26 20:07"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "전북도, 서해안 대설경보 확대에 비상 2단계 격상",
+     "url": "https://www.yna.co.kr/view/AKR20261226051700055",
+     "published": "12/26 22:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "진도서 눈길에 차량 10여대 고립…제설 작업 후 통행 재개",
+     "url": "https://www.yna.co.kr/view/AKR20261226050500054",
+     "published": "12/26 20:59"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "전북 폭설·강풍으로 하늘길·바닷길·도로 곳곳 멈춰",
+     "url": "https://www.yna.co.kr/view/AKR20261226048500055",
+     "published": "12/26 19:58"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "고창 상하 34.8㎝ '눈 폭탄'…전북 서해안 밤새 폭설(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226029251055",
+     "published": "12/26 19:19"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "전북 부안군(위도면 제외)에 대설경보",
+     "url": "https://www.yna.co.kr/view/AKR20261226046800527",
+     "published": "12/26 18:50"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226035901056",
+     "published": "12/26 18:02"
+    },
+    {
+     "outlet": "YTN",
+     "title": "폭설·한파에 꽁꽁 얼어붙은 마을...‘눈과의 사투'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VY3o3c2NvdUc0cHFWZjk3VGhEam50OUtsdXF4Z2RWUC1Vb0stOEtBVmxmYlYzalcxTUNZekgzX2syTE1sMy1HdUdva0U3b2phMlE0aWJHRTJoSUNHZVE?oc=5",
+     "published": "12/26 21:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "2026 KBS 연예대상 개최 및 주요 수상",
+   "summary": "조선일보는 26일 서울 여의도 KBS 홀에서 '2026 KBS 연예대상'이 개최되었다고 전했다. 인기상을 수상한 김재중은 암 투병 중인 어머니의 치료 과정에서 추가적인 암이 발견되었다는 안타까운 소식을 전달하며 어머니의 쾌유를 기원했다. 베스트 커플상을 받은 전현무는 이영표와 함께 수상 소감을 전하는 자리에서 대상 후보 제외에 대해 \"대상 주기 싫어서 그러냐\"라며 유쾌한 불만을 나타내 웃음을 유발했다. 한편 올해의 DJ상은 폴킴과 가비가 공동 수상했다. 임신 18주 차 소식을 알린 가비는 시상식 무대로 이동하던 중 힐이 걸려 삐끗하는 위험한 장면을 연출하기도 했으나 수상의 기쁨을 누렸으며, 내년 출산 이후 결혼식을 올릴 예정이라고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'인기상' 김재중, 母 암 투병 근황 \"치료 중 새로운 암 발견..오래 사시길\"[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MNRWKMZZGQ3WIZTCMMYWMN3FG4/",
+     "published": "12/26 23:55"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "チョン・ヒョンム「大賞をくれたくないのか」ベストカップル賞に不満",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/26/XP5UPLYSBBHLPB2P6SSJDU55KY/",
+     "published": "12/26 23:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "전현무, 수상 결과에 불만족 “대상 주기 싫어서 그러냐” 대놓고 발끈[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/G5TGENTCMEYDQN3FHFRGCZJXMI/",
+     "published": "12/26 23:41"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘혼전 임신’ 가비, 힐 신고 삐끗 ‘아찔’→DJ상 수상 경사에 ♥로브 언급 無[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GFRDGYRRGJRDEMRTMRSWGMRRHE/",
+     "published": "12/26 23:01"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「婚前妊娠」ガビ、ヒールでヒヤリ…DJ賞受賞もロブに触れず",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/26/HLTF666JWFCBDLDEFU7LSYEMHY/",
+     "published": "12/26 23:01"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "장항준, '왕사남' 대박보다 유재석 소고기 선물 자랑 “연예계 성공 증표”[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GE2TIMJRMIZTCNZXGAZTSYZWGY/",
+     "published": "12/26 22:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "チャン・ハンジュン「ユ・ジェソクの牛肉ギフト、芸能界成功の証し」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/26/M2NVMSFKANB3VBAF3TBZWRK6UY/",
+     "published": "12/26 22:49"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "러시아, 성탄 휴전 종료 직후 우크라이나 공습",
+   "summary": "한겨레와 연합뉴스는 러시아와 우크라이나 간 48시간 성탄절 휴전이 종료된 지 1시간 만에 러시아군이 우크라이나 수도 키이우와 주요 도시를 향해 미사일 공습을 감행했다고 보도했다. 젤렌스키 우크라이나 대통령은 \"휴전 종료 후 1시간도 채 지나지 않아 새 공격이 시작됐다\"라며 러시아가 북한산 탄도미사일과 드론을 동원해 에너지 기반 시설을 타격해 수천 세대의 난방과 수돗물 공급이 끊겼다고 전했다. 휴전 기간 자포리자 등 일부 지역에서는 침공 이후 처음으로 성탄 트리에 불을 밝히기도 했으나, 휴전이 끝나자마자 대규모 공격이 재개되어 민간인 사상자가 발생하는 등 피해가 커지고 있다. 양측은 상대방이 휴전 합의를 무더기로 위반했다고 서로 비난했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "러, 성탄절 휴전 종료 1시간 만에 키이우 공습…11명 부상",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjBBTUZySHVWTTRkeE5aTk92THNnTFVMNDJLdDJfUmowWUZ1dTZ0amJXaW1nODJEcUtaYjFyVGhaTjdUTTM2TWRXcDNSTWJ1TnlFeXU2MnZNYW84SEdVVzNDd1RBeHZGMW1XRTNjd01CUGpJR3VBM2hCQVk2a2Q5S05B?oc=5",
+     "published": "12/26 19:10",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일도 사용\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226009651009",
+     "published": "12/26 22:24"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "태어나서 처음 성탄 트리 본 우크라 6살 소년…\"큰 별 같아요\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226047300109",
+     "published": "12/26 19:47"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Post-Holiday Gift Return Fees Rise",
+   "summary": "Only the article title has been verified for this issue. CNN published a report headlined \"Returning a gift? That could cost you,\" suggesting that returning holiday gifts may carry monetary costs for consumers, but no additional facts were provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Returning a gift? That could cost you",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZktqclVTNmExaWplSlhJMkk3MUZSMGJ0RV93UTl2WlljV1ZpNzFFTER0MzkxWGh3LXdXdkU1WkdtZWRsNVcxTGJPMC1wa3dvdTV2cEhIUU9sMGxaN05MMnhDQ3dzcHdZWW1QTQ?oc=5",
+     "published": "Dec 26, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Returning a gift? That could cost you",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1JwQVVlNVJiSnIwTkJiNHFJaUg2WE9PLUNLY09lT25RVkhJMEFWQ3M5eldzU2pjQ3AybmZGNlFPNEFTeV9fb2tfWF94aW5tVFFRQmZNalVKOWdSc0tfZnBmdDhlQWgxa0cwWTNXX3FITFItQkYzaE9YNXgwTjE5TFdLUVlfUQ?oc=5",
+     "published": "Dec 26, 5:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "연휴 이후 선물 반품 수수료 증가",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 소비자가 연휴 선물을 반품하는 과정에서 비용이 발생할 수 있음을 시사하는 \"선물을 반품하시나요? 비용이 들 수 있습니다\"라는 제목의 기사를 보도했으나, 발췌문에는 그 외 구체적인 사실이 제공되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "AI Impact on Tech and Arts Education",
+   "summary": "Only the article headline is available for this issue. CNN released a piece titled \"If you fear AI will kill arts degrees, you’ll hate what’s happening in China,\" alluding to developments in China concerning artificial intelligence and arts degrees, though the excerpt contains no further information.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
+     "published": "Dec 26, 12:05 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "AI가 기술 및 예술 교육에 미치는 영향",
+   "summary_ko": "해당 이슈는 기사 제목만 확인된 상태입니다. CNN은 인공지능과 예술 학위와 관련해 중국에서 일어나는 상황을 암시하는 \"AI가 예술 학위를 없앨까 두렵다면, 중국에서 벌어지는 일은 더 싫어할 것\"이라는 제목의 기사를 게재했으나, 발췌문에는 추가 정보가 포함되어 있지 않습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Retailers Launch After-Christmas Promotions",
+   "summary": "Only the headline of the article has been verified. CNN reported on Walmart's post-holiday promotions with an article titled \"Walmart has after-Christmas deals to help you kick off new habits and cut costs,\" though no further details or data were included in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Walmart has after-Christmas deals to help you kick off new habits and cut costs",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcy12UFdHQVo2WGpYWGpjQVV4UkxPeU43YWx5SWhyZG12NVhmNElIdHBSanF5T0M0VGpWYy1oQy03VDhXZGZhZ0VadlgwRXFfck1KN2dvd1JCQ0Z5YWRfN0drYmJPR1RadVFndm9VX09mTkNJOVZ2c2dGOXBseGNaX1ZjTWk3M3Zt?oc=5",
+     "published": "Dec 26, 8:56 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "유통업계의 크리스마스 이후 할인 행사 시작",
+   "summary_ko": "해당 기사는 제목만 확인된 상태입니다. CNN은 \"월마트는 새로운 습관을 시작하고 비용을 절감하는 데 도움을 줄 크리스마스 이후 특가 상품을 제공한다\"라는 제목으로 월마트의 연휴 후 할인 소식을 전했으나, 발췌문에는 상세한 내용이나 구체적인 수치가 포함되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "US Warship Spotted Deployed Off Coast of Cuba",
+   "summary": "CNN reported that a U.S. warship was seen off the Cuban coast amid mounting fears of a military strike. ABC News detailed that the USS Hershel \"Woody\" Williams, an expeditionary sea base, was recorded from a cruise ship near eastern Cuba on December 24, 2026. ABC News noted this occurred as the Trump administration and Pentagon discussed potential action against Cuba. SOUTHCOM explained it is carrying out \"a series of maritime and amphibious\" drills, while the Pentagon called such training routine.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "US warship spotted off the coast of Cuba",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
+     "published": "Dec 25, 11:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US warship spotted off the coast of Cuba",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oazh4Wml6ODJaX1c4V2JVSDVsT1NNYnBIaXVnRktQS3lVS08yNHYyRV9zbzFNNlEyYVR3ZXU1SlpBbGgtalh3REx1bFhLVjNlS1JNRUJ0Z1dFandLb2NoUU1xZ2h0cW1CbXVKSmtNQjRyS1UwNVEtbi1nZWk?oc=5",
+     "published": "Dec 25, 11:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US warship off Cuba as fears of military strike mount",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjIxNmY3MXB4TGRpYUZjWjl5ZlhuR0VaZGloRGtWQUJ3U0xORHhWWHVpMFZVcTkwbGZQVVBlMHNvQ0VQTWg3djYxNjhveWFJNEJnODZUV3ZJcHRHeTNCSHlfckVlS3B2Wm1WVVIwdVBYbE5ZNWRhcE10S1YtTThDdlRic3ZVTzh6UmtMbjczc0pUZlBGQzZaSUVYZlRoU1p2VlRLc1M5dDB6eExzbGs0MTdEVWV4QUU?oc=5",
+     "published": "Dec 26, 3:51 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "US warship spotted headed for Cuba",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "published": "Dec 25, 11:23 PM ET"
+    }
+   ],
+   "title_ko": "쿠바 연안에서 포착된 미 군함 배치",
+   "summary_ko": "CNN은 군사적 타격에 대한 우려가 커지는 가운데 쿠바 연안에서 미국 군함이 목격되었다고 보도했습니다. ABC 뉴스는 2026년 12월 24일 쿠바 동쪽 끝 인근에서 유람선을 통해 미 해군 원정 해상 기지선인 USS 허셜 '우디' 윌리엄스함이 촬영되었다고 전했습니다. ABC 뉴스는 트럼프 행정부와 국방부가 대쿠바 군사 조치를 논의하는 가운데 이뤄진 움직임이라고 전하며, 남부사령부가 관타나모만 인근에서 일련의 해상 및 상륙 훈련을 실시 중이고 국방부는 이를 통상적 준비 태세 훈련이라고 밝혔다고 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Five Questions Ahead of 2028 US Presidential Race",
+   "summary": "Only the article title has been confirmed for this issue. CNN published a story titled \"Five questions about the 2028 race that will be answered in the new year,\" addressing the upcoming 2028 presidential campaign, but the provided excerpt contains no detailed reporting or additional facts.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Five questions about the 2028 race that will be answered in the new year",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmVrcHQ5OGxlYjBaNWJTaENnaFNzdUdRUk5zSW1rZWZqOTYyb0NuNDhIb3JFY0NUNWJLQWVnclpWVTREWGstVUtmRG9mT1hncU5vejlpejN5blg3YnR4TDZfa2t5bHFOM3BFU1B6QUxKWjAxbE0zaGhRTGdOb05CSVJmMGU?oc=5",
+     "published": "Dec 26, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "2028년 미국 대선을 앞둔 5가지 질문",
+   "summary_ko": "해당 이슈는 기사 제목만 확인되었습니다. CNN은 다가오는 2028년 대선과 관련하여 \"새해에 답이 나올 2028년 대선에 관한 5가지 질문\"이라는 제목의 기사를 게재했으나, 제공된 발췌문에는 구체적인 보도 내용이나 추가 사실이 들어있지 않습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Tennessee High-Speed Semi-Truck Chase Suspect Arrested",
+   "summary": "NBC News reported that a suspect was arrested after allegedly stealing a tractor-trailer and leading law enforcement on a high-speed pursuit through Tennessee. The chase spanned six counties and saw speeds top 90 miles per hour. Video recorded by bystanders captured the black tractor unit driving through traffic pursued by multiple police vehicles. NBC News stated that the driver is now in custody and facing multiple charges following the incident.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+     "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+     "published": "Dec 25, 7:28 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Suspect arrested in high-speed semi-truck chase",
+     "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
+     "published": "Dec 25, 7:17 PM ET"
+    }
+   ],
+   "title_ko": "테네시주 고속 세미트럭 추격전 용의자 체포",
+   "summary_ko": "NBC 뉴스는 트랙터 트레일러를 훔쳐 테네시주 여러 카운티에 걸쳐 경찰과 고속 추격전을 벌인 혐의로 한 남성이 체포되었다고 보도했습니다. 이번 추격전은 6개 카운티에 걸쳐 시속 90마일이 넘는 속도로 진행되었습니다. 목격자들이 촬영한 영상에는 트레일러가 연결되지 않은 검은색 트랙터가 여러 경찰 차량의 추격을 받으며 차량 사이를 질주하는 장면이 담겼으며, 현재 용의자는 구금되어 여러 혐의를 받고 있습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "HBO New Harry Potter Series Premieres",
+   "summary": "NBC News reported that HBO debuted the first two episodes of its new \"Harry Potter\" series adaptation on Christmas Day. The report highlighted fan reactions and identified the new cast members, including Dominic McLaughlin as Harry Potter, John Lithgow as Dumbledore, Janet McTeer as McGonagall, Paapa Essiedu as Snape, and Nick Frost as Hagrid, bringing J.K. Rowling's fantasy story back to television screens.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+     "published": "Dec 25, 8:09 PM ET"
+    }
+   ],
+   "title_ko": "HBO의 새로운 해리포터 시리즈 첫 공개",
+   "summary_ko": "NBC 뉴스는 HBO가 크리스마스 당일에 새로운 \"해리 포터\" 각색 시리즈의 첫 두 편을 공개했다고 보도했습니다. 이 보도는 팬들의 반응을 전하는 한편, 해리 포터 역의 도미닉 맥러플린, 덤블도어 역의 존 리스고, 맥고나걸 역의 자넷 맥티어, 스네이프 역의 파파 에시에두, 해그리드 역의 닉 프로스트 등 J.K. 롤링의 판타지 시리즈에 합류한 새 출연진을 소개했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russian Strikes Hit Ukraine as Ceasefire Expires",
+   "summary": "NBC News reported that Russian drones and missiles struck Ukraine after a 48-hour Christmas ceasefire expired late Friday, shattering hopes for an extended truce. ABC News added that the overnight attack involved ballistic missiles and 73 drones, killing at least two individuals and injuring 20 others. CNN reported that Russia unleashed widespread attacks, specifically noting that the missile and drone strikes left large swathes of Kyiv without water and electricity.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "published": "Dec 26, 6:17 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
+     "published": "Dec 25, 10:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Russia unleashes attacks on Ukraine as Christmas truce ends",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnFvSDVSZklyWUNJR3drbFowTWljWlZmX0dLYkpCVGhLd1NsQ2hlZXJMQ3dwZXpmaHE5eXU1YzkxU285YnRGMDRFMGFzdnhqQkJ5a0pRRGdiM1RvWlNVbkswMnE4SENoWXY4V3FjQ0FGNDRsbk56U3cwWFVSUlNhNVhJTnlQRW02Rk1nTjRkendrUDh2U2RPSTJWQ2FwRGMwUmczaVQ3a1pvOHc?oc=5",
+     "published": "Dec 26, 9:24 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakl4emlaME5Odkd2SWl3cWZ5VFlqRWNkVlRaNjlCRFJXbVlpQVZRVFprQVdTdHVRajh0SG9WbkNrSG9HZW9QWkkySWdTVGNvbkdRZXNiVUM4OC1IYWh5czJUd2xZSVRfZngyeWNmSVctYWtpNmNZNjJBT1BCSnl4dzg5VlZnOWJha1hLQlpBTjNQdw?oc=5",
+     "published": "Dec 25, 10:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
+     "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+     "published": "Dec 26, 8:47 AM ET"
+    }
+   ],
+   "title_ko": "휴전 만료와 함께 우크라이나를 강타한 러시아의 공습",
+   "summary_ko": "NBC 뉴스는 금요일 늦게 48시간의 크리스마스 휴전이 종료된 후 러시아의 드론과 미사일이 우크라이나를 타격해 휴전 연장의 기대를 꺾었다고 보도했습니다. ABC 뉴스는 밤새 러시아가 탄도미사일과 73대의 드론을 발사해 최소 2명이 숨지고 20명이 부상당했다고 덧붙였습니다. CNN은 러시아가 대대적인 공격을 감행했으며 미사일과 드론 공습으로 인해 수도 키이우의 광범위한 지역에서 단수와 정전이 발생했다고 전했습니다."
+  }
+ ]
+}
