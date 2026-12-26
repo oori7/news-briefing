@@ -1,0 +1,429 @@
+{
+ "id": "2026-12-27-am",
+ "date": "2026-12-27",
+ "slot": "am",
+ "collected_at": "2026-12-27 08:31 KST",
+ "window": "12/27 00:18 ~ 12/27 08:31 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 중앙일보 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미·중 무역갈등과 희토류 공급망 위기",
+   "summary": "경향신문은 미국과 중국의 무역갈등이 다시 격화되면서 글로벌 희토류 공급망에 경고등이 켜졌다고 보도했다. 중국이 희토류 수출 규제를 강화하고 미국이 중국산 희토류 함유 제품의 방산 조달 제한을 전 공급망으로 확대함에 따라, 국내 자원업계는 탈중국 공급망 구축에 나서고 있다. 예컨대 LS전선은 호주산 원료를 베트남에서 가공해 한·미 양국에서 영구자석을 생산하는 체계를 마련하고 미국 버지니아주에 공장 부지를 매입했다. YTN은 희토류 광산에서 유출되는 중금속으로 메콩강 유역의 환경 오염 피해가 심각하다고 전했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "미·중 무역갈등에 전 세계 희토류 경고등…‘탈중국 공급망’ 박차 가하는 자원업계",
+     "url": "https://www.khan.co.kr/article/202612270700011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 07:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "희토류 광산에서 쏟아지는 중금속...죽어가는 메콩강 유역",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QbHZEZTBxVG5MRXFSaDhuNC1LcWd0cWJPUmxtRVEzY0RJczVuZEExempBdGVuMTlvbzE2S1llc3BDR1dCOEZ3OGc2bTRrRTRXSjBUN3NZX0hZTjRubXc?oc=5",
+     "published": "12/27 02:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "내년 경제 성장 전망 및 엇갈리는 시각",
+   "summary": "YTN은 내년 경제 성장률 전망치가 4.2%에서 2.9%까지 기관별로 큰 편차를 보이고 있다고 보도했다. 본 이슈는 세부 내용이 없는 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "YTN",
+     "title": "4.2%에서 2.9%까지...편차 큰 내년 성장 전망",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZjV4LXFwak5DNnRjTnBzc2Z4S29scFJJemFwWGU2MW9ZbVZSZVNWNUMtVUxGQUdOZEplZlJkTkRINWdxdXcyYURxM2kzT0FvZFNKSUlDVHpvY0NoWkNuZEZIbHFVc1dpeldJbnI0WQ?oc=5",
+     "published": "12/27 05:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "4.2%에서 2.9%까지...편차 큰 내년 성장 전망",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMTFZmUjhGV3Nkd2Z5UE1wTmtzT3VjN0FJT1FuQk5XYktuOFJRdS1TWEZmODBnekwtUHhpQjgtNWp0WTZwb0VCZEppWE1oVGlLdHhHWHVuTUprSUEzN0E?oc=5",
+     "published": "12/27 05:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "출범 3년 반 지난 온라인 예·적금 중개 서비스 부진",
+   "summary": "조선일보는 금융위원회가 금융회사 간 금리 경쟁을 유도하기 위해 도입한 온라인 예·적금 중개 서비스가 출범 3년 반이 지나도록 정착하지 못하고 있다고 전했다. 혁신금융서비스 사업자로 지정된 25개사 중 실제로 서비스를 출시한 곳은 4곳에 불과한 실정이다. 조선일보는 금융사들이 수익성 부족과 고객 이탈 우려로 참여를 꺼리고 있으며, 이에 금융당국이 해당 서비스를 정식 제도화하고 대상 상품을 파킹통장까지 확대하는 개정안을 추진 중이라고 설명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "開始3年半の預金・積立預金仲介、25社中4社のみ",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/27/HWSES2BJSNFKLKBTLAP7SMOIJE/",
+     "published": "12/27 07:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "출범 3년 넘은 ‘예·적금 중개 서비스‘, 25개사 중 4곳만 출시",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/HA3TEYLBHA3TOZJVGBRTOMZWMI/",
+     "published": "12/27 07:00"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "한국은행 지방 이전 추진 논란 및 반발",
+   "summary": "연합뉴스는 한국은행이 정부의 본점 지방 이전 추진에 맞서 부총재를 단장으로 하는 총괄대응 TF를 구성하고 실무·입법 대응에 집중하고 있다고 보도했다. 국회에서는 본점 소재지를 세종시로 바꾸는 법안과 이전 대상에서 제외하는 법안이 각각 발의돼 대치 중이다. 한겨레는 이 대통령이 지방 이전에 대한 반발 속에서도 \"비난하고 반발해도 해야 할 일 꼭 해내야\" 한다며 추진 의지를 밝혔다고 전했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5",
+     "published": "12/27 06:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
+     "url": "https://www.yna.co.kr/view/AKR20261226044300002",
+     "published": "12/27 07:13"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대법원장 탄핵소추 규탄 대학가 학생총회 잇따라",
+   "summary": "YTN은 동국대 학생총회에서 대법원장 탄핵소추 규탄안이 97.5%의 찬성률로 가결되었다고 보도했다. 또한 대학가에 이어 중고등학생들까지 교복을 입고 거리 행진 및 집회를 예고하는 등 청소년층으로도 탄핵소추 규탄 움직임이 확대되고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "YTN",
+     "title": "혹한 속 동국대 학생총회 \"탄핵소추 규탄\"...97.5% 찬성",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpSzktakVJR2dmY2tRbnczTE85Y25ZOVBTRVRTa21YV0JVSEZWTzNLWGJJTDgwMmg5Z0tfQlJ5Q3BtR0VGYmFHWHpIeWZKTzlXU1ZPVTNHYkg3V0NTY2hzODBmbFJ0V2RnNG9lczdONA?oc=5",
+     "published": "12/27 03:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "중고생도 오늘 교복 행진...\"대법원장 탄핵소추 규탄\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jUkppZnFLekgwUVZoM3ZOQ3dlcXJGaFZhVk1yM05ubmlnS1lwMWtENEZQMElJbEJDVTdDVFdkZjFGSUlRVmtGZEpVUmMwS0VfZGtIN2lMZjRVZ1RVN0E?oc=5",
+     "published": "12/27 06:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "동국대 학생총회, '대법원장 탄핵소추 규탄안' 가결",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WT1hFSURRNGJ6VDVPYXRaMHQ3X3NxRVZGXzB6Wi1OcGpuLWo1QWhndXNLUmFaaXIzckJwbjkyOFRtS3RiZVRETXdLLUJmMXM3NWlvQUZFYWxpSktoMUppUlBsU3hrRVVXUkVJWmp6bw?oc=5",
+     "published": "12/27 01:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한파 속 동국대도 \"탄핵 규탄\"...청소년 집회도 예고",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyMzM5TkFTbU14VTYxOGNsdnBUcjNXdHd0bXVtdktYb3FZOF9KMWZlWFdnb3AxYldtdWtMT2gyUF9wUERsMEowV2lROHRnS01WSkg4MFhrQWdCemt1bU52a3dneHFIUXppSFM2ZllzYw?oc=5",
+     "published": "12/27 02:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "동국대 학생총회, '대법원장 탄핵소추 규탄안' 가결",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mOHREb0ZaSW90SF9vTm15UjlJbHR3LVR5SDdFdm1UWkVZaFBLaEVwWUxSTXZUUktnMjVhZVk0LUtwbkhFVUhqalg4bkRTdEZZREdSMkRydlNyVmgwV1ZObXlwQVlVdl9VNWVzNEN1MS01MVVaV1E?oc=5",
+     "published": "12/27 01:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "디지스트 학생총회, 대법원장 탄핵소추 규탄 결의",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Mml1aXhXMTlxOXlRb04wNzhORmlHRmNXSmMyUFlMSldRVHQwZExIYml4WUk4OVZOVmFGWjV2VDd4X2ZxUHRBQldBMGlVTnI1TUw4WG90NkVBLUxDTWc?oc=5",
+     "published": "12/27 04:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "전국적인 폭설과 영하권 한파 피해 잇따라",
+   "summary": "연합뉴스는 성탄절 연휴 동안 전남 광주에 최대 31㎝, 경북 울릉에 40㎝의 폭설이 내렸고 제주 산지에도 대설경보가 발효되어 주요 도로 운행이 통제되었다고 전했다. 경향신문은 전남 광주 지역에서만 80건의 대설 관련 사고 신고가 접수되어 빙판길 교통사고 등 피해가 잇따랐다고 보도했다. 한겨레는 영하 16도의 한파 속에서 수도권에 최대 7㎝의 눈이 내릴 것으로 예보됐다고 전했으며, YTN은 폭설과 한파로 얼어붙은 마을의 제설 사투 현황을 보도했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "영하 16도 한파에 곳곳 눈·비… 오후부터 수도권 최대 7㎝ 눈",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5",
+     "published": "12/27 08:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "눈길 교통사고 등 신고 80건…성탄연휴 전남광주 30㎝ 눈",
+     "url": "https://www.khan.co.kr/article/202612270829001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 08:29"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "성탄절 연휴 전남광주 최대 31㎝ 폭설…눈길 사고 잇따라",
+     "url": "https://www.yna.co.kr/view/AKR20261227007700054",
+     "published": "12/27 07:46"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "제주, 시간당 1㎝ 안팎 많은 눈…강풍특보도 발효",
+     "url": "https://www.yna.co.kr/view/AKR20261227006600056",
+     "published": "12/27 07:11"
+    },
+    {
+     "outlet": "YTN",
+     "title": "폭설·한파에 꽁꽁 얼어붙은 마을...‘눈과의 사투'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KRUNwNk5tTGZ3UTBtZ3czaTR1MGNvdWxLekJ2UFlQMndLZEkwVmkyajk3N2V0SUUwTjBxN0R2U2xzdTFENkVfbFAtRkZHd2RHYW1RTzA3bG5qQ2ZzZ3V5YzdJMGV4T3kxZFFyeUtvMA?oc=5",
+     "published": "12/27 06:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이틀째 최강 한파...오후부터 눈비, 밤사이 강한 눈",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55U0tsd0tzWHhTOURlNXViMGt1QUhuc2szNUlrbmp0cUxUdnY3c1VvZUVReDgxWHdlM2FFRlUtMDZXZzFEVVJNVVh6V1JYWlhIWkQ5X0ZhOW1lVnN3SHc?oc=5",
+     "published": "12/27 07:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "2026 KBS 연예대상 수상자 소감 및 화제",
+   "summary": "조선일보는 2026 KBS 연예대상에서 전현무가 베스트 커플상을 받은 후 대상 배제에 대한 아쉬움을 표했고, 진행자 신동엽이 이에 농담으로 응수하며 화제를 모았다고 보도했다. 또한 베스트 엔터테이너상을 받은 김종국이 생방송에서 아내에게 공개적으로 사랑을 고백했으며, 이연복과 이요원, 최고령 산모로서 출산 소회를 전한 한다감 등이 각 부문 수상자로 선정되었다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "시청률 잘 나왔는데 왜? 전현무, 결국 분노 “대상주기 싫으면 얘기하지”[KBS연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HA3DMZBRHA3TCZDEHBRDAMZTGQ/",
+     "published": "12/27 07:54"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "キム・ジョングク、生放送で妻に愛の告白「この言葉を口にするとは」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/27/6YWKLTR5INASPFSU4DZU7EUFHM/",
+     "published": "12/27 06:39"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "김종국, ♥아내 꽁꽁 숨기더니..생방송서 사랑 고백 “살다 살다 이 멘트 할 줄이야”[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GI3GKYRVGVQTMNBUGNQWKZTEGQ/",
+     "published": "12/27 06:39"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "전현무, 시상식서 ‘엿’만 여러 번..신동엽 결국 “노이즈 마케팅 하냐”[2026 KBS 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GI2GMMDCG4ZDMMDCMU3TQMBZGY/",
+     "published": "12/27 06:29"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "チョン・ヒョンム、授賞式で「飴」ばかり何度も…シン・ドンヨプ「ノイズマーケティングか」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/27/F74ORXE4MZHSLG6EGBHISXOAMQ/",
+     "published": "12/27 06:29"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VZnNLa0NXS0xlWHFWbU01cHFsdzMzbHdfT0dzZ3lBNFUxLVZ0UFNvdU50WEVfdnB5SUhYSkVoYmFNNEFQY0lCREwwOHlJOW54dnNvYWR5dGVkdw?oc=5",
+     "published": "12/27 01:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "쿠바 주변 미군 병력 집결 및 긴장 고조",
+   "summary": "조선일보는 미군이 플로리다와 카리브해 일대에 병력을 집결시키며 쿠바 주변의 군사적 긴장이 높아지고 있다고 보도했다. 주유엔 미국 대사는 쿠바 정권이 외교적으로 고립돼 존립 기반이 붕괴하고 있다고 주장했으나, 미 정치권은 의회 승인 없는 군사 개입에 반대하고 있다. 한겨레는 미 공중급유기 19대가 플로리다로 이동하는 등 공격 움직임이 포착되자 공화당 내부에서도 제동을 걸고 있다고 전했다. 연합뉴스 역시 카리브해 병력 증강으로 긴감이 고조되고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "미군, 카리브해 병력 증강… 심상치 않은 쿠바 앞바다 분위기",
+     "url": "https://www.chosun.com/international/us/2026/12/27/UOFBVTECVZDCZAHTESVPLTJWMU/",
+     "published": "12/27 08:08"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ウォルツ国連米国大使「キューバ政権、外交的に孤立…存立基盤崩壊中」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/27/DJFI2VAVMZF2HDYYQBTPXQCVEI/",
+     "published": "12/27 07:21"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "주유엔 美대사 “쿠바 정권 외교적으로 고립… 존립 기반 붕괴 중”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/27/GQ4TKNZYMZTDMOBRG4ZTMNZVGM/",
+     "published": "12/27 07:21"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미 공중급유기 19대 플로리다로 이동…쿠바 공격 움직임에 공화당도 제동",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XSElfbzZGX2hKRjFoMF9qZ3dzY2ZrekRjRE1DVDJkZnJBT3d1Tkp0dEhQaUxWUlVfTmk0WHBCWS16QTJRQVlDNkVFajJyQ05OTm9XQl9xd2hLbWU0b19JWERMUmlxU1JocHhlXy1XWQ?oc=5",
+     "published": "12/27 07:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "미군, 카리브해 병력 증강…주유엔 美대사 \"쿠바 정권 고립\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261227002151071",
+     "published": "12/27 07:45"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "2027 Travel Trends and Rising Airfare Costs",
+   "summary": "ABC News reported on upcoming travel trends for 2027, featuring an interview with travel expert Katy Nastro on Good Morning America. The coverage focused on the primary difficulties facing holiday travelers as they prepare for the new year. Nastro highlighted key issues such as rising airfare costs and general holiday travel headaches that passengers are likely to encounter. Because the provided excerpt contains limited information, only the confirmed broadcast headline and brief discussion topics were documented.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Biggest travel trends for 2027",
+     "url": "https://abcnews.com/video/139184755/",
+     "published": "Dec 26, 12:22 PM ET"
+    }
+   ],
+   "title_ko": "2027년 여행 트렌드 및 항공권 가격 상승",
+   "summary_ko": "ABC News는 Good Morning America에서 여행 전문가 케이티 나스트로와의 인터뷰를 통해 2027년 다가오는 여행 트렌드를 보도했습니다. 이번 보도는 새해를 준비하는 연휴 여행객들이 겪는 주요 어려움에 초점을 맞추었습니다. 나스트로는 승객들이 직면할 가능성이 높은 항공권 가격 상승과 전반적인 연휴 여행의 어려움 등의 핵심 이슈를 강조했습니다. 제공된 발췌문의 정보가 제한적이므로 확인된 방송 제목과 간략한 토론 주제만 기록되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Most Popular Reader Holiday Gift Guides",
+   "summary": "CNN highlighted its readers' favorite holiday items from the past year. The media outlet noted that it had published more than 100 separate gift guides throughout the year, compiling data on which specific products proved most popular among its audience. Owing to the minimal information contained in the provided excerpt, only the general scope of CNN's gift guide publication efforts and reader preference trends were confirmed based on the headline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "We published over 100 gift guides this year. These gifts were the most popular among our readers",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLNVUtUWlPNWxYVnpwczlnY2RLMXZENEJtSU5LZDgzbEU2SUFxdHlXU2s0TWxUMkttTHR1b3U3M2pDYXhlN2dnem5jX3FhNGdOcWZWMnVfazJzNzdDNWVZUXU5eUluQlJpd3RsSzJ5Ny0zX1FfVlpuQg?oc=5",
+     "published": "Dec 26, 12:00 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "가장 인기 있는 독자용 연휴 선물 가이드",
+   "summary_ko": "CNN은 지난 한 해 동안 독자들에게 가장 인기가 있었던 연휴 선물 아이템을 조명했습니다. 해당 언론사는 연중 100개 이상의 개별 선물 가이드를 발행하였으며, 청중 사이에서 어떤 특정 제품이 가장 큰 인기를 끌었는지에 대한 데이터를 수집했다고 전했습니다. 제공된 발췌문에 담긴 정보가 최소한에 불과하여, 제목을 바탕으로 CNN의 선물 가이드 발행 규모와 독자 선호도 트렌드의 일반적인 범위만 확인되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Top Popular Consumer Products Under $50",
+   "summary": "CNN reported on the most sought-after consumer products priced under $50 that resonated with readers throughout the year. The media outlet highlighted popular items across multiple categories, specifically featuring beauty products as well as various home appliances that audience members frequently favored. Due to the limited detail present in the provided excerpt, only the confirmed article topic and basic product categories were documented based on the headline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "These are the under-$50 products our readers couldn’t get enough of this year, from beauty products to home appliances",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2ltQlYyS20zZjNBa0ZkVTNQWWFqaHItcUo4SE8wTTN1czNwTkdaWUtqdmZxb0tlSWh5UE03M3lQN1BaZ09Ncl9NZk9qY3V2SlVkNVVtMlNLMDFDeGRHZ09LMWFndVhFdzRLWlpDRTUxRFQ4MWpYN2tiaklXd3hTRjNWYnVmanFVcjdJbA?oc=5",
+     "published": "Dec 26, 11:05 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "50달러 미만의 가장 인기 있는 소비재 제품",
+   "summary_ko": "CNN은 한 해 동안 독자들 사이에서 큰 호응을 얻은 50달러 미만의 가장 인기 있는 소비재 제품들을 보도했습니다. 해당 언론사는 여러 카테고리에 걸쳐 인기 있는 품목들을 조명했으며, 특히 독자들이 자주 선호했던 뷰티 제품과 다양한 가전제품을 다루었습니다. 제공된 발췌문에 포함된 세부 정보가 제한적이므로, 헤드라인을 바탕으로 확인된 기사 주제와 기본 제품 카테고리만 기록되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "US Military Muscle Flexing Near Cuba",
+   "summary": "NBC News and CNN both reported on heightened American military activity near Cuba. NBC News detailed that footage recorded by a cruise ship passenger showed the warship USS Hershel “Woody” Williams off the Cuban coast while the U.S. military executed maritime and amphibious exercises. Tensions between the nations intensified after Washington halted fuel deliveries to Cuba in January, worsening an economic crisis. Meanwhile, CNN confirmed that the U.S. showcased military strength amid discussions of a possible attack on Cuba.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+     "published": "Dec 26, 11:37 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US flexes military muscle amid talk of potential Cuba attack",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
+     "published": "Dec 26, 3:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "쿠바 인근에서의 미군 무력 시위",
+   "summary_ko": "NBC News와 CNN은 모두 쿠바 인근에서의 미군 군사 활동 증강에 대해 보도했습니다. NBC News는 미군이 해상 및 수륙양용 훈련을 실시하는 동안 크루즈 승객이 촬영한 영상에 쿠바 해안 근처의 USS 허셜 \"우디\" 윌리엄스 군함이 포착되었다고 상세히 전했습니다. 지난 1월 워싱턴이 쿠바에 대한 연료 공급을 중단하여 경제 위기가 심화된 이후 양국 간의 긴장이 고조되었습니다. 한편, CNN은 쿠바 공격 가능성이 논의되는 가운데 미국이 군사력을 과시했다고 확인했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "US Embassy Threat in Iraq and Trump Policy Decisions",
+   "summary": "ABC News covered multiple escalating Middle Eastern conflicts and U.S. policy decisions. An Iran-backed Iraqi militia urged residents to evacuate areas near the U.S. Embassy in Baghdad, while President Donald Trump stated he is \"thinking\" about resuming operations without immediate urgency. The report noted stalled peace negotiations between Washington and Tehran following February U.S.-Israeli strikes that killed top Iranian leaders. Furthermore, Israeli forces targeted a Hezbollah military figure near Beirut.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: Iran-backed group in Iraq appears to threaten US embassy",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "published": "Dec 26, 4:57 PM ET"
+    }
+   ],
+   "title_ko": "이라크 주재 미국 대사관 위협 및 트럼프 정책 결정",
+   "summary_ko": "ABC News는 에스컬레이트하는 중동 분쟁과 미국의 정책 결정 여러 건을 다루었습니다. 친이란계 이라크 민병대는 바그다드 주재 미국 대사관 인근 주민들에게 대피를 권고했고, 도널드 트럼프 대통령은 긴급한 사항은 아니라며 운용 재개를 \"생각 중\"이라고 밝혔습니다. 이 보도는 지난 2월 이란 최고 지도자들을 사망하게 한 미-이스라엘 합동 공격 이후 워싱턴과 테헤란 간의 평화 협상이 교착 상태에 빠졌음을 지적했습니다. 아울러 이스라엘군은 베이루트 인근에서 헤즈볼라 군사 인사를 표적으로 공격했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Fatal Florida Apartment Stabbing Incident",
+   "summary": "NBC News, CNN, and ABC News reported on a fatal stabbing at an apartment complex in St. Petersburg, Florida. Authorities stated that 38-year-old Jonathan Gilmore Haight called 911 after attacking his family, leaving a 34-year-old woman and three young children dead. Two other children were hospitalized in critical condition with severe stab wounds. Police official Mike Kovacsev characterized the tragedy as “one of the most horrific incidents we’ve had to deal with in a very long time” while investigating the domestic attack.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
+     "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
+     "published": "Dec 26, 10:42 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Florida police: 'One of the most horrific incidents we've had to deal with'",
+     "url": "https://www.nbcnews.com/video/florida-man-told-911-he-killed-his-family-over-christmas-weekend-275911237613",
+     "published": "Dec 26, 1:12 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "3 young children and a woman killed, 2 other children wounded in Florida apartment stabbing, police say",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5RTVUUXQ0b1dsSlEzcmhQdHhOc1hSSXVfcWktZldmWW5kUnljQm9pWHY4bXJWVlFMcGF0UndTU3B3VkhGNTVWZ2NOMkZoQTd6Nkhyd2JZaHVQTTQxUU9MOHBmbUFxQXpxWHVXdTZocGpVdGtmNHJTa0RoRGM1RVU?oc=5",
+     "published": "Dec 26, 11:38 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Four killed, including three children, in stabbing in Florida apartment",
+     "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+     "published": "Dec 26, 5:10 PM ET"
+    }
+   ],
+   "title_ko": "플로리다 아파트 치사 흉기 난동 사건",
+   "summary_ko": "NBC News, CNN, ABC News는 플로리다주 세인트피터즈버그의 한 아파트 단지에서 발생한 치명적인 흉기 난동 사건을 보도했습니다. 당국은 38세의 조나단 길모어 헤이트가 가족을 공격한 후 911에 전화했으며, 이로 인해 34세 여성과 어린 어린이 3명이 사망했다고 밝혔습니다. 다른 두 아이는 심각한 흉기 부상을 입고 중태로 입원했습니다. 마이크 코바세브 경찰 간부는 이 가정내 공격 사건을 조사하며 이번 비극을 “우리가 오랫동안 다루어야 했던 가장 끔찍한 사건 중 하나”라고 표현했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Threats Against Packers Linebacker Zaire Franklin",
+   "summary": "NBC News and CNN reported that Green Bay Packers linebacker Zaire Franklin received threats directed at his family following an on-field collision. The incident occurred during a game against the Chicago Bears, which resulted in a knee injury for running back Kyle Monangai. Defending his actions against accusations of malicious intent, Franklin publicly declared, “I’ve never played dirty in my life.” Both news outlets focused on the severe online reaction and the player's response to the personal threats.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Franklin: ‘I’ve never played dirty in my life’",
+     "url": "https://www.nbcnews.com/video/packers-franklin-responds-to-play-with-bears-monangai-275911237819",
+     "published": "Dec 26, 2:51 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTJtN1JuS3pTb19LNGZtX3lyNk9ZcG1FenZOaDhaTnFfZVRLWkFkSEdsOG1GX1JnRTB4dTU1cE9aUmIwb0kxcTZCRWJSMG12T3Y3dERmcU1Wc0FXTGx2ZUFLRE5lZFdoSE5odHE5dFJOMDhBU3lfSVRBaW4xQUFmZnd2akpndw?oc=5",
+     "published": "Dec 26, 1:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "패커스 라인배커 자이어 프랭클린을 향한 협박",
+   "summary_ko": "NBC News와 CNN은 그린베이 패커스의 라인배커 자이어 프랭클린이 경기장 내 충돌 사건 이후 그의 가족을 향한 협박을 받았다고 보도했습니다. 이 사건은 시카고 베어스와의 경기 도중 발생했으며, 이로 인해 러닝백 카일 모낭가이가 무릎 부상을 입었습니다. 악의적인 의도가 있었다는 비난에 대해 자신의 행동을 옹호하며 프랭클린은 “내 인생에서 비열한 플레이를 한 적이 없다”고 공개적으로 선언했습니다. 두 언론사 모두 심각한 온라인 반응과 사적인 협박에 대한 해당 선수의 대응에 주목했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israeli Air Strike Targeting Hezbollah Near Beirut",
+   "summary": "CNN reported on an Israeli military operation conducted near the Lebanese capital. According to statement details provided by Israel, the airstrike specifically targeted a senior Hezbollah military commander. The media outlet highlighted that this strike marked the first military action undertaken by Israeli forces in the area surrounding Beirut since June. Due to limited excerpt text, only the core reported details regarding the targeted strike and its regional location were confirmed from the headline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+     "published": "Dec 26, 4:38 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "베이루트 인근 헤즈볼라를 표적으로 한 이스라엘의 공습",
+   "summary_ko": "CNN은 레바논 수도 인근에서 감행된 이스라엘의 군사 작전을 보도했습니다. 이스라엘 측이 제공한 발표 세부 사항에 따르면, 이번 공습은 헤즈볼라 고위 군사 사령관을 구체적인 표적으로 삼았습니다. 해당 언론사는 이번 공습이 6월 이후 베이루트 주변 지역에서 이스라엘군이 감행한 첫 번째 군사 행동임을 강조했습니다. 발췌문 텍스트가 제한적이기 때문에 표적 공습 및 해당 지역 위치에 관한 핵심 보도 내용만 헤드라인을 통해 확인되었습니다."
+  }
+ ]
+}
