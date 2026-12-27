@@ -1,0 +1,496 @@
+{
+ "id": "2026-12-28-am",
+ "date": "2026-12-28",
+ "slot": "am",
+ "collected_at": "2026-12-28 08:40 KST",
+ "window": "12/28 00:15 ~ 12/28 08:40 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "트럼프, 대중 반도체 수출통제법 서명 거부 및 자동 발효 허용",
+   "summary": "조선일보는 도널드 트럼프 미국 대통령이 대중국 반도체 수출 통제 강화 법안에 서명을 거부하면서도 거부권을 행사하지 않아 자동 발효를 허용했다고 보도했다. 이 매체는 트럼프 대통령이 미·중 관계 악화와 미국 농산물 수출 및 농민 피해를 우려해 법안을 비판했으며, 해당 법안이 1월 1일 서명 없이 확정될 예정이라고 전했다. 경향신문은 트럼프 대통령이 소셜미디어를 통해 만장일치로 통과된 해당 법안에 서명하지 않겠다고 밝히면서도 거부권은 행사하지 않을 것임을 시사했다고 전했다. 한편 중앙일보는 트럼프 대통령이 미·중 관계 타격을 이유로 서명하지 않겠다고 밝힌 내용을 속보로 전했으며, 한겨레는 트럼프 대통령이 법안에 대해 \"3차 세계대전 부를 수도\" 있다며 서명을 거부했다는 속보 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "트럼프 “대중 반도체 수출통제법, 서명 않고 발효 허용”",
+     "url": "https://www.chosun.com/international/us/2026/12/28/2O4L36SEHFG2JAC7QGZJBYCNZM/",
+     "published": "12/28 07:09"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "트럼프 “對中 반도체 수출통제법 서명 않고 발효 허용”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/28/MZSDMMLCGI4DCNRYMYYTKNDEME/",
+     "published": "12/28 07:34"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 트럼프 “대중 반도체 수출통제법 서명 않겠다…미중관계 타격”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOGc5c0Vfdk9NdENWUWFmTmZmQlJsVTQ2ejNtRTRsSFpkZnNQTjVHTEVFaF9hV3dyQkhWTGJiWlR5YVV4YmY3RzF2MEpkRGQ5ZGp0MW5n?oc=5",
+     "published": "12/28 06:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5",
+     "published": "12/28 07:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 트럼프 “대중 반도체 수출통제법 서명 안 할 것”…거부권 행사는 않을 듯",
+     "url": "https://www.khan.co.kr/article/202612280705001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 07:05"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+     "url": "https://www.hankyung.com/article/2026122845207",
+     "published": "12/28 06:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228008751071",
+     "published": "12/28 07:36"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "국내 증시 외국인 순매도 및 주요 기업 4분기 실적 전망",
+   "summary": "조선일보는 올해 외국인 투자자가 국내 증시에서 232조 원을 순매도하며 사상 최대를 기록한 반면 개인 투자자가 삼성전자와 SK하이닉스 등 해당 주식을 사들였다고 전했다. 아울러 하나증권 분석을 인용해 농심이 국내 판가 인상과 해외 매출 증가로 4분기 호실적을 낼 것으로 전망했으며, SK하이닉스는 출하량 감소 변수가 있지만 HBM 확대 등으로 무난한 실적을 낼 것으로 내다봤다. 반면 한국경제는 SK하이닉스가 미·중 갈등에 따른 메모리 공급 제약 가능성이 있다는 하나증권의 분석을 제목으로 전했다. 중앙일보는 증시 상황에 대한 책임을 묻는 사설을 실었으나 구체적 내용은 확인되지 않고 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "외국인 올해 코스피에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 그대로 샀다",
+     "url": "https://www.chosun.com/economy/money/2026/12/28/C2IIWMR33BGPBIDGRZP6IEFU4Q/",
+     "published": "12/28 08:33"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "하나證 “농심, 4분기 호실적 전망… 녹산공장 가동으로 내년 수출 확대”",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/28/G4ZTKZBWMQ2WMZRTMMZTQOBTGY/",
+     "published": "12/28 07:37"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "하나證 “SK하이닉스, 4분기 무난한 실적… 미·중 갈등·출하 변수 예의주시”",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/28/G43TOMLDHEZTGZRYGRRDAZRXMM/",
+     "published": "12/28 07:33"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[사설] 장탄식으로 끝나는 증시, 책임은 누가 지나",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Dem4yX0lrRFFfSUFINVZDbUliZWJuM2tSWEExWXZvUFo0NmV0VTlxWDRzdlQtNUpNZmJNZnBlU1VjclRfUVJjckhUZW5NYXBRSHlva3h3?oc=5",
+     "published": "12/28 00:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"SK하이닉스, 미중 갈등에 메모리 공급 제약 가능성\"-하나",
+     "url": "https://www.hankyung.com/article/2026122846176",
+     "published": "12/28 07:48"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"농심, 4분기 내수·수출 동반호조…밸류에이션 매력적\"-하나",
+     "url": "https://www.hankyung.com/article/2026122845986",
+     "published": "12/28 07:25"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
+     "url": "https://www.yna.co.kr/view/AKR20261228016700008",
+     "published": "12/28 08:06"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "AI 대재앙 경고 및 빅테크 부채 증가에 따른 신용 위험 고조",
+   "summary": "경향신문과 YTN은 제프리 힌턴 교수가 인터뷰에서 내년에 체르노빌 원전 사고에 버금가는 대재앙이 올 수 있다고 경고한 소식을 전했다. 경향신문은 힌턴 교수가 인공지능이 인간의 통제를 벗어날 위험을 지적하며 신약 승인과 유사한 안전성 검증 도입과 '오픈웨이트' 모델 금지를 촉구했다고 보도했다. 한국경제와 연합뉴스는 빅테크 기업들이 AI 투자를 위해 빚을 늘리면서 부도 위험을 헤지하는 신용부도스와프(CDS) 프리미엄이 사상 최고 수준으로 치솟았다고 보도했다. 연합뉴스는 오라클의 CDS가 사상 처음으로 420bp를 넘어서고 소프트뱅크도 금융위기 이후 최고치인 600bp를 기록했다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "“내년 체르노빌 원전 사고 같은 ‘AI 대재앙’ 올 수도”···‘AI 대부’ 힌턴의 경고",
+     "url": "https://www.khan.co.kr/article/202612280811001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 08:11"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+     "url": "https://www.hankyung.com/article/202612284470i",
+     "published": "12/28 05:55"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
+     "url": "https://www.yna.co.kr/view/AKR20261228020100009",
+     "published": "12/28 08:18"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'AI 대부' 힌턴 \"내년 체르노빌급 AI 재앙 가능성\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGV2dFNmVRajR6Q2dTNFZBdXFrZEdGLUFiMzRqdTY5TXpQZW5FYXdpMGZjdWJHZG1TUkRjcWVZX0ppY0FkbHZEUEdKSUt3algxS0dKamkxSWUwVEg3RGc?oc=5",
+     "published": "12/28 07:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 정국과 대학가의 반대 움직임",
+   "summary": "경향신문은 더불어민주당의 조희대 대법원장 탄핵소추에 반대해 전국 대학생들이 총궐기대회와 학생총회를 열며 규탄 집단행동에 나섰다고 전했다. 이 매체는 이번 움직임이 과거 내란 사태 당시와 달리 다수 여당과 대립하고 있어 향후 동력을 이어갈지 주목된다고 분석했다. 한겨레는 29일 헌법재판소에서 대법관 증인 채택과 조기 각하 여부를 두고 첫 공방이 벌어질 예정이라는 소식과 함께 국회 대리인단이 조 대법원장의 파면을 확신한다는 속보성 제목들을 보도했다. 한국경제 역시 탄핵소추단의 대법관 압박에 관한 기사를 실었으나 본문 내용 없이 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5",
+     "published": "12/28 01:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "국회 탄핵 대리인단 “조희대 파면 확신…3월 선고 충분히 가능”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOSGsxcDVXSWx5d3R4VGNZaTREbGw5NzNwcEhHUk5NdE9heUhKbWpyY3FWZy1VZnl6M2JxT2RzUU5pZG1OLUhaUFR1aHVDaml0cTV0S3dZS0FMMnVXODE0TkFBYm44eGtHZElqSkhWZUtwRmw1?oc=5",
+     "published": "12/28 00:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "김민석 “조희대 탄핵은 시대적 책무”…여론전 강화하며 전열 정비",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqSU5JLV9XcnBWRWVqbHZURDQ0QmlOdkhNb2g0Vm9zSTJzTm5wSnc1Mnh4SnVFZ2g1c0FHa3pWb0FGVG5yQlNrclRnRkhrQjA0b3JoQkFNcHRLSjBQVlVpU3gtZTd3YXhOZnd1dmY3ZHMtanZE?oc=5",
+     "published": "12/28 00:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "내란 때와 달리 국회와 대립하는 광장의 대학생들…투쟁 동력 어디로?",
+     "url": "https://www.khan.co.kr/article/202612280600111/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 06:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"대법관들은 신성불가침이 아니다\"…曺 탄핵소추단의 압박",
+     "url": "https://www.hankyung.com/article/2026122847097",
+     "published": "12/28 08:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "曺 탄핵소추단 \"대법관들 증언대에 서야…신성불가침 아니다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228018700001",
+     "published": "12/28 08:07"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'조희대 탄핵심판' 이번 주 본격화...내일 첫 변론준비기일",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEMklod3E3T3FMSXZSWTgwMk1PQWYxQnBNd2RDUFhvWFRjNHJ0SVpmbTdDaXVlaTg0bnhWOXhLcDlUYVo5cUJXaV9PWVNkTWRESkR6enFPSlJtNlI3SWc?oc=5",
+     "published": "12/28 00:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령, 독재 비판 국민의힘에 반성 촉구",
+   "summary": "경향신문과 연합뉴스에 따르면 이재명 대통령은 SNS를 통해 국민의힘이 정당한 국정수행 권한 행사를 독재라고 비난하는 것에 대해 불법계엄을 먼저 반성하라고 반박했다. 이 대통령은 사익을 위한 권한 남용이 독재라며, 과거 계엄과 고문, 조작 등 국민의힘 계열 정권의 행태가 이에 부합한다고 지적했다. 또한 교통경찰관의 신호도 권한 행사의 일환이라며 공직자의 기본적 역할을 왜곡하지 말 것을 촉구했다. 한겨레와 한국경제 역시 이 대통령의 이러한 반박 발언과 함께 강제력 행사를 독재 선언이라며 공세를 펼치는 국민의힘과의 대립을 제목 위주로 전했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 “국힘, 독재 비난 전에 반성부터 하시기 바란다”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tczl5Y043UGd2bHRpQWptdGZBaUc4dHJfZlR3MHo0eTVNZjBkMzNZb0NVeTFJTGhZcWFYLWVfTVo0bEcxeWdnTXRkMkNobVNEMFEzck1VaHVjVEM4NlI5X1hhbUM5R00zVTJYaE1PRDZaSThP?oc=5",
+     "published": "12/28 01:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5",
+     "published": "12/28 01:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “국민의힘, 독재 말하기 전 반성부터…교통경찰 신호도 권한”",
+     "url": "https://www.khan.co.kr/article/202612280754001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 07:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"독재를 말하기 전에 반성부터\"…李, 국민의힘에 반박",
+     "url": "https://www.hankyung.com/article/2026122845967",
+     "published": "12/28 07:18"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228011551001",
+     "published": "12/28 08:04"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"국민의힘, 독재 말하기 전 불법계엄 반성해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228011500001",
+     "published": "12/28 07:25"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령 '권한' 발언 파장...야권 \"독재 선언\" 반발",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qa3Zac3hMR3NPT2ZyWTRPNW9hNGpZa2NvWjhSaDV5LWtjV0p6aVpJdXVCWnRuMGg2WjRtdjhONlJmWXpTamxhQmlfaFlQLUZ2ZWYzQTFva182d29MRHN4YjY2bGZuRlYyYnE4RWlQZVpHMkxXZnc?oc=5",
+     "published": "12/28 05:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "투썸플레이스 및 협력사 해킹에 따른 개인정보 유출",
+   "summary": "조선일보와 연합뉴스는 투썸플레이스 전·현직 임직원의 개인정보가 인사시스템 위탁 운영사인 LG CNS 지원 서비스 해킹으로 유출됐다고 보도했다. 연합뉴스에 따르면 유출된 항목에는 주민등록번호와 급여 지급 내역, 이름, 연락처, 근태 기록 등이 포함되었으며 일부 가족 정보도 포함된 것으로 나타났다. 투썸플레이스는 한국인터넷진흥원과 개인정보보호위원회에 신고를 접수하고 긴급 보안 점검을 진행 중이라고 사과와 함께 밝혔다. 한편 한겨레는 삼성전자 역시 반도체 협력사 해킹으로 인해 개인정보 1625건이 유출되었다고 단독 보도했으나 구체적인 본문 없이 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "주민번호부터 급여내역까지... 투썸플레이스, 전·현직 임직원 개인정보 유출",
+     "url": "https://www.chosun.com/economy/market_trend/2026/12/28/GQYDSYRXMM2WMZBVMU2WCNJWME/",
+     "published": "12/28 07:08"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "住民登録番号から給与内訳まで…トゥーサムプレイス、元・現職社員の個人情報流出",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/28/QVAUQZ62YFCGZLZRYN6SSUGCIM/",
+     "published": "12/28 07:08"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
+     "published": "12/28 01:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+     "url": "https://www.yna.co.kr/view/AKR20261228022700030",
+     "published": "12/28 08:34"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "한국 영화 '호프'와 '가능한 사랑', 프랑스 르몽드 '올해의 영화' 선정",
+   "summary": "조선일보는 프랑스 일간지 르몽드가 선정한 올해의 영화에 나홍진 감독의 '호프'와 이창동 감독의 '가능한 사랑'이 나란히 포함되었다고 보도했다. 조선일보 보도에 따르면 르몽드 평론가들은 호프의 장르적 묘사가 가자와 우크라이나의 참상 등 현대 사회의 비극을 훌륭히 담아냈다고 평가했으며, 가능한 사랑에 대해서는 계급 간 소통의 어려움을 뛰어난 연출로 묘사했다고 호평했다. 아울러 르몽드 평론가 7명이 각자 5편씩 선정한 추천 목록에 두 작품이 올랐다고 전했다. YTN 또한 두 영화가 르몽드 올해의 영화로 선정되었다는 사실을 전했으나 구체적인 내용 없이 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“가자·우크라 참상 겹쳐” 佛르몽드 ‘호프’ 올해의 영화 선정",
+     "url": "https://www.chosun.com/international/international_general/2026/12/28/5ZC2ZZMKXBA5FEBZPY7FS3QATE/",
+     "published": "12/28 07:23"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "仏ル・モンド『ホープ』を「今年の映画」に…「ガザ・ウクライナの惨状」",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/28/4GWBTV3S7BEVLORO2SY4TLEGMI/",
+     "published": "12/28 07:23"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'호프' '가능한 사랑', 프랑스 르몽드 선정 올해의 영화",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wN2t3WTE0TGhZUFJhMjBFRXV1SXlkNjdVUnQ4Q1JqTk0zbUh3Vk9mTzVOZWdwSG50cW1EQnJZZnFVcDkwS295UWJGZDlWUWZJcTVUZFljMXRLclhtTnc?oc=5",
+     "published": "12/28 05:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프 대통령의 쿠바 군사 개입 시사 및 정계 반발",
+   "summary": "조선일보는 도널드 트럼프 대통령이 쿠바 전역의 미사일과 드론 배치를 이유로 정권 해방 가능성을 언급했으나 의회 반대로 갈등이 심화하고 있다고 보도했다. 한국경제는 트럼프 행정부가 쿠바에 대한 군사 및 경제적 압박을 강화하면서 안보 위협 근거가 부족하다는 의회 차원의 반발에 부딪혔다고 전했다. 아울러 베네수엘라와 이란에 이어 쿠바의 배후에 있는 중국을 견제하려는 의도라는 점도 짚었다. 한편 한겨레는 트럼프의 쿠바 공격 움직임에 대해 '마가' 내부에서도 \"전쟁은 이제 충분하다\"며 반발이 나오고 있다는 소식을 전했으나 제목만 확인된 기사다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "트럼프 “쿠바, 미사일·드론 전역 배치… 해방시킬 기회 있다“",
+     "url": "https://www.chosun.com/international/us/2026/12/28/5OQVWYFPJVCPZPZKBWBZF5SGMM/",
+     "published": "12/28 06:14"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“전쟁은 이제 충분하다”…트럼프 ‘쿠바 공격’ 움직임에 마가 내부서도 반발",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nYV9POXdMTTY3Q29RelBJRWdhUnJQREZyS2hnS3J4Y1F6LU1QdDJuLWdaMkwwUDBsWE5JVGdEX01NV3lHd1NRWU5rdWdUaDl4eVZBZFhWLTIzalhCbG9Dd1A0dy15LUpIV3BnWFFrQQ?oc=5",
+     "published": "12/28 07:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "베네수엘라·이란 다음은 쿠바?…공화당도 트럼프에 반기",
+     "url": "https://www.hankyung.com/article/2026122844967",
+     "published": "12/28 06:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"석유도 없다\"는 쿠바까지 겨눈 트럼프…그 뒤엔 中 있었다",
+     "url": "https://www.hankyung.com/article/202612274382i",
+     "published": "12/28 06:00"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Trump Chip Export Control Bill",
+   "summary": "NBC News reported that President Donald Trump announced he will not sign the newly proposed semiconductor export control legislation, reversing his previous statement that he intended to approve it. However, he stated he will permit the measure to take effect as law without his signature. CNN similarly confirmed through its reporting that Trump decided against signing the chips bill while allowing it to come into force. Both outlets highlighted this shift in approach regarding the export restrictions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+     "published": "Dec 27, 5:03 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+     "published": "Dec 27, 4:39 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says he won’t sign chips bill, but will allow it to take effect",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91d0t0Rk5ZSlFTbWV1SGdUVlFSZU5oV3V0QkowYktYNmVxSHk1XzlOMEtBMmhCWk1iMEJWZHN4eFVOSlV4dmtST1VKQkx0RVZ1M1ZxWU1MckY3a0tnRW5nclFaTkRRb1M4akJoMGFCbzNJbDVjTkE1S1JNWFQtZw?oc=5",
+     "published": "Dec 27, 4:39 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프의 반도체 수출 통제 법안 관련 입장",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 당초 서명하겠다고 밝혔던 입장을 뒤집고, 새 반도체 수출 통제 법안에 직접 서명하지 않겠다고 발표했음을 보도했습니다. 하지만 트럼프 대통령은 서명 없이도 해당 법안이 법률로 발효되는 것은 허용하겠다고 밝혔습니다. CNN 역시 트럼프가 반도체 법안에 서명하진 않겠지만 법안이 발효되도록 둘 것이라는 사실을 확인 보도하며, 수출 규제 조치에 대한 그의 입장 변화에 주목했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "AI Safety Warnings by Geoffrey Hinton",
+   "summary": "In an appearance on ABC News's \"This Week,\" Nobel laureate Geoffrey Hinton warned that failing to adequately regulate artificial intelligence could lead humanity toward a 'very bleak future.' Speaking after a Senate briefing, the computer scientist cautioned about risks such as cyberattacks, AI-designed biological viruses, mass unemployment, and superintelligent AI taking control. Conversely, he noted controlled AI could create a positive future by transforming healthcare and education.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
+     "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+     "published": "Dec 27, 4:38 PM ET"
+    }
+   ],
+   "title_ko": "제프리 힌턴의 AI 안전 경고",
+   "summary_ko": "노벨상 수상자인 제프리 힌턴은 ABC 뉴스의 \"디스 위크\" 방송에 출연하여, 인공지능을 적절히 통제하지 못한다면 인류가 '매우 암울한 미래'를 맞이할 위험이 있다고 경고했습니다. 상원 브리핑 직후 진행된 인터뷰에서 그는 사이버 공격, AI가 설계한 바이러스, 대규모 실업, 그리고 초지능 AI의 제어권 장악 위험을 지적했습니다. 반면, 적절히 통제된 AI는 보건의료와 교육을 혁신하여 긍정적인 미래를 만들 수도 있다고 언급했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Ban on Money Transfers to Somalia",
+   "summary": "CNN reported that President Donald Trump stated he plans to prohibit monetary transfers sent to Somalia. Only the news headline has been confirmed from the provided report, without further background details regarding the proposed ban or its implementation timeline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump says he plans to ban money transfers to Somalia",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQVFkXzJzR1VkU215Zk9VekZGODhIdENib0RSQ2pFVVZjM3V5QThjZTV4WVVZaURPcmN3RXQwZmo0U3hYVUJyejlXNkJxZlB5aDM2RlZITzRLVG05aFNYTEV4WTZ2elFLcUlZbFk3TEJLNFRucWlDWDZkWko?oc=5",
+     "published": "Dec 27, 1:47 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대소말리아 송금 금지 계획",
+   "summary_ko": "CNN은 도널드 트럼프 대통령이 소말리아로의 송금을 금지할 계획이라고 밝혔다고 보도했습니다. 제공된 자료에서는 금지안의 배경이나 시행 시기 등 구체적인 내용 없이 헤드라인 수준의 기사 사실만 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Pete Hegseth House Armed Services Hearing",
+   "summary": "CNN published a report inquiring about the timeline for when the House Armed Services Committee will question Pete Hegseth. Based on the provided source material, only the news headline asking about the scheduling of this upcoming committee hearing was confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "How soon will the House Armed Services Committee question Pete Hegseth?",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkMtOXFSYUNKeXVRelp4VExuTXlkMnM0S2hKcFlFNmFsUFpscmQ0T2VjcG1pQ2xQcmZ6RW5mRUQ2Y2Z1SzNxWmVZZ19RTmo3cWhORXFKTTkyamxFM3FhQUItLUVIZ2dEVUNwWEpqQ1VhMXdjTjFkMWx4V0tROTNBSXRjQUVXajQzQUFRMXZIRW1Ucjc5RGVzVVB1OC1mM2RvTnhod0pLcUhDTHFWcnc?oc=5",
+     "published": "Dec 27, 2:39 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "피트 헤그세스 하원 군사위 청문회 일정",
+   "summary_ko": "CNN은 하원 군사위원회가 피트 헤그세스를 언제 청문할 것인지에 대한 질문을 담은 기사를 보도했습니다. 제공된 출처상으로는 해당 청문회 일정 수립 여부를 묻는 뉴스 헤드라인 내용만 확인된 상태입니다."
+  },
+  {
+   "section": "정치",
+   "title": "House Leadership under Jeffries and Jordan",
+   "summary": "CNN covered the political dynamics on Capitol Hill, examining how Representative Hakeem Jeffries and Representative Jim Jordan will handle leadership during a new era in the House of Representatives. As only headlines and podcast title listings were provided, no additional detailed information beyond the news topic was confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Navigating Capitol Hill's New Dynamics - Inside Politics with Dana Bash and Manu Raju - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmNnbTA1WWU3V281T0lKNGdfQUF2eXVBMUh6U2kxbExESFpBSERJNl9XSlRKbUlfTUdsZUFGVUhPa2x6ZnpUOFZ1UGxNVjZzei1JcTNxTlZQUVN2Sm1uUHBCOXZGUU04YXV5M3F4UFIybG9OaXpXdmkwandSS1VXSWprR1p2R2lTM2lqeFJkSlV4Wk1Cbi1aNV9VWWc?oc=5",
+     "published": "Dec 27, 12:26 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "How will Jeffries, Jordan navigate new era in the House? Two advisers weigh in.",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzh1OS1xb3hOOVE1ZUMteXZRYldtbUpyeWx4VzNtQ2kwbEpNVnhaZ3V6WFJ6aWRIeGJwMDB2YTRXVnI5QWcza0kxUjJvSUFPT0ZzY2lWNUkwLWtPLWZtUFpfOHhmVmZoaHJlMk9tTExQa1dmUDYwWFdXTkktUGJDMkFpNmd4Z19HWXdNXzdUTy1PaVBUN1V4X09STDFFN3BGZkFNTDNqQ3hSdEh6ZmkxaUNFYkNHZlBBOWlCWmZzbm5EZVJL?oc=5",
+     "published": "Dec 27, 10:33 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "제프리스와 조던의 하원 지도부 운용",
+   "summary_ko": "CNN은 하킴 제프리스 의원과 짐 조던 의원이 하원의 새로운 시대를 맞아 어떻게 국정을 이끌어갈지에 대한 캡티올 힐의 새로운 정치적 역학 관계를 다루었습니다. 팟캐스트 제목과 기사 헤드라인 형태의 정보만 제공되었으므로, 해당 의원들의 지도부 운용과 관련된 세부 정보는 제목 외에 확인되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Nor'easter Threatens US East Coast",
+   "summary": "NBC News reported that a powerful nor'easter is expected to rapidly intensify off the United States East Coast. The severe storm system threatens millions of residents across the mid-Atlantic and Northeast regions with heavy snowfall, strong winds, flash flooding, and coastal erosion through Tuesday. Severe weather conditions may also cause power outages and disrupt holiday travel, while a separate storm system poses a threat to the western United States.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+     "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+     "published": "Dec 27, 1:02 PM ET"
+    }
+   ],
+   "title_ko": "미 동부 해안을 위협하는 강력한 노르에스터",
+   "summary_ko": "NBC 뉴스는 미국 동부 해안에서 강력한 노르에스터(노스이스트 폭풍)가 급격히 세력을 확장하고 있다고 보도했습니다. 이 폭풍은 화요일까지 중부 대서양 및 뉴잉글랜드 지역의 수백만 명에게 폭설, 강풍, 플래시 플러드, 해안 침식 등의 피해를 줄 것으로 우려됩니다. 아울러 이 폭풍으로 정전과 연휴 여행 차질이 발생할 수 있으며, 서부 지역에도 별도의 폭풍이 위협을 가하고 있습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Cameroon Rapper Concert Stampede",
+   "summary": "CNN reported that a crowd crush occurred at a stadium in Cameroon prior to a performance by a French-Congolese rapper, resulting in the deaths of at least 21 people. Because only the news headline was provided in the source text, further specifics regarding the tragic incident remain unconfirmed beyond this reported casualty count.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2lfNk4wSUhZQlpsTVhhbnEwQVhZclRUSEczMDJGTlN5TFBIQ3JvdUdKa2lRN1NnYXpVRWxVdS1fa2wwbjVKOVNxZzlQZG5HTEM3QS1SU1NfRHNOTWhNVi1rQVcwTmowQjBUZ2NxVzFKTlpOcEwxanJ5UjBEM0ZUXzh4WGRhSHdJTFZwMEpDRkdGbnNVTDBuTkRJaThuc00?oc=5",
+     "published": "Dec 27, 2:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "카메룬 콘서트장 압사 사고",
+   "summary_ko": "CNN은 카메룬의 한 경기장에서 프랑스계 콩고 래퍼의 콘서트를 앞두고 군중 압사 사고가 발생해 최소 21명이 사망했다고 보도했습니다. 제공된 원문에는 기사의 헤드라인 정보만 포함되어 있어 사망자 수 외에 사고의 구체적인 경위는 확인되지 않은 상태입니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "US Military Drills and Caribbean Tensions with Cuba",
+   "summary": "NBC News reported that footage surfaced online showing a U.S. warship stationed near the coast of Cuba as the American military conducted maritime and amphibious training exercises in the area, amid reports that President Trump is weighing military action. Meanwhile, CNN reported that a Caribbean regional organization has offered to step in as a mediator, warning that potential U.S. action in Cuba could cause a 'serious impact' throughout the surrounding region.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Here’s the biggest news you missed this weekend",
+     "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374",
+     "published": "Dec 27, 6:00 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzlWbVdFOFJERVBLdEtMWUhsdkl3V3RYSXNsSmgwckJwclNqdWpONUVSLW5QZi0yeGdWb3JBSzdYT1Y4eURMbFVJRnBkQV9pV2dneDdYMTFHZ3lzOUtMa0VBRFltZjdxUXAteFZiSWFIQlNhU3BjVUtGbVEwajFFcG92LXhVSWZHanBhcUVn?oc=5",
+     "published": "Dec 27, 3:07 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "쿠바 인근 미군 훈련 및 카리브해 긴장",
+   "summary_ko": "NBC 뉴스는 미군이 쿠바 인근 해역에서 해상 및 수륙양용 훈련을 실시하는 동안 미국 군함이 쿠바 해안 근처에 있는 영상이 온라인에 유포되었으며, 트럼프 대통령이 군사 조치를 검토 중이라고 보도했습니다. 한편 CNN은 카리브해 지역 블록이 중재를 제안하면서 미국의 잠재적 쿠바 군사 조치가 지역 전체에 '심각한 영향'을 미칠 수 있다고 경고했음을 보도했습니다."
+  }
+ ]
+}
