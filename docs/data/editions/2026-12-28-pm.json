@@ -1,0 +1,586 @@
+{
+ "id": "2026-12-28-pm",
+ "date": "2026-12-28",
+ "slot": "pm",
+ "collected_at": "2026-12-28 00:15 KST",
+ "window": "12/27 08:31 ~ 12/28 00:15 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 한겨레 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "한국은행 세종시 이전 논란과 이탈 우려",
+   "summary": "한국은행의 세종시 이전을 둘러싸고 정부와 한은, 여야 간의 갈등이 격화하고 있다. 경향신문에 따르면 이재명 대통령은 세종 이전 반발에 대해 \"변화에는 늘 낯섦과 기득권의 반발이 따르기 마련\"이라며 추진 의사를 강하게 피력했다. 이에 대해 연합뉴스는 이 대통령이 한은 노조위원장에게 공익을 위한 선비정신으로 이전에 앞장서달라고 당부했다고 보도했다. 한편 중앙일보는 한은이 대응 TF를 가동한 가운데 야권 일각에서 이전을 강제할 수 없다는 주장이 나왔다고 전했다. 또한 경향신문은 한은과 예금보험공사의 세종 이전 발표 이후 30대 젊은 직원들의 이직 우려가 커지고 있으며, 금융권이 이들 기관의 인재 영입에 나섰다고 전했다. 예보의 경우 최근 신입사원 합격자 중 일부가 입사를 포기하는 사태도 발생했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "‘세종 이전 반발’ 한은, TF 가동…“장기적·체계적 대응”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EZXc4QUpGdnhZRGxteWd4SDgyZDFCamZBcVFlODI4cWRfS0Nvd3JEcERIdm42dGxfZFBsZ1drRlA5NU42b2NvWjJhQWNES1BTUVRWaW5n?oc=5",
+     "published": "12/27 09:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘曺 탄핵 철회’ 첫 언급한 이언주, 이번엔 “한은 이전 강제할 수 없어”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nb1N6SzVXbWtoMHJsVDhMemJEcnM3MVRyazcxZjctdHhnNm1JMThyamU0MmloM3dlOXgtTzFLWGRaZFFKVXpVc3pQaWZrMUhzRzBaNlhB?oc=5",
+     "published": "12/27 21:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “변화엔 늘 기득권 반발”…한은, 부총재 중심 TF로 맞대응",
+     "url": "https://www.khan.co.kr/article/202612272035025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 20:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "세종 가는 한은·예보, 직원 이탈 ‘우려’…이때다! 금융권은 젊은 인재에 ‘눈독’",
+     "url": "https://www.khan.co.kr/article/202612272031005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 20:31"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"한은 노조위원장, 선비정신으로 지방 이전 앞장서길\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227060600001",
+     "published": "12/27 20:46"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은, 지방 이전 대응 TF 가동...노조 공동 집회도 추진",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSTVNSWZuelZfLVZNd2ZqeEVtdGVWLVUxcEpiVjMyaUFvRnRvdE9TSXphQ3V2VXF5RXphM05NWDU1WTR6OWx5a3JaOG81OHMwN3YxckVNYnQ0OVh1MlE?oc=5",
+     "published": "12/27 22:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 한은 노조위원장 겨냥 \"선비 정신 모범 보여달라\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jYWkxOGQ2OExsdTg5Q3BpTUdLbW01c3hNMXRXejB1TGk4VDJhNUJ2UEI2NnExblp3aUZpZ0lhX0ZLXzlYQ3otaFM2UzE3OEtxWl9FTkwyZFNuN0N4d2c?oc=5",
+     "published": "12/27 21:34",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은, 지방 이전 대응 TF 가동...노조 공동 집회도 추진",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFX3BaZUdsX1NKWVd6ZzUxUVR3UTRHREU0Mm53WTRVZndNSi1RcWdOV0tRU0Q3cGZsMzJQeXlubzZ6TzBaRkxQcnFULVJobUNkeHRQRV8ySV9hdUQ4d0JqbW5yMzRrR3FjVlBlUU1Vbw?oc=5",
+     "published": "12/27 17:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "SK하이닉스, HBM4E 8단 제품 조기 양산 돌입",
+   "summary": "SK하이닉스가 7세대 고대역폭메모리인 HBM4E 8단 제품을 예정보다 앞당겨 양산하기로 결정했다. 경향신문은 SK하이닉스가 AI 인프라 시장 변화와 고객사의 요청을 반영해 12단에 앞서 8단 제품을 먼저 조기 양산한다고 전했다. 이 제품은 32Gb D램 칩 8개를 쌓아 제작되었으며 이전 세대 대비 전력 효율을 20% 이상 개선한 것이 특징이다. 해당 메모리는 엔비디아의 차세대 AI 가속기인 루빈 울트라에 들어갈 것으로 전해졌다. 중앙일보와 한국경제 역시 SK하이닉스가 8단 개발을 마치고 조기 양산 체제에 돌입해 주도권 확보에 나섰다고 보도했다. 경향신문은 삼성전자와의 내년 HBM 출하량 점유율 경쟁이 치열해지는 상황에서, SK하이닉스가 이번 조기 양산을 통해 글로벌 빅테크 고객사 확보에 속도를 낼 것으로 전망했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "12단보다 8단 먼저…SK하이닉스, 7세대 HBM4E 조기 양산",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYNmQ4VmN3SE5GY1ZFTk1weTZhQ1N6Qk9nYXJESV9hQzJLdHN0U2x1ZUdMV2lyaHFab2Uxd3hDdTZxbnd0SGJHVWVEMVdhZEJHVGsydjNB?oc=5",
+     "published": "12/27 10:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
+     "url": "https://www.khan.co.kr/article/202612271949035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 19:49"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQkE5RmpBRmNVZHQ5MXVUaTVLZWI1OXFEbDZDeGttaklLYUMzaUdFQVk3R0ZEd2dLMXJsaGY0bjdGbU5zQ2RuOTJTWE1YOEtEVnF1SG9pMVU2dw?oc=5",
+     "published": "12/27 10:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'HBM 속도전' 하이닉스, 삼성과 격차 벌린다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
+     "published": "12/27 17:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "기업 및 대학 대상 개인정보 유출 피해 잇따라",
+   "summary": "주요 기업과 대학, 금융 플랫폼에서 개인정보 유출 사고가 잇달아 발생하고 있다. 경향신문은 토스가 사용하는 미국 보안업체 '나이트폴'의 침해사고로 인해 토스 계열사 및 제휴업체 임직원의 이름, 이메일 등의 정보가 유출됐다고 보도했다. 토스 측은 외부 접근 키를 즉시 폐기하고 차단 조치를 완료했으며 서비스 시스템 직접 침해는 없었다고 설명했다. 한국경제는 오리온 협력사 포털이 해킹을 당해 주민등록번호를 포함한 개인정보 2440건이 유출됐다고 전했다. 또한 연합뉴스는 삼성전자 DS부문 임직원의 정보가 협력사 해킹 여파로 유출됐다고 전했으며, 중앙일보는 연세대에서 두 달 만에 다시 해킹이 발생해 주민등록번호와 계좌번호까지 유출됐다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "두 달 만에 또 털린 연세대…주민등록번호·계좌번호까지 유출",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xMFZCb3BSQlREeVVxT3Npa1ZGSTNPWmxpVDdscG16bS01aWQwcG1JQ25tcUZlWTY2LTdqZU0wMTNwZnhVS0VCZGsyOUhKT0RVaHllbF9n?oc=5",
+     "published": "12/27 12:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
+     "url": "https://www.khan.co.kr/article/202612272050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 20:50"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "오리온 협력사 포털 해킹…주민번호 등 개인정보 2440건 유출",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EYm5vdVVaZDdMdkwxeDVjTlljVHZmQkJjU1g0MFV0TUdMbExhTVhXXzVPNEVrOEdHMkRBT09vempxdTFocmhETmhDUFFjRlgtUlFMcWRkRTFaZw?oc=5",
+     "published": "12/27 10:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SFVVbEQ0U2lCSlA3RGRyMzlBMGw1VXg1a1RrTjBLUWJKVGZ2ZDVqWGhhZGpIM0xnLV92dVlOdDVzTmthNUVvQUVHZzNfbXVEb2pLV3BxZXJXZw?oc=5",
+     "published": "12/27 10:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
+     "url": "https://www.yna.co.kr/view/AKR20261227055200001",
+     "published": "12/27 19:10"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "url": "https://www.yna.co.kr/view/AKR20261227055700017",
+     "published": "12/27 19:01"
+    },
+    {
+     "outlet": "YTN",
+     "title": "연세대에서 주민번호 등 개인정보 유출...수사 의뢰",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pV2h6OEdxM0NGS21IUnBrWkZTeGx4RzktZWdUWGtDbG5tRmNRRnQxMC1va29tTnVGbnJ1bzNxdVMtMHNpX2l3VEpoeGE5MDBydHlHTVdQckV1emtBRTNObWNsM1V2SGtaV0ExR0JqcFEycHdjWFE?oc=5",
+     "published": "12/27 14:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대법원장 탄핵 규탄 학생총회 및 청소년 교복 행진",
+   "summary": "조희대 대법원장 탄핵소추에 반대하는 학생들의 움직임이 대학가와 중고교 현장으로 확산하고 있다. 경향신문과 조선일보는 부산 동아대와 고려대 세종캠퍼스가 각각 학생총회를 열어 높은 찬성률(동아대 99.18%, 고려대 세종 98.4%)로 탄핵 규탄 결의안을 가결했다고 보도했다. 동아대 총회에서는 사법부 독립 훼손을 걱정하는 의견과 대법원장의 책임을 물어야 한다는 논의가 함께 이뤄졌다. 경향신문과 중앙일보는 중고등학생 2100여 명이 서울 국회의사당 앞에 모여 \"우리가 배운 삼권분립, 국회는 돌아보라\"며 탄핵 규탄 집회와 행진을 진행했다고 전했다. 조선일보는 동국대와 DGIST 등 전국 23개 대학에서도 결의안 가결이 이어지며 삼권분립 수호를 요구하는 목소리가 커지고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“마! 이제 우리 차례다” 동아대생들 ‘曺탄핵 규탄’ 결의…찬성률 99.1%",
+     "url": "https://www.chosun.com/national/regional/2026/12/27/R2TLH35C4VHFNOJV6HMECEW3JM/",
+     "published": "12/27 22:26"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“교과서 속 삼권분립 지켜내자”… 전국서 온 중고생들 국회 앞 행진",
+     "url": "https://www.chosun.com/national/national_general/2026/12/27/ABG5R4ZZAZH23FK4N6NUJ27OHQ/",
+     "published": "12/27 11:49"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“교과서 속 삼권분립 지켜내자”…중고생 2100명 거리 나왔다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WZXVVY1V3dXNYTjZLRGlPNG0zSkZ5NDdFMUJCYlZUbzFKSUs2bHhIaWk3Z0pqek5xQlQ4WEo3dkN3ME4zWWM0amVwZDktMks4bUVtY0h3?oc=5",
+     "published": "12/27 16:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "부산 동아대·고려대 세종캠퍼스, 대법원장 탄핵소추 규탄 결의안 채택···찬성 99.18%·98.4%",
+     "url": "https://www.khan.co.kr/article/202612272245001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 22:45"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "교복 청소년 2100여명 운집 “우리가 배운 삼권분립, 국회는 돌아보라”",
+     "url": "https://www.khan.co.kr/article/202612272015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 20:15"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"교과서 속 삼권분립 지켜내자\"…한파 뚫고 거리 나온 중고생들 [종합]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjSFlGQ1ZHRXlWTFRCWTlnOWxaVnkxcGdsMTJjNHk3SG54MWtFMlJSMjdueTQwOFhZWUM0emVTLXRlaEhCN1ltSWpIRUR5Um1sdGlHOVlFdU1qZw?oc=5",
+     "published": "12/27 16:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "한동대·동아대·고대 세종캠 학생총회, 대법원장 탄핵소추 규탄 결의",
+     "url": "https://www.yna.co.kr/view/AKR20261227063300063",
+     "published": "12/27 22:50"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국힘, 강설 속 '탄핵반대' 도보투쟁…\"국민이 바꾸는 수밖에\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261227038151001",
+     "published": "12/27 18:58"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 '권한' 발언을 둘러싼 여야 대립",
+   "summary": "이재명 대통령의 국정 권한 관련 발언을 두고 정치권에서 공방이 벌어졌다. 경향신문은 이 대통령이 SNS를 통해 정책 추진 의지를 피력하며 \"권한, 강제할 수 있는 힘\"이라고 언급했다고 보도하며, 과거 소통과 절제를 강조했던 입장과의 변화를 짚었다. 이에 대해 조선일보와 중앙일보는 국민의힘 등 야권이 이 대통령의 발언을 \"독재 선언\"이라 규정하고 강력히 비판했다고 전했다. 조선일보는 여야가 청년고용촉진특별법 등 연말 일몰 법안 처리와 필리버스터를 둘러싸고 맞서며 대립각을 세우고 있다고 전했다. 중앙일보는 야당 지도부가 이 대통령의 SNS 활동을 겨냥해 조희대 대법원장 탄핵소추 관련 입장 표명을 요구하며 총공세를 펼치고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李 “권한은 강제할 수 있는 힘”... 野 “그게 독재, 계엄이라도 할건가”",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/27/UQD2HAQ7PBCGVLCGITANUDKYKQ/",
+     "published": "12/27 20:08"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“한동훈 죽여” 외침에 손 번쩍 든 장동혁…韓 “테러 조장하나”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aLXctaVNqbUJGTDlCZ0lrOGZTRVBPMmpadzNvVF9ibFg1aEVudldZanN6NktGbFNkdVVTeGNXT2pNaVlWUkR6Z1pkblZGekZIX04wVEpn?oc=5",
+     "published": "12/27 15:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "장동혁·한동훈, 李 ‘국민이 맡긴 권한’ 발언에 “독재선언”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41ejk2QUpvd3BjOWdwYTdpckNfRUNFMnY3OG5QVGt3QXNhcEtVYW5fVlJaWS1FeFEySDNhb1h0UkQ5VnpxemZzWFBHOWt2RGRFOTNuVTZR?oc=5",
+     "published": "12/27 10:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李, X에 하루 9건 게시글 올리자…국힘 “曺탄핵 답하라” 총공세",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54U2d1N0FPSmpmOHdmb3g3VnhPMHpicWFFT1VENjlnY1lXQjYzWEN0eGVXbkptMW0xc3gtV09LMHlsenFiNk82cTJ4T0JsVWQ5MmxkQjJn?oc=5",
+     "published": "12/27 12:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “권한, 강제할 수 있는 힘”…2024년엔 “절제 중요”",
+     "url": "https://www.khan.co.kr/article/202612272030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 20:30"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령 '권한' 발언 파장...야권 \"독재 선언\" 반발",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FWHYxa1pibzRTelBNV2lHNkNTd2ZIU2tkWlRLRkNWcUxmdExDQTlUc1c3UDNWdWR5dzk3NlFnNWoyRDJzSmlBdlNmV29zYzZ3aEg1cWZ2NVJWN2k3d0p5MmI2TzUtNkxOWjJBXzlDNA?oc=5",
+     "published": "12/27 19:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "수도권 대설주의보에 출근길 전철 13회 증편",
+   "summary": "수도권 지역에 많은 눈이 내리면서 출근길 교통 혼잡을 줄이기 위한 대책이 시행된다. 경향신문과 연합뉴스 보도에 따르면 기상청은 서울에 올겨울 첫 대설주의보를 발효했으며 일부 지역에는 6cm 안팎의 눈이 쌓였다. 이에 따라 한국철도공사(코레일)는 28일 출근 시간대 이용객 편의와 안전을 위해 수도권 전철 전동열차를 13회 추가 운행하기로 결정했다. 조선일보는 이번 임시 증편 조치가 1호선과 수인분당선 등 7개 주요 노선에 적용된다고 전했다. 중앙일보는 성탄 연휴 끝자락에 내린 눈으로 인해 아침 출근길에 빙판길이 형성될 수 있어 주의가 필요하다고 당부했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "수도권 대설주의보... 오늘 출근길 전철 13회 증편",
+     "url": "https://www.chosun.com/national/transport-environment/2026/12/27/EXZYBTM2IFEM3CZUKDWLLEXELY/",
+     "published": "12/27 19:58"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "성탄 연휴 끝자락 수도권 대설주의보…출근길 빙판길 주의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YbnByYjFSTnlDbVp0c2Jkc2FJUlFHQ29RMXBpUDZuaEhxeWd4WE9GZVdsbVYybElleXhyclNFcFFnbDdHVEJUQWpNSU1hZVRaTEpPTl9n?oc=5",
+     "published": "12/27 17:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "코레일, 28일 출근 시간대 수도권 전철 13회 추가 운행",
+     "url": "https://www.khan.co.kr/article/202612271959001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 19:59"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DbHlPNmdNN2tYclM5V2FtTWlVbjJzSVdtckJQV0hhMEtFcDVHSWNOeTNnb3U2NmNzMnNfdGpoeU1nSjhVbjk1UURtOUZyUl9PbjQ3Y2VFZHctdw?oc=5",
+     "published": "12/27 20:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "코레일, 내일 출근 시간대 수도권 전철 13회 추가 운행",
+     "url": "https://www.yna.co.kr/view/AKR20261227059000063",
+     "published": "12/27 19:42"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'눈 펑펑' 서울 한때 대설주의보...내일 출근길 '비상'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SSnh5V3p3Z0lENzc2RVRILW1oTnVYVXZ1ZzcwMDlvUGRjUlpUbklIaVd3cjRIXzlOVGVmbkV5a05SekJoUUxlYmVaeDJwVks1dkFkMlctd1BQS2MyLU9qSGl5SWZjVDh1WG5QSTNfNA?oc=5",
+     "published": "12/27 19:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코레일, 내일 출근 시간대 수도권 전철 13차례 추가 운행",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fb1JYRXhNc1Rmb25FNHpKaW5hZ0dNa0ZsZ2lZNkFEZkN5WWJpeXJEeUNFdFk1aHIwUEZwMnhTbDhDUUpkMnF2ODF6RXZkVFRSSHduMUJ3X3JwMktGblQtVGU2VGllemlLeUlKcGplZ3Z0UDFpN3c?oc=5",
+     "published": "12/27 21:57",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "서울 첫 대설주의보·부평 대설재난문자...내일 출근길 '비상'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0ZkZnbW9sV1BUcVNYS3FyNUp2OXdPM2g2LWUyRnU3WFZsTXRxZFc1Q1k2ck5wdWJsaTlWcWxBWHVwV3N3RlI5Y09Va2tpS204R1lmbEZTNEZVU2JDb2c?oc=5",
+     "published": "12/27 18:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "개그맨 허경환, 9살 연하 비연예인과 결혼 발표",
+   "summary": "코미디언 허경환이 9살 연하의 비연예인과 결혼 및 2세 소식을 알렸다. 조선일보 보도에 따르면 허경환은 SBS 예능 프로그램 '미운 우리 새끼'와 개인 유튜브 채널을 통해 예비신부와의 첫 만남과 연애 과정을 상세히 밝혔다. 허경환은 지인 모임에서 만난 예비신부에게 먼저 연락처를 묻고 대시했다고 밝혔으며, 방송을 통해 예비신부와의 전화 통화 내용을 공개했다. 예비신부는 마케팅업에 종사하는 인물로 알려졌으며, 방송 출연진과 허경환의 어머니는 예비신부의 외모를 배우 이세희 닮은꼴이자 미인이라고 평가했다. 조선일보는 허경환이 예비신부의 현명함과 성격에 반해 결혼을 결심했다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "허경환 먼저 대시했다!..\"♥예비신부 모임에서 첫 만남\" 러브스토리 '최초공개'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GFRWEOBXGAZGKNZZGU2TAMDEHA/",
+     "published": "12/28 00:03"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "허경환♥과 결혼 결심 이유? 키만 작은 남자\"..예비신부 첫 통화 공개 ('미우새')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GZRGKMZTMEZGCNDBGMYDQMRSMM/",
+     "published": "12/27 23:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "허경환, ♥예비신부에 첫눈에 반했나?..“자리 뜨고 싶은데 못 떠나” (허경환)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MRTGKOBUGY3WCM3DHBTGEM3EME/",
+     "published": "12/27 23:40"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"허경환♥피앙세, 키165cm 배우 이세희 닮은꼴\"..모친도 인정 ('미우새')",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MUYTKYJVMM2TCN3EMEYTEN3BGU/",
+     "published": "12/27 22:21"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자...\"미인이다\" 인정",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MVSWCNTEGNSDONLDMI3TQYRZGE/",
+     "published": "12/27 22:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ホ・ギョンファン、結婚相手は9歳年下のマーケティング業従事者…「美人だ」",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/27/PX7WNTKMMJHUPKZW35MZVVX3YE/",
+     "published": "12/27 22:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ホ・ギョンファン婚約者、身長165センチのイ・セヒ似…母も認める",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/27/TFELRE7JIFBGXHHUWZV56IPM2A/",
+     "published": "12/27 22:21"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ホ・ギョンファン、婚約者との初通話を初公開…AIで一変した新居も披露",
+     "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/27/5XBVFXN7YVFXBAI6V2VT6BYTKQ/",
+     "published": "12/27 21:37"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미군의 카리브해 전력 증강과 쿠바의 반발",
+   "summary": "미국과 쿠바 간의 군사적 긴장이 최고조로 치닫고 있다. 중앙일보는 미군이 쿠바 인근 카리브해 일대에 병력을 대폭 증강하고 플로리다에 공중급유기 22대를 집결시키는 등 군사작전 가능성을 높이고 있다고 전했다. 주유엔 미국 대사는 쿠바 정권 고립 방침을 시사했다. 이에 대해 조선일보와 중앙일보는 미겔 디아스카넬 쿠바 대통령이 100만 민병대를 동원해 결사항전하겠다는 의지를 드러냈다고 보도했다. 조선일보는 디아스카넬 대통령이 \"쿠바를 향해 '실수'를 저지르면 지옥行\"이라며 미군이 침공하더라도 기습이나 항복은 없을 것이라고 강하게 경고했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "쿠바 대통령 “항복·기습에 당하는 일 없어...쿠바 향해 ‘실수’ 저지르면 지옥行”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/27/HLVNBLARTZFYZMEUSIEN6JFJRM/",
+     "published": "12/27 14:48"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "미군, 쿠바 인근 병력 대폭 증강…트럼프 군사작전 임박했나",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96T0VRWTYtZGFaNUR4NXhNRHlKaXM5bldjY1dueXJ5T0hsUERxYk0tanlBdDhvc1FST05rWE5pbGpKMlRuVEFwaF9GOXpaNXRmVTBqcDBB?oc=5",
+     "published": "12/27 10:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "쿠바, 100만 민병대 앞세워 결사항전 각오…“美에 지옥 안길 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xMFFYYm1ka3BTX1hnMnJaN1VnMjRfVmhoaGlfSTBfSmNYV3Q2d3c4dEdyRC1QT0wwUUI3NWJLOWYyd2hpWE1iSVR3M1k3ZHp0TlNWeUxR?oc=5",
+     "published": "12/27 14:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "쿠바 대통령 “미국 침공해도 항복 없다”…美 공중급유기 22대 플로리다 집결",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hTjZyMTRJN0dCWERJNlZpUU45czZqZnBna2hDYXZLQVZYTkVOZUFXNk5KWF9KMWRpZWtvZ2RUR3BkZ1R3MWczbUw4cGlldjlDVjF3RmFn?oc=5",
+     "published": "12/27 11:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "미군, 카리브해 병력 증강…주유엔 미 대사 “쿠바 정권 고립”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5leGtLSjBKNnJHRVVlaGYxdnozeWRsSUtydVJaS1VGRllCVm9NTi01LXIwWmNnVzlpZ2RKM0RvdktfVkF4MV9MbWpuSUt4Y1UwMHVuaHJ3?oc=5",
+     "published": "12/27 09:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “쿠바에 군사행동, 몇주 안에 결정”…공화당도 반발",
+     "url": "https://www.khan.co.kr/article/202612271956005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/27 19:56"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Hemp Ban Causes Business Closures and Job Losses",
+   "summary": "CNN reported on how a hemp ban led to business closures and left thousands of people unemployed right around the holiday season. Because no additional article details were provided in the excerpt beyond the news headline, only the article title has been confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vbXZKU0h2WV9NbkpuWGVqRVNidldBOVVURHd5am1nbVkwUnNrOU04M2ZNSUNjZUtRQ2VfTldOSWRHVHBYN1diMkZDcldzeXdxYVZMNUdMaTNPR2hXNVFVUkgwX2RFeVd2UGFybGkxNlRPdw?oc=5",
+     "published": "Dec 27, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "대마 금지 조치로 인한 사업체 폐업 및 일자리 손실",
+   "summary_ko": "CNN은 대마 금지 조치로 인해 기업들이 문을 닫고 명절 기간에 수천 명이 일자리를 잃은 상황을 보도했다. 발췌문에는 기사 제목 외에 추가 내용이 제공되지 않았으므로 기사 제목만 확인되었다."
+  },
+  {
+   "section": "경제",
+   "title": "Gulf Nations Face High Stakes After Major Bets on Trump",
+   "summary": "CNN reported on how the major strategic bet made by Gulf nations on Donald Trump ultimately turned into a costly political gamble. As no further details were provided in the excerpt beyond the news headline, only the article title has been confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "How the Gulf’s big bet on Trump turned into a costly gamble",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91eWdrZThOMWRmUlc3VkdyNEVObTBWaWd2ZUVrbW5TUnVxQk9jc3R5TGp4RmNnNGJtdElsUWRxb20tTVJjYlVMbDhsM1VFX0ZFdU53eFVFVmRtalRNSVVTOHhoNTF1akN1cmhNWVFvcWllc2FYa1Fv?oc=5",
+     "published": "Dec 27, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프에 대한 대형 베팅 후 높은 위험에 직면한 걸프 국가들",
+   "summary_ko": "CNN은 걸프국가들이 도널드 트럼프에게 걸었던 주요 전략적 베팅이 결국 비싼 대가를 치르는 정치적 도박으로 변했음을 보도했다. 발췌문에는 기사 제목 외에 추가 내용이 제공되지 않았으므로 기사 제목만 확인되었다."
+  },
+  {
+   "section": "경제",
+   "title": "Maria Ressa Criticizes Mark Zuckerberg Over Social Media Power",
+   "summary": "NBC News reported on a Meet the Moment interview between Nobel Peace Prize laureate Maria Ressa and Kristen Welker. During their conversation, Ressa discussed her previous efforts standing up to former Philippine President Rodrigo Duterte and shared her perspectives on the tactics utilized by major technology companies. Furthermore, NBC News highlighted that Ressa explicitly described Mark Zuckerberg as a \"dictator\" while addressing the influence and authority wielded by social media platforms over global communication.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
+     "url": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
+     "published": "Dec 27, 9:00 AM ET"
+    }
+   ],
+   "title_ko": "마리아 레사, 소셜 미디어 권력과 관련해 마크 저커버그 비판",
+   "summary_ko": "NBC 뉴스는 노벨 평화상 수상자인 마리아 레사와 크리스텐 웰커의 '밋 더 모먼트' 인터뷰를 보도했다. 대화 중 레사는 로드리고 두테르테 전 필리핀 대통령에 맞섰던 이전의 노력에 대해 이야기하고 주요 기술 기업들이 사용하는 전술에 대한 견해를 공유했다. 아울러 NBC 뉴스는 레사가 소셜 미디어 플랫폼이 글로벌 통신에 행사하는 영향력과 권한을 다루면서 마크 저커버그를 \"독재자\"라고 명시적으로 칭했다고 강조했다."
+  },
+  {
+   "section": "정치",
+   "title": "U.S. Warship Sparks Debate Over Potential Military Action in Cuba",
+   "summary": "NBC News reported that video of the warship USS Hershel \"Woody\" Williams off Cuba surfaced after recent maritime and amphibious drills. U.S. lawmakers are urging Donald Trump not to launch military action against Cuba's communist leadership despite a growing display of military force. This show of strength includes warship presence near the island and military aircraft repositioned to Florida while Trump considers potential intervention.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+     "published": "Dec 26, 6:41 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "published": "Dec 27, 5:23 AM ET"
+    }
+   ],
+   "title_ko": "미 군함 출현으로 쿠바에 대한 군사 행동 가능성 논란 발생",
+   "summary_ko": "NBC 뉴스는 최근 해상 및 수륙양용 훈련이 실시된 후 쿠바 해안 근처에서 군함 USS 허셜 \"우디\" 윌리엄스의 영상이 공개되었다고 보도했다. 미군이 쿠바 해안 인근 군함 배치와 플로리다로의 군용기 이동을 포함한 군사력을 과시하며 개입 가능성을 검토하는 가운데, 미국 의원들은 도널드 트럼프에게 쿠바 공산주의 지도부를 향한 군사 행동을 개시하지 말라고 촉구하고 있다."
+  },
+  {
+   "section": "정치",
+   "title": "DOJ Requests New Judge in Trump D.C. Construction Lawsuit",
+   "summary": "NBC News reported that the Justice Department requested a new judge on Saturday for a lawsuit involving President Donald Trump's construction plans for Washington, D.C. landmarks. The administration is seeking approval for these projects before Democrats assume control of Congress. In its filing, the Justice Department accused the Washington, D.C. attorney general of engaging in a \"blatant attempt to judge-shop\" during the legal proceedings.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+     "published": "Dec 26, 6:35 PM ET"
+    }
+   ],
+   "title_ko": "법무부, 트럼프 D.C. 건설 관련 소송 담당 판사 교체 요청",
+   "summary_ko": "NBC 뉴스는 법무부가 민주당이 의회를 통과하기 전 도널드 트럼프 대통령의 워싱턴 D.C. 랜드마크 건설 계획에 대한 승인 여부를 결정할 소송의 담당 판사를 교체해 달라고 토요일에 요청했다고 보도했다. 법무부는 제출서류에서 워싱턴 D.C. 검찰총장이 법적 절차 진행 중 \"노골적인 재판부 쇼핑 시도\"를 했다고 주장했다."
+  },
+  {
+   "section": "사회",
+   "title": "Severe Nor'easter Threatens East Coast Holiday Travel",
+   "summary": "NBC News and CNN both reported on a powerful nor'easter threatening the East Coast. NBC News noted that the storm will slam the region on Sunday, bringing heavy rain showers and strong winds that are expected to clear out by Tuesday, putting millions at risk ahead of a busy holiday travel week. CNN similarly highlighted that the potent nor'easter threatens the Northeast with heavy rainfall, snow, and severe winds during the same period.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
+     "url": "https://www.today.com/video/nor-easter-to-bring-heavy-rains-winds-to-millions-of-travelers-275920965807",
+     "published": "Dec 27, 9:24 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXVFMnNocDctYXUwZEg3V3ptSW9BTTBXY3pWa1F3S0Ixd1NiNnVVSDBHWmhKM1BFRzU0eTlWV2lZdG1qbDh2LTFLNmZHUGhYajA4RnlzUFREbUdCQlQ1LVgxWWJlNGpSMEthU0dsSlJ6QlZUUlhRNjgtUDVEUXFJTHdmTkllUnEzbDJ4dnQyUHZfaThJU3lXNGs1Y3lZdnBBN2xQSnRvOVh0dnQx?oc=5",
+     "published": "Dec 26, 10:36 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "강력한 노르에스터, 동부 해안 연휴 이동 위협",
+   "summary_ko": "NBC 뉴스 및 CNN은 동부 해안을 위협하는 강력한 노르에스터에 대해 함께 보도했다. NBC 뉴스는 이 폭풍이 일요일 해당 지역을 강타하여 화요일에 물러날 때까지 강한 비와 바람을 동반해 혼잡한 명절 이동 주간을 앞두고 수백만 명을 위험에 빠뜨릴 것으로 보인다고 밝혔다. CNN 역시 강력한 노르에스터가 같은 기간 미 북동부 전역에 폭우, 눈, 강풍을 위협하고 있다고 강조했다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Fans Divided Over New Harry Potter Series Adaptation",
+   "summary": "CNN reported that the new Harry Potter series adaptation has divided fans. Because no further textual details were provided in the excerpt beyond the news headline, only the article title has been confirmed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "The new Harry Potter series has fans divided",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVXhrWmhKZG9vNnNud3VZdlB1MzREbXV0bkJTVjBVcWI2dVo2Z3pDMWdLV1ZzOG53N1F2S3lFV0g0UmI2R3RrTWNneEhjU2F0TnVjTXJNTlJWY1c2R1Y5ekdmbEJja0tCQmhzbzVpa2pRQTB6bXRZNlFJUmlrWDFEbGNsTHN6akNqc1p3ajVjV3ZfWXNrMGxVSXNsUWZWb1BZTFh0SW9wb1dJUWhkUDF3?oc=5",
+     "published": "Dec 26, 8:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "새로운 해리 포터 시리즈 각색작에 갈린 팬들의 반응",
+   "summary_ko": "CNN은 새로운 해리 포터 시리즈 각색작이 팬들 사이에서 의견을 갈리게 하고 있다고 보도했다. 발췌문에는 기사 제목 외에 추가 텍스트 정보가 없으므로 기사 제목만 확인되었다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Israel Escalates Hezbollah Strike Amid Domestic Protests",
+   "summary": "NBC News and CNN reported on mounting tensions involving Israel. Israel executed a strike near Beirut targeting Hezbollah's top military commander, marking the first such operation since June. Domestically, Israeli Prime Minister Gadi Eisenkot faces violent right-wing anti-government protests stoked by former leader Benjamin Netanyahu. In response to the growing civil unrest, Eisenkot warned against incitement and promised a \"firm hand.\"",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Israel’s new leader escalates abroad amid turmoil at home",
+     "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+     "published": "Dec 27, 9:46 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israel protest turns violent as new prime minister warns against incitement",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGJpMmtLS1ZvVEdzcm1KdjdCalZoUmI5YmNSQk1HZFo3SUNvdGRtWDU2cmlRYWZYM3JKb2VuUklIQXhSQWJQaGdVNFpDWXBYX0ZRd3VBNEJxX2VGc3pNQ2hOckhsMWcyTzRENE5ZSktJeTRqcVAxOWtsX1RhaHJoLU5HZkpQcmptZU1IakFaMDJaamc?oc=5",
+     "published": "Dec 26, 10:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5",
+     "published": "Dec 27, 9:41 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHFlY1NvNU1yM1FjRWpRRzdxT1JLYlpOTE1PR242NjdCVktIbDlFSzJZVDByWDBrcndtTmlrZkRNaWo1Y3F1SzhGbmFydVVHNFlVZmkzSERia2lMTmhQX1RLZlR4SGx1SDI0al9kdHlLd01VblI0YnBOVTAyV29VYVBKSG1LQ211X2Q2RnpzMVV5ODFzN3gwT2pYYjRBbGlIRlU0YldUY0x2dw?oc=5",
+     "published": "Dec 26, 10:29 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "이스라엘, 국내 시위 속 헤즈볼라 공격 강행",
+   "summary_ko": "NBC 뉴스 및 CNN은 이스라엘을 둘러싼 긴장 고조에 대해 보도했다. 이스라엘은 베이루트 근처에서 헤즈볼라의 최고 군사 사령관을 표적으로 6월 이후 첫 타격을 감행했다. 국내적으로 가디 아이젠코트 이스라엘 총리는 전 지도자 베냐민 네타냐후가 부추긴 폭력적인 우파 반정부 시위에 직면해 있다. 이러한 민심 불안에 대응하여 아이젠코트는 선동에 대해 경고하며 \"단호한 대응\"을 약속했다."
+  }
+ ]
+}
