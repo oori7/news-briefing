@@ -1,0 +1,606 @@
+{
+ "id": "2026-12-29-pm",
+ "date": "2026-12-29",
+ "slot": "pm",
+ "collected_at": "2026-12-29 03:54 KST",
+ "window": "12/28 08:40 ~ 12/29 03:54 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "미국의 쿠바 공습과 반도체 규제 여파로 글로벌 증시 급락",
+   "summary": "조선일보는 미국이 쿠바의 공격용 무기 체계를 정밀 타격하면서 지정학적 긴장이 고조되었고, 이에 따라 뉴욕증시 3대 지수가 하락세로 출발했다고 전했다. 특히 항공주가 내림세를 보였고 중국 대상 반도체 수출 규제 법안 추진이 기술주에 부담을 준 반면 희토류 관련주는 상승했다고 덧붙였다. 중앙일보는 트럼프의 공습 소식에 나스닥 선물이 1% 하락하며 증시의 평화가 깨졌다고 보도했으며, 나스닥과 비트코인이 동반 하락했으나 국제 유가는 보합세를 보였다고 전했다. 한국경제는 미국의 쿠바 공습으로 연말 산타랠리에 급제동이 걸렸다고 보도했다. 다만 중앙일보와 한국경제의 보도는 기사 본문 없이 제목만 확인된 기사로, 상세한 시장 수치나 분석 내용은 전해지지 않았다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "ニューヨーク株式市場、下落して始まる…米国のキューバ攻撃など影響",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/29/DVHVP53CQFHU7CBILV4NBWGLVM/",
+     "published": "12/29 01:16"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "뉴욕증시 하락 출발… 美 쿠바 공격 등 영향",
+     "url": "https://www.chosun.com/international/international_general/2026/12/29/MY3DINRSGVTDSYTDGZQTSNLCGM/",
+     "published": "12/29 01:16"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 쿠바 공습에 나스닥 선물 1%↓...“증시 크리스마스 평화 깨졌다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UQnJZVXhDeTh5RTZJdUpsZEM2TWxPd19fcWtiVEVMTE9ORmEzczZEU016Y3Z1TFVvSFA4N3JjcHFaZWVrRVNlRUU0LW90NzZNVXpYWjln?oc=5",
+     "published": "12/28 17:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "나스닥·비트코인 동시 하락…쿠바 공습에도 유가는 보합",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTc0lIbHkwSk44b2gybHc5Q1J1dEt4WHZUQVhLUjVwenVwVnBnTC1KUHFnR3ZlM3pickVtcFBvSUpUdW54OUs3SF95VlF2NUtERVVXa0NR?oc=5",
+     "published": "12/28 22:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yQnVrU2xDbFVNVXhXSUxQNjZFUWN2TXUya3hPRFl3Mnk3NVRudlozUnVCZzdQLWFvcTZOU0FWT1hmWmNWc3JZSk5iVXdvNTZpSDZScGxCTER0QQ?oc=5",
+     "published": "12/29 00:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+     "url": "https://www.yna.co.kr/view/AKR20261228174500009",
+     "published": "12/28 23:55"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한국은행 등 금융 공공기관 지방 이전 논란과 정부 해명",
+   "summary": "한겨레와 YTN은 국토교통부가 한국은행의 발권력 동원 거부로 인해 세종시로 보복 이전을 추진한다는 의혹에 대해 전혀 사실이 아니라고 밝혔다고 전했다. 아울러 한겨레는 청와대가 과거 국민의힘의 한국은행 춘천 유치 공약을 언급하며 반대를 위한 반대는 도움이 되지 않는다고 지적한 내용을 전했다. 한편 한국경제는 200만 회원의 자산이 걸린 공제회 지방 이전에 대해 여당 내에서도 신중론이 제기되고 있다고 전했다. YTN은 한국은행이 지방이전 태스크포스를 가동한 가운데 예금보험공사 등 6개 노동조합이 철회 시까지 투쟁하겠다는 방침을 밝혔다고 보도했다. 이번 이슈에 포함된 기사들은 대부분 본문 없이 제목만 확인된 기사로 구체적인 이전 일정이나 세부 계획 등은 다루어지지 않았다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "국토부 “한은 ‘발권력 동원’ 거부해서 ‘세종 보복 이전’? 사실 아냐”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiYjRIRUkzQS1kcUVtTHE4VVBULXR5dk5LSTBUUnJXak43SUxKT3M5S0VXQkR6T1MwOG1BcVNNa0FSN2tUaFY4MHV5OENYTkRxdnZuT1N2MmR2MnBwNDVROC1ub0FKbVA5MlBuUERrOWdsUQ?oc=5",
+     "published": "12/28 15:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "청와대, 국힘 ‘한은 춘천 유치’ 공약 소환…“반대를 위한 반대 도움 안 돼”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HTUNIMjFYeGhubkkzSVgzYzJfaEFVVFZOT1dnUmpKVWRpUVNGb2VtUmVyOU01akZLV0xfYkhVcVNqeG9jcURsUV95ZXBaX09tRk9XZlFUUDhSZ21GX1pKMDAzb0c3cVZpTDVn?oc=5",
+     "published": "12/28 17:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "200만 회원 자산 걸린 공제회 지방이전…與서도 신중론",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pOHU2dGo4QzdmUHNjY1NxdG9NRmlmWFY5N3gyWUpRVmhtLWE0SC13WUNFUWhNYjFpdENWNnNnSXNBdVhUTUVsZVR2VTYtRzBRdFpLRkhCZ3BwZw?oc=5",
+     "published": "12/28 15:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은, 지방이전 TF 가동...예보 등 6개 노조 \"철회까지 투쟁\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tMUpKVlM3ZTA4Y05zblFvZ3JrSG1PbGZ0SzQ4QnlsYVpxN0dydzJiUmJKWUhXbWFoT2hmMlpjQ01yOEYycGhyazQ4TFVmNUI3MmV5THVmUTdPeW96MUtjN3ZhMHBMVVMyeFJYMkY4bw?oc=5",
+     "published": "12/28 14:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국토부 \"한국은행 이전 '보복설' 전혀 사실 아냐\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DM1VENnlocFBrQm5qblh0bEU3VmFKemo5dzI3aWdyUDg2RVNDOWtEUGVDSEtIbGJtU2RRbl9WWHYwVmxBeDRrcE1oSGtaNUR0bWxlZ2pZZVlmWHAxbWJLYWdRMU41V1BWMkFGU1VVUFVJM2ZaLXc?oc=5",
+     "published": "12/28 23:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성전자와 SK하이닉스의 차세대 '3D 적층 D램' 경쟁",
+   "summary": "한국경제는 SK하이닉스가 '3D 적층 D램'을 차세대 고대역폭메모리로 낙점하고 사업 판을 키우며 삼성전자와 정면 승부에 나섰다고 전했다. 또한 삼성전자와 SK하이닉스가 인공지능 칩 성능을 크게 높이기 위해 3D 적층 메모리의 상용화 속도를 올리고 있다고 보도했다. 아울러 이재용 삼성전자 회장이 새해 첫 출근일에 반도체 부문 직원들과 타운홀 미팅을 개최할 예정이라고 덧붙였다. 다만 해당 내용들은 모두 기사 본문 없이 제목만 확인된 기사로, 구체적인 기술 스펙, 개발 로드맵, 투자 규모 등의 상세한 정보는 확인되지 않았다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
+     "published": "12/28 15:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5",
+     "published": "12/28 17:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "SK하이닉스 '3D 적층 D램' 판 키운다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUTGR2ektOLS1jNVRLcFh1Z3dRUmVBZUVEX3FUWXo1MW5jZ1htRUdROVdIQTVtWmtWakI3U3NwaTBSV3NPUnRiSGNxdXlwelBXR2tfSnozVTJ4UQ?oc=5",
+     "published": "12/28 20:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[단독] 이재용, 새해 첫 출근일 반도체 직원들과 '타운홀 미팅' 연다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRTFJ5WDVNNUR6RTRnZUs1TkM1aUlJcEpUU1FoVkhYeHBLbms3cy1RVWt5ekxCLVFCLVJoSEtyN05JTHNmaF9PaFdYa0Q1UmtwWHlJOU92b2Zjdw?oc=5",
+     "published": "12/28 15:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "전국 대학가, 조희대 대법원장 탄핵 규탄 학생총회 확산",
+   "summary": "조선일보는 28일 전국 41개 대학에서 조희대 대법원장 탄핵을 규탄하는 학생총회가 동시다발로 열렸다고 전했다. 방학 기간임에도 많은 학생이 참여해 결의안을 가결했으며 민주주의와 사법부 독립 수호를 강조하는 움직임이 새해까지 이어질 전망이라고 덧붙였다. 경향신문은 인천대 학생들이 7년 만에 총회를 열고 조 대법원장 탄핵소추와 유담 교수 임용 의혹 규탄 안건을 각각 90%가 넘는 찬성률로 통과시켰다고 전했다. 중앙일보는 대학생들이 여당을 향해 \"청년 교정 전 자기 교정부터\" 하라며 일갈했다고 제목을 통해 전했고, 한겨레 역시 대학 공동행동이 후속 계획을 발표할 예정이라고 제목으로 보도했다. 중앙일보와 한겨레는 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "하루 41곳 ‘학생총회 슈퍼데이’",
+     "url": "https://www.chosun.com/national/national_general/2026/12/29/HWUQT5KHKFBOZJ7XPCKLOZZ66Q/",
+     "published": "12/29 00:57"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“선탄핵-후토론, 보여주기 쇼”…대학생 싸늘한 일갈에 與 침묵",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nX3htMkFPSlY2LV96TDFiTDNrY1JDQUo5WHU4UE9yR1JhbmNfZ25leEllcG9CcW0wVm1RUjRyVzFjNm95cnRTVWExN3RvamhqS2t1MWNn?oc=5",
+     "published": "12/28 15:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대학생들 ‘조희대 탄핵 추진’ 與에 “청년 교정 전 자기 교정부터”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wR2hVbGFNVU43UHFjSmRJdFE2LWZQbExNUU50TkoxMk1BS1N0X0RTNl9YeDIzblNoRWNSZHRGRU1rX3lFeU1kN3FGZkxqSkFOdklQbWJB?oc=5",
+     "published": "12/28 14:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵’ 반발 대학 공동행동…31일 후속 계획·요구안 발표",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55TTNkVl9kQ2RTcUo3X1k1LWpUQm5HaUdhOGEyUVBCMW5BZ3dZalVrRUxLTlZPeXhiQVdjajE2bFo4dTljSTFqT0JUbVBzX2o4a3h4dUlRdkZiS1dLQTV0Yi01Qk1QY1JSTmlhclZ2akR4Zw?oc=5",
+     "published": "12/28 10:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "7년 만에 모인 인천대 학생들···‘대법원장 탄핵·유담 교수 임용 의혹’ 규탄",
+     "url": "https://www.khan.co.kr/article/202612282258001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 22:58"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "대학가 번지는 대법원장 탄핵소추 규탄···‘한국외대·한국공학대’도 결의안 채택",
+     "url": "https://www.khan.co.kr/article/202612282205001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 22:05"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "전북대도 ‘대법원장 탄핵소추 규탄’···학생 95.3% 찬성",
+     "url": "https://www.khan.co.kr/article/202612282148001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 21:48"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "경북대에 5천명 운집…전국 대학서 탄핵 규탄 결의안 잇단 가결",
+     "url": "https://www.yna.co.kr/view/AKR20261229002600053",
+     "published": "12/29 01:29"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "헌재, 재판관 전원 참여로 조희대 대법원장 탄핵 심판 착수",
+   "summary": "경향신문은 헌법재판소가 김상환 헌재소장과 오영준 재판관의 회피 없이 재판관 9명 전원이 조희대 대법원장 탄핵 심리에 참여하기로 결정했다고 보도했다. 국회 측의 파면 요구와 조 대법원장 측의 각하 주장이 팽팽히 맞서는 가운데 법관 증인 채택 여부는 아직 결정되지 않았다고 전했다. 한겨레는 탄핵소추단이 대법관 신성불가침은 아니라며 증인 채택을 요구하고 있는 반면 조 대법원장 측은 주 2~3회 심리에는 찬성하지만 다수 법관 증인 신문 목적이라면 반대한다는 입장을 밝혔다고 전했다. 중앙일보는 탄핵심판의 본질이 특정 판결에 대한 불복이라는 조 대법원장 측의 주장을 전했다. 한겨레와 중앙일보의 일부 보도는 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "조희대 측 “탄핵심판 본질은 특정 판결에 대한 불복”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ocmZYQWRzUFpBVkRDMnYwWTdsYmxqWWpNOEtJeHN4WmlvUWFlUWI4R1pQanI4TUtwaGR1bEJLNnI5YXg1c21iZ1ZudFoyWFlPN25mMzFB?oc=5",
+     "published": "12/28 11:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 쪽 “주 2~3회 심리 찬성하나, 목적이 다수 법관 증인 신문이라면 반대”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LZzIzLWpoSFUwZklLNUNqRzhwdVRVeGhVN2dOUGxPV0l3U1FFSXg0NE5VdUFOR3NYOWR3TUo5TGtOcVdITDFjbWFPWGpUSm4yVlZhdTZUbEFXRjVpS3ZpeERGa3l0bmVTM3lNOWdJeFk3Zw?oc=5",
+     "published": "12/28 11:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, ‘조희대 탄핵’ 재판관 회피없이 진행키로",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjNlNBZGJlYXgzdGp4RGNxSWJDNFJhaE1RRzJsQXJlbWNHdkpPVDBxRDJid0xQTk93NmJlMEMtV1NNS01uU2NkaF9KRG9BRkNfaVh0RVZzb0x4cW1GT0JldjN2eHNGaFpoZzhWeXo1d0R0dw?oc=5",
+     "published": "12/28 23:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵소추단 “대법관 신성불가침 아냐…증인 채택해야”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LOXhjNDBTcEVaaVA3MjE4b1BzQkpoTl9zVFhlZmNycHBKOEF0enBXTnlIblBldVo1Wm5fQ3EwcTVpSUVjeTZCdUlIVGRYZUVTdVBfa1JjTUkyQXozcEQ1M0pVNWtXUTJuUVltS0xGWmFRMDZK?oc=5",
+     "published": "12/28 15:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재 29일 탄핵심판 첫 준비기일…재판관 회피 없이 전원 심리 참여",
+     "url": "https://www.khan.co.kr/article/202612282112005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 21:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "국회측 \"탄핵 기각할 것이 확실하더라도 소추비판 타당치 않아\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228168700004",
+     "published": "12/28 21:48"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9paF80RXFNTExreUg2cVpNUmZCWUxGTjcwN3pUS2JwWmdtSzU2bHR5WTkxR2xObnRCM3JLbGhHamRuOUNSVkQxSEtvWnF5RGVkSGtIajZBaHVWSE5qbTQ0bDZncndDTVRIRFZhd2RNcw?oc=5",
+     "published": "12/28 12:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'재판관 회피' 없이 조희대 탄핵심판...오늘 첫 변론준비기일",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sd0xhd0IyTjNyZllvYUFKYkhvelMwTnpoOVZvcmNjOHVyRTRLSFZkeXdMdFo5VWxKenBWdU5GMXM0QS04bEVXS0Y4ZzRzT1VhYVpjWVV1YS1WMmdqRkJaMWo3ZEgwZ2cwTDRyVV83QQ?oc=5",
+     "published": "12/29 01:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "국가자격시험 AI 부정행위 적발 및 수사 확대",
+   "summary": "경향신문은 경찰이 화공안전기술사 시험에서 AI를 이용해 부정행위를 한 혐의로 40대 남성 A씨를 입건해 수사 중이라고 전했다. A씨는 올해 관세사 수석 합격자인 여성 B씨의 남편으로, B씨 역시 AI를 활용한 부정행위 혐의로 수사를 받고 있어 부부의 공모 가능성도 조사 중이라고 덧붙였다. 또한 경향신문은 인사혁신처가 공무원 시험에 금속탐지기 보안 검색을 도입하는 등 AI 부정 방지 지침을 마련했다고 전했다. 중앙일보와 한겨레도 관세사 수석 합격자에 이어 남편까지 기술사 시험장에서 AI 부정행위 혐의로 입건됐다고 보도했으나, 이들 매체의 기사는 제목만 확인된 기사이다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "경찰, ‘AI 부정행위’ 혐의로 관세사 수석 합격자 이어 남편도 입건",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yd1haRjlvRlZqWFBXdGs1WFNKdU8xRWlmeGJoZlhYUVctaGZJRmI2TzN6X3BXZXlXd182U3VxeE9kVVp0cXVXR1VhUmZpUTlPTTBicTJR?oc=5",
+     "published": "12/28 21:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "관세사 수석 남편도 ‘AI 커닝’ 혐의…기술사 시험장서 적발",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1STmdEQ1JaZGdmMFdwQlhyVW1QRW5leEhUQ0RjcDBGUndXWWE2eEk1R2VDMGpuSEU1ZVlUVlhjMVVQdzVrdW5wQ3VCTDBjXzYwaFlwZURB?oc=5",
+     "published": "12/28 20:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘AI 부정 의혹’ 관세사 수석 합격자 남편도 부정행위 입건",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xcTd5cGFZUlZKOXJzWVZLd2dtMnItazdQXzV0ZjlNUnh2WkhnM3pwRURRVmU1SWlNOEhoQlRyaW4yZExkZlo0V3BMa3BkMWUwV20xdURtUUhyeWk1ZDBnbnR2NFV4eEp1Yl9oN29vSFNiUQ?oc=5",
+     "published": "12/28 20:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "관세사 수석의 남편도 ‘AI 부정행위’ 입건",
+     "url": "https://www.khan.co.kr/article/202612282200005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 22:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "모든 공무원 시험 금속탐지 보안 검색…시험 성적 데이터 분석, 끝까지 쫓는다",
+     "url": "https://www.khan.co.kr/article/202612282108015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/28 21:08"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "공소청, '사기적 부정거래 혐의' 방시혁 하이브 의장 소환",
+   "summary": "한겨레는 공소청이 사기적 부정거래 혐의와 관련해 방시혁 하이브 이사회 의장을 피의자 등으로 소환 조사했다고 전했다. 한국경제는 2631억 원 상당의 부당이득을 취했다는 의혹을 받는 방 의장이 사건 송치 3개월 만에 소환 조사를 받았다고 보도했다. 다만 이번 이슈로 제시된 기사들은 모두 기사 본문 없이 제목만 확인된 기사로, 공소청의 구체적인 조사 내용이나 방시혁 의장의 진술 등 세부 사실관계는 확인되지 않았다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "공소청, 방시혁 하이브 의장 소환 조사…‘사기적 부정거래’ 혐의",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kYzZkaXJpMU5FdGV4elVRN3dfS011SVcwR3BFcDhFZ0tkTFplbURXSU1wYkpfaV93M3JGRmpXMnJSY25GZ1g4T2p4LS12enBvdkNmcWp1aWRVRDJ0NnpkUmNtTy10YXhZSFFqWlhvYmJWQQ?oc=5",
+     "published": "12/28 11:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'2631억 부당이득' 의혹 방시혁…송치 3개월 만에 소환 조사",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtYjhQT0k1cXRRaHVacS03YUJscGxlZHBFbW1CZDllNU41YllkMlpuWThTZ2J4SlZfdGo4ZEFUU1NWQUJjT3NBMnBwV2NOUGtZV3pPTTJVLUtMdw?oc=5",
+     "published": "12/28 11:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국, 쿠바 군사시설 전격 공습과 양국 간 외교 단절",
+   "summary": "조선일보는 미군이 28일 새벽 F-35 전투기 등을 동원해 쿠바 아바나의 공격용 드론과 미사일 시설을 정밀 공습했다고 전했다. 이번 작전은 마러라고 리조트에서 트럼프 대통령이 지휘했으며, 민간인 피해를 줄이기 위해 야간 악천후를 택해 무결점 공습을 달성했다고 보도했다. 또한 미국과 쿠바의 직접 군사 충돌은 피그스만 침공 이후 65년 만이라고 덧붙였다. 트럼프 대통령은 보복 시 추가 행동을 경고한 한편, 쿠바 정부는 미국의 공습을 규탄하며 미국과의 단교를 선언하고 외교관 철수 명령과 함께 유엔 안보리 소집을 요구했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "쿠바 “미국과 단교”... 美외교관 철수 시한 설정",
+     "url": "https://www.chosun.com/international/us/2026/12/29/WUTRBC5U2RAXBGA4FTZCDP6XUM/",
+     "published": "12/29 01:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美합참의장 “일부러 악천후 골라 공습… 민간인 피해 최소화 목적“",
+     "url": "https://www.chosun.com/international/us/2026/12/29/4VWB3XZLDFCSXBWVMAR4UHBOMY/",
+     "published": "12/29 00:20"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "트럼프, 마러라고서 지휘... 쿠바선 사이렌도 안울렸다",
+     "url": "https://www.chosun.com/international/international_general/2026/12/28/SAT2DWFQU5H3DA3DQXAF7XXPMM/",
+     "published": "12/28 20:44"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "트럼프 “쿠바 상대로 무결점 공습… 보복 시 추가 행동할 것”",
+     "url": "https://www.chosun.com/international/us/2026/12/28/A5EOJURB5JECJGWYBMDZAQUVLI/",
+     "published": "12/28 23:53"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "새벽 2시 쿠바 때렸다, 트럼프의 ‘세번째 전쟁’",
+     "url": "https://www.chosun.com/international/2026/12/29/AGU7GGYOR5A2NCSMTMHJQVN2RY/",
+     "published": "12/29 00:56"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 트럼프 “쿠바 공습, 완전히 성공적…군사시설·조선소 파괴”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16S0xPMktHdEdvT3F6X2hwbE9UcnlabEJEb3hQa1I3Y1hUVWM3RzRMa1FFVWFWMGx0azRfczNTMmdlS0pQdWh1NnRnZndfMkhpQnBDOS13?oc=5",
+     "published": "12/28 16:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "트럼프 “쿠바 정밀타격…공격용 드론·미사일 제거”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPZGZjZGpFY080NEx2ZlZERWhWZVBDR1o4aXI2ejV1cUNVRmxpXzBvMEV3U2d6ZGh1UEJEMDZwZkNQT3gtZjdDU2FyTUx6ODZvZ0NaVTMtdFhXODFuWGhNbTd0ZzBncmU5UGVQbzZnaw?oc=5",
+     "published": "12/28 20:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, 쿠바 공습 정당화하며 “미국에 직접적 위협”…무기 제공국은 함구",
+     "url": "https://www.khan.co.kr/article/202612290050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 00:50"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Singapore Files Criminal Charges Against Megaspeed Over Nvidia Chip Transfers",
+   "summary": "According to NBC News, prosecutors in Singapore filed criminal charges against Megaspeed International for allegedly conspiring with another firm to illegally transfer chips produced by U.S. company Nvidia. The network reported that these mark the city-state's initial criminal charges against Megaspeed, placing it at the center of a scandal involving Nvidia CEO Jensen Huang. Meanwhile, CNN only confirmed the headline indicating that Singapore brought criminal charges against Megaspeed over the chip transfers.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+     "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
+     "published": "Dec 27, 11:26 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Singapore hits Megaspeed with criminal charges over transfer of Nvidia chips",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
+     "published": "Dec 28, 12:59 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "싱가포르, 엔비디아 칩 불법 이전 혐의로 메가스피드 기소",
+   "summary_ko": "NBC 뉴스에 따르면 싱가포르 검찰은 미국 기업 엔비디아가 생산한 반도체 칩을 불법 이전하기 위해 다른 기업과 공모한 혐의로 메가스피드 인터내셔널을 형사 기소했습니다. 해당 매체는 이번 조치가 메가스피드를 겨냥한 싱가포르 당국의 첫 형사 기소이며, 회사가 젠슨 황 엔비디아 최고경영자(CEO)가 연루된 스캔들의 중심에 있다고 전했습니다. 한편 CNN은 싱가포르가 칩 이전과 관련해 메가스피드를 형사 기소했다는 제목 수준의 사실만을 확인 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Stocks Drop Following Cuba Strikes and Tech Sector Decline",
+   "summary": "ABC News reported that Wall Street fell as trading resumed after Christmas, driven by drops in semiconductor shares and travel firms alongside news of U.S. strikes on Cuba. The S&P 500 declined 0.4%, the Dow fell 37 points, and the Nasdaq slipped 0.8%. Cruise lines and airlines dropped significantly. President Donald Trump stated the strikes aimed to \"eliminate\" Cuba's drone and missile program, destroying a Havana shipyard. In response, Cuba severed diplomatic relations and ordered U.S. diplomats out.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696",
+     "published": "Dec 28, 1:26 PM ET"
+    }
+   ],
+   "title_ko": "미국의 쿠바 공습과 기술주 하락 속 미 증시 약세",
+   "summary_ko": "ABC 뉴스 보도에 따르면 크리스마스 연휴 이후 거래가 재개된 뉴욕 증시는 반도체주 및 여행 관련주의 약세와 미국의 쿠바 공습 소식 여파로 하락했습니다. S&P 500 지수는 0.4%, 다우 지수는 37포인트 내렸으며 나스닥 지수도 0.8% 떨어졌습니다. 크루즈 선사와 주요 항공사 주가가 큰 폭으로 하락했습니다. 도널드 트럼프 미국 대통령은 아바나의 해군 조선소를 파괴하며 쿠바의 드론 및 미사일 프로그램을 제거하기 위한 공격이라고 밝혔고, 쿠바는 외교 관계를 단절하며 미국 외교관 추방을 명령했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Jensen Huang's Stance on Washington and China Tech Policy",
+   "summary": "This issue is based on a single confirmed headline from CNN stating that Nvidia CEO Jensen Huang forced Washington to take China seriously, warning of upcoming consequences. Due to the lack of further text, detailed facts, context, or specific developments could not be independently verified from the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
+     "published": "Dec 28, 5:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "젠슨 황의 대중국 압박과 워싱턴의 대응",
+   "summary_ko": "이 이슈는 젠슨 황 엔비디아 최고경영자(CEO)가 워싱턴으로 하여금 중국 문제에 진지하게 대응하도록 만들었으며 이에 따른 결과가 다가오고 있다는 CNN의 단일 제목 기사만 확인된 상태입니다. 본문 내용이 제공되지 않아 구체적인 사실이나 배경, 추가적인 전개 상황은 확인되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "United States Launches Military Strikes Targeting Cuban Sites",
+   "summary": "NBC News reported that the U.S. launched early Monday precision strikes targeting a Cuban drone and missile program, representing an escalation in decades-long tensions. President Donald Trump defended the action, calling the weapons a \"direct threat to our homeland.\" NBC News noted subsequent impeachment calls from Rep. Ro Khanna and Little Havana celebrations. CNN confirmed through headlines that Trump announced the strikes, and Defense Secretary Pete Hegseth spoke following the Cuban military attacks.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland'",
+     "url": "https://www.nbcnews.com/video/trump-defends-cuba-strike-saying-weapons-program-was-direct-threat-to-our-homeland-275953221841",
+     "published": "Dec 28, 10:05 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "U.S. launches military strike on Cuba",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+     "published": "Dec 28, 2:24 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US launches strike on Cuba, Trump says | CNN Politics",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUwybmFibF9IaXA5ZmtsQ0lkQllXVkpRcmxGZW9HMjl6dm54ZDVDcEFaSkN4Y0dlOFFac1lXb0tpRU9KR3l3WVg3djhkMU1yUm51dWdxSDlUMHdibmhSd093Q1Q2dGx3WGcxd2QzMFlXbHZFUFNZU3p3R2hPOE9DWGE5dEV1X2pFR1RtbA?oc=5",
+     "published": "Dec 28, 3:04 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Defense Secretary Pete Hegseth speaks after US strikes on Cuban military site",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyUmZJeFJGT3pkcDctelhKUjB4TW16Ry1LTzQzMWVKTGdKQjZacTFnNkVURUZsbTg1S0dKU2wtdDJiT2VNN3JKbHI0SXhDd3JTMkwwempn?oc=5",
+     "published": "Dec 28, 10:20 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US launches strike on Cuba, Trump says",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUxHd1E4OFlUNDQzTDJYcDFDSlZUNlBHT1VIZm5tZldzTV82aTN1RURGX3FOWlZQUmZUejFSMmgwenVmU2RvZFhha3pIckdJd2owbFZTUVJyQ29pcW5FVWhJWnFRMEtQLXloTmhVeUJTU2ZsdFRBTUhuTmhzTVd6cV9FT1dIWkNkNy1yMQ?oc=5",
+     "published": "Dec 28, 3:14 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump: U.S. Launches \"Precision Strike\" Against Cuba",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDJTU21VSFREcG0yMXd0ZjVNQTNTc3ZfS2lGd3FKRWtUemRHcy1IemZxUnBQaEJ5RGdrdXQtODFIRlJIZHRHZ195YlhBMXBlWjB0ZWlJWlRLQW5oV082VjF3Q0dudklkY2FWMm9CdnNFdnFFMmk5VXVWRFF1SktfdUVOQW05U0hBbl9CbHg0dDNzSzQ?oc=5",
+     "published": "Dec 28, 8:22 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US attacks Cuba with ‘precision strike’",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeHVPX3FlYWxPOWFlQnd3bVlQV1VGRWpiRVFva1MwbWF1TTZiQVg1YjJ4NU5GVmlhUnoyajFrTUotWHhnY0J4eFhadWdYb0xBVUFxRHJRcUFpWVl6MXltZUVqdEFzZU9EMVVoU25rNHZ6UkpnUFJzVVhSckVyVEZjSEFEOWhyQTFxTXVMd1Jn?oc=5",
+     "published": "Dec 28, 4:27 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "US launches 'precision' strikes against Cuba, Trump says",
+     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+     "published": "Dec 28, 10:17 AM ET"
+    }
+   ],
+   "title_ko": "미국, 쿠바 무기 시설에 전격 군사 공습 단행",
+   "summary_ko": "NBC 뉴스는 미국이 월요일 새벽 쿠바의 드론 및 미사일 개발 프로그램을 겨냥해 정밀 군사 공습을 단행했으며, 이는 60년 넘게 이어진 양국 적대 관계에서 가장 극적인 긴장 고조 중 하나라고 보도했습니다. 도널드 트럼프 대통령은 기자회견에서 해당 무기 체계가 자국에 대한 '직접적 위협'이었다며 군사작전을 옹호했습니다. NBC 뉴스는 로 칸나 하원의원의 탄핵 요구와 마이애미 리틀아바나의 환호 분위기도 전했습니다. CNN은 트럼프 대통령의 공습 발표 및 피트 헤그세스 국방장관의 발언을 제목 위주로 확인했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Faces Pushback After Describing Taiwan as Part of China",
+   "summary": "According to NBC News, President Donald Trump referred to Taiwan as part of China in a social media message, sparking criticism. The comment occurred within the context of recent U.S. export controls on advanced artificial intelligence chips. NBC News noted that Trump's characterization appeared to contradict established, longtime American policy regarding the island claimed by Beijing.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump met with pushback after calling Taiwan part of China",
+     "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+     "published": "Dec 28, 7:36 AM ET"
+    }
+   ],
+   "title_ko": "트럼프의 '대만은 중국의 일부' 발언과 거센 반발",
+   "summary_ko": "NBC 뉴스에 따르면 도널드 트럼프 미국 대통령이 소셜 미디어 게시물에서 대만을 중국의 일부라고 지칭해 비판과 반발에 직면했습니다. 이 발언은 미국의 새로운 첨단 인공지능(AI) 칩 수출 통제와 관련해 나온 것으로, NBC 뉴스는 이러한 언급이 중국 정부가 영유권을 주장하는 대만에 대한 미국의 오랜 정책 기조와 모순되는 것으로 보인다고 전했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Miami's Cuban American Community Reacts to US Strikes",
+   "summary": "CNN provided multiple reports from Miami's Little Havana, highlighting gatherings of Cuban residents reacting to the U.S. attacks with statements like \"we have been waiting for change\" alongside overnight celebrations continuing past sunrise. ABC News similarly dispatched a correspondent to Little Havana to document street reactions from Cuban exiles following the strikes.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Celebrations in Miami continue as sun rises",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdFZFbmdNelhFMlE2RURZanpxbzRVZWxrelZmeGhtcUw2YjVud0dTZDM3QmVCVW5KWkcxY0F2ZGI5cW9tSWhGQTFQZ1Y1VXlLYU9PMXRtNlZpN2tEdVBzMFJCaVA4WTF4QlZObEdMODVkaEJZaU1XYkhlOTZNOVRJV2FUYTc?oc=5",
+     "published": "Dec 28, 9:30 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘We have been waiting for change’: Cubans in Miami react to US strike",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQk5NemFqWHd3V2hTQ0hFTzJNMTFuZDV6RmRmekhBTml1Y2lDVlZMMjE5RENMTWQtTDlTSml6NkMzTUZ0VmdVa0F0cXZzSVBiSW5XYW16X3N1VlhpQ0RzN09WbFBaNlhJclA5cDBNeEotUW5BVG96YjNGd1doSmxvdWRfOVhya0c1bzNOdU1SR0JVYzNJMzZnRWw4aVRVVTJlM1RZaE9ZcnRqdzVpZjRPc3hCa2E?oc=5",
+     "published": "Dec 28, 7:07 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Celebrations in Miami after US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPazJsc0pURjRRcXVuNzVSRzBRTGhueWR6S2tTbFBfS0N6NUlUMzdDamoyUXRRUVEyQkZMWTlldDdWQUYzTTJ2RDE3RHBrUTJNdzg2YjlJal9OdjVUMFh6ZjEwQ2Mtd1IyYUpNbDVzY1VkRXBZdldmUXdOd1p5LVRyUnVtS2RaRm1XWUlZUWpwU2hrdDd3OV9fZDdtbVE2Zw?oc=5",
+     "published": "Dec 28, 6:03 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "CNN’s Rebeka Kelly reports from Little Havana as Cubans in Miami gather after U.S strikes",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMkV0RF9fM2x4WkhwWE1TMXBzQlQteHN6OFh2R2ZibDk4dVA3ZTJKOU9oZlhBUWNHd3NiZlhHV2xIUVFDZlVsYWFCd243Mko0RlRSTFlhYkRnWTIxVlBLd1BkWG1ycHRFVzdtTHVHSWhhbWk3czNYaFh5N3kyajBYWWtYWVcwSmwzUVBXb3NqYzdiZmhmcVhiWC1ubktWZXZZVExBS2x5NkQ4THQ4dlBlUFlrRlMyM2tKUndpX3l5M1AxSXZzdzk4dHBiQQ?oc=5",
+     "published": "Dec 28, 7:02 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: On the ground in Little Havana",
+     "url": "https://abcnews.com/video/139207465/",
+     "published": "Dec 28, 9:39 AM ET"
+    }
+   ],
+   "title_ko": "미 공습 소식에 환호하는 마이애미 쿠바계 미국인들",
+   "summary_ko": "CNN은 마이애미의 리틀아바나 현장을 연결하며 공습 이후 거리로 나와 '변화를 기다려왔다'고 외치고 일출 때까지 축하를 이어가는 쿠바계 주민들의 반응을 보도했습니다. ABC 뉴스 역시 많은 쿠바 망명자들이 거주하는 마이애미 리틀아바나 거리에 기자를 파견해 미국의 쿠바 공습에 대한 현지 민심과 반응을 취재했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "NFL Playoff Contention Intensifies in Week 16",
+   "summary": "NBC News reported that the AFC playoff picture turned chaotic following Week 16 losses by Pittsburgh, Cleveland, and New England. Meanwhile, the Kansas City Chiefs reversed recent struggles by defeating the NFC-leading San Francisco 49ers, reasserting themselves as dangerous contenders. Additionally, the Miami Dolphins gained clarity regarding their NFL draft position after facing the Los Angeles Chargers.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "The race for the AFC’s final playoff spots just got messy",
+     "url": "https://www.nbcnews.com/sports/nfl/race-afcs-final-playoff-spots-just-got-messy-rcna616690",
+     "published": "Dec 28, 9:00 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "In Week 16, the NFL’s biggest loser came out a winner",
+     "url": "https://www.nbcnews.com/sports/nfl/week-16-nfl-results-miami-dolphins-los-angeles-chargers-draft-rcna616699",
+     "published": "Dec 28, 6:06 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Chiefs show that they’re still dangerous — and that the Super Bowl favorites are mortal",
+     "url": "https://www.nbcnews.com/sports/nfl/kansas-city-chiefs-san-francisco-49ers-nfl-results-patrick-mahomes-rcna616698",
+     "published": "Dec 27, 11:11 PM ET"
+    }
+   ],
+   "title_ko": "혼전으로 치닫는 NFL 플레이오프 및 드래프트 판도",
+   "summary_ko": "NBC 뉴스는 16주 차 경기에서 피츠버그, 클리블랜드, 뉴잉글랜드가 나란히 패배하며 AFC 플레이오프 진출권 경쟁이 혼전 양상에 빠졌다고 전했습니다. 반면 캔자스시티 치프스는 NFC 선두 샌프란시스코 포티나이너스를 꺾고 반등에 성공하며 건재함을 과시했습니다. 한편 마이애미 돌핀스는 로스앤젤레스 차저스와의 경기 이후 차기 시즌 NFL 드래프트 1순위 지명권 경쟁에서 입지를 다지게 되었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Cuba Cuts Diplomatic Relations and Expels US Diplomats",
+   "summary": "Reporting by CNN revealed through its published headlines that Cuba moved to sever diplomatic ties with the United States in the wake of the attacks. The coverage indicated that Cuba intends to expel American diplomats and suspend repatriation flights, while Cuban foreign officials declared that Raúl Castro is prepared to fight and die on the island if needed.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWYwNG1icV9acHNpZ0I4X05RemdaZDZtT2MySUR2bjBXVS1uWG84NVBZOXJCZ2xkRnh2YzdiMTVJRmtJakxjT3ZRRUNKYWxuV1E3OUFIelo5aXBIZkpNcjNSR0o1UE56c0RkaDZxeFZkMjZOSjY5VERQMmpSWEt5TjZjSnN2b3FhR1dlSHlhNUJJRHdUc3FfYmhqZDdGRGMzbVZBamoyNkdTRDJna2M2cm4xSlJGQ04zWlAzU2t2N25BMUhWckdB?oc=5",
+     "published": "Dec 28, 9:49 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why Cuba cut diplomatic ties with US",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2huUUdZeDdHc1hteTMyemlaYkl1YkxDaTNIVTMyamdOWnhlUUpNRlZHOFA0SjU5d01tSXI1Z2UxQ0tjUlBDTDZuby1ycUNuLUxCLXdqbFE3N2dIWHpxOHNWeDZuR3FCNXVUU3JzSlVoWWlJdHR3STJseTZTNnpVanhQdkJURHRldlpTSnZrT3JPVnZ6QWc?oc=5",
+     "published": "Dec 28, 10:07 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Raúl Castro will fight and die in Cuba if necessary, Cuban foreign minister says",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmFadERJczZ1eGNwOVYzUE8wLUdMVHROS0RmUWFLY2ZGVjV1UmVua2V5eVUwMkJUX3U4S2UwMFl4VEQ2TWMwR3ZFNUUwQUExMHctb3FrVVo5ZGhZN0tLWXRJbWFRaVQ0S2M5RjlyTlgzTWN0YW5GdHIydnFJaktyQzdPTmJtWHhERHRYTWh3?oc=5",
+     "published": "Dec 28, 9:32 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "쿠바, 미국과의 외교 단절 및 외교관 추방 선언",
+   "summary_ko": "CNN이 확인한 기사 제목들에 따르면, 미국의 공습 이후 쿠바는 미국과의 외교 관계를 즉각 단절하기로 결정했습니다. 쿠바 당국은 미국 외교관들을 추방하고 송환 항공편을 중단할 계획이며, 쿠바 외교장관은 필요할 경우 라울 카스트로가 쿠바에서 끝까지 싸우다 죽을 각오가 되어 있다고 언급했습니다."
+  }
+ ]
+}
