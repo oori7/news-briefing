@@ -1,0 +1,597 @@
+{
+ "id": "2026-12-30-pm",
+ "date": "2026-12-30",
+ "slot": "pm",
+ "collected_at": "2026-12-30 01:27 KST",
+ "window": "12/29 11:53 ~ 12/30 01:27 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "정부, 소득세 물가연동제 도입 및 세 부담 완화",
+   "summary": "조선일보는 정부가 물가 상승에 따른 납세자의 세 부담을 줄이기 위해 근로소득세 과세표준 구간 상향 및 식대 비과세 한도 인상 등을 추진한다고 전했다. 이번 개편으로 약 2800만 명이 혜택을 볼 전망이며, 향후 2년 단위로 물가와 과세표준을 연동해 실질적인 세 부담을 조절할 계획이다. 그러나 중산층 이상 고소득자는 여전히 누진세로 인해 세 부담이 커지는 현상이 지속되며, 수십 년째 물가 상승이 반영되지 않은 상속·증여세 등의 공제한도 문제도 함께 지적되고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/",
+     "published": "12/30 00:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "物価85％上昇も相続・贈与税の控除限度額26年据え置き",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/30/SPC5QC2MVZFQLFTCD7MKXZB2EI/",
+     "published": "12/30 00:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/",
+     "published": "12/30 00:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "所得税減税でも…中産層以上の会社員はなお「ステルス増税」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/30/HPGJYNG4QRHCXJNWIHLGSLR3UI/",
+     "published": "12/30 00:47"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "물가 85% 뛰었는데… 상속·증여세 공제한도 26년째 제자리",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/30/AJEII23HJBFNZK3M5BU4T6S5YY/",
+     "published": "12/30 00:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "靑, 직장인 ‘스텔스 증세’ 손본다…“소득세 물가연동제 구현”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcHVkSlZDRVVUVmVYNzVYU05SdFZ6NWhfQUFObkw5NVpBTUM0TVQwa3VWcEFoMTJod2lmQVFqNVFMNHQ0LXR5cEowZEZPX3RadmpyakxR?oc=5",
+     "published": "12/29 14:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "월급쟁이 ‘스텔스 증세’ 손본다…소득세 과표 2년마다 물가 연동",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ib1J1M0ZlbHUzWDZKZUZxT1lhaVlDYWlKM1ViNFFQcW4xSzlKWkpWemRVZHJaWTNteUU3YWxMS2U5SmdQbl9idnphTE1Yd0dReTJmRER3?oc=5",
+     "published": "12/29 16:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘유리지갑’ 세 부담 줄인다…정부 “소득세 과표, 2년마다 물가 반영”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZ2FhQmVMc0tiODViU3VPRGh0SlFSYUpFVEU2Smt1dHlvUjVqQm9Jc3N0RlI3QkMxQW1OblB1ZC11ZmpfX1B2YVp1WXBNWlNQY2lfY25ZdnFRaEhUam5jNElUbjk5OXl2NDRj?oc=5",
+     "published": "12/29 14:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "산업은행 노조의 부산 이전 반대 정치후원금·당원 가입 독려 논란",
+   "summary": "중앙일보, 경향신문, YTN 등은 한국산업은행 노동조합이 본점의 부산 이전을 저지하는 과정에서 조합원들에게 정당 가입과 특정 정치인 후원을 독려한 사실이 알려져 논란이 일고 있다고 전했다. 산은 노조가 공개한 비공개 자료에는 여야 의원들을 거론하며 후원을 권유하고 당원 가입을 독려하는 내용이 담겼다. 이에 대해 산은 노조는 입장문을 통해 “당원가입과 정치후원금 캠페인은 오래 전부터 노동계에서 진행한 활동”이라며 “특정 정당에 국한되지 않고 여야를 가리지 않았다”고 해명했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "부산 이전 없던 일 된 산은…“노조, 정치후원·당원 가입 독려”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16b0VYQnc0Zml5cVIwS1g5MGhYdmFLdkZtUm9MN0EzWnItSTdORjNOa1FjVWVraXdJUDRZOHcxamVBd1BXMXh0elFZa3lmWkJWT0pDSjNB?oc=5",
+     "published": "12/29 16:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "산은 노조, 지방 안 가려고 “김민석 3만원” 후원 독려했다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2S1JaZ05GbjRXRGlXY1E1N1YwOWZSdi1Oc09DVWp5N0JNNFUySkY1bjhmbzc3UXBIZXVVSVFQT2FnMDhMVmtIenNLLW42Z1NETUJKb1lB?oc=5",
+     "published": "12/29 20:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "지방 이전 막으려 정당 가입 독려한 산은 노조 “여야 안 가리고 자발적 참여”",
+     "url": "https://www.khan.co.kr/article/202612292249001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 22:49"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FUkFrUnNaX2JRWjhvN1hIZmxxLXlENWVnc2NTS0dBRlNFR0lpTDhYbTNKRzdlcnVmX3NCdEhaVW5JVWVQYVV0aVE0VlM5SnNRcDdOX0RmT0pBN1RqWmRKY0cwbjJvejlNLXBXc2ttTXRxQjQ0eVE?oc=5",
+     "published": "12/29 23:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "산업은행 노조, 부산 이전 막으려 특정 정치인 후원 독려",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zdnFFR0JkTVFDcmdLWkMtQVZWeUhNeGpkV09JMDVqRHJWR1E0WWhoMUt3TFVaUE9kdHJPNmJXdUtCU3k4UjVnbVNWX05GM1duN2VGS1lGemdmQlpXbFJzRzhBZzFiWHFlT3VRTmN1VQ?oc=5",
+     "published": "12/29 21:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "산업은행 노조, 부산 이전 막으려 특정 정치인 후원 독려",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53blJXckRIV21Kb1NyRmQ4QVZKQVg3RzJIWm9kRU92QVN0eTk3UklIOWFjREk1QW9FTXlnZ01yWjdLZkNMLVhLRGNhV1U0dFJGdm8wR0t6aFVvSjRLRkE?oc=5",
+     "published": "12/29 21:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "삼성 SSAFY 15기 수료식 및 청년 IT·AI 인재 양성",
+   "summary": "경향신문과 한국경제는 삼성이 소프트웨어 및 인공지능 분야의 청년 인재를 양성하기 위해 운영하는 '삼성청년SW·AI아카데미(SSAFY)' 15기 수료식이 29일 개최되었다고 전했다. SSAFY는 2018년 시작된 사회공헌 사업으로 누적 취업자 1만 명을 돌파하며 IT 인재 등용문으로 자리 잡았다. 특히 이번 15기 과정에는 실습용 AI 로봇 팔을 도입하는 등 교육 과정을 대폭 개편하여 실전 역량을 강화했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "삼성, 1만명 넘는 ‘AI 청년 인재’ 육성",
+     "url": "https://www.khan.co.kr/article/202612292017005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 20:17"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "삼성 SSAFY 15기 수료…누적 취업자 1만명 돌파",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5USmp0NVhFRUVEVzRSbnZiRS04RmpCY3lUZkRQYm9CYm13Y1R1WHJTYjkzOTJhQXJjeDFjWlRSYWJDT1hmd1lpVW5Bb1RWQzRjRWdlSnZuWXpMQQ?oc=5",
+     "published": "12/29 17:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵심판 헌재 첫 변론준비기일",
+   "summary": "조선일보, 중앙일보, 한겨레 등은 헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일을 열고 국회 측에 6가지 탄핵 소추 사유에 대한 구체적인 입증과 보완을 요구했다고 전했다. 재판부는 탄핵의 근거가 불분명함을 지적하며 소추권 남용 주장에 대한 검토 입장을 내비쳤다. 또한 조 대법원장 측에는 비상계엄 당시 대응 경위를 소명할 것을 요구했으며, 다음 기일은 다음 달 12일에 열릴 예정이라고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "헌재, 국회 측에 “曺 탄핵 6개 사유 모두 보완하라”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/30/QGM6Y4EISZGJJKPKES2W2ZFLQ4/",
+     "published": "12/30 00:53"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "헌재, 국회 측에 曺탄핵소추 사유 6개 보완 요구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwN01hYXVJUlhCTGw5bW1LYlJ5NWdhVVNYcDdCM0JtRERvSHJMM1JhRzRVT2lhRGZwbVF1Rkk1OV9nRmFTc1YxWXRhQWtRSDZHZm01dVl3?oc=5",
+     "published": "12/29 15:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "헌재, 국회 측에 6개 탄핵소추 사유 보완 요구…“탄핵소추권 남용 주장 검토”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZEQwYWdBeUtCWEtnZnpBRjNudUY0YmlhU2hQVDRzWURzaTN4V2trV2N6SmtDR2RUNGpsOElXYm5xWEdHclRIM2ZSMzJkUlZZMUsxektB?oc=5",
+     "published": "12/29 18:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵심판 첫 준비기일 종료…1월12일 2차 기일",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92RHVoUFRUZ2x0ck8xc2Z1b3YyU1BsWHJPX0ZMM1pxTlEzeDJOU0tQcnFsV09EamdMY3BWMUdLS2JKX3NwNHV6UlpsYjBuSEpnd1FILTcwYzdReTdWWkRUWU4yUUM5b2JGTGdhakIzbGh4UQ?oc=5",
+     "published": "12/29 17:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 조희대 쪽에 ‘이재명 사건 신속처리 왜?’…국회 쪽엔 소추사유 보강 요구",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVVU2Q2xkS1VnMEpCUWx6UTllc3cxLU5ScnVPRms5c3BBNWNReHZXM0FqbjdpcjZYNkZvbHpoX0Rla2VzbXZIcjRycGFKSVE5aUpQMm9fNmd4bklhQjRzaXFwTkpPYjRPeTFhampFblBMUQ?oc=5",
+     "published": "12/29 21:12",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "변론준비기일 헌재 앞 공방…“조희대 위법 탄핵” “내란의 밤 뭐했나”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sYkM4SFd5dHdvbnU2X1gtaE5zY2ZINENNX0IwY3Q5RThKb2hQTEQ2RU0xckJoZHdZY1VMa0VWNWZyRnE4MDF2VGVscEpqM09NSXlLU0EzZllWUTVuSFluTkp2QlV5LU8yOEdxZDVaRURIdw?oc=5",
+     "published": "12/29 15:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 조희대 쪽에 “이 대통령 사건 예외적 신속 심리 이유 밝혀달라”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VZDZVZ1ZZZWdHTWdXMlpQMWYtVDlyS2htemE3dFBnakpQdXIzbzhBU0V0N054R3pQdUhZVjhwT2dROG16WHc4ZFhWQTRjZFd5WDFwem9KTzdtVEpFR0lUcGJ0MTVVZk9jVi1oY21RUFpYUQ?oc=5",
+     "published": "12/29 20:47",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "헌재, 국회 측에 ‘6가지 탄핵소추 사유 모두’ 보완 요구",
+     "url": "https://www.khan.co.kr/article/202612292117005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 21:17"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 규탄 대학생 학생총회 확산",
+   "summary": "조선일보와 중앙일보는 조희대 대법원장 탄핵소추를 규탄하는 학생총회가 전국 여러 대학에서 잇따라 성사되며 확산하고 있다고 전했다. 최근 대학생들은 과거 집회와 달리 특정 정치적 구호나 상징물의 반입을 제한하며 순수한 학생 목소리를 유지하기 위해 노력하는 진화된 집회 문화를 보이고 있다. 한편 강원도교육청이 학생들의 집회 참여 여부를 사전 파악하려 한 정황이 드러나 정치권에서 학생 사찰 논란이 일기도 했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "인하대 25분만에 정족수 넘겨… 충남·충북대는 ‘충청 공동행동’ 논의",
+     "url": "https://www.chosun.com/national/national_general/2026/12/30/PVM3XFC5MNFSXEP42AFY25TTVA/",
+     "published": "12/30 00:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "「ユン・アゲイン」も「イ・ジェミョン弾劾」も禁じて政治と一線、進化する集会文化",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/30/6UOHSGKZMFGU7IDCLFV2D6G26E/",
+     "published": "12/30 00:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "仁荷大の学生総会、25分で定足数突破…忠南・忠北大「忠清共同行動」協議",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/30/4OLNS37JRJD27IAT6ZV6QVK5XM/",
+     "published": "12/30 00:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "“尹 어게인도, 李 탄핵도 외치지 마세요” 정치엔 선 그었다, 진화하는 집회 문화",
+     "url": "https://www.chosun.com/national/national_general/2026/12/30/KITXWJUB6ZCQTLTE4OSUXALKV4/",
+     "published": "12/30 00:48"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "나경원 “명백한 학생 사찰”…‘교복행진 학생 파악’ 교사 톡방 발칵",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ak5JWkNrVkdwR1lBRGpzQjZod0REMlRVUXJVcUFwMW85SVN6cnNHcFJDeWlfWlRBVnFKbTM3aVdUOW5ZbXc2WmpKYVczSThqX0FNWEhB?oc=5",
+     "published": "12/29 12:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“경북대는 5700명 모았다”…탄핵 규탄 총회에 카풀·전세버스까지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxdzZaNHdKY2ludGFSeHdTNlEwRTJIbEtySUlYRkNPal9DN25SNlJCYXZTemIzcUVON3dzZDV3UGNXd1g3U3hmVGNQSWFVdk5mN2FwUmhn?oc=5",
+     "published": "12/29 14:52",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "청년들이 불러낸 ‘정당성 위기’…갈림길에 선 한국 민주주의",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYS1IxOHNheEdPWi1fVGNxZUpYb2RiektycFRZNGljRmQ0UldmVnQ4TF9UNEVNaXpqN09Cb3VGSzNqNzd5UEpyVTgxcGMwTE9DZm1Id3UwSExraUtrQ2ZuanFsRmpxUQ?oc=5",
+     "published": "12/30 00:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] ‘청소년 교복행진’에 450만원…주진우 의원실 전 명예보좌관이 후원",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yaUVkMWtUNVktRUxKWG95dUNLN1J0VzZjTlRtMkdxdGZoR0dxTFJPUC1oU3hhSGl0alo3QTZybklaWEVvZjloNGZ0QWRtSzVWRE83RzJGcmJxVFlZbzRTYXF2eld3dEdTZlRBTDdmV3NKZw?oc=5",
+     "published": "12/29 17:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "홈플러스 사태 수사 마무리… MBK 경영진 기소 및 회장 불기소",
+   "summary": "조선일보, 중앙일보, 한겨레, 경향신문 등은 서울중앙공소청이 1조 5000억 원대 단기 사채 발행 사기 혐의와 관련해 MBK파트너스 임직원 7명과 홈플러스를 불구속 기소하며 1년 8개월 만에 수사를 종결했다고 전했다. 그러나 홈플러스 사태의 정점으로 지목된 김병주 MBK 회장은 혐의를 인정할 증거가 부족하다는 이유로 무혐의 처분을 받았다. 이에 사건심의위원회의 기소 권고와 검찰총장 직무대행의 지휘가 무시되었다는 비판과 함께 피해자 측의 강한 반발이 이어지고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘홈플러스 수사’ 1년8개월 만에 마무리… MBK 김병주는 무혐의",
+     "url": "https://www.chosun.com/national/court_law/2026/12/30/TNVFLTI3GVEVLJ6F4FZ5MZUPZY/",
+     "published": "12/30 00:44"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] ‘홈플러스 사태’ MBK 부회장 등 기소…김병주는 불기소",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80dG13TFJhangyZkd2cV9FZWV3WEZJdTY0R3pTSUdrWE85NUVtMWZrRzJLZmZIMUhqQXoydzlSbm8taUZGSF9HdUFhTU52VFFEMDFuMEJR?oc=5",
+     "published": "12/29 14:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘홈플러스 사태’ 김병주 MBK 회장 불기소…부회장은 재판행",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qVkgwSDJnWTZ4dndOalo1Yjd4enMyUlFCVDUtN2hxT3I1bUlVa25udFRiLVhHMjhtVEgyRzB5cVkyMkxVSTN4b2xuSnlXU3VmRXRwTk92ZDRlblVCSlQyendFNmlpOEQzMENUcWhWZUIwZw?oc=5",
+     "published": "12/29 19:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "홈플러스 사태 책임 ‘12 대 1 기소 권고’ 외면한 공소청…MBK 김병주에 결국 ‘면죄부’",
+     "url": "https://www.khan.co.kr/article/202612292054015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 20:54"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'홈플러스 사태' MBK 경영진 기소...김병주 회장 제외",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ZU1zbm5hZVVaNGc3NUxBc3JMWEFLMFBlaFlNUmd5dTNzdnZYSDh2TXk2bTJUMElIQjBXWlducHJGa21hXzBrZGoyN1lYajB2RGI0eVBYcVhyZGplNGN5cW1tUmJHWGpQLWN5WmhCNA?oc=5",
+     "published": "12/29 18:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "2026 MBC 방송연예대상 주요 수상 및 방송가 소감",
+   "summary": "조선일보는 2026 MBC 방송연예대상에 참석한 예능인들이 시청률 부진으로 인한 프로그램 폐지 위기와 제작 과정의 고충 등 방송가의 현실적인 어려움을 전했다고 보도했다. 쇼·버라이어티 부문 최우수상을 수상한 허경환은 결혼과 임신이라는 겹경사를 맞은 근황을 전하며 가족과 동료들을 향한 애틋한 소감을 밝혀 많은 축하를 받았다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'최우수산' 폐지 언급→유재석도 시청률 고충에..\"눈물 흘리고 싶었다\" [MBC 연예대상 '말말말']",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GIYGENTBMZRTKOBXGE2TMNLGGA/",
+     "published": "12/30 01:09"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'최우수상' 또 경사! 허경환, 예비신부·2세 언급에 눈물 \"축하해줄 두 명 있어\" [2026 MBC 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MUZDEZJRGE4GINTGGA4DAMBVG4/",
+     "published": "12/30 00:58"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 공습과 국제사회 반발 및 양국 갈등",
+   "summary": "조선일보는 트럼프 미국 대통령이 쿠바 공습 이후 추가적인 무력 공격 대신 외교적 압박과 협상을 통해 체제 전환을 유도하겠다는 입장을 밝혔다고 전했다. 쿠바 대통령은 항의 집회를 열어 항복은 없으며 주권 수호 의지를 강조했다. 전문가들은 미국의 공습 명분이 되었던 쿠바의 무기 체계가 조잡한 수준이라고 지적했으며, 국제사회는 이번 군사 행동을 국제법 위반으로 비판하고 미국 내부에서도 정치적 갈등이 심화되고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "트럼프 “인내심 무한하지 않아” 쿠바 2차 공격 대신 외교 압박",
+     "url": "https://www.chosun.com/international/us/2026/12/30/NSZ5G2SYANDNTKYH27D37CK7QQ/",
+     "published": "12/30 00:54"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "쿠바 대통령 “항복 없다… 美 공격은 안할 것”",
+     "url": "https://www.chosun.com/international/mideast-africa-latin/2026/12/30/SGV7K3MXXNFAXP34KAXM7ANXOU/",
+     "published": "12/30 00:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "쿠바 드론이 美에 임박한 위협? 軍전문가 “조잡한 촬영용 수준”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/30/UBUWERDTUFA2VMFX35BUPWUK7A/",
+     "published": "12/30 00:51"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "朝鮮日報が選ぶ2026年国際10大ニュース",
+     "url": "https://www.chosun.com/jp/international-jp/2026/12/30/VNLZDTU6URG2NCA4ISJ7RE4NNA/",
+     "published": "12/30 00:45"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "조선일보 선정 2026년 국제 10대 뉴스",
+     "url": "https://www.chosun.com/international/international_general/2026/12/30/H4VWBDLSIBECLAQDDVQVKZZUNA/",
+     "published": "12/30 00:45"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "대통령만 결사항전 외치고 나머진 조용…떨고 있는 쿠바 지도부",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00OW9iMDBYdnFqdXplekFiN1pVWEJ6M2VSVlpzUU4yRW8tRmR4ZzFUejFNUUl3ZkhyNHFPbW5KNnNFbEh1dkVnOEVKeVBtdGRLclY5TC1B?oc=5",
+     "published": "12/29 16:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "美 쿠바 공습에 비트코인 다시 5만달러 아래로…주식보다 더 흔들렸다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JUHphZlNUbHJBSE1mOW5tY2t2TENfUndscjRVdkpXU0h6V2pfcUNOVVpBcUhSanFjV3MwTjFaWU9rOXRBVGN3bkpBQnhjUkhSQkg1bnZn?oc=5",
+     "published": "12/29 14:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“쿠바는 이란이 아니다”…美 공습에도 코스피 5200 회복, 유가·금값 하락한 이유",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVWdQQXFaaTRiM01xWVhoNEgzMkpRR2RyTE5Rb25RWmJGTzdkVDV5dDRzNWpHUHhOYVh3TVhLVFBlOWV5V1RadVU4cHVqMW4ybXFrand3?oc=5",
+     "published": "12/29 13:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Small Businesses Express Frustration Over Delivery Services SpeedX and UniUni",
+   "summary": "CNN reported on customer dissatisfaction regarding delivery companies SpeedX and UniUni. According to the article title, small businesses indicated that they feel they have no other choice but to continue using these shipping services despite customer hatred. Only the headline was confirmed from the provided excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
+     "published": "Dec 29, 7:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "소상공인들, 배송 서비스 SpeedX와 UniUni 관련 불만 표출",
+   "summary_ko": "CNN은 배송 업체인 SpeedX 및 UniUni에 대한 소비자들의 불만을 보도했습니다. 제공된 발췌문의 기사 제목에 따르면, 소비자들의 강한 반감에도 불구하고 소상공인들은 해당 배송 서비스를 이용하는 것 외에는 별다른 선택지가 없다는 입장을 밝혔습니다. 본 내용은 제목만 확인된 기사입니다."
+  },
+  {
+   "section": "경제",
+   "title": "Rising Demand for Compact Micro Data Centers",
+   "summary": "CNN highlighted an emerging trend in technology infrastructure, stating in its headline that \"the future of data centers is tiny.\" Only the headline was confirmed from the provided excerpt, offering no further operational or technical details.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "The future of data centers is tiny",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+     "published": "Dec 29, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "소형 마이크로 데이터 센터에 대한 수요 증가",
+   "summary_ko": "CNN은 기술 인프라의 새로운 흐름을 조명하며 데이터 센터의 미래가 소형화에 있다고 제목을 통해 전했습니다. 제공된 발췌문에서는 제목만 확인되었으며 추가적인 운영 또는 기술적 세부 정보는 다뤄지지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Limits of Economic Warfare Highlighted by Cuba Sanctions",
+   "summary": "CNN examined the limitations of foreign policy measures against Cuba, noting in its headline that Donald Trump's strikes against the nation demonstrate that economic warfare has distinct boundaries. Only the headline was confirmed from the provided excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump’s Cuba strikes prove economic warfare has its limits",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+     "published": "Dec 29, 4:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "쿠바 제재로 부각된 경제 전쟁의 한계",
+   "summary_ko": "CNN은 쿠바를 겨냥한 대외 정책 조치의 한계를 다루며, 도널드 트럼프의 대쿠바 타격이 경제 전쟁에 분명한 한계가 있음을 보여준다고 제목을 통해 지적했습니다. 제공된 발췌문에서는 제목만 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Lawmakers and Analysts Question Justification for US Strike on Cuba",
+   "summary": "NBC News reported that bipartisan lawmakers questioned the justification for striking Cuba and demanded proof of an imminent threat. While Trump accused Cuba of amassing an advanced drone fleet, defense specialists cited by NBC News assessed that Cuba's drones appear small, crude, slow, and easily intercepted. Meanwhile, CNN reported on confusion created by Trump's explanations, noted visual analysis disputing his threat claims, and highlighted Senator Sanders calling the move dangerous.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Bipartisan lawmakers question justification for strike on Cuba",
+     "url": "https://www.today.com/video/bipartisan-lawmakers-question-justification-for-strike-on-cuba-276019269998",
+     "published": "Dec 29, 8:12 AM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "How Urgent Was the Threat of Cuban Drones to the United States?",
+     "url": "https://www.today.com/video/how-urgent-was-the-threat-of-cuban-drones-to-the-united-states-276018245504",
+     "published": "Dec 29, 7:20 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump’s own explanations deepen confusion over Cuba next steps",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2psOE5WaWJUdHZ3X3h3TG5od2JDVXo1ZldRUmhNV0oyUWhfSUtIUEVURV8wU1BZXzJOeGJnTmY1RklGWVNhWFRqeDVNcHVhRGhoNTY5eEZhUUxDeHRxQUxrWEdRa1dqdkFEV0ltdWZ5d2JuQy1iamlGb0N1cDNwcDNiZw?oc=5",
+     "published": "Dec 29, 12:01 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5",
+     "published": "Dec 29, 2:12 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sanders says Trump’s action is ‘dangerous’ and gives ‘green light’ to others",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVdhOENvM1hqOFBmRGlremlaVS1WZHhNc1NyVjhpekJRMmg1eXhMUkV2SGpYb0lRb0M0WldZeTJ3ZHQ1SnFJVFM3R1JsWHlhdGhPR21za2Z6RnYzbWVCMkp5M0pxZm5qUzFKeWtDMWJEdkhWSGlVMnVHQ0FsX1FzdV9hcHA0aHNwalgtNzZOT1VKN3JXdEN1UzR1TjBIVlo0alR4ZzJjZFY1cF96R1p5dlctcENrSkU?oc=5",
+     "published": "Dec 29, 6:52 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump Admits No Signs of Imminent Attack From Cuba - The Source with Kaitlan Collins - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmY0VjhBRmNiYng0RV9TbC1ZN21HbjVraG5oZVlxNlZKWGRaNUpQYUVtT253VXh5eVR1d2NJWUw3dXNuYUtYa2hIN1pwS0d1bTIxNkdNT0RubzVZREF6czY0S2N5NHItWkRkbGVTNFpRUWgzRFhwQnlnWGd2NU5HUUYxTHozUWhtUl9mM2wtUjJQNWVtWFVzcTJNMERVRF8yNmRSbFIzVTlQMWpUQjREcHVn?oc=5",
+     "published": "Dec 28, 11:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump's Cuba Strikes Raise Questions About the Threat",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEpBX0lHdmJKM2RGZ0VHakJUYlpNdlJ4bmNpa0c2aEdTTDlTQlgzR2FocGxSVmlWZEVBcDBhTUZZYm11S3NGdEpROFlYUzRqM25Ka1RvRUZIVURTTEJFUkJkLVdUbnZUNEhESlVlc0RGVTBrVmI5MUZMNGQwdWJZOUlQaWJKajlQSnBLODAwQVBCWktoQnhfWGk1YWhCZw?oc=5",
+     "published": "Dec 29, 10:18 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: Fmr. Navy Cdr. says Cuba drones would be an ‘effective way of terrifying the U.S.’",
+     "url": "https://abcnews.com/video/139223927/",
+     "published": "Dec 29, 3:19 AM ET"
+    }
+   ],
+   "title_ko": "의원들과 전문가들, 대쿠바 공격의 정당성에 의문 제기",
+   "summary_ko": "NBC 뉴스는 초당파 의원들이 쿠바 공격에 대한 정당성에 의문을 제기하며 임박한 위협에 대한 증거를 요구했다고 보도했습니다. 트럼프는 쿠바가 정교한 드론 무기고를 구축하고 있다고 주장했으나, NBC 뉴스가 인용한 국방 전문가들은 쿠바의 드론이 조잡하고 소형이며 속도가 느려 쉽게 요격될 수 있다고 평가했습니다. 한편 CNN은 트럼프의 설명이 혼란을 키우고 있으며, 영상 분석 결과 위협 주장이 반박된다는 점과 샌더스 의원이 이를 위험한 행동으로 비판한 사실을 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "China Hails US Relations Year While Trump Signals Potential Taiwan Shift",
+   "summary": "NBC News reported that China's top diplomat, Foreign Minister Wang Yi, praised a landmark year in bilateral relations with the U.S. despite rising tensions over American strikes in Cuba. The minister noted progress from four summits between Donald Trump and Xi Jinping in six months, while remarks from Trump simultaneously hinted at a potential shift in long-standing U.S. policy regarding Taiwan.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+     "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
+     "published": "Dec 29, 7:43 AM ET"
+    }
+   ],
+   "title_ko": "중국, 미중 관계 ‘역사적 해’ 평가 속 트럼프 대만 정책 변화 시사",
+   "summary_ko": "NBC 뉴스는 왕이 중국 외교부장이 미국의 쿠바 공습으로 인한 긴장 속에서도 미중 관계에 있어 '역사적이고 획기적인 해'를 보냈다고 평가했다고 보도했습니다. 왕 부장은 트럼프 대통령과 시진핑 주석이 6개월간 4차례 정상회담을 열며 관계가 진전되었다고 밝혔으나, 동시에 대만 문제에 대한 미국의 기존 정책이 변화할 가능성을 시사하는 트럼프의 발언도 언급되었습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Deadly Nor'easter Causes Widespread Power Outages in Northeast",
+   "summary": "ABC News reported that a severe nor'easter left over 500,000 customers without electricity from Virginia to Maine. Heavy blizzard conditions forced interstate closures along the Virginia-West Virginia border, with snow exceeding two feet and coastal gusts reaching 75 mph. Massachusetts recorded over 3 inches of rain, while New York City had 2 inches. CNN also noted a teenager survived a falling tree during the deadly storm.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Teen survives tree crashing into bedroom during deadly nor’easter",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzRuLTJjT0xKZHZOQWowMWJVdUhock94WnpLUnI5bDJ3eWk2d3ktTm15a3lKLXB1X2FSTTE5eEJoejk3WUVPQUtwbC1vLWtSem1BNjlUeGdCQ19OVGdQMnEwN0VpU2FmRWt0MDFLTFN6emt3SmlaZndVOXNxOGJ1bzYxb1BZZXhRazAtVWlFbG9DMWN2ZWtnLXM2ZGdKVkpoNmdWUVBtVEhReWd0MmdkVmJGWTE?oc=5",
+     "published": "Dec 29, 6:52 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "More than 500,000 without power in Northeast",
+     "url": "https://abcnews.com/US/500000-power-northeast-california-braces-life-threatening-flooding/story?id=139230997",
+     "published": "Dec 29, 7:58 AM ET"
+    }
+   ],
+   "title_ko": "치명적 노리스터 강타로 미 북동부 대규모 정전 발생",
+   "summary_ko": "ABC 뉴스는 강력한 노리스터로 인해 버지니아주에서 메인주에 걸쳐 50만 명 이상의 주민들이 정전 피해를 입었다고 보도했습니다. 눈보라로 인해 버지니아와 웨스트버지니아 경계의 주요 주간 고속도로가 폐쇄되었고, 2피트 이상의 폭설과 시속 75마일에 달하는 해안 돌풍이 발생했습니다. 매사추세츠에는 3인치 이상의 비가 내렸고 뉴욕시는 2인치를 기록했습니다. CNN은 치명적인 폭풍 속에서 한 십 대 청소년이 침실로 쓰러진 나무에서 생존했다고 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Pope Leo Receives New Chow Chow Puppy at the Vatican",
+   "summary": "ABC News and CNN reported that Pope Leo XIV welcomed an anonymous gift to the Vatican: a six-month-old white chow chow puppy named Max. ABC News detailed that the Vatican released photos of the puppy walking on the grounds, where he is currently being cared for by papal household staff. The outlet also referenced Kennel Club notes highlighting the breed's lion-like ruff and loyalty. CNN carried headlines introducing the new resident.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Meet Max, the new Chow Chow puppy gifted to Pope Leo",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DNmRVbnJBUXlYcEhjUGlqTElhZ01SNDJHNG05WjhVSDRONUY2WU0wYklpUm9Yb2JBZWgybjZHN0l4MC1KV2RGeTNUSWNncDJSM011VXktdHREODg1TVFYMzFjOXY0MHFKeW1r?oc=5",
+     "published": "Dec 29, 7:29 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The Vatican has a new four-legged resident",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEU1aUpNSXo4dU9LT1JfN3RRSXQwRV9jemRBbFQySHJHZmJmeW5nby1QOU9JeG5WVl96QlI2MlRYU0NtVW1vZlk2ZWFJLWpNMTNkVjYycG9mM2ZrQkdGSkx3UjZoclRuemxBV3BLSmE4Z1dtOXJib2x4eFhMVXMxUFRaOWxyaGVpaUFjd3JFcWhqZW5W?oc=5",
+     "published": "Dec 29, 11:21 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Pope Leo welcomes papal puppy to the Vatican",
+     "url": "https://abcnews.com/GMA/News/pope-leo-welcomes-papal-puppy-vatican/story?id=139232034",
+     "published": "Dec 29, 9:59 AM ET"
+    }
+   ],
+   "title_ko": "레오 교황, 바티칸에서 새 반려견 차우차우 강아지 맞아",
+   "summary_ko": "ABC 뉴스와 CNN은 레오 14세 교황이 익명의 기증자로부터 선물 받은 맥스라는 이름의 6개월 된 흰색 차우차우 강아지를 바티칸의 새 식구로 맞이했다고 보도했습니다. ABC 뉴스는 바티칸 잔디밭을 거니는 강아지의 사진이 공개되었으며 교황청 관계자들이 돌보고 있다고 전했고, 사자 갈기 같은 털과 충성심을 가진 견종 특성을 소개했습니다. CNN 또한 바티칸의 새로운 네 발 달린 거주자를 소개하는 기사를 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "UN Security Council Meets as Cuba Denies US Talks After Strikes",
+   "summary": "ABC News reported that the UN Security Council convened after Donald Trump launched precision strikes targeting Cuban naval yards and military sites to dismantle offensive weapons. Eighteen Senate Democrats demanded justification and a halt to unapproved military actions, while the UN Secretary-General condemned the strikes. CNN highlighted in its headlines that China condemned the attack and Cuba's president denied holding talks with the U.S.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Cuba live updates: UN Security Council meeting on Cuba underway",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "published": "Dec 29, 11:12 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban president denies holding talks with US after strikes",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGR2N2lLZENzdGlfUjMyUnBJcDNkRU9yWEtMb3FCVGh2VUY2dTlHNWFNaG5PbWVSMEw0SVNxOWhTb1FlYTdLa0pDTFo1NlRtRzdIRjVWbEFYcjF5cm93emxxc2V1YUhSalZnVzFwRmV4TWUzdUxSQ2U0WVNCSVE2RlFjRlFOVU50YjNHaTJPeWU2UQ?oc=5",
+     "published": "Dec 29, 4:54 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "China condemns US action against Cuba",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa01YeGhXTGJjbXh1bmhlam9CYzZhUWZmWGNHYWNMYU56aVg0S1lGUUFIeXpldExGRm1ncXN4c21LTGR0X3NKUENNTVctal9xWXV3cEZHQVpnQWQ5b1ZqMVplN09STVJmNmI2UW05MjV2bjR2MFR1LU9YMHB4QVpCaUR1WXZNWFR6SUVQLWJB?oc=5",
+     "published": "Dec 29, 7:45 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban president denies holding talks with US after strikes",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZTRzd0dIM09ZMWpEdDA4Yjg4cE54bVRhOUxEcFh5QkpMVmtSLU5DRGVkdmItVjBMX1UwbG9DblhvWnlod3FIcVFrNGMzZUdIblhxS21melgzeTRXRWhHOE93dXdka0h2aER1czUxSHR6emwxRHowelE2WUVxUENTOVVjQVlBMjk1YlliWmJXWEU?oc=5",
+     "published": "Dec 29, 4:54 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: The possible impact of the US strikes on Cuba’s political climate",
+     "url": "https://abcnews.com/video/139224188/",
+     "published": "Dec 28, 10:09 PM ET"
+    }
+   ],
+   "title_ko": "미 공습 후 유엔 안보리 소집…쿠바는 대미 대화 부인",
+   "summary_ko": "ABC 뉴스는 도널드 트럼프 대통령이 쿠바의 공격용 무기 프로그램을 제거하기 위해 해군 조선소와 군사 기지를 대상으로 정밀 타격을 단행한 후 유엔 안보리가 소집되었다고 보도했습니다. 18명의 상원 민주당 의원들은 의회 승인이 없는 군사 행동의 중단과 정보 브리핑을 요구했고, 유엔 사무총장은 공습을 규탄했습니다. CNN은 기사 제목을 통해 중국의 공습 규탄 및 쿠바 대통령이 미국과의 회담 진행을 부인했다는 사실을 전했습니다."
+  }
+ ]
+}
