@@ -1,0 +1,628 @@
+{
+ "id": "2026-12-29-am",
+ "date": "2026-12-29",
+ "slot": "am",
+ "collected_at": "2026-12-29 11:53 KST",
+ "window": "12/29 03:54 ~ 12/29 11:53 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다."
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "코스피·코스닥 개인 매수세 속 동반 상승",
+   "summary": "연합뉴스 등은 29일 코스피 지수가 개인의 대규모 순매수와 반도체 업종 강세에 힘입어 1%대 상승세를 보이며 5,200선에서 등락하고 있다고 전했다. 코스닥 역시 외국인 등의 매수세에 힘입어 1% 넘게 올랐다. 미국의 대중 반도체 수출 통제 법안 시행 임박과 쿠바 공습 등 지정학적 리스크가 전해졌으나 국내 증시에 미치는 영향은 제한적이었으며, 방산주와 희토류 관련주 등이 주목받았다. 미래에셋증권 연구원은 \"방산, 보안 등 테마에 반도체주 강세가 더해졌다\"고 설명했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "개인 매수세에… 코스피 지수 1.67% 상승, 5220선 회복",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/29/GM4GCYLFMQ4GIZRQMZSDSMLFMM/",
+     "published": "12/29 11:32"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "코스피, 개인 매수에 강세…5200선 등락",
+     "url": "https://www.hankyung.com/article/2026122979866",
+     "published": "12/29 10:56"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세",
+     "url": "https://www.yna.co.kr/view/AKR20261229083400008",
+     "published": "12/29 11:26"
+    },
+    {
+     "outlet": "YTN",
+     "title": "코스피 상승 출발...쿠바 공습·반도체 악재에도 오름세",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02UlJmMjZUNEJoSkZEUy1fQllqeHFwaFNLOHc4LUw2RVlvWFpPY0VvTVpraWJyS3lBZ3NtcFdvbnZRbDlyMVY0RkNtcF9rc0sxblZQZjNkb3J2TzFYeld4SzR1cFZVemZJWTNUZmNwRQ?oc=5",
+     "published": "12/29 10:23",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "카카오클라우드 해킹 피해 및 정보 유출",
+   "summary": "연합뉴스 등은 NHN클라우드와 네이버클라우드에 이어 카카오클라우드 역시 외부 공격으로 인해 개인정보와 접속인증 정보가 유출되는 사고를 겪었다고 전했다. 카카오엔터프라이즈에 따르면 지난 24일 외부 공격자가 비정상적으로 접근해 관리자 계정을 탈취했으며, 서버 접근에 쓰이는 디지털 열쇠 성격의 액세스 키와 시크릿 키 등 인증정보가 유출된 정황이 포착됐다. 카카오 측은 침해 IP를 차단하고 계정 비밀번호 초기화 및 인증정보 폐기·교체 작업을 진행하는 한편, 고객사들에 보안 조치를 당부했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "카카오클라우드도 해킹…관리자 계정 탈취에 비밀번호 일부 해독 정황까지",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PZXBrYXd5VXdQWTJ0Vm1oaWdvMGZTTGpTR0lwcU43Y2M4UDNvYjdBWnVQRnNrNUs3YVE3NEpFSF9leHZUT3hFdG9qeTVEMW1ZU21uTHdrQ1VRM0JnaTZYVw?oc=5",
+     "published": "12/29 11:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "카카오클라우드도 해킹에 뚫렸다…개인·접속인증 정보 유출",
+     "url": "https://www.yna.co.kr/view/AKR20261229086500017",
+     "published": "12/29 11:40"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "한국은행 세종시 이전 추진 논란",
+   "summary": "연합뉴스 등은 더불어민주당 강준현 의원이 한국은행 주된 사무소를 서울에서 세종으로 변경하는 내용을 담은 한국은행법 개정안을 대표 발의한 것과 관련해 한은 노조와 협의 절차를 밟겠다고 밝혔다고 전했다. 강 의원은 한은의 세종 이전이 행정수도 완성의 사회적 공감대 형성이 될 것으로 전망했다. 반면 YTN은 한국은행이 정부에 '지방 이전 반대' 의견을 두 차례 전달했다고 보도했으며, 한병도 의원은 \"한국은행 독립성, 주소가 정하는 것 아냐\"라는 입장을 밝혔다.",
+   "sources": [
+    {
+     "outlet": "연합뉴스",
+     "title": "'세종행' 뒷받침 한은법 개정안 발의 강준현 \"노조와 협의 절차\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229082900063",
+     "published": "12/29 11:35"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CU05qSlc0V3hXWHNKZ0N6Q2JvYklSNDVablhmczMwMUNIUVNYQUtkTm9LLUdZYVNlOXdXUjBvN2ExcVA4Y243eXlfOWZRRFIwbWFGSENjdVJsQzViTlZXWXlZYmdjZmF0VFBmRE5WUQ?oc=5",
+     "published": "12/29 09:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한병도 \"한국은행 독립성, 주소가 정하는 것 아냐\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FcGN4VGFLZGp2QTc2YTVrV1d3Q0lEa24zZlNReVBNbXRsdXJ3R1lGc2JBd1djVXd3X0VFNHE3QWxZSXZfVVEzdUR0ZDB4dUxZTVkxMHA3VDJwUlIwQWc?oc=5",
+     "published": "12/29 11:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵심판 변론준비기일 착수",
+   "summary": "경향신문 등은 조희대 대법원장 탄핵소추를 둘러싼 정치권과 법조계의 반응을 보도했다. 조 대법원장 측 대리인단은 헌재의 결정을 존중하며 재판관 기피 신청을 할 계획이 없으며 공정한 절차 진행을 기대한다고 밝혔다. 반면 야권에서는 탄핵 소추의 정당성을 두고 엇갈린 목소리가 나왔으며, 민주당 내에서는 탄핵소추단 의원들에 대한 총선 가점 제도 언급도 나왔다. 한편 국회 측은 조 대법원장이 계엄 당시 대법관회의 소집 의무를 외면했다고 주장했다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 조희대 측 “재판관 기피신청 계획 없어…공정한 재판 기대”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYk0wM2xtbjE3VzhQWFBxMjk2N1hSSXdxaURUSGhHa3dZSENxNGt3Zi1weTFCRXNJMlAyOFVXbFp3N2VERmtMTGluSFBPN3NZMV9NZ1d3?oc=5",
+     "published": "12/29 09:40",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[단독] 국회 쪽 “조희대, 계엄 때 대법관회의 소집 의무 외면”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCcXpaa3hKMXJPaWlUZXZSbHVUY0dmNlJNUkY5a3VYNGxGMGR5Nmx4dUdCTjl1TWI5bEhNeE9fYW4zWXRWeTR5ejN1bFRjUTFaM0FfREFISTZrLXN5d0dkdGY5b01RVVRtTkl1cmRDNkVDdw?oc=5",
+     "published": "12/29 10:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "임종석 “잘못 꿴 단추 일단 풀어야”…‘조희대 탄핵’ 철회 요구",
+     "url": "https://www.khan.co.kr/article/202612291035001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 10:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 조희대 측 “기피신청 계획 없어…공정한 절차 진행 기대”",
+     "url": "https://www.khan.co.kr/article/202612290947001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 09:47"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김민석, 탄핵소추단 의원 언급하며 “잘하는 분들에 총선 가점 많이 드리는 제도 만들어야”",
+     "url": "https://www.khan.co.kr/article/202612290930001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 09:30"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "조희대 대법원장 탄핵심판 오늘 첫 준비기일…법관 증인 채택 등 쟁점",
+     "url": "https://www.khan.co.kr/article/202612290759001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 07:59"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'조희대 탄핵심판' 첫 변론준비기일...양측 심판정 대면",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wVXc4VkZ4VHhVNXkzcm5DTm9WUUhuU1k1RVJRNlAyV2NFYmd1SXJia1hXaXVTQkg2cFRBRzlXdXgtUWx4VmdTa1pVYkVpOE16ZERkaDlBRXRIQ0xiMW10aW9jWGliNnlmdmZaVkVLVQ?oc=5",
+     "published": "12/29 09:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "조희대 측 \"재판관 기피 신청 계획 없어...헌재 결정 존중\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56ZTlFaTNlWjZ1alFRTmJIeVN3M3VOWFBZeFFwelcwTWpXeUVYVmJWR1BFTTk5a0R5MnR2ckFkMWxtcTFJVmN4ZFp2czc2T1RrQTBZSWd0OXpBeTlTQUE?oc=5",
+     "published": "12/29 10:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 공공기관 이전 추진 강조",
+   "summary": "조선일보와 한겨레 등은 이재명 대통령이 국무회의를 통해 야당의 필리버스터 등으로 입법이 지연되는 상황을 지적하며 속도감 있는 정책 추진을 주문했다고 전했다. 이 대통령은 공공기관 지방 이전 등 핵심 국정 과제에 대한 반발을 과도한 조직 이기주의로 규정하고, 머뭇거림 없이 흔들림 없이 이행할 것을 강조했다. 또한 공직자들이 국민을 위해 책임감 있게 권한을 행사할 것을 당부했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李 “필리버스터로 하루 한 개 처리할까 말까… 입법 속도 내야”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/29/UONEXGWVGVCE3BBBEGF544JNTQ/",
+     "published": "12/29 10:39"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李, 공공기관 이전에 “방해·장애물 너무 많다…‘돌맹이들’ 도움 필요”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEOThOQ2xhbG9XRTJyd3pWN19uZmxQdG1WQmIwd2s0NUN1di1XQlR1WEJreWtxaEk1UXpJZ0VicUtqc0J5by1MQndZMWpzUm1ZUlg0d0lB?oc=5",
+     "published": "12/29 11:16",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 “돌맹이들 도움 필요”…한동훈 “민심 공격 명령 내린 것”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1UXdpUl9kQ0h5Y2Zyekk1NDhGcThmRlhEY1k0UTZvX09ZWC1JMHEtTnc0dmFZcjM5aDdOZVdQUk5fZ1RnR1ZubXdhNUprMGJ4WXozMEJR?oc=5",
+     "published": "12/29 09:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSU2RxcUdyV0VqWmJiaDNyb21xN21YM2w5MGFxajh5a2tzdFVMQk1CMUhxc0lSUzZXY2V3YmVfNHhCal8tcG9kYmItZnpBY2V5Y1Z5QkpFNnVudVFVYlIxSUVoR3JRWFhQdVE4?oc=5",
+     "published": "12/29 10:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 “공공기관 지방 이전, 국민이 맡겨주신 힘으로 머뭇거림 없이”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52OUg2T0JWdlpHdjUyeXFmQlVvYUs0NlVsSEZabE93MGtTbU5vb3JnT1Q3ZUxHUWZWZlpGU0pZclFvMnFxZHdnTk1la2w3bGhERFVZdnZCeHVTV1pjSWJHNmszaHpROUc5d29Zd2pGSDdxZ3R6?oc=5",
+     "published": "12/29 08:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]이 대통령 “조직 이기주의·상식 밖 억지 주장엔 흔들림 없어야”…공공기관 이전 의지 강조",
+     "url": "https://www.khan.co.kr/article/202612291021001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 10:21"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이 대통령 “방해와 장애물 너무 많아…대통령의 친구들, 돌멩이의 도움 필요한 때”",
+     "url": "https://www.khan.co.kr/article/202612290954011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 09:54"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"장애물 많다\" 李 대통령 발언에…한동훈 \"장애물은 오직 민심\"",
+     "url": "https://www.hankyung.com/article/202612297825H",
+     "published": "12/29 11:26"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "대학가 조희대 대법원장 탄핵 규탄 시국결의 확산",
+   "summary": "경향신문 등은 강원대 춘천·삼척캠퍼스와 한림대 등 강원권 대학 3곳의 학생들이 학생총회를 열고 조희대 대법원장 탄핵소추 규탄 결의안을 채택했다고 보도했다. 광주교대에서도 규탄 결의안이 채택되었으나 조선대는 정족수 미달로 총회가 무산됐다. 또한 서울대 졸업생들도 재학생들의 학생총회 결의를 지지하며 재판 독립성 훼손 우려를 담은 공동 성명을 준비하는 등 대학가로 시국결의가 확산하는 양상을 보였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“후배 결의가 우리 결의” 서울대 졸업생, 曺 탄핵 규탄 지지 성명 추진",
+     "url": "https://www.chosun.com/national/national_general/2026/12/29/H75BFA4QPBHLVDXD3WNY7RITW4/",
+     "published": "12/29 11:17"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "부경대·경성대 ‘대법원장 탄핵 규탄 결의’, 동의대·인제대는 무산",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lZFktMk41MWhhUTBKTEdVVkdicDBXalRtY3I5UHVqV1lELUlYSm01YnY5OHlWSUNyY2ZQX1lPczJQRUFNQzlETEdtdnhNcWpJd2ZvU1R3?oc=5",
+     "published": "12/29 11:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "강원권 대학 3곳, 학생총회서 ‘대법원장 탄핵 규탄’ 결의",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YMlExOTk1VDh3NmJ3aHREZ1VjcHNQV0ExdWFlY0U3aGxEdERoOGtkMXZoSFVxQmJoaVZhTWlqOXZldG02OW5ZZEVjWEVwYWRQNHJ2SHNiajZHRTVWWnIxckdfcw?oc=5",
+     "published": "12/29 10:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "강원대, 한림대 등 강원권 대학 3곳 학생총회서 ‘대법원장 탄핵소추 규탄’ 결의",
+     "url": "https://www.khan.co.kr/article/202612290850001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 08:50"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "광주교대 ‘대법원장 탄핵소추 규탄 결의안’ 채택···조선대는 총회 무산",
+     "url": "https://www.khan.co.kr/article/202612290848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 08:48"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "밤새 23곳 늘었다…'조희대 탄핵 규탄' 대학 50곳 육박",
+     "url": "https://www.hankyung.com/article/2026122978507",
+     "published": "12/29 10:42"
+    },
+    {
+     "outlet": "YTN",
+     "title": "강원권 대학 3곳, 자정 넘겨 '탄핵소추 규탄' 결의",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11LTFPcFROZEt4d3dycTRHWEdOUXdyNzFwR04yekRhbmpWdVI3S3BqeDJzNHhZVzZPWTRFSmxHbE9oY3NvbVRHLXgxR3pFYXJFTkN6dzljTjhfNEdWaUc4NldkeG90eDdMOUdPVnNOOA?oc=5",
+     "published": "12/29 06:32",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "국립부경대·경성대, 대법원장 탄핵소추 규탄 결의",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0RUE1c2tKOWpBVThER0tsN3NzRFdYSkxON05xSTBTcWl6ZjZPZ2lBcHlxRjc5MUFza2NCbmNKX1V6LURUSFc2VGpEQ09iU0NlMkFSUzdnVUoxMGtNY0E?oc=5",
+     "published": "12/29 10:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "개그우먼 김영희 생애 첫 연예대상 수상",
+   "summary": "조선일보와 한겨레 등은 2026 KBS 연예대상에서 코미디언 김영희가 대상을 수상했다고 보도했다. '말자 할매' 등의 캐릭터로 사랑받은 김영희는 트로피를 들고 눈물을 흘리며 생애 첫 연예대상의 영예를 안았다. 데뷔 16년 차를 맞은 그는 무명 시절의 고난을 딛고 대상 수상 후 첫 예능 행보로 '옥탑방의 문제아들'에 출연해 송은이와 9년 만에 재회하며 뒷이야기를 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "'눈물의 대상' 김영희, 첫 행보는 '옥문아' 단독 출연..송은이와 9년만 재회",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HBTGIZLCMU4GMNJTMQ3TEMBSGM/",
+     "published": "12/29 11:12"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUFFueEVsZkxhS1kxUHFHTnpabF9rUGg4NklzaW9PclJWMjRMNnhQY3NPZDZ5cF94S0ZLcmlvVjlXNDhHMUtyTkpveVM3dm8yS1k4dm9uWUpCbV9iT3RZVVNWUW41bjUzRHJ3S2RTbFVMdw?oc=5",
+     "published": "12/29 10:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김영희·윤경호에 울컥...연말 시상식 빛낸 진심",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03dVpJdGp2Z2JMRUpLaUdtUW9QdmljdkdtOW50UWZubDhvMlI1Ujd0TUdraER1WEpUYTB0ZHM3WWpzTEJPSGJMNnUwVFF2YlpCalZQTEZsSjFPcThRZVE?oc=5",
+     "published": "12/29 10:27",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 공습 파장과 국제사회 반발",
+   "summary": "경향신문 등은 도널드 트럼프 미국 대통령이 쿠바 항일 군사시설을 정밀 타격한 이후의 국제사회 파장과 미 정치권의 반응을 전했다. 미겔 디아스카넬 쿠바 대통령은 군복을 입고 미국과의 대화설을 전면 부인하며 아바나에서 수천 명의 항의 시위를 이끌었다. 미 민주당은 무모한 군사적 모험주의라며 비판하고 탄핵 주장을 제기한 반면, 공화당 지도부는 국가안보상 필수적이라며 트럼프 대통령의 결정을 옹호했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "제한적 공습? 본격 전쟁?…트럼프 “추가 공격 원하지 않아”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pdVdlNE80T1YyZlAwNUp5X252dnlNSUlpYXZRZ1dQX3F0a2dwNGw0SVlXQ3pQeEhJVkEteE9HU19Tb2c2UWttVGVZYXg5V2F6VnJxQWFCU0RwbDRLMnY0cmthTVV0VmI5V1RzTUFMZw?oc=5",
+     "published": "12/29 10:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “쿠바와 대화 중” 주장에 디아스카넬 “사실무근”···아바나선 수천명 항의 시위",
+     "url": "https://www.khan.co.kr/article/202612291052011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 10:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 쿠바 공습에 민주당 “탄핵해야”···공화당은 ‘엄호’ 속 이견",
+     "url": "https://www.khan.co.kr/article/202612290848011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 08:48"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "군복 입고 나선 쿠바 대통령···“미국 공격도, 주권 포기도 안 할 것”",
+     "url": "https://www.khan.co.kr/article/202612290813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 08:13"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, ‘쿠바 공습’ 비판한 마크롱·셰인바움에 “자기 나라 일이나 신경써라” 발끈···‘국제법 위반’ 일축",
+     "url": "https://www.khan.co.kr/article/202612290752001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 07:52"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중·러, 29일 안보리 긴급회의 소집···“미국 불법공격”",
+     "url": "https://www.khan.co.kr/article/202612290731001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/29 07:31"
+    },
+    {
+     "outlet": "YTN",
+     "title": "레임덕에 몰린 트럼프...돌파구는 쿠바 폭격? [자막뉴스]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdFVEejJmSmd5OHNmb2Nndm9WWEpIcmh0UXVKdUxQbFZrdEpLakFOR1dReDVSYWt6c094UHBmM0I4bUQ3ZHVCZkowdDlaaG5ucUZzU2Q1Qm5QdEdVbHlTYzk3SmVva2prbDI5bU44ZkJTZjZ5Q0E?oc=5",
+     "published": "12/29 08:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "쿠바, '결사항전' 가능한가?...\"성조기 불태워라\" 반미 시위 확산",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13NlZGOVNTOVZnSnZxRGx1TFZ2OURBNFJjdF9WQTRFM1M5VFNMQ1JvSzNJT3VCTEZoNGVseF9pUFg2dXlmOE5CN3M3VXVfTU9DNEhvYkRMb2ZDTHNvVUJBRXJDcmxBaW45UG1GMThEYw?oc=5",
+     "published": "12/29 06:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "정치",
+   "title": "Trump Launches Precision Strikes on Cuba Port Facility",
+   "summary": "NBC News reported that President Donald Trump announced from Mar-a-Lago a precision strike targeting a military facility in a Havana port, citing drone threats and warning of an overwhelming attack if Cuba retaliates. The network noted widespread celebrations among Cuban Americans in Miami alongside fierce condemnation from leading Democrats. Meanwhile, CNN reported only through headlines, examining the decision as a warning shot, noting Trump's remark that the US may go all the way, and highlighting his lack of detailed justifications.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Reaction pours in after U.S. launches 'precision strike' on Cuba",
+     "url": "https://www.nbcnews.com/nightly-news/video/reaction-pours-in-after-u-s-launches-precision-strike-on-cuba-275994181838",
+     "published": "Dec 28, 7:34 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNW03a2NvemRQcnU1d2g5eHBoNHV1cm9uSUNMVVdBTzBxOG1VOUl2UEpUOEZQNU9sRzNVMFhCZExBMFNvU3FlcFdVdEpCc1NJVmhGS3pjZlkwNlV2VUNpZ3BWblh5RElWbFZKNg?oc=5",
+     "published": "Dec 28, 2:25 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump says US may 'go all the way' on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGUydDNlWlZOcHZ3Z2h4MFZkclpqc3pRWFZwdVI0TnEtdS1VU205RXBXT3FiSXlhWTVYM21vbzdHYnQ3QnFNdmFVOHljRHZDbGxjUTEzMzVBVEk2bm5LN0dPOGNsUllCYlcxZHJXb3NXdkpHVkFMLVI3VnhLd2Q5NjVQRnpQOEFKVmNkaHM0a3IwYkFlSUV3?oc=5",
+     "published": "Dec 28, 5:46 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump's Cuba Strikes Spark Outrage and Questions",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHRzWnFCN2s4WDNTTDNJcWFQcm5OeGZLeUVEb3ZpRVFMVGIwQnlLYVNNZ2V0U256WnRnOVNrNzNGeXJrd0NGSG1XR0RVazlGQWhKN3VCQ21YYVpPZVVqd0dMS01ZVXBiVmV6OFk0UTh4SmtDY2xpVkEzYkpDMWVQUk5qM09nYXBhSXV5VDdvNzljSktvUjZvWDZNV1E?oc=5",
+     "published": "Dec 28, 3:19 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump Offers Few Details in Justification for Cuba Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVI2MmJJWThJaVZJWVNwMHlyUjNJeEpPaHc3UG9IRm5pVXVYbGt2UVV1czBlMGZLVkVTcGNsTFRrbzFKN3Z1TFlTUVFUdkNVbzg1eDVXdkNRUUNYRUhpX3ZIaGpBT3Vwdnd6eHNYSHpMN2hqLTlXeTVIVTVfd2FCMWtiV281WFFyTnU1bk9uRVotZ2RLLWtNWUplX0tGby0tdTFQbFhlaTBEdw?oc=5",
+     "published": "Dec 28, 8:26 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Video shows moment of US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyTjgwSmlIaWRfVEJPcHdNZkVWRXdFeFI3WG9GRnZHeGZ3UmF3a1U5XzZhQmpuc0RRZDNHSkFHZ2Y3NUtpWlZ0aGl1d3B3VG5uRHhtUG51R3lxb2Vxd1h5dTc4SGxmTE5qYjAxTWpVWjlpLWc?oc=5",
+     "published": "Dec 28, 9:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The US Struck Cuba. Now What?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGRtVlFueGpqLVNJWnVBa25zMUNveE9FUGxTMDA0a1hQVVBubDJqSHBtTTlidkJBVU5CMDQ5MGhqZGgtejJOM2RQbDA1ZTUxZC1mcXl1SWltaG1EZnRRcGswb3M0OThnekRJOGp4RVk4X01pR1R5TFozZFNvdDdVU0FTTW5kSEM3Q2toRlcyUFJSVFV5T09yWQ?oc=5",
+     "published": "Dec 28, 2:15 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프 미 대통령, 쿠바 항구 군사시설에 정밀 타격 단행",
+   "summary_ko": "NBC 뉴스는 도널드 트럼프 대통령이 드론 위협을 이유로 하바나 항구의 군사시설을 겨냥한 정밀 타격을 단행했다고 마러라고에서 밝혔으며, 쿠바가 보복할 경우 압도적인 공격에 직면할 것이라 경고했다고 보도했습니다. 또한 마이애미의 쿠바계 미국인들은 환호한 반면 주요 민주당 인사들은 군사 조치를 규탄했다고 전했습니다. 한편 CNN은 이번 결정을 경고 사격으로 분석하고 미국이 끝까지 갈 수도 있다는 트럼프의 발언 및 빈약한 근거 제시를 지적한 기사 제목들만 확인되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Congressional Division Follows Briefing on Cuba Strikes",
+   "summary": "This issue is covered exclusively through CNN headlines. The network highlighted deepening political conflict following an administration briefing regarding the strikes on Cuba. CNN reported that Democrats were left unsatisfied with the briefing and pledged to rein in Trump's military authority, with Senator Mark Warner describing the session as totally unsatisfying. Conversely, other CNN headlines reported that a Cuban-born congressman praised the American military strikes as a success, illustrating the stark divide across Capitol Hill.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
+     "published": "Dec 28, 2:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban-born congressman says US strikes were a ‘success’",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWW1PQXF1S2pNdmZQMjhsVFVZd2VYZ24yeWdGaG1hSEUwM3llVnJzT3FBb1dnc3BmNjBBaGNVbmFjT0t3aWRxY3hyTHM5ZlljRUs2UGhzVEdtNjJQSGM3QUQ3OFpRdFFzVUpZTEI5UGkyU3pJcGtGTVlTMlFRc2JvQjlwNkJHQlBYR29BeWV4VXE4WXpoN2FSNThn?oc=5",
+     "published": "Dec 28, 3:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "'Totally unsatisfying': Sen. Warner reacts to briefing about US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2pqY2hlX1g0LWVybmtpdTdtUllTVnI3YVRjSUt6RVJFeWktVjNsaWVmbGZ1QTgwSTZoblZrMW45cGt1OF9FWG9EVTY4MUFtR3JzMGkzSTBDVE1wbUh6VEh6dkNldUtLTExieXZSTUdZUUthSzhmc0tSRVZiYnowbTRpNkNLQQ?oc=5",
+     "published": "Dec 28, 5:32 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "'Totally unsatisfying': Sen. Warner reacts to briefing about US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUUxfV05kRDFwMGItaURMelBSZUlkVnptd0twSkhhOW56MDNJdlJmaGFBWm1WbVJWNDJCbUJmMlAteWQ1NDkydGNOM2pvQmVtZUhkclU5TkF4VTFFRjBGVnNRYmpPcFR5cFM5VXM2OUxlQjMwWkdfWmFmOFVZWDRzaQ?oc=5",
+     "published": "Dec 28, 5:48 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban-born congressman says US strikes were a 'success'",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFlicTl6VlF4RFQ2X2xXb0VjYmpobm9oZlBrVXdFUTFpRjhOcWZnbHFEQXdCTmVkcnAxazF2Q3JGOTlBaFNDVnMybEwyLXNwLUt1dFo4YzZLLW1UTURFYWNMT0sxcnplY3ZpeVRpZmY1NzRheWxXS2NncERDeWxHb2ZSLXJXZG9mVmxDWk1VTTA4ckJScWlrTE41ZVZiSmR1TXRkZWd3?oc=5",
+     "published": "Dec 28, 2:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Democrats vow to rein in Trump’s military might abroad after Cuba strikes",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5",
+     "published": "Dec 28, 2:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "'Reckless warmongering': Congress demands answers on Cuba strikes",
+     "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
+     "published": "Dec 28, 6:05 PM ET"
+    }
+   ],
+   "title_ko": "쿠바 타격 브리핑 후 의회의 엇갈린 반응",
+   "summary_ko": "이 이슈는 CNN의 헤드라인을 통해서만 확인된 사안입니다. CNN은 쿠바 공습에 대한 행정부의 브리핑 이후 격화된 정치적 대립을 전했습니다. 보도에 따르면 민주당은 브리핑에 만족하지 못하며 트럼프 대통령의 군사 권한을 제한하겠다고 공언했고, 워너 상원의원은 이를 두고 완전히 실망스럽다고 반응했습니다. 반면 다른 헤드라인에서는 쿠바 태생의 하원의원이 이번 미군 타격을 성공적이라고 평가하면서 의회 내의 뚜렷한 입장 차이를 드러냈습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Miami Cuban Community Celebrates US Strikes in Little Havana",
+   "summary": "NBC News reported that Cuban exiles across generations gathered in Little Havana before dawn on Monday to celebrate airstrikes on suspected drone operations in the Port of Havana, mixing hope for a new era with apprehension about the future. CNN covered the local atmosphere solely through headlines, highlighting an exiled dissident whose heart remains in Cuba, a viral dancing couple who joined the street celebrations to explain their joy, and a resident urging Trump to finish what he started.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "In Miami, joy over Trump’s Cuba strikes mixed with fear of the unknown",
+     "url": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783",
+     "published": "Dec 28, 4:04 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Exiled Cuban dissident says his heart is still in Cuba after US strikes",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXU1QUVtTEdiUDlSaDNmbXhLNVBGa194TWR4V1lNWjJmMXgwRlFxYXFJenhtTzZkeGRmYXVnRFhQbWllVTJVWWJFSUpWNVdDaFJaTGlfa0h4blpwWGNKaVRwUlVyNDVTaEtjeTFoc0FlS0VEZTNQeERnWmFld0RuMHFwMTFocWRXbVlVRzZMdVI4ZGJZVEd0Y1NRLVNwNEJj?oc=5",
+     "published": "Dec 28, 6:01 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Viral Cuban dancing couple joins celebrations in Miami after US strikes",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejJ5TmRJY1lRSnIxT3FyUkhvS0VPaE9aRjdJQm95bzd5YzhUeU9jXzlRQUlyWGpIR3pkRmhWdW40WmpPOUdLM0VXOVRPSkRsZDZEazNtQzVCUnlRWHVpOXU1ZE41VE1YOHd3X21hNE1KWXU2VVRVdkd5YWx1RVExVlRCcGxqU3NxeC0tRFQtejBKVVdBUUNRdkY5ZTEtRlZZWXlNZklVMGtEVFYyYkZEejNn?oc=5",
+     "published": "Dec 28, 3:17 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Miami resident to Trump: ‘Mr. President, you started. We need you finish, baby’",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGFHUkpMUXE1Zmc4SjhweENHM2xPNWtTTzI0bnhqbmxmMHJhaXFkUjlpX1NWWG1RaUdPREVMWlJRbUN2QzZ2enpHMlU5dzdDRlBuVjN1QjQ1SVczNzV4VmhTUVNtbV9aaEFKY1RKTDMtVnlWbmQtcXg1NjFuSURBamREQnNnellWVlhzS3ZCMjZxYTk1LUdMMDNIbDBfR3FLTlNyamlCS1kyUXgxdTRoYTNSR0VTWmFCZWc?oc=5",
+     "published": "Dec 28, 5:40 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXcyOHROdjg4OERWakoyUTU4QTBoNjVqWjRnY21McW8xMUFOS0ZEaExRdVgwd3ZBR3NSSlVmNmVLcWJYQUVsaURnYk9zU1VjX1Z5Tmo5YnJ0cFJkakVhLVh0eFU0aURJb3RRdk01cXh0aUhBeGhIN3cwNE56X3pPNW43YmZ2UFpJS3RxTW1WV3hVT2dhclV2ZFo0OFpCYzJadWNDOW1B?oc=5",
+     "published": "Dec 28, 9:18 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 타격 소식에 환호와 기대 표출한 마이애미 쿠바 공동체",
+   "summary_ko": "NBC 뉴스는 여러 세대의 쿠바 망명자들이 하바나 항구의 의심스러운 군사 드론 기지를 겨냥한 미국의 공습 소식에 월요일 새벽부터 리틀하바나 거리로 쏟아져 나와 새 시대에 대한 희망과 미래에 대한 불안을 함께 표출했다고 보도했습니다. 한편 CNN은 쿠바에 마음을 두고 있다는 망명 반체제 인사, 환호하며 거리로 나온 유명 춤꾼 부부의 사연, 그리고 트럼프를 향해 시작한 일을 끝내달라고 촉구하는 마이애미 주민의 발언 등 제목만 확인되었습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Severe Winter Storm and Nor'easter Pummel East Coast",
+   "summary": "NBC News reported that a powerful Nor'easter caused chaos for holiday travelers, prompting flood alerts from Virginia to Maine, creating dangerous road conditions with snow and ice in Virginia, and forcing rescue operations in Massachusetts. CNN added to the storm coverage only through headlines, reporting that a deadly winter storm pounded the East Coast, delaying over 5,000 flights, while a bomb cyclone caused widespread havoc across the Northeast region.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Millions face flood alerts from Virginia to Maine",
+     "url": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572",
+     "published": "Dec 28, 7:03 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "More than 5,000 flights delayed as deadly winter storm pounds East Coast",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTZYTzYwbnpnQmFDcDBVbGZ6LV9MTndxZXRvX1J3WEdvSUlwY1R0MjByc3hFMU5kb2MtbWhmcVVkSnVsRFRsVG1SWi1GODlSQS1YN09RaDc2aVJKZVdVVWFQQXYxdXBhdTZ6eEFlZm1ya0RYR1RIVkV0NnZzMFVfNlpHV2RfcHJXQm5id2lQMnRvaFk2R0FfVHdZc0VZMldoRV9kMw?oc=5",
+     "published": "Dec 28, 7:48 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Bomb cyclone wreaks havoc in the Northeast",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczcwa1UxQzhaV2MtMWljV0p5WTFLNWZsVS0wWF9GTDlyVjF5cU5lWkY1QlJiMDB2Sl9INTh2TFNJM25NUklieHN2QnRpc3ppQUd1ME5mZFRtRUJ0RjNDS2djNE1oczdLaHhnUFZFY3Z3MXNrb1lwMmlNWEtWSC0zVkZ1YzlTMHFEMWwteG5wVGF1cXBMaXd2TlNaMFNnenZn?oc=5",
+     "published": "Dec 28, 9:04 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "강력한 겨울 폭풍과 폭탄 저기압, 미국 동부 강타",
+   "summary_ko": "NBC 뉴스는 강력한 노리스터가 연휴 여행길을 혼란에 빠뜨려 버지니아주부터 메인주까지 수백만 명에게 홍수 경보가 발령되었고, 버지니아의 눈과 빙판길 위험 및 매사추세츠에서의 조난 운전자 구조 작업이 발생했다고 보도했습니다. CNN은 기사 제목을 통해 치명적인 겨울 폭풍이 동부 해안을 강타하면서 5천 편 이상의 항공편이 지연되었으며, 폭탄 저기압이 미국 북동부에 심각한 피해를 초래했다고만 확인했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Voice of America Recalls Staff to Cover Cuba Strikes",
+   "summary": "This issue is reported only through a single headline from CNN. The article headline indicates that Voice of America, which had been previously gutted by Donald Trump, recalled its reporters to cover the United States military strikes against Cuba. No further factual details or text extracts were provided beyond this headline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Voice of America, gutted by Trump, recalls reporters to cover the US strikes in Cuba",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdqeVg2bVRxbDlJdmRRdHRvR3pJTGI0NDc5OVdQaFhzOFM0YkNSNHJxUDNXMWh2ZHRCeEx3R1VQRlk4ZlBWaEVDcjJGeFFxd3JBM3JVOEw4SW9DT05HQk5XN2dfY2dJWXdZVmhOdFlmNDFpd1pwSmVTcXdjUnJVNjE1d2dwN08zaU81b21B?oc=5",
+     "published": "Dec 28, 6:20 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국의 소리, 쿠바 타격 취재 위해 기자 인력 소집",
+   "summary_ko": "이 이슈는 CNN의 단일 기사 제목만 확인된 사안입니다. 해당 기사 제목에 따르면, 앞서 트럼프 행정부에 의해 대폭 축소되었던 '미국의 소리(VOA)'가 미국의 쿠바 타격 상황을 취재하기 위해 기자들을 다시 불러들였습니다. 해당 헤드라인 외에 제공된 추가 사실이나 본문 내용은 없습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Cristiano Ronaldo Aims for 1,000 Career Goals",
+   "summary": "This issue consists solely of a headline confirmed from CNN regarding sports. The article headline questions when soccer superstar Cristiano Ronaldo will accomplish the milestone of reaching 1,000 career goals. No further information or specific context was included in the provided excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "When will Cristiano Ronaldo reach 1,000 goals?",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVVjUy1DMEpCTmNUclVmV09EWG45Y091U0FiaFZZMUl4NTVHM2JhV2p2RE5Lb0QyTml3c1J1UUpnUUhsb3pJMENyMWZ3Q3I2Q1RRVG55NGduWUhRejBTM3M0ZjFqWFNpTnMycWVmRUNjWlpFWTk3alJtWmJYRG5fZzNMQzN5YXhlaThhdGNaNkZDdU8zMHMxUGtwcW5UR29U?oc=5",
+     "published": "Dec 28, 4:18 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "크리스티아누 호날두, 통산 1,000골 달성 전망",
+   "summary_ko": "이 이슈는 스포츠와 관련된 CNN의 기사 제목만 확인된 사안입니다. 해당 기사 제목은 축구 스타 크리스티아누 호날두가 언제 통산 1,000골이라는 대기록을 달성할 것인지 묻고 있습니다. 제공된 발췌문에는 그 외의 세부 정보나 구체적인 맥락이 포함되어 있지 않습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Protests and Condemnations Erupt Worldwide Over Cuba Strikes",
+   "summary": "Covered entirely through CNN headlines, this issue outlines international and domestic backlash against the American military action. CNN titles reported on how the strikes unfolded, thousands of citizens protesting in Havana, the Cuban president openly condemning the strike during a rally held near the United States embassy, and anti-strike demonstrations breaking out globally.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "How US strikes on Cuba unfolded and Cuba’s condemnation",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmpWQjZVSk9XUkNucGZuQ055TWxOREFxeVZuM3hnZWlUSzJVZENUUEVfQVQ5dFowc2ZYRnRKU19GRDF1Z2s2WWZtUVdZNVhaWjZrYTQxNEpYdC1JSVNPMFRYTmVsWmx2ZUdHME9xX29kZTRrRWNsWEZhQXZhTG91SEg0bEU2NTVjWGVSbjJ1SlM5NzN2S1E?oc=5",
+     "published": "Dec 28, 8:50 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban president condemns US strike during rally near US embassy",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR19XZ3RMVDhVUk1DY2Y0VGI5bERMd203X29vT0lLOHhrWVJfZDRwLXYtV2Zkd2F3eEt6YWMzcFpYTzZINy12dlpuOHdmamluLV9Ub25IRm1fOERDMGVvRlhhU0UyM2F0a2hXVXNuWmNHQjlGS2VVaHZVUlFPSjctU3FlaVhqVDNUWUx0OW9IVFltLWxFemgzLVFTb2VPdllxV0oyaV9ZTjdVdGM?oc=5",
+     "published": "Dec 28, 4:13 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Thousands protest in Havana condemning US strikes",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKNFI3TkVSWnlkRy1hbTlaYjZTcXZSTllwQTIxZ0o3bzBSSVd6WGhQNVgxZk8wMGNVbFNMSXBoRUk1OG9VZVlIZHg2UEowbjJ3Z0llWEdiQ2k4d0NIa2kwekJ6a0VHYWNuRzNfaw?oc=5",
+     "published": "Dec 28, 7:44 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Protests against US strikes on Cuba flare up around the world",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU212YXl3YkVlRU1HQmFZN1JkN3lUelluNk5YV3NNVkt6S1N3anlRSlJseDkxUnZ3U0YyR2NtZnlEejNXQ01pd0dBSHhOUkpSU2w0T0lEemFuZmMtYk93VDQ2YkRWUk9sekgxVDE0d01LTUNodnhkb09KdGNvYUUxcw?oc=5",
+     "published": "Dec 28, 7:42 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미국의 쿠바 타격에 반발하는 쿠바 및 전 세계적 시위",
+   "summary_ko": "이 이슈는 전적으로 CNN의 헤드라인들을 통해서만 확인된 사안입니다. CNN의 제목들은 미국의 군사 조치 전개 과정과 쿠바의 반발, 하바나에서 수천 명이 운집한 규탄 시위, 쿠바 대통령이 미 대사관 인근 집회에서 직접 폭격을 비난한 내용, 그리고 미국 공습에 반대하는 시위가 전 세계로 번지고 있는 상황을 다루었습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "An Inside Look at Cuba's Power Structure and Leadership",
+   "summary": "This issue is identified exclusively by a single CNN article headline examining Cuban governance. The headline asks who runs the island nation and offers an inside exploration of Cuba's internal power structure, with no additional excerpt details provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Who runs Cuba? Inside the island’s power structure",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3BqbG5lVU1fcTV2SnZLRndHM09xUzJGUEEyallFTm1rS0pmRmUzYmJuZHpHSUt0TkJ1UUpQVWtNRnRJSTdiQWlxNUhHdWF1ZVlzT09Hdl8xZjVPRDNEME02cS0yQnNUeTB6N0Y5dTlKWlRXV0FOYk50ejZmUDdfag?oc=5",
+     "published": "Dec 28, 4:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "쿠바의 권력 구조와 국정 운영 체제 심층 조명",
+   "summary_ko": "이 이슈는 쿠바의 통치 체제를 다룬 CNN 기사 제목 하나만 확인된 사안입니다. 해당 제목은 누가 쿠바를 이끌고 있는지 질문하며 섬나라 쿠바의 내부 권력 구조를 다루고 있음을 나타내지만, 그 외에 제공된 세부 본문 내용은 없습니다."
+  }
+ ]
+}
