@@ -1,0 +1,397 @@
+{
+ "id": "2026-12-31-pm",
+ "date": "2026-12-31",
+ "slot": "pm",
+ "collected_at": "2026-12-31 00:58 KST",
+ "window": "12/30 10:16 ~ 12/31 00:58 KST",
+ "note": "해외: Gemini 사용 중단(실행당 요청 상한 16회 도달). 요약 없이 언론사별 최신 기사만 표시합니다. / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "공정위, 네이버파이낸셜·두나무 기업결합 최종 불허",
+   "summary": "경향신문과 한겨레 등 주요 언론은 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 최종 불허했다고 보도했다. 경향신문은 국내 간편결제 1위인 네이버페이(점유율 59%)와 가상자산 거래소 1위인 업비트(점유율 70%)의 결합이 독과점을 심화시키고, 향후 형성될 원화 스테이블코인 시장까지 지배력을 전이해 승자독식을 강화할 우려가 크다는 공정위의 판단을 전했다. 공정위 이순미 상임위원은 \"이용자와 데이터를 기반으로 네트워크 효과가 큰 플랫폼 시장에서는 시장 선점효과가 강하게 나타나거나 기존 시장의 지배력이 다른 시장으로 전이될 우려가 매우 크다\"고 설명했다. 중앙일보는 아직 생기지도 않은 원화 스테이블코인 시장의 독과점 우려가 결합의 발목을 잡았으며, 1년여 만에 나온 이번 결정으로 네이버의 디지털 금융 사업 확장 전략에 차질이 생겼다고 밝혔다. 한겨레와 YTN 역시 경쟁 제한 우려가 중대하다는 공정위 발표를 비중 있게 다뤘다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "공정위, 네이버·두나무 결합 불허…아직 생기지도 않은 시장이 발목",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QenI0WkVQUlQ4NkFJMWphX0h5OXVqNWRoX2RFUVpUd2g4ZFBVXzFMRUZMMnBxOS0zQjlkTDBRejRfZFJmbHlzM0VYZGxUbXIyT2JpOHFR?oc=5",
+     "published": "12/30 12:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“이러면 왜 1년 끌었나”…네이버-두나무 결합 불허에 복잡해진 셈법 [팩플]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HQkdWUWVTbkw0SS1FSEVrRnFuTFBKc1BRbjBCMzJ2bFh1QUthdXhTOGdJaWs2NjI0WThEYWRySFE4b1BaU3ljUUtTQ2hiaDRhRmdUd3R3?oc=5",
+     "published": "12/30 17:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HeUhzTXNFU2ZZclRDYmtlNDZGT2JnVGx3WENiMEZoakhfNjl0UlJmcGNZb0xndGFYTTlqTkkyYnFIaV9Ka0g4ZGdERHZLYkEtWFJXVzhZa0Z6ZTdkUDJESHI1M1RBbXIyb0ViLUMzNzFuUQ?oc=5",
+     "published": "12/30 17:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "네이버·두나무 합병 불허…“스테이블코인 시장 독과점 우려”",
+     "url": "https://www.khan.co.kr/article/202612302037015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 20:37"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[경제][속보] 공정위, 네이버파이낸셜-두나무 기업결합 불허",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zSmdNMlpaeVlyUFNxSjduYnBISHQ2SG92aE01MVFfNVVCbnJMaU53cHpXZjg5Mk9LNklUazNTLU1BOE1hSGNyeTh1Rzg4bi0teHJoLUN4Uk84SWwyRHJWSGk5R29CMGM?oc=5",
+     "published": "12/30 12:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "공정위, 네이버-두나무 결합 불허...\"경쟁 해칠 우려\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PWnd5dHA4aEtnX3h0Z1M3Q2diaHZvclo3Y2VnWVhadS16UUV1eDhaNWYxbDU0MjdDejNURXUySWxNWk1CUmxvY3E3cFQwTGYyd3NrMnlRNE12VE0yYVlDbERUT01oUDh2eEtLNzQyaGhsQXJhTUE?oc=5",
+     "published": "12/30 20:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "구글 인공지능 '제미나이' 코드 및 가중치 유출 보안 비상",
+   "summary": "조선일보와 경향신문 등은 구글이 크리스마스 연휴 기간 해킹을 당해 최첨단 인공지능 모델인 ‘제미나이4’의 코드 일부가 유출되었다고 전했다. 경향신문은 구글 모회사 알파벳이 미국 증권거래위원회에 제미나이4 하이드로젠과 사이버보안 특화 모델인 카본의 코드 유출을 공시했음을 보도하며, FBI가 수사에 착수했다고 밝혔다. 또한 인공지능의 지능을 결정하는 핵심 자산인 ‘가중치’ 탈취 여부가 관건이라며, 마이크로소프트 AI 최고경영자 무스타파 술레이만이 \"MS와 오픈AI, 구글 딥마인드, 앤트로픽은 이미 고성능 사이버보안 모델의 이용자를 선별하고 있다\"고 밝힌 내용을 덧붙였다. 조선일보와 한국경제는 가중치가 유출될 경우 AI 기술 도난 및 악용 위험이 극대화된다고 짚었으며, 한겨레도 성탄절 해킹으로 제미나이4 코드가 털린 사실을 주요하게 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격”",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/",
+     "published": "12/31 00:52"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "성탄절 연휴에 해킹 당한 구글…‘제미나이4’ 코드 털려",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tajZVb3M0MHRkTmE1XzJLOUxIbHBFTWhMVlF2UUNJd3NEclUtMl9YdEJkTjAtY1gxdENPdzJBWnE4dzJWYjUwTFVXNmxnZ25zN0laTWtEcDUtMWk1MDhVaQ?oc=5",
+     "published": "12/30 11:14",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "AI가 AI를 뚫었다…제미나이 코드 유출에 빅테크들 ‘비상’",
+     "url": "https://www.khan.co.kr/article/202612302037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 20:37"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+     "url": "https://www.hankyung.com/article/202612302184i",
+     "published": "12/30 20:54"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "코스피, 5,177.80으로 2026년 장 마감",
+   "summary": "경향신문과 중앙일보 등은 2026년 코스피 지수가 5,177.80으로 한 해 거래를 마감했다고 보도했다. 경향신문은 올해 코스피가 지난해보다 22.9% 상승하며 주요 20개국(G20) 중 가장 높은 연간 상승률을 기록했으나, 6월 장중 기록했던 9,000선 고점 대비 43% 넘게 하락하는 등 극심한 변동성을 보였다고 전했다. 또한 외국인이 262조 원 이상 순매도한 반면 개인은 126조 원을 순매수했으며, 서킷브레이커가 11회 발동되는 유례없는 장세가 연출됐다고 설명했다. 마지막 거래일 반도체주 약세로 삼성전자와 SK하이닉스 주가가 최고점 대비 큰 폭으로 떨어졌다는 점도 언급했다. 중앙일보와 YTN 역시 사상 최고치였던 9,000선을 기록했던 코스피가 결국 5,177.80으로 하락 마감한 소식을 속보 등으로 비중 있게 다뤘다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] ‘9000’ 찍었던 코스피, 5177.8로 올해 거래 마감",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZDZSUEpmOERLOVNtRW9JV2lGbW5aNzFPMkFZWTVrRklqV2xnVEEzcnhnRWNHX3VyRVdRaWprZHZ0YjViMWR4TlJlaU9GODE4UTJLOFNR?oc=5",
+     "published": "12/30 15:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[숫자로 본 2026 코스피]1년간 23% 상승, 고점 대비 43% 하락…서킷브레이커 11회",
+     "url": "https://www.khan.co.kr/article/202612302037025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 20:37"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 코스피, 1.16% 내린 5,177.80으로 장 마감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TZTJmSEZFV1Zqb1lWeW9mSWNJR2w2Ym9kNHMxVVl6a25uVjNxTEtyMm1YVF9MYVFVMDFSVjIwcXh4UXdNc1JHMmRRZjJKSnZTbkxwaGJuc2xUTUlxWnc?oc=5",
+     "published": "12/30 15:38",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9%",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OdS1sbTgtVkJJbUluRWlfOHBPMnpKZV9jN0lsNVlEcVJMdmtyckRNRE40SkNzNlpMWDJiVl9UelgwcGVLUUtRc0RpSFNhc0UzaEpYNDVmS0l6VW5Za2c?oc=5",
+     "published": "12/30 22:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "방미통위, 윤석열 정부 당시 YTN 민영화 승인 직권 취소",
+   "summary": "조선일보와 한겨레, 중앙일보 등은 방송미디어통신위원회가 과거 윤석열 정부 시절 진행된 유진그룹의 YTN 민영화 승인 의결을 직권 취소했다고 일제히 보도했다. 조선일보와 한겨레는 위원회가 당시 2인 체제에서 이루어진 의결의 법적 하자를 취소 사유로 제시했으며, 이로 인해 2년 10개월 만에 민영화 결정이 뒤집히게 되었다고 설명했다. 언론들은 YTN 최대주주 자격을 박탈당한 유진이엔티 측이 행정소송 등 강력한 법적 대응을 예고함에 따라, 향후 인수 대금 회수 절차와 길어진 법정 공방이 피할 수 없는 불씨로 남게 되었다고 전했다. 중앙일보 역시 방미통위의 전격적인 직권 취소 결정과 이에 반발하는 유진 측의 대응 움직임을 속보로 상세히 다뤘다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "방미통위, 尹정부 ‘YTN 민영화’ 직권 취소",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/IQI5IOE2EZDMBBY5IISAKUWZPQ/",
+     "published": "12/31 00:46"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54MHZEOU1aSUFLVW52Ylp0c0dJNDg3THoybnZoRTVGaGhVdXo1NmtVQmlMUk1IUk5oWnpwdDdJVmFISFhpaDRCN19QTVVwS3Buc2dHV2xB?oc=5",
+     "published": "12/30 18:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "방미통위 ‘YTN 최대주주’ 자격 직권취소…유진, 법적대응 예고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvQ1RlekZtVWtnX2R0Z1V6WVM1Ri1aQ3dVUTFRZVhZTU9Tb2hzWHdoTkJxbHNYRzRlXzIwOTlrT1prRUNCQ2k4V3E2ekNyVTU5MW1LX1JR?oc=5",
+     "published": "12/30 19:15",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "방미통위, 유진 ‘YTN 최대주주’ 자격 취소…“2인 방통위에 하자”",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5",
+     "published": "12/30 21:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘YTN 민영화’ 2년10개월 만에 뒤집혀…법정 공방 불씨 남아",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vd3ltdHdSc0FSLUpyZ2pTZmhEVHRoaDVXQTRRVTRHTjF1ME9HNXFjWWJYX0N4NEt2THBaNW9Nc091OG9YcnVqX0NndjVWbE5EbElUSkhlczNkMzJFWmJQNXVzLW4?oc=5",
+     "published": "12/30 22:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "방미통위, YTN 민영화 승인 ‘취소’",
+     "url": "https://www.khan.co.kr/article/202612302123035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 21:23"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "방미통위 'YTN 최대주주' 자격 직권취소…유진, 법적대응 예고(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261230138655017",
+     "published": "12/30 20:09"
+    },
+    {
+     "outlet": "YTN",
+     "title": "방미통위, 유진 YTN 최대주주자격 취소...유진 \"법적 대응\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10TnR1U25vZVdjWFZfTFRTZVA3S1NKd0xwYmJmcHJwamFkR0Qza1c3WjJLUHpTc2Y3SFpRVHU4SmtYUUxKZ0I3NUh5dV9xU29yLWlnbkdxQlZqMnMxbFJyTWd5Uk9hNHJkLS1JM3NROTBaU1FEeVE?oc=5",
+     "published": "12/30 19:43",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령, 초대 검찰총장 후보에 이정현 직무대행 지명",
+   "summary": "경향신문과 한겨레 등은 이재명 대통령이 공소청을 이끌 초대 검찰총장 후보자로 이정현 검찰총장 직무대행을 지명했다고 보도했다. 경향신문은 이용철 법무부 장관의 임명 제청을 받아 이뤄진 이번 지명으로 심우정 전 총장 퇴임 후 1년 6개월간 계속된 검찰총장 공백이 해소될 것이라고 전했다. 아울러 이 후보자가 문재인 정부 시절 채널A 사건 수사로 윤석열 전 총장과 대립했다가 좌천된 이력을 소개하며, 청와대가 \"법과 원칙에 따라 공소청을 안정적으로 정착시키고 국민의 인권 보호를 위해 매진할 적임자\"라고 평가했음을 전했다. 반면 조선일보와 경향신문은 법조계와 공소청 내부에서 이번 인사가 이 대통령 관련 사건의 공소 취소를 겨냥한 맞춤형 인선이라는 의혹 및 평가가 나오고 있다고 지적했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "이정현, 청문회때 “대북 송금 수사 방식 잘못, 속죄가 검사 도리”",
+     "url": "https://www.chosun.com/national/court_law/2026/12/31/SXLVL2S5N5G47JJUZBVGTQULXQ/",
+     "published": "12/31 00:47"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 검찰총장 후보에 이정현 직무대행 지명",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5",
+     "published": "12/30 15:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령, 검찰총장 후보에 이정현 지명…공석 1년6개월 만",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRng3VDdzZEk5aGxVMkFRX1FSNzlSQl9Fa2RlMjJtRzdCdkF0NFpLZ0w5Zk9GUEJNMjRENDdjS1pCbXU4S2xaNjY5RXN2N0NvMG1ieW9lYXRHajN0TTQ3Vl9hYTNXY2ctVVVsblEwN21oaUpx?oc=5",
+     "published": "12/30 21:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "공소청 이끌 검찰총장 후보에 이정현…‘검언유착’ 수사로 윤석열과 대립",
+     "url": "https://www.khan.co.kr/article/202612302123005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 21:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이정현 내정자, “형사사법체계 안착 위해 최선 다할 것”…내부선 “공소취소 마지막 조각” 평가",
+     "url": "https://www.khan.co.kr/article/202612302055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 20:55"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이정현, '공소취소' 입장 묻자...\"국민 눈높이 맞게 판단\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmX1Q5YU5qRE9PeG5vdWhYc0w5Qm1mel81S2JKcl9mdnNZcFlZdndjazZCVDFTSGdSOXBLdlRLTmVpbGtvY21mMXVEM2M0bnhLMEhuV2lOU05nbk54NFE?oc=5",
+     "published": "12/30 19:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'검사조직 안정'에 무게...공소취소 여부 등 과제",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzRjZjUm90ZU1GZ2ZiMktER3RZT1BpVThOMXpHQWYwaWlCNXRUWk1Qam00ZlBIYlg2RkZOQlcwU1lEQ0hxZENBcnQ1SDBGMFNibjdpNnFCSHpFLXZQMVE?oc=5",
+     "published": "12/30 22:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "공소청, 추미애 전 장관과 아들 '군 휴가 특혜 의혹' 무혐의 처분",
+   "summary": "조선일보와 YTN 등은 공소청이 추미애 전 장관과 그의 아들이 받던 군무이탈 및 방조 등 ‘군 휴가 특혜 의혹’에 대해 모두 무혐의 처분을 내렸다고 보도했다. 조선일보는 서울동부지방공소청이 증거 불충분을 이유로 추 전 지사 아들의 군 휴가 특혜 의혹을 불기소 처분했다고 전했다. YTN은 이번 처분이 재수사를 거쳐 내려진 무혐의 결론임을 주요 속보로 다뤘다. 한편 조선일보는 서울중앙지방공소청이 매니저 폭행 및 갑질 혐의를 받던 방송인 박나래 씨에 대해서도 무혐의 불기소 처분을 내리며 관련 수사를 모두 종결했다고 덧붙였다. 한겨레와 중앙일보 역시 공소청의 무혐의 처분 소식을 속보 등으로 비중 있게 전하며 길었던 수사 종결 소식을 알렸다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "‘軍휴가 특혜 의혹’ 추미애·아들 모두 무혐의",
+     "url": "https://www.chosun.com/national/court_law/2026/12/31/2WXFLM6NZRAALGY76I3X3GLXJU/",
+     "published": "12/31 00:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 공소청, ‘군무이탈 및 방조’ 추미애·아들 모두 무혐의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NNU5uTDY4dkFuZC1kTVh1ZEItLTVBWmtnWmFHR0tCQ1RfVUp1WS02a3hRdWx4WnBqUlRTSGxXOUVLR21wRW9Rc3NUeGdnQ05ZQjZrSHRn?oc=5",
+     "published": "12/30 11:35",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "공소청, ‘군 휴가 특혜 의혹’ 추미애 아들 무혐의 처분",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PZXh5NGpHaHNnYlhBX3lFeEFmOHZMeHVjNkxUNzZnQ2N0MnBUZzJrUUY4ZXA3TEJJTk14eWN6cHl2aXRjUHpFY051QVJQdmRteDZiWmVacTNwMDQ4ZzRmTkYxR1F0b0FFWXFDRDQtVk1fZw?oc=5",
+     "published": "12/30 18:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'군무이탈 의혹' 추미애·아들 재수사도 무혐의",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PRGVFUWswSGhmb2N2WnpJRkZNY2ZMMUgxSjlyUnBqV2ZVUW44bUxoZi0zNHlJcnctMnJoYmhZWEZsODhQU3lkSXdmM3lIV3Y5VDdTRFlhOXhEMExqMDdteUd2LUlQdHJNWUVLcEd2bw?oc=5",
+     "published": "12/30 22:19",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "지성, '판사 이한영'으로 11년 만에 MBC 연기대상 수상",
+   "summary": "연합뉴스와 한국경제 등은 배우 지성이 드라마 '판사 이한영'으로 '2026 MBC 연기대상'에서 대상을 수상했다고 보도했다. 연합뉴스에 따르면 지성은 2015년 '킬미힐미' 이후 11년 만에 두 번째 MBC 대상을 안게 되었으며, 수상 소감에서 \"이 상은 제가 잘해서라기보다 '판사 이한영' 팀 모두에게 주는 상\"이라며 단역과 보조 출연자, 스태프 및 아내 이보영과 가족에게 공을 돌렸다. 또한 최고 시청률 13.6%를 기록한 해당 드라마의 시즌2 제작 소식도 현장에서 언급됐다. 한편 올해의 드라마상은 역사 왜곡 논란을 겪었던 '21세기 대군부인'에 돌아갔으며, 지난 10월 별세한 고 최불암 배우에게는 특별 감사패가 수여되었음을 주요 언론들이 상세히 보도했다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "지성, 11년 만에 MBC 대상…'우리 보영이'부터 단역까지 다 챙겼다 [종합]",
+     "url": "https://www.hankyung.com/article/202612312330H",
+     "published": "12/31 00:22"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231000900005",
+     "published": "12/31 00:48"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 공습 이후 국제사회 격론 및 후폭풍",
+   "summary": "조선일보는 도널드 트럼프 미국 행정부의 쿠바 공습 이후 불거진 국제사회의 격론과 정세 변화를 다각도로 보도했다. 조선일보는 유엔 안보리에서 중국과 러시아가 미국의 공습을 '신식민주의'라 비판하며 강력 규탄했고, 유엔 사무총장과 서방 국가들마저 우려를 나타내면서 미국이 국제무대에서 이례적 고립을 겪고 있다고 전했다. 또한 유럽 국가들은 우크라이나 지원이 끊길 것을 염려해 미국의 눈치를 보며 분열하고 있으며, 미국 의회에서는 민주당을 중심으로 추가 공격 금지 결의안이 추진되어 보수 진영 내 분열이 심화되고 있다고 덧붙였다. 아울러 쿠바 출신 야구선수 채프먼이 \"자유 만세\"를 외치며 정권 타도를 반기는 등 스포츠계까지 파장이 확산하고 있다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "우크라 지원 끊길라, 美 눈치보는 유럽",
+     "url": "https://www.chosun.com/international/international_general/2026/12/31/ZYP5O6DZUNFWTPR5UIFU6QW7J4/",
+     "published": "12/31 00:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "뒤바뀐 공수… 中·러, 美에 “신식민주의·정글의 법칙” 몰아붙였다",
+     "url": "https://www.chosun.com/international/us/2026/12/31/Z2MU2JLMOVADXGXFVVISUKUPRE/",
+     "published": "12/31 00:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "67년 美제재 버텨낸 쿠바의 ‘3대 생존 공식’… 이번엔 쉽지 않다",
+     "url": "https://www.chosun.com/international/mideast-africa-latin/2026/12/31/J6R3NNJVARHPRIHJW56LSMGPKY/",
+     "published": "12/31 00:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美민주 ‘쿠바 추가공격 금지’ 다음주 표결… MAGA도 “트럼프에 또 속아”",
+     "url": "https://www.chosun.com/international/us/2026/12/31/4CPBOACVXRASPMKWBJMOVKHAAE/",
+     "published": "12/31 00:48"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "쿠바 출신 ‘특급 마무리’ 채프먼 “자유 만세”",
+     "url": "https://www.chosun.com/international/international_general/2026/12/31/T422KIU3TJEQNFTDQUKIREL4Y4/",
+     "published": "12/31 00:41"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“서반구 공산주의 축출”까지 꺼냈다…트럼프의 거침없는 ‘광인 전략’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OS0F5SWxRUmRlNVBZX1NyZWZsYWlpdDVlaW8wUVRhY3R4c0RpdTREVzRmcFNxQjJjY21nQUljRU41THVmeTZEcUVfQ1RKSHBLc0lxbzVn?oc=5",
+     "published": "12/30 14:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "쿠바 때린 트럼프, 이란전보다 거센 역풍…국민 58% 반대, 마가 반발에 탄핵 요구까지",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJVTBkLTl1ZE9zZTRtWW03d1diSWdtQlZPNGJ1XzZrQVg3SWhHT1dnX1lqQXVaWmNlbnAzSks2RFZ0SV9maUpZVDdfWk9wXzhGclZTbk9n?oc=5",
+     "published": "12/30 13:54",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "쿠바 공습 직후 카스트로 손자에 전화한 루비오…“협상 불응하면 다시 공격”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RR0lETU1jTFhuel9LclMwYVVmN1hxMVRjSlEyeHJ3TGVzT0VEQU5sZFZCT0hpby03TV9heVhFeUNMZEFGeHhBUnF5M1V4bjlxaC1leXpn?oc=5",
+     "published": "12/30 11:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "title": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
+   "summary": "Gucci and its parent company Kering are facing backlash after leaked videos showed executives making contentious remarks about luxury customers",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
+     "url": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697",
+     "published": "Dec 30, 10:05 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+   "summary": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence CNN",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Israel’s new prime minister is living in a hotel because Netanyahu won’t vacate the official residence",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWdTYWFuNzZ3VEVoRi1iNzBNcnhHNkN4UElHSTNwZDVFM1ZqNHFkVWd5a2ZTTm5IdnZLS3RjRElhRGRmTThJeEwyakhOWFF3dFQ1ckFfNVJlMjlta2tqMGE3MlVWT0lHQmZHRnB3MThTOHQyZGRJeWxxMTkwQ08wcHpxaW85NS1CU2t0aUJ6a1A0Zw?oc=5",
+     "published": "Dec 30, 10:03 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  },
+  {
+   "title": "This 2-in-1 Roku soundbar and streaming device is 33% off",
+   "summary": "The Roku Streambar made our list of the best Roku devices because it combines a soundbar with a 4K streaming device. It’s $50 off at Best Buy, so you can upgrade your TV for under $100.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "This 2-in-1 Roku soundbar and streaming device is 33% off",
+     "url": "https://www.nbcnews.com/select/shopping/roku-streambar-deal-of-the-day-2026-rcna617055",
+     "published": "Dec 30, 9:59 AM ET"
+    }
+   ],
+   "title_ko": "",
+   "summary_ko": ""
+  }
+ ]
+}
