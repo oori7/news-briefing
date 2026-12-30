@@ -1,0 +1,585 @@
+{
+ "id": "2026-12-30-am",
+ "date": "2026-12-30",
+ "slot": "am",
+ "collected_at": "2026-12-30 10:16 KST",
+ "window": "12/30 01:27 ~ 12/30 10:16 KST",
+ "note": "이번 시간대에 새 기사를 찾지 못한 언론사: 한겨레 / Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "반도체 업황 고점 우려 확산과 증시 약세",
+   "summary": "조선일보는 인공지능 호황을 누려온 메모리 반도체 업황이 정점에 가까워졌다는 분석이 잇따르고 있으며, 내년 1분기 낸드 가격 하락 전망과 함께 IT 기기 수요 위축이 나타나고 있다고 전했다. 경향신문은 중국과의 경쟁 우려와 AI 규제 및 투자 둔화 우려로 마이크론 주가가 7거래일 연속 하락했고, 미국 국방부가 중국 창신메모리를 제재 명단에서 제외하면서 우려가 커졌다고 보도했다. 또한 웨드부시 관계자는 \"AI 수요는 유지될 것으로 보면서도, 수요가 흔들리고 미국이 중국 수요 공백을 메우지 못하면 메모리를 중심으로 하강 국면에 들어설 수 있다\"고 분석했다. 한국경제는 올해 마지막 거래일에 미 국채금리 상승과 반도체 업황 불안으로 코스피가 하락세를 보였다고 전했다. 증권가에서는 중국 클라우드 업체의 데이터센터 증설 차질 등을 이유로 삼성전자와 SK하이닉스의 목표주가를 잇달아 낮췄으며 관련 종목들의 동반 약세가 이어졌다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“내년 1분기 낸드 가격 하락” 잇따르는 메모리 고점론",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/30/3YMVDOJ7H5FODFJQAECNHULWJU/",
+     "published": "12/30 10:12"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진",
+     "url": "https://www.khan.co.kr/article/202612300702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 07:02"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[개장시황] 올해 마지막 거래일…반도체 업황 우려에 코스피 1.5% 하락",
+     "url": "https://www.hankyung.com/article/202612300073i",
+     "published": "12/30 09:29"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "연말까지 피 말리는 개미들…삼전닉스 파란불",
+     "url": "https://www.hankyung.com/article/2026123001006",
+     "published": "12/30 09:18"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'마지막 거래일' 코스피, 1%대 하락…삼전닉스 동반 약세",
+     "url": "https://www.hankyung.com/article/2026123000366",
+     "published": "12/30 09:13"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "초고수들, 삼전닉스 대거 차익실현…반도체주 하락에 베팅",
+     "url": "https://www.hankyung.com/article/202612309888i",
+     "published": "12/30 09:05"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "11월 생산 반등 속 소비·투자 부진 지속",
+   "summary": "경향신문은 국가데이터처 발표를 인용해 지난달 전산업생산이 한 달 만에 0.6% 반등했으나 소매판매와 설비투자는 두 달 연속 감소했다고 보도했다. 소매판매는 내구재·준내구재·비내구재가 6년 9개월 만에 동반 하락하며 전년 동월 대비 5개월 연속 줄었고, 고금리와 고물가 및 자산가치 하락이 소비 위축의 주요 원인으로 꼽혔다. 아울러 경향신문은 데이터처가 제12순환기 경기 정점을 2022년 9월로 잠정 설정해 하강 국면 진입을 공식화했다고 전했다. 연합뉴스는 호남지방데이터청 조사를 근거로 11월 전남광주통합특별시 소비가 전월 대비 12.1% 급감한 반면 생산과 출하, 투자는 증가세를 보였다고 전했다. 한편 YTN은 11월 생산이 0.6% 상승하고 소비는 1.8%, 투자는 1.3% 하락했다는 속보 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세”",
+     "url": "https://www.khan.co.kr/article/202612300832011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 08:32"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]고금리·고물가·주식부진에 소비 두달 연속 하락···전년대비로는 하반기 내내 소비 부진 이어져",
+     "url": "https://www.khan.co.kr/article/202612300800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 08:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "11월 전남광주특별시 소비 12.1% 감소",
+     "url": "https://www.yna.co.kr/view/AKR20261230049900054",
+     "published": "12/30 09:49"
+    },
+    {
+     "outlet": "YTN",
+     "title": "속보 11월 생산 0.6%↑...소비 1.8%↓·투자 1.3%↓",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RVpLOVJ4c0M5LVVEdnJ6SHBvUlRwSmVfdFB0aHNHWTVnYm9pZldkR1pCdjdJV0toUWtxTzZoMUpxNjJoUi1TZjcwbDYyNkNJRXZqRk52d0dzLS1Fcmc?oc=5",
+     "published": "12/30 08:01",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "구글 AI '제미나이 4' 코드 유출 파장",
+   "summary": "조선일보는 구글의 인공지능 모델 제미나이 코드가 해킹 공격으로 유출됐다고 전했다. 구글은 직원 신원 인증 취약점을 파고든 침입으로 제미나이 4 하이드로젠과 카본의 코드가 탈취된 사실을 확인했으며, 연방수사국(FBI)과 협력해 사고 원인 규명과 보안 강화에 나섰다고 밝혔다. 한국경제는 성탄절 발생한 이번 사건이 첨단 AI 모델 코드가 탈취된 첫 공개 사례라며, 미 FBI가 수사에 착수한 가운데 핵심 기술인 '가중치' 유출 여부에 관심이 쏠리고 있다고 보도했다. 아울러 한국경제의 다른 기사에서는 구글의 기술 탈취 악재 여파로 국내 증시에서 보안 관련 종목들이 급등세를 나타냈다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "구글도 뚫렸다… 해커에 제미나이 코드 탈취당해",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/30/MM2WMMBXMU4TEN3CHBTDGMBWMM/",
+     "published": "12/30 09:39"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "연말까지 해킹 악재…구글 AI 기술 탈취에 보안주 '불기둥'",
+     "url": "https://www.hankyung.com/article/2026123001626",
+     "published": "12/30 09:28"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+     "url": "https://www.hankyung.com/article/202612300056i",
+     "published": "12/30 09:10"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "대학가와 여론의 대법원장 탄핵 규탄 및 반발 확산",
+   "summary": "조선일보는 조희대 대법원장 탄핵소추안을 규탄하는 학생 총회가 전국적으로 확산되는 가운데, 부산 동서대에서 99.6%, 충북대에서 97.6%의 압도적인 찬성률로 규탄 결의안이 가결됐다고 보도했다. 또한 조원씨앤아이 여론조사 결과 탄핵 철회 요구가 58.6%, 헌재의 기각 요구가 59.5%에 달해 2030 세대와 중도층을 중심으로 반대 여론이 강하다고 덧붙였다. 경향신문은 울산대와 UNIST 학생총회에서도 탄핵소추 규탄 결의안이 채택됐다고 전했다. 이어 경향신문은 제주대학교에서는 총학생회장이 결의안에서 '규탄' 표현을 누락하고 공정성 논란을 일으킨 끝에 전체학생총회에서 76.2% 찬성으로 탄핵당하는 사태가 벌어졌다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%",
+     "url": "https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/",
+     "published": "12/30 10:13"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "曺 탄핵 ‘철회해야’ 58.6%, 헌재 ‘기각해야’ 59.5%[조원씨앤아이]",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/30/XFPTTUBP2ZAEXMTCCXY6QD3UKY/",
+     "published": "12/30 09:37"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "추위 속 7시간 기다린 충북대생들… 새벽에 ‘조희대 탄핵 규탄’ 97.6% 찬성",
+     "url": "https://www.chosun.com/national/regional/chungcheong/2026/12/30/RFG62ZDZ4ZDPFN4EOKK7LZF2RI/",
+     "published": "12/30 09:35"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+     "url": "https://www.khan.co.kr/article/202612301000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 10:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "울산대·UNIST 학생총회서 ‘대법원장 탄핵소추 규탄’ 결의",
+     "url": "https://www.khan.co.kr/article/202612300854001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 08:54"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김민석 \"헌재 심리 진행될수록 曺탄핵 공감 국민 더 많아질 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261230053300001",
+     "published": "12/30 10:01"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "'曺탄핵규탄' 결의 대학 65곳으로…내일 전국총학 후속대응 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261230049600004",
+     "published": "12/30 09:59"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'탄핵 규탄' 결의안 채택 대학 72곳...오늘 30곳 열려",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BNWdLTExDd1prZFlWcG8tREtRY3hScW1JMXBSQzA0SUtrRC1xeldaNXFWMHU5OGxTUGozdUk1NzhPSlF2NU5pbnRDa3RkYnFEWFJZVXFpalYxdkktTUE?oc=5",
+     "published": "12/30 09:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "김정은 시정연설…대미 대화 여지 속 대남 적대 원칙 표명",
+   "summary": "조선일보와 경향신문은 김정은 북한 국무위원장이 최고인민회의 시정연설에서 대미·대남 입장을 밝혔다고 일제히 전했다. 경향신문에 따르면 김 위원장은 미국에 대해 적대시 정책을 철회하면 좋게 지내지 못할 이유가 없다고 밝히며 도널드 트럼프 대통령과 여전히 좋은 감정과 개인적 관계를 유지하고 있다고 언급했다. 다만 미국의 적대 정책에 맞선 최강경 대미 기조는 유지된다고 덧붙였다. 반면 대남 관계에 대해서는 \"철저한 무시와 압도적 대응으로 한국을 다뤄가는 것이 우리의 절대불변한 원칙\"이라며 한국을 가장 경계하고 무조건 배척할 대상으로 규정했다. 조선일보는 북한이 최고인민회의에서 주창일을 국무위원회 부위원장으로 선출하는 등 핵심 지도부 인사를 단행했다고 보도했으며, 연합뉴스는 북한이 내년 경제건설 예산 비중을 늘렸다고 전했다. 중앙일보는 김 위원장의 시정연설 관련 속보 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "북한, 주창일 국무위 부위원장 선출… 김정은 최측근 조용원은 직책 하향",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/30/GQ2TQYZYMEYDQMZZGMYWEMRWMI/",
+     "published": "12/30 09:42"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "김정은 “트럼프에 여전히 좋은 감정…한국은 철저히 무시하고 배척”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/30/GUYTGOBSGIZDCMZYMRSDIZRYGA/",
+     "published": "12/30 09:38"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 北, 최고인민회의 개최…김정은 직접 시정연설",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LNGQtdVRYa0JwUjlYQVhpam1QclgzWVN6Q0FlTFhPbkRLRDB3aWtPYTBNOW9yd0pnTEpUOFh3VWJNUTdka1VGVU9WY21yRlQydk1LbmxR?oc=5",
+     "published": "12/30 06:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+     "url": "https://www.khan.co.kr/article/202612300737011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 07:37"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "北, 내년 경제건설에 국가예산 44.3% 투입…국방비 비중 15.9%",
+     "url": "https://www.yna.co.kr/view/AKR20261230049300504",
+     "published": "12/30 10:04"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 김정은 \"트럼프에 좋은감정...적대정책 철회시 못지낼 이유 없어\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tc2xlbnJkZW9XV2QyNTdpaHZ5REJNQnlVQXBVZmYwZjJZUFBZVzRfSEg3cnJYQnMtdTNxUkFSLTlEVFcxQVRyeFdkSl8yQ3AtRDJTbl92emRFb0tGSGNtOEo3Y0VHSHdNUEtFNlZNWQ?oc=5",
+     "published": "12/30 06:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김정은 \"ICBM 3곳에 전개...내년 1월 이동식 추가 운용\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdEJaQXNkSlFubzd1QTJXZG96bXhta04ySWJBbm9pY2kwZU9wSWlaRC1lTHh5Q0pZZ0Y1ZFcxREZOeUNnNnZCUFJRTnY0aVc2OFhDTU1qSFE0RE1PcWc?oc=5",
+     "published": "12/30 08:09",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'쿠바 공습' 비판한 김정은...트럼프엔 \"좋은 감정\" [뉴스UP]",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MOE44SXBoN3YxUlRFbERDZTB0aDNLWG9ENzNQNTY4NzM4ZkVsa0ppeEU0anZaS3pPazM0Z19CaXl0UHBlZkNRVHlXMjVuQmo3Zm9PLWdFRl84UVlNV3c?oc=5",
+     "published": "12/30 08:50",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "연세대 편입시험 AI 부정행위 적발 및 수사",
+   "summary": "한국경제는 연세대 편입 시험 도중 다리 사이에 기기를 두고 인공지능(AI)을 활용해 부정행위를 저지른 응시자가 적발돼 경찰이 구속영장을 신청했다고 보도했다. 이와 함께 생성형 AI 활용이 일반화되면서 시험 부정행위에 악용될 수 있다는 우려도 지적되었다. YTN은 연대 편입시험 부정행위와 관련해 20대 남성에 대해 경찰이 구속영장을 신청했다는 사실과 AI를 악용한 시험 부정 실태를 다룬 기사의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "다리 사이로 AI 커닝…연세대 편입 시험서 딱 걸렸다",
+     "url": "https://www.hankyung.com/article/202612300152i",
+     "published": "12/30 09:32"
+    },
+    {
+     "outlet": "YTN",
+     "title": "세무냥이로 시작해 수능 시험까지...'AI 쓴 자를 막아라'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPWE4wbUgxdExROWl3M1BobjZ2U0ZVVDBMcVVqbGxnQmIza2s2X0cwdk5naXhLdTdOWFRuWV9yQnFWLTh3cWRTZ3BmSHJwS1duOHFCLU1MZ0JRX1BQd1NwUU8xTW5NUFJqMTI0ejhQQQ?oc=5",
+     "published": "12/30 05:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "경찰, '연대 편입시험 부정행위' 20대 남성 구속영장",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZVlXTFpEV2JTZTJqLXNHZDFlRnhsQzhUMXpmNktyOUdyVFpEeFJ1T29TVGl6Rk1yT2tfQ0xKU0ZVdUVJXzNfMW9uRlN1aVBJVzcyWDlXTllsRVBEekE?oc=5",
+     "published": "12/30 08:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "김연경, 여성 체육인 최초 MBC 방송연예대상 수상",
+   "summary": "조선일보와 경향신문은 전직 배구선수 방송인 김연경이 '2026 MBC 방송연예대상'에서 프로그램 <신인감독 김연경 2>를 통해 대상을 거머쥐며 여성 운동선수 최초의 수상 기록을 세웠다고 일제히 전했다. 조선일보는 이번 시상식에서 효연이 데뷔 20년 만에 개인상을 받아 악플러에게 일침을 놓았고 김숙이 송은이의 수상을 축하한 소식 등을 함께 소개했다. 중앙일보는 김연경이 유재석과 전현무를 제치고 대상을 받았다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "김숙, MBC 무관에도 송은이 수상에 웃었다..“내가 받은 거보다 훨씬 좋아”",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GA4GEZBWMM2TGNTGMVQTCMDEMM/",
+     "published": "12/30 10:00"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'데뷔 20년 차 예능 대세' 효연, 데뷔 초부터 시달린 외모 악플→악플러에 일침 \"나보다 잘 나가?\" [2026 MBC 연예대상]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MFQWMMRYMFRWEMRWGZRGKYZZGQ/",
+     "published": "12/30 09:59"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "코트 평정한 김연경, 예능까지 접수…MBC 연예대상 영예",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/30/HAZWCYJQGY4GCOJYMM3WKYLCMM/",
+     "published": "12/30 09:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "김연경, 유재석·전현무 제치고 MBC 연예대상…여성 운동선수 최초",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tUFVRTFFxMlFUeGlEYnFuVXVGTWg1RzlwakRKSkd5S1FEQW92VkhIOFFYRDRFSGx3a01wQ1c1X2l0TTFtWG5DSXZsUWZxTTUyZ3l2Smh3?oc=5",
+     "published": "12/30 06:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "“큰 용기 드리고파” 코트 넘어 예능 정상에 선 김연경, 여성 운동선수 첫 MBC 연예대상",
+     "url": "https://www.khan.co.kr/article/202612300952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 09:52"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 공습 강행과 대내외 비판 여론",
+   "summary": "조선일보는 도널드 트럼프 미국 대통령이 마러라고에서 정상들을 소집해 쿠바 공습을 정당화하며 무력 사용에 사과하지 않겠다는 뜻을 천명했다고 보도했다. 반면 경향신문은 미국 내 비판 여론을 비중 있게 전했다. 경향신문 보도에 따르면 미 상원 마크 켈리 의원은 기고문에서 과거 병역을 5차례 연기한 트럼프의 이력을 지적하며, \"쿠바의 위협에 대한 트럼프의 주장을 믿을 만한 이유는 없다\"고 강하게 비판하며 청문회 개최를 촉구했다. 또한 경향신문은 워싱턴포스트 여론조사에서 미국인 응답자의 58%가 쿠바 공습에 반대하는 등 비판적인 견해가 우세하다고 전했다. 한편 중앙일보는 라울 카스트로의 발언 및 니카라과 관련 경고 기사의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "[속보] 트럼프 “자유 쿠바 만들 것… 무력 사용 사과 안 해”",
+     "url": "https://www.chosun.com/international/us/2026/12/30/7THAU2P5NNA7VP2BDALXQD5HGI/",
+     "published": "12/30 10:06"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "베네수엘라·쿠바 다음은 니카라과? 트럼프의 심상찮은 경고",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92bXZ2bElPNjBOaFlYUDhtTk43TnVQaVA3LUxrTkpwQ25BcEkwdnFTeS1VZ2hRaWdUdDhmUGVlX21OVVdXMkhzV2RIX3ZXX1JPcElEaEhn?oc=5",
+     "published": "12/30 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "95세 라울 카스트로 “美에 생포되느니 차라리 죽여달라” 가족에 요구",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iMUpmbUhuY3VGMTdwMWFRMzl4bnJaVXpKTGFyU1hJdHpoWmxDbnE2cHFfS0ZDTEoydHpjeC1iUFZnUXRwNmFQSjRMaThkYTczM0wxc1hR?oc=5",
+     "published": "12/30 07:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "마크 켈리 “병역 5번 미루고 군대 안 간 트럼프, 전쟁 벌일 자격 있나”",
+     "url": "https://www.khan.co.kr/article/202612300923001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 09:23"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미국인 10명 중 6명 ‘쿠바 공습’ 반대·‘대통령 권한 제한’ 찬성···절반은 ‘쿠바, 위협 아냐’",
+     "url": "https://www.khan.co.kr/article/202612300759001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 07:59"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미국, 안보리서 “쿠바, 이란 지원 받아 군사 기술 비축” 공습 정당성 주장",
+     "url": "https://www.khan.co.kr/article/202612300701001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 07:01"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "중·러, 안보리서 미 쿠바 공습 규탄···“국제 평화 훼손하는 국가 어디냐”",
+     "url": "https://www.khan.co.kr/article/202612300627001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/30 06:27"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "'최우방' 영국도 美 쿠바 공격에 반기…LNG선도 뱃길 돌렸다",
+     "url": "https://www.hankyung.com/article/202612300214i",
+     "published": "12/30 09:40"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Tech Leaders Scheduled to Testify at Congressional AI Hearing",
+   "summary": "Both NBC News and ABC News reported that top tech executives—including Elon Musk of SpaceX, Sam Altman of OpenAI, Dario Amodei of Anthropic, Mark Zuckerberg of Meta, and Sundar Pichai of Alphabet/Google—are scheduled to testify before House lawmakers on February 9. ABC News detailed that the hearing will be run by the House Energy and Commerce Committee as Democrats take control of Congress, with incoming chairman Rep. Frank Pallone stating, \"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.\" ABC News added that while leaders like Amodei and Altman favor oversight, previous Republican-led leadership lacked legislative action.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+     "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+     "published": "Dec 29, 11:50 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+     "url": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533",
+     "published": "Dec 29, 2:22 PM ET"
+    }
+   ],
+   "title_ko": "미 의회 AI 청문회에 주요 빅테크 CEO들 증언 예정",
+   "summary_ko": "NBC 뉴스와 ABC 뉴스는 일론 머스크(스페이스X), 샘 올트먼(오픈AI), 다리오 아모데이(앤스로픽), 마크 저커버그(메타), 순다르 피차이(알파벳/구글) 등 주요 빅테크 대표들이 2월 9일 하원 의원들 앞에 출석해 증언할 예정이라고 보도했습니다. ABC 뉴스는 민주당이 의회 다수당을 차지함에 따라 하원 에너지통상위원회가 이번 청문회를 주관하며, 차기 위원장인 프랭크 팰론 하원의원이 \"미국 국민은 의회가 AI를 위한 기본 규칙을 확립하기를 원하며, 우리는 강력하고 집행 가능한 안전장치를 마련할 준비가 되어 있다\"고 밝혔다고 전했습니다. 아울러 ABC 뉴스는 아모데이와 올트먼 등 일부 경영진이 의회의 감독 강화를 요구해왔으나 공화당이 주도하던 의회에서는 입법 의지가 부족했다고 덧붙였습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Elizabeth Holmes Launches Legal Bid to Overturn Conviction",
+   "summary": "According to NBC News, attorneys representing Theranos founder Elizabeth Holmes have launched a legal effort asking to vacate her fraud conviction, pointing to newly accessed defense data. The judge scheduled a subsequent hearing for February 9, while Holmes's partner, Billy Evans, expressed optimism regarding the evidence. CNN primarily covered the courtroom fight through headlines, reporting the judge's hearing date, Evans describing the new material as \"groundbreaking,\" and a prosecutor's counterargument dismissing the defense effort as repackaged failed arguments.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Elizabeth Holmes' new defense team attempts last-ditch legal effort",
+     "url": "https://www.nbcnews.com/now/video/elizabeth-holmes-new-defense-team-attempts-last-ditch-legal-effort-276052549589",
+     "published": "Dec 29, 4:02 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5",
+     "published": "Dec 29, 5:26 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Elizabeth Holmes’ partner calls new evidence in her case ‘groundbreaking’",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkRfOUlQUmFZSHhRN1AxRWVBNVhVQzducmtRSENQUU9HcWhrdmRQOEk4X1M0STlvcDhMVVVxOEpPWXVNU1VNZXEtMFlob1JHYmJST2g4MXF4YzZSVzNCN0VJSDBVWGt3NWowZXRvUHpQLTdJZHZ3SVh3eGhta3VwZ2NjeUJ6azFrUkZkWXVjSEN3M3Jmci1sNDRMRExYakNCNlVsV2JKdkNFUzQ?oc=5",
+     "published": "Dec 29, 5:52 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Judge sets hearing on Elizabeth Holmes’ bid to overturn fraud conviction",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkhHYXN3eFdPQVI3Z2h3VDk4UlVURTJpYloxZmdHRWVsNGxHLWRMYVhoVFVjS2JlMThzOU5QSnZxOURKTUxEMTRTdFFCeDZoQmh4dXlaWmZmU0tSNHlVOEptMGk2NVNNTHQxSXJURnd5blhJYkpJX05PUHpYUTl6bFlwNjVVTEhhRU13ZzA5eWtBLW1HeXlSQV9FSU1xajFXZEpmSEdmRG9iRmNyX3M2YVpqOEVSOXV3dFZDQ3B6eUY?oc=5",
+     "published": "Dec 29, 6:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "엘리자베스 홈즈, 유죄 판결 파기를 위한 법적 공방 착수",
+   "summary_ko": "NBC 뉴스 보도에 따르면 테라노스 창업자 엘리자베스 홈즈의 변호인단은 방어에 필수적인 새로운 데이터에 접근했다며 유죄 판결 파기를 요청하는 법적 절차를 시작했습니다. 담당 판사는 2월 9일로 추가 심리 기일을 지정했으며, 홈즈의 파트너 빌리 에반스는 새 증거에 대해 낙관적인 입장을 밝혔습니다. CNN은 관련 기사 제목을 통해 판사의 심리 일정 확정 소식과 함께 에반스가 새 증거를 '획기적'이라 평가한 점, 그리고 검사가 이번 방어 시도를 실패했던 주장의 '재포장'에 불과하다고 일축한 점을 전했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Local Resistance to Data Center Construction",
+   "summary": "CNN reported on local community friction surrounding massive technology infrastructure solely through a headline stating: \"Their county signed an NDA. Then a giant data center rose next door.\" No additional article text or details were provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Their county signed an NDA. Then a giant data center rose next door",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3RpZjZPaGZDWUNaV0hTaUROcEc1MldvUlZQamNNLU1IZnVJVUxGa3J3RFZBNFJmT0hwaTFIeTVIcFFnbGtRRFpWVldvdnVrR2FRZUJmazNvNm9BeVdLZE5DSFNvRW5TNTFJeWI4Nzc0N3AyUk54NTdnS05hN05scmNDdEk1RkIyTmxfY3h0UmxudnJBTm1kT2pLUE5xNFZ5?oc=5",
+     "published": "Dec 29, 2:11 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "거대 데이터센터 건설에 대한 지역사회의 반발",
+   "summary_ko": "CNN은 \"지역 군이 비밀유지계약(NDA)을 체결한 뒤 거대한 데이터센터가 바로 옆에 들어섰다\"는 기사 제목만을 통해 대규모 기술 인프라 구축을 둘러싼 지역사회의 반발 이슈를 확인했습니다. 상세 본문은 제공되지 않았습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Political and Diplomatic Fallout Following U.S. Strikes on Cuba",
+   "summary": "NBC News reported that U.S. Ambassador to the UN Mike Waltz defended President Trump’s strikes on Cuba, stating Trump \"wasn’t going to wait\" for Cuba to take action against the U.S., though Waltz declined to call the threat imminent and noted all options remain open. NBC News also noted the strikes triggered immediate debate among potential 2028 presidential contenders, raising foreign policy into focus. Meanwhile, CNN highlighted through headlines that intelligence had evolved regarding the threat, Marco Rubio took a visible role while JD Vance remained conspicuously absent, and reactions emerged across party lines.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Amb. Waltz says ‘all options’ remain on the table after U.S. strikes on Cuba",
+     "url": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735",
+     "published": "Dec 29, 5:14 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
+     "url": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+     "published": "Dec 29, 12:26 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
+     "url": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
+     "published": "Dec 29, 6:33 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "As Rubio takes a starring role on Cuba strikes, Vance is conspicuously absent",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GVXowOV9xQ25XLXdlVzMzN1BjZXR0Ykd0dlJ3cGYzeXo3ZDhsRUw5ZEhTZm9OTWxQbUNIcl9VZVYteVdfMjBKMVgxNlJCbUo2ZzVJcGhPZFU5ck15WDNqUWtXLUtrM25mWldHM1Y4QQ?oc=5",
+     "published": "Dec 29, 5:45 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Mike Waltz: US intelligence 'evolved' to show Cuba as 'more of a threat' before strike",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEp5RjFEZjhzb3BvV21zcTg5U3o1b2Nldkc5YnFIUzVydEt4bWhhQXFNYlFnTGNyT0dja2d4SDVsZ2Nqc1RWX2ZWb3BudUhQaGZLMEJSbENQV0R6dUJCZjJzbEVVRXZLR3piSzRJeWRaV0IzUUlWZl9Va3VVSDd2WGRjZjU0eDF1YjV1Y2ZLajEwMnVBRzBuRk5UM3UxSE0?oc=5",
+     "published": "Dec 29, 5:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+     "published": "Dec 29, 7:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump’s Cuba strike threatens to stretch an already strained US military even thinner",
+     "url": "https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667",
+     "published": "Dec 29, 5:38 PM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "WATCH: What military capabilities does Cuba have?",
+     "url": "https://abcnews.com/video/139241063/",
+     "published": "Dec 29, 1:18 PM ET"
+    }
+   ],
+   "title_ko": "미국의 쿠바 공습 이후 정치·외교적 파장",
+   "summary_ko": "NBC 뉴스는 마이크 왈츠 주유엔 미국 대사가 도널드 트럼프 대통령의 쿠바 공격 결정을 옹호하며 트럼프 대통령이 미국의 이익을 침해하는 행동을 \"기다리지 않을 것\"이라고 밝혔다고 보도했습니다. 다만 왈츠 대사는 임박한 위협이었는지에 대해서는 즉답을 피하며 모든 옵션이 열려 있다고 언급했습니다. 또한 NBC 뉴스는 이번 공습이 2028년 대선 잠룡들 사이에서 외교 정책을 부각시키며 갈등을 촉발했다고 분석했습니다. 한편 CNN은 정보 분석을 통해 쿠바의 위협이 커졌다는 평가와 함께 마르코 루비오가 두각을 나타낸 반면 JD 밴스는 보이지 않았다는 기사 제목 등을 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Judge Weighs In on Trump Media Subscription Plan",
+   "summary": "CNN covered a legal development regarding Trump Media via a headline confirming that a judge found its proposed $100,000 subscription plan providing early access to the president’s online posts to be likely unconstitutional. Further text was not provided.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
+     "published": "Dec 29, 5:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "법원, 트럼프 미디어의 조기 열람 구독 서비스 위헌성 판단",
+   "summary_ko": "CNN은 법원이 트럼프 미디어가 계획한 대통령 게시물 사전 열람용 10만 달러 유료 구독 정책에 대해 위헌 소지가 크다고 판결했다는 기사 제목만 확인해 전달했습니다. 상세 본문은 제공되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Cleared Rape Suspect and Actual Perpetrator Die in Collision",
+   "summary": "CNN reported through headlines that a man cleared of rape accusations died in a vehicle crash mere hours after his exoneration, with officials and prosecutors confirming that the individual identified as the actual perpetrator died in the very same crash.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0ZkV2pXZGZKZVE5X3piUHR0TkROaUFlSXJGOEU3RWZrVWR0Z0NtNGdrVURwck1IX0FZUXQ5bjc4V2Y5QzZxWkxBa0dQdTM3X0VqcGFyUWhrbjFkVEpTYm5ZdG5JUHBpcDZHbWRvVXFMU2Y4cGNxWE5PZFZXSkVCQQ?oc=5",
+     "published": "Dec 29, 1:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "He was cleared of rape hours before a crash killed him. The actual suspect, prosecutors say, died with him",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVZxYWhaQWJaQllYaC1XM0tjRXo0MTJvNGdvTmlodTVnV01uREkzdHFheC1XTERuWU5UcGxaZTNrZDNXMk5hU3p0UUVkajJUYlM1YWNIT2M5T1lEc3NyaTdEamdlZ3Fqbm84dFhoNUZDYnlXSnQ5VDJkUE53ODhyclVRemJ1UQ?oc=5",
+     "published": "Dec 29, 1:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "성폭행 혐의 벗은 남성과 실제 용의자, 같은 사고로 숨져",
+   "summary_ko": "CNN은 성폭행 혐의를 벗은 지 불과 몇 시간 만에 사망 사고를 당한 남성이 있었으며, 당국과 검찰에 따르면 실제 성폭행 용의자로 지목된 인물 역시 동일한 사고로 함께 숨졌다는 내용을 기사 제목을 통해 보도했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Cristiano Ronaldo Calls for Global Peace",
+   "summary": "CNN reported via headline that professional soccer player Cristiano Ronaldo made an appeal urging world leaders to \"stop the wars.\" Additional content details were not available in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Cristiano Ronaldo calls for world leaders to ‘stop the wars’",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMi1qckl0cGhpdTM4cnRqVU1mb1lxR01nd1BRcUZ2LWhodk9wQWJfVzFXanpvU2RIcXJGa3hoQVhiZUVVZk8zQjl3dU1XZnlaVEhKTXVRV0tXYnhUY19uVFJZbVZRcWRCTVEyd0VVa0VNN2RCc25STTUxZ1hFQ0F6RTNfZS0xOG9td3M1VExnNDVqRVYxakV2eWQyRVZBczlFRFVaaG1HVlg?oc=5",
+     "published": "Dec 29, 11:45 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cristiano Ronaldo calls for world leaders to ‘stop the wars’",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2pxRklOZTZTOVY0WlFCcnQwWmZKdE1kT3o3UlVjcmZlamExVTR2amNYQktHZ21jSUE1OE95azhKR2hDRHdUQkpHU2g2VDE0cGFIYW4xbURsMWtwcXd4M1phQ3ZPdXQ3elpwMnFTbnFPWXk1ZnNSWG44YS1jclZXd3FxMXFBeDBKQXZPYnRna01zNDY1Y245djREM2NlYmp0UjRj?oc=5",
+     "published": "Dec 29, 11:42 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "크리스티아누 호날두, 세계 평화 호소",
+   "summary_ko": "CNN은 축구선수 크리스티아누 호날두가 세계 지도자들을 향해 '전쟁을 멈추라'고 호소했다는 내용을 기사 제목으로 확인해 전했습니다. 발췌문에는 구체적인 본문 내용이 포함되지 않았습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Cuban Reactions and UN Response to U.S. Military Action",
+   "summary": "CNN covered the international aftermath of the U.S. strikes on Cuba exclusively through multiple headlines. These reports highlighted that defiant Cubans reacted to the airstrikes, the Cuban administration expelled U.S. diplomats from the embassy in Havana, a UN envoy declared Cuban forces in full combat readiness, and the UN Secretary-General issued a formal condemnation of the U.S. strikes.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "After Airstrikes, Many Cubans Remain Defiant",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVBmWXRIZ3BzVEJGMGVCdHRBTWFIX0VrUjNDRmxrRDhfLVFvRlJuQWFaOGI2dDZmWGJ2ZlpvQjc4SlJfTXhHN0VZTzJWRkRqV1Q3cGptUkhwRWpBdXFNQV8yTmFHYW9SRXNnNU03Q0QxNjBRZG5IQkNGblQwWDNQZVFVZVotMTd6Z21ONWlnUTlTREU?oc=5",
+     "published": "Dec 29, 2:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban government orders US diplomats to leave embassy in Havana",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
+     "published": "Dec 29, 4:13 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuban forces in state of ‘full combat readiness,’ UN envoy says",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE8yMG16blNENURjdWtLOGtKUzlfQTBUMmJWNlRiSHlwWE1DUEFvSDczRWZGMHpjZ3B0THRIZTExNkozQ0ZnRFdaM0hiTExBakZjcTNmV04tWU03NEFUWjVFeHZ4Zm1JRllJcURvLTZJeHV6b05VZGhYcmVVaXRUcXBsU0F3bmVxbGRwRU9WRDdidDF3SThmOURHUE5fdkF2Z01uLWEyaGtnQzUyMkVLUFhMajdOZw?oc=5",
+     "published": "Dec 29, 2:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "UN Secretary-General condemns US strikes on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9fMl9rcWRaNmloNTI4bzlnQXZfbTBRQTJFdHYwNmRFYmpUbThUU2RxWUZ6RldlTEh1RlcxdUJFemtOR3kyaU04ZXFYLXdUczdVa09YUklLWGtuYm9uQ2NmakhGNURrN0hGU3BnaHBxSkNvSS1MZFdDVUV6QzVYdXBqTXhOdWRHXzdDMTlNUXJzV0xxVE5uSTZ0Zm04OW4wRFlwc0VSREh1Rzg?oc=5",
+     "published": "Dec 29, 12:59 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 공습 이후 쿠바의 대응과 유엔의 규탄",
+   "summary_ko": "CNN은 쿠바 관련 소식을 여러 기사 제목을 통해 종합 보도했습니다. 해당 보도들은 공습 이후 많은 쿠바인들이 저항적 태도를 유지하고 있으며, 쿠바 정부가 하바나 주재 미국 외교관들에게 퇴거를 명령했고, 유엔 특사가 쿠바군의 '완전한 전투 태세'를 전한 가운데 유엔 사무총장이 미국의 쿠바 공습을 규탄했다는 사실을 제목으로 확인했습니다."
+  }
+ ]
+}
