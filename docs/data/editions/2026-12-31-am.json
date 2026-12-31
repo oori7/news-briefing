@@ -1,0 +1,522 @@
+{
+ "id": "2026-12-31-am",
+ "date": "2026-12-31",
+ "slot": "am",
+ "collected_at": "2026-12-31 09:58 KST",
+ "window": "12/31 00:58 ~ 12/31 09:58 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, 한국경제, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "2026년 연간 물가 2.7% 상승 및 1월 3%대 오름세 전망",
+   "summary": "조선일보는 중동 분쟁으로 인한 석유류 가격 폭등의 영향으로 2026년 연간 소비자물가 상승률이 2.7%를 기록해 3년 만에 최고치에 달했다고 전했다. 국제항공료와 서비스 가격이 올랐으나 신선식품은 내렸으며, 정부는 유류세 인하를 통해 물가를 방어했다고 분석했다. 아울러 한국은행이 31일 점검회의를 열고 가공식품과 농축수산물 가격 인상 및 반도체와 원자재 가격 상승 여파로 내년 1월에도 3% 안팎의 높은 오름세가 이어질 것으로 내다봤다고 덧붙였다. 한국은행은 개인서비스와 내구재 등 근원물가를 중심으로 높은 상승 기조가 이어질 것으로 보았다. 경향신문 역시 중동 정세에 따른 고유가 영향으로 연간 물가 상승률이 3년 만에 가장 높은 수준을 보였다고 전했다. 12월 들어 석유류 상승세는 주춤했으나 가공식품 가격이 뛰고 농산물 하락 폭이 줄면서 물가 상승률이 다시 3%에 육박했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "한은, 내년 1월 소비자물가 상승률 3% 안팎 전망... “오름세 지속될 것”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/31/FPQAWPDPOFAVLJSZEQ424IJXVE/",
+     "published": "12/31 09:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "중동전쟁 고유가에 올해 소비자 물가 2.7% 상승...3년 만에 최고",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/31/FM36LMNXBVF25E4MCFYZNFPIBU/",
+     "published": "12/31 08:25"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓国銀行「来年1月の消費者物価、3％前後の高い伸び続く」",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/31/TVTWNCC5QRHOZLHCJ3SEITQCZA/",
+     "published": "12/31 09:17"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한은 “다음 달 소비자물가, 3% 내외 높은 오름세 지속될 것”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/31/GQ3GMMBXGQ3DENJTGNQWGMZYG4/",
+     "published": "12/31 09:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]올해 소비자물가 상승률 2.7%···3년 만에 최고",
+     "url": "https://www.khan.co.kr/article/202612310817011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 08:17"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "올해 소비자물가 2.7% 상승…고유가에 4년 만에 상승폭 확대",
+     "url": "https://www.khan.co.kr/article/202612310817001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 08:17"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95eDJpeE9aX1FsUkpnYUZfMEtJeVV2cUNIMGxscFBaQXNDMGVrWnhIMEdKVUp0ZnZaQnJiRkxEWlZEQm9PQmpfZE9uYmNjT3d2R2FpXzZRUHBQZw?oc=5",
+     "published": "12/31 08:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "[속보] 12월 소비자물가 2.9%↑...올해 연간 2.7% 상승",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUUxmc1ZLSWV0VjdnbUJDcnRObTNKVVhPczc5OVRoSWo5MHVrN3VPQThfdkFQcTVrVXJmazFCWTVpdzFBdVloUEhQWnZxaTdYQTE2UFpsUmpkM1lfandRQkF0U2Z0bVVpa01kWDAwcw?oc=5",
+     "published": "12/31 08:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "정부 2차 공공기관 이전 고시와 노동계 반발",
+   "summary": "연합뉴스는 국토교통부가 2차 지방 이전 대상 174개 공공기관 가운데 별도의 법 개정이 불필요한 140개 기관과 이전 지역을 관보에 공식 고시했다고 전했다. 이에 따라 세종에 21개, 강원에 18개 기관이 이전하며 기관별 이전 계획 수립 등 행정 절차가 본격 시작된다고 설명했다. 다만 한국은행과 예금보험공사 등 법 개정이 필요한 34개 기관은 추후 관련 절차가 마무리되는 대로 고시될 예정이다. 정부는 각 부처 기획조정실장을 단장으로 하는 전담 조직을 꾸리고 지원책을 세울 방침이다. 한편 반발 여론과 관련해 한국경제는 \"지방 이전 반대\"를 외치며 한국은행 등 6개 기관 6000명이 광화문에 집결한다는 제목의 기사를 전했으며, YTN 또한 한국은행과 예금보험공사 등 6개 노조가 지방 이전에 반대하는 대규모 집회를 연다는 제목의 기사를 보도했으나 두 매체 모두 상세 내용은 제공되지 않고 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "한국경제",
+     "title": "\"지방 이전 반대\"…한은 등 6개 기관 6000명 오늘 광화문 집결",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEV3lFdlB3cUhfYUVibGUzaFExOFN5TTE0S3VUbzUyak04XzdZWkRaVTVJTzRzbnlfRm1tY1RQbldrbHFka3A5LTMxcS1qN3lhRkNhcWdHVzFPUQ?oc=5",
+     "published": "12/31 07:59",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후",
+     "url": "https://www.yna.co.kr/view/AKR20261231041900003",
+     "published": "12/31 09:35"
+    },
+    {
+     "outlet": "YTN",
+     "title": "한은·예보 등 6개 노조, 지방이전 반대 대규모 집회",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVVlZRLTFsWTZoVmt1TDFEbG5UZGRIRVdCZnV4YVZRWDBNRTBjVjhrVXc3blJTWnE5WmFrOTNLZDljZmVabC1Cb0hhcUY0c3duRk45aFBrQ19hQnhpekE?oc=5",
+     "published": "12/31 08:20",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "미 연준 금리 인상 전망과 환율 상승",
+   "summary": "조선일보는 31일 원·달러 환율이 미국 연방준비제도의 추가 금리 인상 전망에 영향을 받아 0.9원 상승한 1333.9원에 거래됐다고 보도했다. 달러 인덱스가 최고치를 새로 썼으나 국내 반도체 기업의 수출 대금 환전 매물이 쏟아지며 환율 추가 상승을 막았다고 덧붙였다. 중앙일보는 12월 FOMC 의사록에서 거의 전원이 금리 추가 인상을 지지하고 빅스텝 언급도 나왔다는 취지의 기사를, YTN은 미 연준 위원들이 내년 기준금리 추가 인상이 적절하다고 판단했다는 기사를 다루었으나 두 기사 모두 구체적인 본문 없이 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "원·달러 환율, 0.9원 오른 1333.9원",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/31/GVRWMMDBMVQWKMBRMU3DSMLGGA/",
+     "published": "12/31 09:32"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "12월 FOMC의사록 “금리 추가인상 거의 전원 지지…‘0.5%p↑’ 언급도”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcE1wVDdoRGxwXzd2ZXRqbEotcnpMMU1Kczc3c3ZILUxTWEpUMTRHMnJqckdXOGJoQ0QwV1RLR1h3OUFnX1BlUERxMDRmTHBVd0tIM2JR?oc=5",
+     "published": "12/31 06:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미 연준 위원들 \"내년 기준금리 추가 인상이 적절\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0emJUQ1Z1WjExMFl1N0FQaHZDM093bmdhdGd6QW5fM2Z5YVNEamw4V0lZSDBpbUdLcXV4T1RyYTQzN1hpNXE3ZnBZdGlqajBtOWZTLVMtakhJemc0Y1haMkZSRmNIN0x0TWZCWHY4VzlCNmVOSmc?oc=5",
+     "published": "12/31 04:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵안 둘러싼 대학가 찬반 갈등",
+   "summary": "조선일보는 조희대 대법원장 탄핵소추를 둘러싸고 대학가에서 엇갈린 반응이 나오고 있다고 보도했다. 수원대와 동아방송예술대 학생들은 탄핵 규탄 결의안을 가결했으나, 협성대는 정족수 부족으로 총회가 무산되었고 강남대 등도 인원 확보에 어려움을 겪었다고 전했다. 반면 경상국립대에서는 추운 날씨 속에서도 5000여 명이 모여 탄핵 반대 결의안을 채택하며 사법부 탄핵에 반대하는 목소리를 냈다고 덧붙였다. 또한 나경원 의원이 탄핵 반대 집회에 참여한 중학생이 학교 징계 위기에 처했다며 진상 규명과 학생 보호를 촉구했다고 보도했다. 한편 중앙일보는 교사 1930명이 조희대 대법원장 파면 촉구 서명에 나섰으나 전국교직원노동조합이 불참한 배경을 짚는 기사를 내놓았으나 해당 기사는 세부 내용 없이 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "나경원 “曺 탄핵 규탄 ‘교복행진’ 중학생 학교서 처벌 움직임”",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/3QIYXSE5XBE5XEIFFV6TQ4ABDI/",
+     "published": "12/31 09:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "수원대·동아예대, ‘조희대 탄핵 규탄’ 결의안 채택… 협성대는 무산",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/P4GX2BLUAJBW7KFOSKLYIVHNAU/",
+     "published": "12/31 09:43"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ナ・ギョンウォン議員「チョ・ヒデ大法院長弾劾糾弾『制服行進』中学生に処罰の動き」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/31/U4SUR3FWRJGQJECFHQBCOYQFCQ/",
+     "published": "12/31 09:15"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+     "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+     "published": "12/31 08:18"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "교사 1930명 ‘조희대 파면 촉구’ 서명…전교조는 빠진 이유",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rNlFncXZCREZseUdkNHJIWkZHOHF4d2wxa2dRT1U4RVlwS2ZDMVRNZDZCVVJqTHh5Mzd3LWhIMmZvS3pfMkNFUnY0ZjVsTFp1cXl5elFR?oc=5",
+     "published": "12/31 05:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[뉴스분석]“전라도 친구들, 한국 여자들 좋다”···대학가 ‘화합’ 메시지가 놓친 ‘구조적 차별’",
+     "url": "https://www.khan.co.kr/article/202612310600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 06:00"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261231001051055",
+     "published": "12/31 09:36"
+    },
+    {
+     "outlet": "YTN",
+     "title": "'탄핵 규탄' 대학생들 오늘 대표자회의...후속 대응 논의",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hdDR3aFg1blViR3pVRTVER0xsQWR0YXY5N2gwOWZTYUZrYjhnaWxmb3YxQ2tmcGNzQUg5Q1UwNThLbUNUWkpaN0puRHE1eDI5ZUFtb3VBY3ZPc0wxRnc?oc=5",
+     "published": "12/31 09:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 지지율 28.9% 기록과 지지층 호소",
+   "summary": "조선일보는 리얼미터 여론조사에서 이재명 대통령의 국정 수행 긍정 평가가 28.9%로 집계된 반면 20대 부정 평가는 85.4%로 전 연령대 중 가장 높았다고 보도했다. 해당 조사에서 조희대 대법원장 탄핵 반대 의견은 63.8%로 나타났다고 덧붙였다. 이와 함께 조선일보는 이 대통령이 소셜미디어를 통해 \"대통령의 친구들, 돌멩이의 도움이 필요한 때\"라며 강성 지지층의 행동을 호소했으나, 장관 임명 논란과 탄핵 역풍 및 당내 갈등 등으로 인해 과거와 같은 강력한 호응은 보이지 않는 상황이라고 전했다. 또한 이 대통령이 대구시의 철도 지하화 미신청을 비판하는 등 지지자가 작성한 게시물을 연이어 공유하며 야당의 비판에 맞서고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李 “도움 필요” 이틀 만에... ‘돌멩이’ 지지자 글 공유",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/6DETYZNO6FCA5NLDXOOW4MZPLA/",
+     "published": "12/31 09:08"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "올해 마지막 날 李 지지율 28.9%…20대 부정평가 최고 [리얼미터]",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/31/MY2WMNJVGBRGEZBWMRRDQNJTGU/",
+     "published": "12/31 09:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "李在明大統領支持率28.9％…20代の否定評価85.4％",
+     "url": "https://www.chosun.com/jp/economy-jp/2026/12/31/YAQTASNTBVHB3B6WKCEY7P7W2U/",
+     "published": "12/31 09:19"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+     "published": "12/31 09:13"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "李大統領、「私はイ・ジェミョンの石ころ」投稿共有…「新年には多くのことが変わるだろう」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2026/12/31/BVIDLWDZEZEKTEBTX25MEWGYNM/",
+     "published": "12/31 09:08"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "올해 마지막 날 이 대통령 지지율 28.9%…총선 ‘정부 견제’ 64.7%[리얼미터]",
+     "url": "https://www.khan.co.kr/article/202612310900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 09:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령 '돌멩이' 소환 이유는?...국정 돌파구 될까",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQ2pRU3Q1SnRxOWc1YkhhYmNxSnkxdmdMMlkwMFFrdVl5ZlNfRjNERnZ5WkFNQkc5TnAzMGFGZVF4aDJCYlYzV1NNTklOZUl3aUtFMVNBanZQM2trSjZ1UmRHbU1Hbm52VEJPaUphcw?oc=5",
+     "published": "12/31 02:13",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울시 강설 대응 1단계 비상근무 발령",
+   "summary": "조선일보는 서울시가 31일 눈 예보에 대응해 제설 1단계를 발령하고 제설 인력 약 6,000명과 장비 3,100여 대를 투입했다고 보도했다. 시는 주요 도심 구간과 보행로, 어린이보호구역의 안전을 살피고 보행자 낙상 사고 등에 각별히 유의해 줄 것을 시민들에게 요청했다고 전했다. 한편 한국경제는 서울시가 강설 대응 1단계를 발령하고 대중교통 이용을 당부했다는 속보를 보도했으나 본문 없이 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "서울시 강설 대응 1단계 발령… 제설 인력 6000명 투입",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/EL5X5IFMQ5GG5F444JQ6FVJ3LA/",
+     "published": "12/31 09:30"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 서울시, 강설 대응 1단계 발령…'대중교통 이용' 당부",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VblV0MVJQX1FYUmFNVzN3NW1CWndhNEJKTHp5UGZwLUFIWDl2dW5hUXdqSFlTUDlmS1REUkxrcEU4dlNySlFHdU51dDFuYWVtTl9lVkpTcjJJUQ?oc=5",
+     "published": "12/31 09:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "유재석 SBS 연예대상 수상과 축하",
+   "summary": "조선일보는 유재석이 2026 SBS 연예대상에서 대상을 받으며 통산 22번째 대상을 달성했고 현장의 가치를 언급한 소감으로 감동을 안겼다고 전했다. 또한 방송인 장성규가 사회관계망서비스를 통해 유재석의 수상을 축하하며 그의 배려심과 소감에 깊은 존경을 표했다는 소식도 함께 다루었다. 한편 중앙일보는 유재석의 SBS 9번째 대상이자 지상파 3사 통합 20번째 수상 기록을 다룬 기사를, 한국경제는 유재석의 22번째 대상 수상 및 소감을 다룬 기사를 냈으나 두 매체의 기사는 구체적인 본문 없이 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "チャン・ソンギュ、ユ・ジェソク20回目大賞を祝福…「僕もあのような大人に」",
+     "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/31/VTUNM3KUZZGYNBZASPEUIFUFGU/",
+     "published": "12/31 09:24"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "장성규, 유재석 20번째 대상 축하 “나도 저런 어른 되고 싶다”…감동 소감에 뭉클[핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MRQTCN3DMQYTAYTGHE4DAYTDMY/",
+     "published": "12/31 09:24"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "\"언젠가 사라질것\"…유재석, 시청자 울린 22번째 '연예대상'[종합]",
+     "url": "https://www.chosun.com/entertainments/enter_general/2026/12/31/GMZTEMRWGBTDANLBMU2WEMZSMM/",
+     "published": "12/31 09:17"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "유재석, 9번째 SBS 연예대상…지상파3사 통합시 20개 ‘대기록’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pdjJtSWhCZkViX0QyVUhZNzVKMXV3YThWYzNrbng0SHJDV21TWEFZLU1LazBQZllfVFhEY3dibmV0Rjl6Ui1URmN2cE4tRUlNUVVERUp3?oc=5",
+     "published": "12/31 01:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "유재석, 통산 22번째 대상 금자탑…\"언젠가 조용히 사라지겠다\" [SBS 연예대상]",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaVDRqUW04VVhFZzVfT0tMcThMT3NobWRySWxJTFp0aU1vZFVmWm1iczllX2xhU0wyZnhmQV9pcmgzbVBMVHZUODBVT3F2Wm54SGdYelZJNTEzQQ?oc=5",
+     "published": "12/31 01:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "트럼프·푸틴 통화 및 종전 협상 재개 합의",
+   "summary": "경향신문은 트럼프 미국 대통령과 푸틴 러시아 대통령이 40분 동안 통화하여 내년 1월 아랍에미리트 아부다비에서 우크라이나 평화협상을 다시 시작하기로 합의했다고 전했다. 푸틴 대통령은 일시적 해결이 아닌 포괄적 평화 정착이 목표임을 분명히 했으며, 양측은 포로 교환에 대해서도 긍정적으로 논의했다. 아울러 러시아와 우크라이나가 미국의 중재로 각각 포로 350명을 맞교환하고 48시간 동안 새해 휴전에 돌입했다고 보도했다. 휴전 직전 양측은 미사일과 드론을 동원한 공습을 주고받아 사상자가 발생하기도 했다. 한편 YTN은 트럼프와 푸틴의 통화로 이르면 1월 종전 협상이 재개된다는 소식과 러시아·우크라이나가 새해 휴전을 앞두고 포로 350명을 교환했다는 기사를 보도했으나 두 기사 모두 제목만 확인됐다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "러·우크라, 포로 350명씩 교환하고 새해 휴전 발효···휴전 직전 대규모 공습도",
+     "url": "https://www.khan.co.kr/article/202612310833001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 08:33"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프·푸틴, 40분간 통화···“1월 아부다비서 우크라 평화협상 재개” 포로 교환도 합의",
+     "url": "https://www.khan.co.kr/article/202612310706001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "12/31 07:06"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프-푸틴 통화...\"이르면 1월 우크라 종전 협상 재개\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82cXBPX3BqNTVYdWtXaDNpU0J6RnNSR0FWQmVDZU0tNXdkNjFFTVM5QzRUUzlZUlFoUFF1cy1mbkhiVEY4UndGNjlEd0wwTFRHZ1hNOXNlSmhGSUg1UThoRFRvRXE5Q3dOQWhpZTRQa0Q3WHh5SHc?oc=5",
+     "published": "12/31 06:08",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "러·우크라, 새해 휴전 앞두고 포로 350명 맞교환",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10LTBYTlM4U25jVzNPVU82TlJoOXpkZFpfdDdkR3dBOTk2S3hVTVlKMDNleXgtWnROMm9HVEF2bS0xQy1jcnNYUGFtazhzejlqamNWNHdLWGF5R2RkTGc?oc=5",
+     "published": "12/31 02:55",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Meta AI Executive Apologizes for Slurs Against Humans",
+   "summary": "NBC News reported that Meta's chief AI officer, Alexandr Wang, apologized following a New York Times report revealing that he called humans \"retards\" whom artificial intelligence would eventually supplant during a private retreat. Wang claimed that his statements were taken out of context and emphasized that he takes the dangers of AI seriously. NBC News noted that the remarks mirror a growing viewpoint in Silicon Valley regarding an inevitable handover of society to AI systems. CNN also covered the apology, stating that the tech executive apologized for disparaging humans.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Meta’s A.I. chief apologizes after alarming remarks",
+     "url": "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938",
+     "published": "Dec 30, 6:50 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
+     "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+     "published": "Dec 30, 11:34 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Meta AI chief apologizes for disparaging humans",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5",
+     "published": "Dec 30, 11:23 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "메타 AI 최고 책임자, 인간 비하 발언에 사과",
+   "summary_ko": "NBC 뉴스는 메타의 최고 AI 책임자인 알렉산드르 왕이 지난 비공개 수련회에서 인간을 AI가 대체할 '지적장애인(retards)'이라고 부른 사실이 뉴욕 타임스를 통해 보도되자 공식 사과했다고 전했습니다. 왕은 자신의 발언이 맥락에서 벗어나 전달되었다고 해명하며 AI가 지닌 위험성을 진지하게 받아들이고 있다고 덧붙였습니다. NBC 뉴스는 이러한 발언이 실리콘밸리 일각에서 퍼지고 있는 사회의 AI 이양이 불가피하다는 시각을 반영한다고 짚었습니다. CNN 또한 해당 메타 임원이 인간을 비하한 발언에 대해 사과했다고 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "US Agencies Warn AI Advancements Could Threaten Encryption",
+   "summary": "CNN reported in a confirmed headline that advances in artificial intelligence could weaken internet encryption, according to warnings issued by United States agencies. No further details, context, or additional reporting were provided in the excerpt.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "AI advances could weaken internet encryption, US agencies warn",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+     "published": "Dec 30, 7:40 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 정보기관, AI 발전으로 인한 인터넷 암호화 약화 경고",
+   "summary_ko": "CNN은 제목만 확인된 기사를 통해 미국 기관들이 인공지능 기술의 발전으로 인터넷 암호화 체계가 약화될 수 있다고 경고했다고 보도했습니다. 해당 발췌문에는 구체적인 세부 사항이나 추가 정황은 제공되지 않았습니다."
+  },
+  {
+   "section": "경제",
+   "title": "NBC News Previews 2027 Key Politics and AI Regulation Trends",
+   "summary": "NBC News highlighted its political desk's upcoming coverage for 2027, featuring key storylines that will shape Washington and beyond. The report noted that AI regulation and presidential campaigns will be prominent issues to watch, while also pointing to Vice President JD Vance and Secretary of State Marco Rubio as two leading Republican figures in the race to succeed President Donald Trump.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
+     "url": "https://www.nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
+     "published": "Dec 30, 5:00 PM ET"
+    }
+   ],
+   "title_ko": "NBC 뉴스, 2027년 정치 판도 및 AI 규제 전망 제시",
+   "summary_ko": "NBC 뉴스는 워싱턴 정가와 그 너머를 좌우할 주요 사안들을 바탕으로 정치부가 준비한 2027년 핵심 전망을 제시했습니다. 보도에 따르면 AI 규제와 대선 국면이 주목할 만한 이슈로 다뤄질 예정이며, 도널드 트럼프 대통령의 뒤를 이을 유력한 공화당 주자로 JD 밴스 부통령과 마르코 루비오 국무장관이 거론되었습니다."
+  },
+  {
+   "section": "정치",
+   "title": "US Military Strikes Cuba as Intelligence Questions Justification",
+   "summary": "ABC News reported that the White House sent a War Powers Resolution notification to Congress concerning precision strikes launched on Cuba on December 28, 2026. President Donald Trump stated the operation destroyed facilities used for unmanned weapons systems, aimed to protect the US homeland, and involved no ground forces. Meanwhile, CNN reported that a recent CIA assessment concluded Cuban drones could not actually reach the United States, casting doubt on Trump's justification of a direct threat and highlighting growing opposition to the military action.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
+     "published": "Dec 30, 5:23 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump's Cuba Strikes Face Growing Opposition - CNN This Morning with Audie Cornish - Podcast on CNN Podcasts",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDVxRHdCbHd5R0pleHpyM19EOTg1M01DTXhSdFNHVlIyOFhlU2pzYzBBU05NTl9HUGRJM3Y2M2ZDeW5LenpqbnJVUnk5d2gzdjBBdGY1cGxUY1FSbHdSYUdkMi1uR3pvV25wdTh2RmlIZVZaWVZxM2NFZ3hURkpUbC0wdjVHWVJpTFAybEIwY1V4dVV5YnJPbkQ4NWpwUQ?oc=5",
+     "published": "Dec 30, 12:51 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "CIA found Cuban drones could not reach US as Trump claims a ‘direct threat’",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUGxpenZCQnBLQWt3MEtEamJVOW01VnhhellHOVVGQ1k1akxWVmpyNkEydWxuOEVMd3dkQjhuQ2ZnZTNSV2NtUmt1dWZfbnNCMl9SOW1hS0IydHU3WGFOdnl1QUhoeHB4bnhNdXRJdlo4dGF5aXlQMXJwMkxuczMybWZKcG9EZ0VtbE9pcXR1M3FLSjRYWE9Fdm00ZURqTm5pdVhOYQ?oc=5",
+     "published": "Dec 30, 7:41 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "White House sends war powers notification on Cuba to Congress",
+     "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+     "published": "Dec 30, 2:18 PM ET"
+    }
+   ],
+   "title_ko": "미국의 대쿠바 공습과 명분을 둘러싼 정보당국 논란",
+   "summary_ko": "ABC 뉴스는 백악관이 2026년 12월 28일 단행된 쿠바 정밀 타격과 관련해 전쟁권한법에 따른 서면 통지를 의회에 전달했다고 보도했습니다. 도널드 트럼프 대통령은 이번 조치가 무인 무기 시설을 파괴하고 본토를 방어하기 위한 것이었으며 지상군은 투입되지 않았다고 밝혔습니다. 반면 CNN은 최근 CIA의 평가에서 쿠바 무인기가 미국 본토에 도달할 수 없다는 결론이 나와 '직접적 위협'이라는 트럼프의 명분에 의문이 제기되고 있으며, 공습을 향한 반대 여론이 커지고 있다고 전했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Oklahoma Becomes First State to Sue DOJ Over Epstein Files",
+   "summary": "CNN reported in a confirmed headline that Oklahoma has become the first state to file a lawsuit against Donald Trump's Department of Justice regarding the release of Jeffrey Epstein's files. The provided excerpt contains no additional information beyond the headline.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Oklahoma becomes first state to sue Trump’s DOJ over Epstein files",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZjY1dElXUGNJemlDektrQlJJdTZFS05zRFpwaDlpZTV6MTFjdktFTmpoLV9iaUNmV0JsQlJ6Z2pISGhTRzR0amFqaWVQZTBKOGxCNVZid1FxM3pOWFFZRlRDS2NacG5MRkEzdktYbFVvQURGV29vdWxTNmJzTkNhQWhPY2Y4YU1xaHc?oc=5",
+     "published": "Dec 30, 6:34 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "오클라호마주, 엡스타인 문건 관련 법무부 상대 첫 소송",
+   "summary_ko": "CNN은 제목만 확인된 기사를 통해 오클라호마주가 제프리 엡스타인 관련 문건 공개를 두고 도널드 트럼프 행정부의 법무부를 상대로 소송을 제기한 첫 번째 주가 되었다고 보도했습니다. 제공된 발췌문에는 제목 외의 추가 세부 내용은 포함되어 있지 않습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Massive Storm Hits California, Forcing Rose Parade Postponement",
+   "summary": "NBC News reported that a life-threatening, once-in-a-decade storm battered California with catastrophic flooding and snow, prompting organizers to postpone Southern California's iconic Rose Parade ahead of the scheduled Rose Bowl game. Meanwhile, CNN noted through multiple headlines that the severe storm caused widespread concern, triggered serious flood and thunderstorm risks, canceled New Year's Eve events across Los Angeles, and posed direct threats to both the parade and the Rose Bowl.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Powerful storm brings catastrophic floods & snow",
+     "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712",
+     "published": "Dec 30, 7:34 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Rose Parade is postponed as giant storm drenches California",
+     "url": "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128",
+     "published": "Dec 30, 6:47 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Storms cancel Los Angeles New Year’s Eve events, threaten Rose Parade",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2ZMdFBNTnBZWTVkUjdYR1lNSnZtc2NkaGtUZVE3aDR3YmdsQWJqbEFyRzN4NXJ4bDBLQ1hjalJKSG9fbjBJbVo4MGp4WHNlYTYzWHRya21KZ1lndFYwR1JHcm52a1ZYWUlrZERCVDhUQUJsaU9vR28ySHRGYU95SktxQ1BEckdmUlNUMkpsT0RsLTlSalBSallWMXBGVmFBNGt2TkhzTGExX2w3cmkwdDRVZnBjQ051YXc?oc=5",
+     "published": "Dec 30, 2:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "The iconic Rose Bowl and Rose Parade face a serious flood and thunderstorm threat",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWhvd0hOV1ZFSmJVMUpuVnQ0T2tvdlBtMm1QeTZHNHNGd2tvUTBxbkZ3VzAtMUNudlpHVjVybnBZYlc2UTQxNmtpYUlqOTUwaWlobFdrNWVxYVNFanpiTGh1YlJvbWV2MWkyTTZ4LVAwSVBNQmRWRE1OaGNDSTZOQVdMcThIQUptbWNYZ3FJbU1HUkFldnhIaXcyUDFZc0lTN3RhRm56clJuRnNKQ3VNVWtYbTV4QQ?oc=5",
+     "published": "Dec 30, 2:39 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Why Californians Are Right to Worry About This Rain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclR2QWxyTTJqMEVyQTIxVWJFYmNkMi11LTJ3TnM1WmNDUU53OWZTczJMSHVXQzQ2YWVacjZNNGg2Rm5HbE90YkRnV0psZUhNWDktaU5XSkxaWkc3R3MteHBVdkRNZENyenZFY3BpTmNTd252QmJRaGhMYXlrR280blRBVnJqT1JWODcxeUFLQVd3YkE?oc=5",
+     "published": "Dec 30, 2:06 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+     "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+     "published": "Dec 30, 7:22 PM ET"
+    }
+   ],
+   "title_ko": "캘리포니아 강력 폭우 강타로 로즈 퍼레이드 전격 연기",
+   "summary_ko": "NBC 뉴스는 10년에 한 번 올 법한 파괴적인 폭풍우가 캘리포니아 전역에 치명적인 홍수와 폭설을 몰고 오면서, 로즈볼 경기를 앞두고 개최 예정이던 남부 캘리포니아의 전통 행사 '로즈 퍼레이드'가 공식 연기되었다고 보도했습니다. 한편 CNN은 여러 기사 제목을 통해 이번 폭우가 로스앤젤레스의 새해맞이 행사를 줄취소시키고 퍼레이드와 로즈볼 경기를 심각하게 위협하는 등 주민들의 우려를 사고 있다고 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Brazilian Goalkeeper Diogenes Vinicius Dies in Boating Accident",
+   "summary": "NBC News reported that promising Brazilian goalkeeper Diógenes Vinicius, along with his mother, infant son, and the baby's nanny, died in an off-season boating accident. His football club, Santos FC, confirmed the tragedy, expressing deep solidarity with his family, friends, and teammates while declaring three days of official mourning.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+     "url": "https://www.nbcnews.com/news/us-news/brazilian-goalkeeper-diogenes-vinicius-baby-son-mother-die-boating-acc-rcna617085",
+     "published": "Dec 30, 12:57 PM ET"
+    }
+   ],
+   "title_ko": "브라질 골키퍼 디오제니스 비니시우스, 보트 사고로 사망",
+   "summary_ko": "NBC 뉴스는 브라질의 유망한 축구 골키퍼인 디오제니스 비니시우스가 비시즌 중 발생한 보트 사고로 어머니, 어린 아들, 유모와 함께 사망했다고 보도했습니다. 소속 구단인 산투스 FC는 유가족과 친구, 동료들에게 깊은 애도를 표하며 3일간의 공식 애도 기간을 선포했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russia and Ukraine Exchange Strikes and POWs Amid Truce Talks",
+   "summary": "ABC News reported that both nations traded severe attacks right before a scheduled holiday ceasefire, with Ukraine reporting a massive Russian strike and Russia claiming Ukrainian drones killed 15 and injured 40. Concurrently, both sides completed a 350-person prisoner swap, and Donald Trump claimed a strong feeling that Vladimir Putin wants peace. CNN confirmed via headline that deadly strikes occurred ahead of the New Year ceasefire.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjVyT0cwMV9lZ1NqTFhQZGlWLW5QT0JUcXFiTDVJRDlVQnZHVGNWOFI3WGNIMm1WUGlSV0xIRVNxUmd3ZXFwbUxmQ1A1VG1xc2NZeXRGZHBhaTU0NGJ0TzZvWGhBZm9BdVdYbGFvX0dOVEg2WHpLZXgxSVp1SDZ4azBsSnB3NkxTNk5hZjR3X3ZYaGYxVlA5QjhPYWNIa0tLbk1aY2ZIYjliT3NyV2RFYmk4SXNtYzdiTW9j?oc=5",
+     "published": "Dec 30, 12:29 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump says he has 'strong feeling' Putin wants peace as Russia and Ukraine swap POWs",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+     "published": "Dec 30, 4:40 PM ET"
+    }
+   ],
+   "title_ko": "러시아·우크라이나, 포로 교환 및 공방 속 연말 정전 돌입",
+   "summary_ko": "ABC 뉴스는 연말 휴전이 시작되기 직전 양측이 치명적인 공격을 주고받았으며, 우크라이나는 러시아의 대규모 공습을, 러시아는 우크라이나의 드론 공격으로 15명이 사망하고 40명이 부상당했다고 밝혔다고 전했습니다. 그와 동시에 양국은 각 350명 규모의 포로 교환을 완료했으며, 도널드 트럼프 대통령은 블라디미르 푸틴이 종전을 원한다는 강한 느낌을 받았다고 주장했습니다. CNN 또한 정전 직전 치명적인 공격이 오갔다는 제목의 기사로 이를 전했습니다."
+  }
+ ]
+}
