@@ -1,0 +1,542 @@
+{
+ "id": "2027-01-02-pm",
+ "date": "2027-01-02",
+ "slot": "pm",
+ "collected_at": "2027-01-02 01:34 KST",
+ "window": "01/01 10:19 ~ 01/02 01:34 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "지난해 한국 수출 1조1931억 달러 달성 및 대외 과제",
+   "summary": "조선일보는 지난해 한국 수출이 사상 처음으로 1조 달러를 돌파하며 1조 1931억 달러라는 역대 최대 실적을 달성했다고 전했다. 다만 미국의 통상 압박과 유럽의 탄소 규제 등 대외 무역 장벽이 심화되어 수출 전략 다변화가 중요해졌다고 짚었다. 경향신문은 산업통상부를 인용해 전년 대비 68.2% 급증한 수출액과 4048억 달러의 무역흑자를 기록하며 한국이 세계 4위에 오를 전망이라고 보도했다. 이와 함께 AI 인프라 투자 열풍으로 반도체가 수출의 절반 가까이를 차지했으나, 자동차와 가전 등 전통 주력 업종의 부진과 중국의 저가 공세, 도널드 트럼프 대통령의 관세 압박 등으로 체질 개선과 차세대 수출 동력 육성이 시급하다고 진단했다. 한겨레는 해당 수출액 기록과 함께 세계 4위 전망이라는 제목 기사만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "지난해 수출 1조1931억달러 신기록",
+     "url": "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
+     "published": "1/2 00:56"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓国の昨年輸出、初の1兆ドル突破…1兆1931億ドルで過去最高",
+     "url": "https://www.chosun.com/jp/economy-jp/2027/01/02/I4V3Y3NUXFCZHDME4KHVGDRQIM/",
+     "published": "1/2 00:56"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5",
+     "published": "1/1 17:02",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[사설]반도체 호황이 이끈 4000억달러 최대 무역흑자, 체질 개선 기회로",
+     "url": "https://www.khan.co.kr/article/202701011810011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 18:10"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "지난해 수출 1조1931억달러, ‘4강’ 유력···녹록지 않을 새해, 관건은 ‘자동차·조선 강화’",
+     "url": "https://www.khan.co.kr/article/202701011304001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 13:04"
+    },
+    {
+     "outlet": "YTN",
+     "title": "수출 1.2조 달러 육박...'세계 4강' 눈앞",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ycy1QTDdvN2NReG5TNTZ0dTdzZjgtdl9ZNlpwY2R0TXR4U0Y1c3pHQ3dRdFJyS1ZYVnMtOFI5TXdEVXVXcWl4Z1BiSHZxcUZTWVNIbE9SakV5c3NlOVZwWDNfUzBtVUJZNUhjOVFJakw1djh2dnc?oc=5",
+     "published": "1/1 23:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "트럼프 대통령의 자동차 관세 정책과 무역 압박",
+   "summary": "경향신문은 도널드 트럼프 미국 대통령이 무역확장법 제232조를 근거로 캐나다산 승용차와 핵심 부품에 대한 관세를 35%로 인상하는 포고문에 서명했다고 보도했다. 이에 마크 카니 캐나다 총리는 해당 조치가 협정 위반이자 부당하다고 반발하며 적절한 대응을 경고했다. 또한 트럼프 대통령은 한국에 대해서도 무역 장벽을 통해 막대한 흑자를 냈다고 거론했으며, 미국 내 공장 신·증설 시 관세를 10%로 낮추는 방침도 발표했다. 연합뉴스는 트럼프 대통령이 미국에 공장을 짓거나 늘리는 기업에 기존보다 낮은 관세율을 적용하기로 했다고 전했다. 중앙일보와 한겨레는 미국 내 공장 증설 시 관세 인하와 현대차의 수혜 주목, 대미 흑자 및 캐나다 관세 인상에 따른 무역전쟁 격화 관련 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "트럼프 “美 공장 늘리면 車 관세 10%로 인하”…현대차 수혜 주목",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4TU5HR3E2Y1hLbnN3QmQzZTgtc1FucTNiYmxCZGIyYWgzUzF3UFR5Vmo0R0xRdVRhU1k1MWZUclQ3Y0N2TkJ6U01BX3Mycmx4MlB3LWFR?oc=5",
+     "published": "1/1 22:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "무역흑자 36%, 미국서 거둬…캐나다 때릴 때 한국 거론한 트럼프",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZ202b3pqLXFjRHBmaDAtWGV6U2JjVVJrbmY3VjN0LUlUQlMxc1l6d0JxZ2VJbWI2RHFNVVQtVjVLXzdIcmF3MS03ZWlld3lBMC1RWDJOZ2RvY01BZWRUZU85TVNHZ1RjR3c?oc=5",
+     "published": "1/1 15:31",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…새해부터 무역전쟁 재격화",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRHBWUXNvSEhoandhU0NqcUtKb1BpUkJ2SlN4NUtjQ2huSUh6dFJnWGF4ZENsbGQ5ZmhKZ2tIaVdVVDNENlVVRTVXN2NVU0xsTmMxSFVRN1d5aTJuVVNHY3pqUVJkMFpGTnhPeFBrSmxwUWJPZ1hzU3V4MjltUWplay1R?oc=5",
+     "published": "1/1 13:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "카니 “캐나다산 자동차 관세 35% 인상, 주저 없이 대응”",
+     "url": "https://www.khan.co.kr/article/202701011212001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 12:12"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세'",
+     "url": "https://www.yna.co.kr/view/AKR20270101067500009",
+     "published": "1/1 20:55"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프, 미국에 자동차 공장 신·증설 기업 '10% 우대관세'",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BLTZOak5ZV2dZRzc2SlFXRE92azhOUjJLYlpnUmx5eElad0ExdnpIVVREVWhlM1BZVUMzNWtIVEdtV01JazY1dTB2RlN2cWdmclBXdUlSU3I5dmdSTmc?oc=5",
+     "published": "1/1 22:22",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "테슬라, 모델3 및 모델Y 국내 판매 가격 인상",
+   "summary": "연합뉴스는 테슬라가 새해 첫날 국내 판매 중인 모델Y와 모델3의 6개 트림 가운데 4개 트림 가격을 110만~170만 원 인상했다고 전했다. 모델Y 프리미엄 롱레인지 사륜구동은 6859만 원으로 160만 원, 모델3 퍼포먼스 AWD는 7169만 원으로 170만 원 올랐다. 반면 정부의 전기승용차 보조금 전액 지급 기준이 5000만 원 미만으로 변경됨에 따라, 보조금 전액 요건을 맞추기 위해 모델Y 프리미엄 후륜구동(4999만 원)과 모델3 후륜구동(4699만 원)은 기존 가격을 유지했다. 올해부터 전기차 개별소비세와 취득세 감면 한도가 축소되는 등 세제 혜택이 크게 줄어든 점도 지적되었다. 중앙일보와 한국경제는 최대 170만 원 인상 및 기본형 동결 관련 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "테슬라, 최대 170만원 기습 가격인상…4999만원 ‘모델Y’는 동결",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqd2lsbTlqS1d5c0dIcmVtVFJTWWE0RUIzM19TOHo4TU53NW9RaWpHcE9VeDZ3emtyendVN0cwUjI2dnlwOEpXV04xbWJZeWRrRTVHa05n?oc=5",
+     "published": "1/1 15:58",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+     "url": "https://www.hankyung.com/article/2027010153167",
+     "published": "1/1 18:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+     "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+     "published": "1/1 19:48"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 추진을 둘러싼 정쟁 격화",
+   "summary": "조선일보는 김민석 더불어민주당 대표가 조희대 대법원장 탄핵 추진 의지를 밝히며 야권 공조를 강조했으나, 시위와 여론조사 반대 의견이 우세한 상황이라고 전했다. 또한 헌법재판소가 과거 노무현 대통령 탄핵 당시 국회의 소추 재량을 넓게 인정한 이래 고위공직자 탄핵 남발을 막지 못하고 사법권 독립을 침해한다는 비판이 제기된다고 분석했다. 경향신문 기사 속 문재인 전 대통령의 발언에 따르면, 문 전 대통령은 대학생들의 탄핵 규탄 움직임과 관련해 소통을 당부했다. 한겨레는 김민석 대표의 새해 탄핵 발언 및 격려금 공방을 다룬 기사 제목만 확인되었으며, 중앙일보는 탄핵 논리를 AI로 검색한 김 대표를 여당이 비판했다는 취지의 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "2차 총궐기 예고에… 김민석 “탄핵이 민주주의” 김어준 “이야 무서운데”",
+     "url": "https://www.chosun.com/politics/politics_general/2027/01/02/JMU7QH2COJFAXHBZCO2ITIQQ5E/",
+     "published": "1/2 00:50"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "盧탄핵 때 국회 재량 폭넓게 인정… 헌재가 줄탄핵 문 열어줬다",
+     "url": "https://www.chosun.com/national/court_law/2027/01/02/Y5NTMQWQCVHV7HTVKAD5VWGWXI/",
+     "published": "1/2 00:47"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘탄핵 논리’ AI 검색한 김민석에…주진우 “논리 없는 與 현주소”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92WGdjRWtFZkZZRllSS0w5T21vNV9xN1ZLQlZIOTFaRTVGZ1J1M09nOVNVSnBPdDJQSWR3NlloZGpGVGtvS2FIa1p0a2dXV0czekdXak9R?oc=5",
+     "published": "1/1 21:49",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "“대법관 격려금 8억” 공방…탄핵소추단 “조희대와 무관? 해괴한 법해석”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RLTJaREYtVU1LbzdZQ1lsdUtsZmRRY2hzd2ZpV19aRlp6U0dfd2FUa1U4S1cyU3ItOTdMM3I0T0hsYVBwTWRudWdPYmFYNlZfRnY3QW5tWGJQLUpIVElLMUhRSWpadWdlWUoyXzMtRm1nRnll?oc=5",
+     "published": "1/1 17:25",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "김민석, 새해 첫날 “조희대 탄핵으로 헌정질서 바로 세울 것”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEa1ZSMzV2OGdjZmZoSnJXdlBKR1ptU1R4bVY3RjUzU1pNVnQ5NTNjLVRrLUYxcV9zYnBPcW1UQVFtam41Vkh3QWdaRzlwVDlpbS1iaG4yc1F0V0lMNmZESTV3MFJYazc3X0EtOXpBSmwwVk5i?oc=5",
+     "published": "1/1 10:33",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "‘조희대 탄핵’ 선고 임기 만료 전 가능할까…집중심리·증인수가 관건",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5eTRSazhhXzRSSlZDNVhuaV85ak0tWlpiOFByb0N0TTJNbkNLbG9iN0t4WEFrWDM0OFpiRy1NT0hubEdydHJYSUNfY29oTklhWnV6a182d29TM1hPMUYxdXpZbkozbktMa1NsSzlLeHliZw?oc=5",
+     "published": "1/1 15:56",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "조희대 대법원장 ‘탄핵 찬성’은 33%···‘반대’는 59%[KBS·엠브레인]",
+     "url": "https://www.khan.co.kr/article/202701011447001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 14:47"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "김민석, AI에 탄핵 질문…주진우 \"논리 없는 민주당 현주소\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101065400001",
+     "published": "1/1 20:35"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "문재인 전 대통령 예방 및 정치권 신년 메시지",
+   "summary": "경향신문은 문재인 전 대통령이 사저를 예방한 김민석 더불어민주당 대표에게 \"거시경제 성과가 당내 분란으로 묻히고 있어 안타깝다\"며 당내 단결과 민생 지원, 청년과의 소통을 강조했다고 전했다. 이에 김 대표는 리더십을 발휘하겠다고 답했다. 문 전 대통령은 신년사에서 극심한 갈등 치유와 품격 있는 정치를 당부했고, 조정식 국회의장은 민생효능국회를 만들겠다고 밝혔다. 조선일보는 김민석 대표가 신년사에서 통합을 강조했으나 신년 인사회에 친청계 최고위원 2명이 불참하며 당내 계파 갈등 양상이 지속되고 있다고 보도했다. 한국경제는 문 전 대통령이 혁신당 지도부에 신뢰받는 정치를 당부했다는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "與 신년 인사회 “통합” 외쳤지만… 친청계 최고위원들 불참",
+     "url": "https://www.chosun.com/politics/assembly/2027/01/02/O75TBAUWMFAONJSDJCLRZZTV5Q/",
+     "published": "1/2 00:49"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "共に民主党、新年あいさつ会で「統合」訴えも…親チョン系最高委員2人欠席",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2027/01/02/OJFLVHFDB5DX5EG5G24V3REWQU/",
+     "published": "1/2 00:49"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "문재인, 김민석에 “대학생 선동됐다 규정 말길”···김 “리더십 발휘하겠다”",
+     "url": "https://www.khan.co.kr/article/202701011644001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 16:44"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "문재인 전 대통령 “정치가 품격과 안정 되찾길”",
+     "url": "https://www.khan.co.kr/article/202701011410011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 14:10"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "문재인, 혁신당 지도부에 국민이 신뢰하는 정치 당부",
+     "url": "https://www.hankyung.com/article/2027010153337",
+     "published": "1/1 18:42"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "문재인, 김민석에 \"경제 성과, 당내 갈등에 묻혀 아쉽고 안타까워\"",
+     "url": "https://www.hankyung.com/article/2027010153217",
+     "published": "1/1 18:16"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "文, 金에 화합 주문하며 \"대학생 선동·오도됐다 규정하면 안돼\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101055851001",
+     "published": "1/1 18:27"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "文, 혁신당에 \"국민에 신뢰 받는 정치 선도하길 기대\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101060000001",
+     "published": "1/1 18:25"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "서울역 진입 KTX 선로 무단진입자 충돌 사고",
+   "summary": "경향신문과 연합뉴스는 새해 첫날인 1일 오후 서울역으로 들어오던 부산발 KTX 열차가 선로에 무단으로 들어온 사람과 부딪혀 정차했다고 보도했다. 연합뉴스에 따르면 이 사고로 선로에 무단 진입한 20대 남성이 다리가 절단되는 중상을 입고 1시간여 만에 구조되어 병원으로 이송되었으며 의식은 있는 상태다. 당시 열차에는 800여 명의 승객이 타고 있었으나 승객 중 다친 사람은 없었고, 수습 과정에서 1시간 넘게 대기하는 불편을 겪었다. 코레일은 후속 열차 운행에는 차질이 없으며 구체적인 경위를 조사할 예정이라고 밝혔다. 중앙일보와 한국경제는 사고 발생 및 병원 이송 소식을 알리는 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "[속보] 서울역 진입 KTX 사상사고로 정차…1명 병원 이송",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45Zndyc1pvNkxjSkdhUkhEZWl5Y09fUjJlOTgwNjgxdzhhaVJZRFJfZF9ERkRFQ29hd1FhMWZXcjZ4LThmNG1iUXFnMlp5Q1NiYVpxZE13?oc=5",
+     "published": "1/1 22:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+     "url": "https://www.khan.co.kr/article/202701012316001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 23:16"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
+     "url": "https://www.hankyung.com/article/2027010154397",
+     "published": "1/1 22:54"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "KTX 진입중인 서울역 선로에 들어간 20대 남성 중상(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101070151004",
+     "published": "1/1 23:28"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
+     "url": "https://www.yna.co.kr/view/AKR20270101070100004",
+     "published": "1/1 23:03"
+    },
+    {
+     "outlet": "YTN",
+     "title": "서울역 승강장서 1명 열차 접촉사고...\"선로 무단 진입\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaOTNFUzV5Y1NVcmZXWG5jTkdHY2poNzdyQlRHNDhpb1RXOElBQ1ZvYmxFWkJZWGN1ZUpkQVlYMndMVlFuM2UwTTRBQU1MQWFTNUhxeDY1b0k2VG9IQy1pVGZ5anBjZVlOTkhlR0ZDcw?oc=5",
+     "published": "1/1 23:51",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "가수 비의 미얀마 공연을 둘러싼 비판과 논란",
+   "summary": "조선일보는 미얀마 군부와 연관된 행사에 출연한 가수 비를 둘러싼 논란을 전하며, 군부 쿠데타 이후의 학살과 인권 탄압, 국제사회의 제재 실태 및 관련국들의 외교적 상황을 조명했다. 반면 연합뉴스 기사의 관련 문구에 따르면 비 측은 정치적 목적이 없는 민간 문화 행사라는 입장을 표명했다. 중앙일보는 비가 특정 세력과의 연관성을 부인했다는 내용의 제목만 확인되었고, 한겨레는 유엔 특별보고관이 비판 성명을 내고 수익금 기부를 요구했다는 취지의 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“군부 정권의 피 묻은 돈 받았다” 비 공연이 들춘 ‘미얀마 잔혹사’",
+     "url": "https://www.chosun.com/international/international_general/2027/01/02/WADEPPHZSJBXXHKGXSVBHT2DH4/",
+     "published": "1/2 00:45"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "‘군부 미화’ 미얀마 공연 논란에…비 “특정 세력 연관 사실 아냐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54eE9rY0NLNzBCMGYyelZTazNaSENCbFRmZE8yV3hYRVJfeUwxTDAzaEo1cjNxUkUteFdjQmRVME81NkllX1FPbjhydC0ya2dRLTN4ZEt3?oc=5",
+     "published": "1/1 10:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5",
+     "published": "1/1 17:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 쿠바 공습과 관련한 국제 공방",
+   "summary": "경향신문은 이란 정부가 미국의 쿠바 공습 명분으로 지목된 '이란 무인기 및 군사 지원설'에 대해 완전한 거짓말이라고 강력히 반박했다고 전했다. 앞서 미국은 쿠바가 이란산 무기를 제공받아 군사 기술을 개발하고 있다는 의혹을 내세우며 공습의 정당성을 주장한 바 있다. 또한 경향신문은 쿠바의 실권자인 라울 카스트로 전 국가평의회 의장이 국영 언론을 통해 자국이 겪는 모든 장애물을 극복할 수 있다는 입장을 표명했다고 전했다. 중앙일보와 한겨레는 카스트로의 극복 메시지 및 미국의 드론 위협 주장과 이란의 반박을 전한 기사 제목만 확인되었다.",
+   "sources": [
+    {
+     "outlet": "중앙일보",
+     "title": "쿠바 실권자 라울 카스트로 “모든 장애 극복할 수 있다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54cjdycFUydTJ0eHFqRU5qOENxc0FRYndxTE5FekN3Vmd2VzNjZ2dhN0pxNUZDaWR0cWxZQmhVcEM2RUQ3UTQxSTJHWTFrQm1EV0xxWGFn?oc=5",
+     "published": "1/1 18:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "美 쿠바 공습 명분 된 드론 위협…이란, 군사지원설에 “완전한 거짓말”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05dzctb01XNmJGWnAtS1REQWhOMEYyamNyVDJPeUVxVHJqSnM3VUFYdGJjcVp1YktWMVBVazNYOHdTeDJHbW5iR05QMXBqSk1YNE1WT1lR?oc=5",
+     "published": "1/1 21:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "카스트로 “모든 장애물 극복할 것”…미 공습 뒤 첫 입장 표명",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMEdOWmpoaW1VYmYxcXFtaTBpX3B0YnhWRHJtNHk4RHNqajBIN01SYnZIX04tanhnTHIzcFdPd1puZW1YZXN2d2wyZkhPZHdueG9KUHRoeDV6NFdSSlhaeW9Nbmg3RDJEYkIzOWE5SXdRc3JRVENoRGtPRnNfUURHN3Z3?oc=5",
+     "published": "1/1 23:48",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "미 쿠바 공습 명분 된 ‘이란 드론 지원설’···이란 “거짓말”",
+     "url": "https://www.khan.co.kr/article/202701012002001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 20:02"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "쿠바 실권자 라울 카스트로 “모든 장애물 극복할 수 있어”",
+     "url": "https://www.khan.co.kr/article/202701011748011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 17:48"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 난관 극복할 수 있어\"(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20270101059552009",
+     "published": "1/2 01:08"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "美 쿠바 공습 명분 된 '드론 위협'…이란, 군사지원설 부인",
+     "url": "https://www.yna.co.kr/view/AKR20270101062600108",
+     "published": "1/1 19:17"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 장애 극복할 수 있어\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20270101059551009",
+     "published": "1/1 18:45"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Norfolk Southern Settles East Palestine Derailment Lawsuits",
+   "summary": "CNN reported that rail transportation company Norfolk Southern has reached a legal settlement with the states of Ohio and Pennsylvania concerning the toxic train derailment that took place in East Palestine in 2023. Because only the headline of this article has been verified from the provided material, detailed financial terms, formal conditions, and specific timelines for the agreement were omitted. Consequently, this concise summary is derived solely from the confirmed news headline without further reporting.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5",
+     "published": "Dec 31, 8:52 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "노퍽 서던, 이스트 팔레스타인 탈선 사고 소송 합의",
+   "summary_ko": "CNN은 철도 운송 회사인 노퍽 서던이 2023년 이스트 팔레스타인에서 발생한 유독 물질 열차 탈선 사고와 관련하여 오하이오주 및 펜실베이니아주와 법적 합의에 도달했다고 보도했습니다. 제공된 자료에서는 해당 기사의 제목만 확인되었기 때문에 구체적인 합의 금액, 공식 조건 및 세부 일정 등은 제공되지 않았습니다. 따라서 이 간략한 요약은 추가 보도 내용 없이 확인된 뉴스 헤드라인만을 근거로 작성되었습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Opposition and Impact of Trump School Choice Tax Credit",
+   "summary": "ABC News reported that several Democratic governors have opted out of the Trump administration's new Federal Scholarship Tax Credit. The government expects the nationwide program to cost roughly $26 billion annually and support 2.2 million scholarships by 2030. The funds cover private school tuition, homeschooling, and public school supplies. However, nearly a dozen states rejected the initiative out of concern that it will divert resources away from public education, with Maryland's Wes Moore pointing to a \"lack of clear guidance.\"",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Millions of kids in these states won't receive Trump's school choice tax credit",
+     "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979",
+     "published": "Jan 1, 5:06 AM ET"
+    }
+   ],
+   "title_ko": "트럼프의 학교 선택 세액 공제에 대한 반발과 영향",
+   "summary_ko": "ABC 뉴스는 여러 민주당 주지사들이 트럼프 행정부의 새로운 연방 장학금 세액 공제(FSTC) 프로그램 참여를 거부했다고 보도했습니다. 정부는 이 전국적 프로그램에 연간 약 260억 달러가 소요되며 2030년까지 220만 건의 장학금을 지원할 것으로 예상합니다. 지원금은 사립학교 학비, 홈스쿨링, 공립학교 학용품 구매 등에 사용될 수 있습니다. 그러나 10여 개 주에서는 이 프로그램이 공교육 재원을 빼앗아 갈 것을 우려해 거부했으며, 웨스 무어 메릴랜드 주지사는 \"명확한 지침의 부재\"를 지적했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Planning Commission Approves Trump DC Golf Course Project",
+   "summary": "ABC News reported that the National Capital Planning Commission approved Donald Trump's initiative to convert a historic public park and golf facilities at East Potomac Park into a championship-grade course. The project advanced through a 7-4 vote despite intense public opposition and ongoing legal challenges in court. The New Year’s Eve decision occurred just before a new Democratic Congress was set to convene, which could alter the panel's makeup, while commission chair Mark Paoletta engaged in heated debate with local District officials.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Planning commission approves Trump's DC golf course project despite public opposition",
+     "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
+     "published": "Jan 1, 9:10 AM ET"
+    }
+   ],
+   "title_ko": "수도계획위원회, 대중 반대에도 트럼프 DC 골프장 사업 승인",
+   "summary_ko": "ABC 뉴스는 국립수도계획위원회가 이스트 포토맥 공원의 유서 깊은 공립 공원과 골프장을 챔피언십 수준의 골프장으로 개조하려는 도널드 트럼프의 계획을 승인했다고 보도했습니다. 이 사업은 대중의 압도적인 반대와 법원에 계류 중인 여러 소송에도 불구하고 7대 4의 표결로 통과되었습니다. 이번 섣달그믐날 결정은 위원회 구성을 변경할 수 있는 새 민주당 의회가 개원하기 직전에 내려졌으며, 트럼프를 지지하는 마크 폴레타 위원장은 워싱턴 DC 대표자들과 치열한 공방을 벌였습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Administration Considers Actions on Cuba",
+   "summary": "According to NBC News, declassified intelligence sent by the Trump administration revealed that Cuba has advanced its drone program with technical components and assistance from China and potentially Russia. The report noted that this drone development gained traction during 2026. Meanwhile, CNN reported via a headline-only update that President Trump has refused to rule out deploying American troops into Cuba. Together, these reports indicate growing bilateral tensions and administrative scrutiny over foreign-backed Cuban military capabilities.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+     "published": "Jan 1, 10:31 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump declines to rule out sending troops into Cuba",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULXJhemc4S2lZenpFRjBNaG84eVF1UTY5LW5DeC05Uld3QzZlLWJvSy0yMzZ4UkIwbTRSdFctaWRhRkJDdTN1SGkyMm9iRnI2Y1owVWhsaTNrbDlwcUZadGNvaUp3TkZwN2FxWFdfSFFiUQ?oc=5",
+     "published": "Dec 31, 9:31 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프 행정부, 대쿠바 조치 검토 및 군사 개입 가능성 시사",
+   "summary_ko": "NBC 뉴스에 따르면 트럼프 행정부가 의회에 제출한 기밀 해제 정보는 쿠바가 중국과 러시아의 부품 및 기술 지원을 받아 드론 프로그램을 발전시켜 왔음을 보여주었습니다. 보도에 따르면 이러한 드론 개발은 2026년에 더욱 가속화되었습니다. 한편 CNN은 제목만 확인된 기사를 통해 트럼프 대통령이 쿠바에 미군을 파병하는 방안을 배제하지 않았다고 전했습니다. 두 보도는 외국의 지원을 받는 쿠바 군사력에 대한 행정부의 면밀한 감시와 양국 간 긴장 고조를 나타냅니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Warns Iran Against Military Action",
+   "summary": "CNN reported that Donald Trump warned Iran is \"misbehaving\" while contemplating renewed military action, though he stated there are no immediate plans for a military strike. Because only news headlines were verified for these reports, further background details, specific triggers, and context surrounding his statements remain unprovided in the excerpts. This coverage reflects the administration's public posturing and cautionary stance toward the Iranian regime strictly based on confirmed headline reports.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+     "published": "Dec 31, 9:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wUlZfWmRVaDFNUU1uZTdTNkxFUHMwRnpaUDZqZTFkTml4cFBMUy1SMGs3RXJ1NlhoWW1LdUVVeGw0NW0tTWF6QlZla3M2eC1QbjcyZXJod2FNZE5OcFZ4ZmNjdUdzSmlobzdYOHFFSTI?oc=5",
+     "published": "Dec 31, 9:24 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 군사 행동 재개 검토 속 이란에 경고",
+   "summary_ko": "CNN은 도널드 트럼프가 이란 정권이 \"나쁘게 행동하고 있다\"고 경고하며 군사 행동 재개를 고심하고 있으나, 당장 임박한 타격 계획은 없다고 밝혔음을 보도했습니다. 이들 기사는 제목만 확인되었기 때문에 구체적인 배경, 발언의 계기, 세부 정황 등은 발췌문에서 제공되지 않았습니다. 본 내용은 확인된 기사 헤드라인만을 근거로 이란 정권에 대한 트럼프 행정부의 대외적 압박과 경고 입장을 보여줍니다."
+  },
+  {
+   "section": "사회",
+   "title": "California Supreme Court Rejects Newsom Death Row Commutations",
+   "summary": "NBC News reported that the California Supreme Court rejected Governor Gavin Newsom's request to commute the sentences of all 548 inmates on the state's death row after a majority of justices declined to endorse his blanket clemency initiative. The governor's unprecedented clemency effort had required judicial review for most cases involved. Meanwhile, CNN corroborated the development through multiple headlines confirming that the state's high court turned down Newsom's sweeping bid to commute hundreds of capital punishment sentences across California.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "California Supreme Court rejects Newsom’s request to commute all death sentences",
+     "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
+     "published": "Dec 31, 10:06 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death sentences",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uS1czcnM3S3BMVjFXbEw4dnBDdGxQajdycFZld1Z2VVFISEp1aWZ5R21zQVBRb2c4QlJUdGxNcXR0Ym95OXp3YXhzbktXLVA3VFlyZXpjUUItVDRZTDhBZ1hPY0x2czNTRTlwY1pkNUlzdw?oc=5",
+     "published": "Dec 31, 9:47 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "California Supreme Court rejects Governor Newsom’s request to commute all death penalty sentences in state",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTG9iTHRyN2ZQdjZkWFpKWGxxRzI4ZHlGd0R5UktvdzdaWWk0SmNoU1I1clVKaDNOUGVKTmVCMEF5R3cyMkRSQWdraGFTSk01cFMtdHY3ZnROQ1ZFQjdzbWg3M2lZcEdJNnVpUjJVSDJvYzNVTUpwNy1zczRzd3VZSkpKc0taMlNjWmJzUFdaZWRyWDN3S1Q1d1Jva0poRVI0V0IxZFRqVXRWbHhmNnlMOVAwZTN4SWxveTg0UkRzQVd6S3VnU3ZGVmtfMjV1c2dycGtkRDdNZk9nQk1zUW5UUGNkRHlEZEk?oc=5",
+     "published": "Dec 31, 9:47 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "California Supreme Court rejects Gov. Newsom’s request to commute hundreds of death penalty sentences",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTjVjVTF4blZNcEZMTHdZVHBsWGw2eTZOcXlwckJLOExsWmlWeGE2czdjUUktRHFRRi1mWFMwTGw1UXFlNllFb2Z3S1dXZGx5MVFveEJCajdyYjZRdkFDZEwtUFEtRmdBdDVDb1FYN3VBaTFQbnZ3?oc=5",
+     "published": "Dec 31, 9:48 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "캘리포니아 대법원, 뉴섬 주지사의 사형수 전원 감형 요청 기각",
+   "summary_ko": "NBC 뉴스는 캘리포니아주 대법관 과반수가 사형수 전원 사면 계획을 지지하지 않음에 따라, 주 내 사형수 548명 전원을 감형해 달라는 개빈 뉴섬 주지사의 요청이 기각되었다고 보도했습니다. 주지사의 유례없는 사면 계획은 대다수 사건에서 주 최고 법원의 심리를 거쳐야 했습니다. 한편 CNN도 확인된 여러 헤드라인을 통해 주 대법원이 수백 건의 사형 선고를 감형하려던 뉴섬의 전면적 시도를 물리쳤다는 사실을 일관되게 전했습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Los Lobos Co-Founder Louie Pérez Dies at 73",
+   "summary": "NBC News reported that Louie Pérez, co-founder of the East Los Angeles musical group Los Lobos, has died at the age of 73, according to a statement released by the band. Pérez was instrumental in shaping the four-time Grammy Award-winning band's distinctive style, which fused Mexican American music with elements of punk, rockabilly, and country. The report noted his passing following a notable career, though the excerpt provided limited additional biographical specifics regarding the circumstances surrounding his death.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Louie Pérez, Los Lobos co-founder, dies at age 73",
+     "url": "https://www.nbcnews.com/news/us-news/louie-perez-los-lobos-co-founder-dies-age-73-rcna617329",
+     "published": "Jan 1, 1:36 AM ET"
+    }
+   ],
+   "title_ko": "로스 로보스 공동 설립자 루이 페레스, 73세로 별세",
+   "summary_ko": "NBC 뉴스는 이스트 로스앤젤레스 출신 밴드 '로스 로보스'의 공동 설립자인 루이 페레스가 73세를 일기로 별세했다고 밴드 발표를 인용해 보도했습니다. 페레스는 멕시코계 미국인 음악에 펑크, 로커빌리, 컨트리 등을 결합하여 그래미상을 네 차례 수상한 이 밴드의 독창적인 음악적 색채를 일구는 데 크게 기여했습니다. 해당 기사는 그의 화려한 경력과 사망 소식을 전했으나, 발췌문에는 사망 당시의 구체적인 상황에 관한 추가 정보는 포함되지 않았습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "UK Bans Cigarette Sales for Post-2008 Generation",
+   "summary": "NBC News reported that the United Kingdom has prohibited the sale of cigarettes to anyone born after 2008, effectively increasing the legal smoking age each year in an effort to phase out tobacco use entirely. This legislation makes the nation the second in the world to adopt such measures after the Maldives. CNN highlighted the generational impact of the law through a confirmed headline noting that individuals reaching adulthood this year will never legally purchase cigarettes under the newly enacted nationwide restrictions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+     "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+     "published": "Jan 1, 7:52 AM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5",
+     "published": "Jan 1, 9:00 AM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "영국, 2008년 이후 출생자에 대한 담배 판매 금지",
+   "summary_ko": "NBC 뉴스는 영국이 흡연을 점진적으로 근절하기 위해 흡연 가능 연령을 매년 상향 조정하면서 2008년 이후 출생자에 대한 담배 판매를 금지했다고 보도했습니다. 이번 법안 통과로 영국은 몰디브에 이어 전 세계에서 두 번째로 이러한 규제를 시행하는 국가가 되었습니다. CNN 또한 확인된 헤드라인을 통해, 새로 발효된 국가 규제에 따라 올해 성인이 되는 이들이 평생 합법적으로 담배를 살 수 없게 되었다며 이 법이 가져올 세대적 영향을 조명했습니다."
+  }
+ ]
+}
