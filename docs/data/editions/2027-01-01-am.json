@@ -1,0 +1,533 @@
+{
+ "id": "2027-01-01-am",
+ "date": "2027-01-01",
+ "slot": "am",
+ "collected_at": "2027-01-01 10:19 KST",
+ "window": "01/01 01:18 ~ 01/01 10:19 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": ""
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "지난해 연간 수출 1조1931억 달러 달성 역대 최대",
+   "summary": "조선일보는 지난해 한국 수출이 AI 반도체 수요 증가와 반도체 호황에 힘입어 사상 최초로 연간 수출 1조 달러를 돌파하며 1조 1931억 달러의 역대 최대 실적을 기록했다고 전했다. 경향신문은 산업통상부를 인용해 지난해 12월 월간 수출액이 1413억 달러로 역대 최고를 기록했으며, 연간 무역수지는 4048억 달러 흑자를 달성했고 글로벌 수출 순위는 세계 4위에 오를 것으로 전망된다고 보도했다. 한국경제는 지난해 무역수지가 역대 최대인 4048억달러 흑자를 기록했다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "작년 수출 1조1931억달러 역대 최대… 세계 4위 전망",
+     "url": "https://www.chosun.com/economy/economy_general/2027/01/01/G5QTMYZSMY3WCYJRMFSTIODDGE/",
+     "published": "1/1 10:07"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "지난해 수출 1조1931억달러 사상 최대… 세계 4위 전망",
+     "url": "https://www.chosun.com/economy/economy_general/2027/01/01/PKP3CEQOMNHVVJ63IZCZYXTISQ/",
+     "published": "1/1 09:05"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "韓国の昨年輸出1兆1931億ドル、過去最高…世界4位見通し",
+     "url": "https://www.chosun.com/jp/economy-jp/2027/01/01/OX2HZUTS7FAX3OKXH5KVW4PAWQ/",
+     "published": "1/1 09:05"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 12월 수출 1413억달러…월 기준 최고 기록",
+     "url": "https://www.khan.co.kr/article/202701010904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 09:04"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+     "url": "https://www.hankyung.com/article/2027010147377",
+     "published": "1/1 09:07"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+     "url": "https://www.hankyung.com/article/2027010147347",
+     "published": "1/1 09:05"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "[속보] 작년 수출 1조1931억달러로 68% 증가…사상 최대",
+     "url": "https://www.hankyung.com/article/2027010147237",
+     "published": "1/1 09:01"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+     "url": "https://www.yna.co.kr/view/AKR20270101023951003",
+     "published": "1/1 09:30"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "트럼프 미 대통령 캐나다산 車관세 35%로 인상 발표",
+   "summary": "조선일보는 도널드 트럼프 미국 대통령이 무역확장법 232조를 적용해 캐나다산 자동차 관세를 35%로 인상하고, 한국 등 주요 흑자국을 겨냥한 보호무역 기조를 유지하면서 미국 내 공장 증설 시 관세 감면 혜택을 부여하는 방안을 포함했다고 전했다. 경향신문은 트럼프 대통령이 포고문을 통해 캐나다산 승용차 및 핵심 부품 관세를 35%로 인상한다고 발표하면서, 한국 등에 대해서는 “관세 및 비관세 장벽을 무기로 미국과의 교역에서 막대한 흑자를 창출했다”고 주장했다고 보도했다. 한국경제는 이번 조치가 기존 25%에서 10%포인트 인상된 것이며, 미국 공장 신·증설 조건으로 관세를 낮추는 방안이 포함되었다고 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "트럼프, 캐나다 車관세 35%로 인상… “한국도 막대한 흑자국”",
+     "url": "https://www.chosun.com/international/us/2027/01/01/445YZ6C6BZBSLNVKY5C7RUHBQI/",
+     "published": "1/1 08:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프, 캐나다 자동차 관세 35%로 인상···“한국·일본 등도 막대한 흑자국” 거론",
+     "url": "https://www.khan.co.kr/article/202701010852001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 08:52"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…美 공장 지으면 10%로 낮춘다",
+     "url": "https://www.hankyung.com/article/202701014656i",
+     "published": "1/1 08:06"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "주요 대기업 총수 신년사서 AI 중심 적기 투자 강조",
+   "summary": "경향신문과 연합뉴스는 박정원 두산그룹 회장이 신년사를 통해 적기 투자와 차질 없는 실행으로 AI 시대 성장 기반을 공고히 하자고 당부했다고 전했다. 박 회장은 클린에너지, 스마트머신, 반도체 및 첨단소재를 3대 축으로 꼽으며 AI 전환(AX)의 성과 창출을 주문했다. 또한 최태원 SK그룹 회장은 신년사에서 메모리 반도체 경쟁력을 바탕으로 인공지능 인프라 사업을 키우고 전기화 분야로 확장하는 'AI 플라이휠'을 강조하며, 기업 작동 원리의 근본적인 재설계를 주문했다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "경향신문",
+     "title": "박정원 두산 회장 신년사 “적기 투자로 AI 시대 성장 기반 공고히”",
+     "url": "https://www.khan.co.kr/article/202701010948001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 09:48"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "최태원 SK회장 신년사 “AI로 성장 이어가자”…‘틀 깨는 변화’도 주문",
+     "url": "https://www.khan.co.kr/article/202701010938001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 09:38"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[신년사] SK 최태원 \"기회 맞물려 더 큰 성장 이끄는 AI 플라이휠 돌려야\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101028900003",
+     "published": "1/1 10:14"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "[신년사] 두산 박정원 \"적기 투자로 AI 시대 성장 기반 강화\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101031700003",
+     "published": "1/1 10:13"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "이재명 대통령 새해 첫날 현충원 참배 및 신년사",
+   "summary": "조선일보와 중앙일보, 한겨레 등은 이재명 대통령이 새해 첫날 국립서울현충원을 찾아 참배하고 방명록에 '함께 행복한 나라, 함께 성장하는 대한민국'을 남겼다고 전했다. 이 대통령은 신년사에서 양극화를 재난으로 규정하며 3대 민생 프로젝트 추진과 통합 정치 실천을 약속하고 민생 회복에 총력을 다하겠다는 국정 운영 방향을 발표했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "李, 현충원 참배로 새해 시작 “함께 행복한 나라 함께 성장하는 대한민국”",
+     "url": "https://www.chosun.com/politics/politics_general/2027/01/01/A7XHT2PCM5FHRKON5MSLNCNULE/",
+     "published": "1/1 08:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "李大統領、顕忠院参拝で新年スタート「共に幸せな国、共に成長する大韓民国」",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2027/01/01/OBSFQVESCNCMBGEWGVOBUWDHWI/",
+     "published": "1/1 08:52"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "李대통령 신년사 “양극화는 재난…민생역전 새 역사 쓰겠다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KX2huVUE4cmlJWHJyaHZ1UFA2XzdodHNscFE0QWtfX1lVR3V6S01peGwySUJOeGEtRWxVQkNnZ3FiWkVscThhbnpOYjZRa0l0dmRFa0Rn?oc=5",
+     "published": "1/1 09:39",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[포토] 이 대통령, 현충원 참배…방명록엔 “함께 행복한 나라”",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DVjdKQ1pJdnVGYWhLWXY4QWZ6Q3d5T2JSQWpsbVpTMWdPMW82VDFzazlkU2VsNEluWnpGNTZ1UWh4S2JBRFpjWmVjWXhOV0dmSy1ORzAyRDZsMmRRS2l3eWl3Z0lVUWFQWUVj?oc=5",
+     "published": "1/1 10:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "이 대통령 새해 첫날 현충원 참배…“함께 성장하는 대한민국”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XV0I5QU1jTENPVlJ3SUktQ0ducm9yd2RQdHdib00zT0JkTDg1TFVwQ2RyQUs0MnM5blNyTFVfVXdsRGd3WlgyMDBIYl9zaDdpYzdrcFdTOUFCZjdsellnNXJEMWgzbTIza0RFcXI5c2wxdEFO?oc=5",
+     "published": "1/1 10:11",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보] 이 대통령 신년사 “생각이 다른 국민 목소리에 겸허히 귀 기울이겠다···통합·포용 정치 실천”",
+     "url": "https://www.khan.co.kr/article/202701010500001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 05:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이 대통령, 새해 첫 공식 일정으로 현충원 참배",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rd2N4T1NQQnR6Z2hxQlFCV3R4TjJaZVRWeUU2T2drRmVFRXpFTkM2Q2tuSU4xSXN1YmVPWUZ5aVFWemRiazU5eTR1T2RZWE9MYnJRdmlubmVWQU1mYzFpbHpmYWNlNGE1RUthc1V3Zw?oc=5",
+     "published": "1/1 08:53",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이재명 대통령, 새해 첫 공식 일정으로 현충원 참배 [현장영상+]",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nbnkyMFJaR0tnaGlCVGs0cmRLQWdzbGV0bFNKdjVjdU1WeHY0Zlk0VHFNUkhBSmNPQ0NRREpaSDhtYWNybk9tMWZYZ0xORHJuZkZ1OWNzMDhFUHFROXc?oc=5",
+     "published": "1/1 08:28",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "야당 대법원장 탄핵 추진 및 헌재 심판 절차",
+   "summary": "조선일보와 YTN은 더불어민주당 김민석 대표가 새해 첫날 조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다고 밝혔으며, 민주당은 조 대법원장이 격려금 지급 주체와 무관하다는 입장에 대해 유체이탈 화법이라 비판했다고 전했다. 한겨레는 헌법재판소가 조 대법원장 측에는 이재명 사건 신속 처리 이유를 물었고, 국회 소추단 측에는 소추 사유 보강을 요구했으며, 탄핵소추단이 감사원으로부터 대법원장이 격려금 지급 주체라는 답변을 받았다고 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "김민석, 새해 첫날 “曺 탄핵으로 민주주의 세울 것”",
+     "url": "https://www.chosun.com/politics/politics_general/2027/01/01/LAUYSSGE3BBDHDUYMJW2RBAHCA/",
+     "published": "1/1 10:04"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "헌재, 조희대 쪽에 ‘이재명 사건 신속처리 왜?’…국회 쪽엔 소추사유 보강 요구",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVVU2Q2xkS1VnMEpCUWx6UTllc3cxLU5ScnVPRms5c3BBNWNReHZXM0FqbjdpcjZYNkZvbHpoX0Rla2VzbXZIcjRycGFKSVE5aUpQMm9fNmd4bklhQjRzaXFwTkpPYjRPeTFhampFblBMUQ?oc=5",
+     "published": "1/1 07:17",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "조희대 탄핵소추단 “감사원, ‘대법원장이 격려금 지급 주체’ 답변”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0taHA0SVNXaDgwZy10VGJvVTFQcXhMM09wdTNka2czaUVzeThycFdtMzJrZXFXRGZDb2tucVNGVnFBMTJmZnRFRUNiaVFiRVpxLVlGV0NrRGE4NTMtcWNDc2FablFEOE9xbkNpS0Jzb1gweURQ?oc=5",
+     "published": "1/1 09:18",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김민석, 새해 일성으로 \"조희대 탄핵으로 민주주의 세울 것\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jTzMtYnNHMmFRaEd1Y1VKN0lVaXl6OURwWEUtNWJ6UUR4QTVReFlQMVZXYXVnTTNxbTFoZW1kUnZpNEhIeUZxZkJITE9NeUIwdTdBSVZWNnRBVS1vcmc?oc=5",
+     "published": "1/1 10:04",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "민주 \"조희대, '격려금 무관' 유체이탈 화법 일관\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00bTJkdjFhQ05ianUtXzNTN2lQanRXVTR0NlF2V3NPN0xKVDVjaVJJN1JsUlVHZzBCSHJCbHVUT2U0ZlA2ZFB4c0QzODg0X3hMQVItVkJOOW50elBSSHc?oc=5",
+     "published": "1/1 09:07",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "초유의 대법원장 탄핵심판...헌재, 임기 만료 전 결론 낼까?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DOVBTUEJ3Qk5WT0lxWWxuLUxkLWdCdkVBRWRyU25Pc0hQcl9uTjlzNjN1bXFRYjdGY1ItMHAydGlPMnVpSExDSnJsRWd4UDJzMmlrMWdlRGg5NE44UmpEUjZGN0FqNGxDc09rbVNwTQ?oc=5",
+     "published": "1/1 03:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "초유의 대법원장 탄핵심판...헌재, 임기 만료 전 결론 낼까?",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15LW1veVlUYml2dmV3dkx0cUFYeGJLcFdpZVlSNVFRR0N4VnJvVklpeWxNZk1uSkpSWlh5UWtDRE5GNGhxR1RxQ2phb292TjduQzdaaUFrX2lBUFlYSHltbl9wV2FVcUltUVV4cTJ1bHctSDQ4QkE?oc=5",
+     "published": "1/1 03:05",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "익산 주택서 외국인 여성 사상…용의자 사망",
+   "summary": "조선일보, 경향신문, YTN 등은 전북 익산시 신동의 한 주택에서 둔기에 맞아 인도 국적의 20대 여성 A씨가 숨지고 네팔 국적의 20대 여성 B씨가 크게 다치는 사건이 발생했다고 전했다. 경찰은 지인 관계인 우간다 국적의 40대 남성을 유력 용의자로 특정했으나, 해당 남성이 자택에서 숨진 채 발견되어 정확한 사건 경위를 조사하고 있다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "익산 원룸서 20대 인도 여성 피살… 우간다 국적 용의자도 숨져",
+     "url": "https://www.chosun.com/national/incident/2027/01/01/6CMEJVLWHNC75HBAB3CSB7EK6M/",
+     "published": "1/1 09:03"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "益山のワンルームで20代インド人女性殺害…ウガンダ国籍容疑者も死亡",
+     "url": "https://www.chosun.com/jp/politics-national-jp/2027/01/01/C5I7ITMCDRCJRFW6N4YAETPUZY/",
+     "published": "1/1 09:03"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자는 숨져",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TSVJhQS1Pc0NqWS0xTnlhYWlfbllrbEpDeFBjUklCamRUV3hCMnR2dUFuWmt1Q2ZlVFFicG14U2E1ZUNwczFvZXZmNmJCX0lfNFJXYmdrbnY4YXVMaGQ2Yw?oc=5",
+     "published": "1/1 09:30",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "외국인 여성 2명 둔기에 맞아 1명 사망···익산서 유력 용의자도 숨져",
+     "url": "https://www.khan.co.kr/article/202701010741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 07:41"
+    },
+    {
+     "outlet": "YTN",
+     "title": "익산서 둔기에 맞아 2명 사상...용의자 극단적 선택",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFbU5xQldHMThnczd0TE9nRXphRVZ0R3kxbzMxckd4M3NzMS14NDRpVVFEX3RESzJaM1BoLTBrQWFlLXJ2YVFRb1Yxc3VkdDgtTF85VUs2MXI3ZktuZlpHelJ3Smh3ZnlnbmtHR3pPNA?oc=5",
+     "published": "1/1 07:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "가수 비 미얀마 공연 강행 논란 및 입장 표명",
+   "summary": "조선일보와 연합뉴스 등은 내전 중인 미얀마에서 새해맞이 공연에 출연한 가수 비가 군부 미화 및 군부 연루 의혹으로 국제적 논란에 휩싸였다고 전했다. 비의 소속사 레인컴퍼니는 이번 공연이 정치적 목적이 없는 순수 민간 문화 행사였으며, 주최사 측으로부터 군부 관계자의 지분이나 제재 대상이 아니라는 확인 문서를 전달받았다고 해명했다. 또한 수개월 전부터 약속된 일정으로 일방적 취소가 어려웠으며 과대 해석되지 않기를 바란다고 밝혔다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "가수 비, ‘군부 미화’ 공연 출연 강행… 유엔 보고관 “피 묻은 돈 받았다”",
+     "url": "https://www.chosun.com/international/us/2027/01/01/B2GAD4CVOBDVXH2DYMTW5RKIHI/",
+     "published": "1/1 06:46"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "ピ、ミャンマー公演物議に「政治目的ない民間行事、歪曲されないよう」",
+     "url": "https://www.chosun.com/jp-entame/entame-topics/2027/01/01/ROLTI4Q27FE4HHXF7GTASQPQNU/",
+     "published": "1/1 09:33"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "비, 미얀마 공연 논란에 입 열었다..\"정치 목적 아닌 민간행사, 왜곡되지 않길\" (전문)[공식]",
+     "url": "https://www.chosun.com/entertainments/music/2027/01/01/HAYTOMZSMQ2DQY3GHBRDGNRVMY/",
+     "published": "1/1 09:33"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101028500005",
+     "published": "1/1 10:08"
+    },
+    {
+     "outlet": "YTN",
+     "title": "가수 비, 미얀마 공연 강행...\"군부와 무관 확인받아\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JZ1g3WjluTnJHa3djTFBYdlBDenF6RTNoaXAwYlBQaFVrMmNXVFlRVUd4OFkwcWNFSzdYZWpfNWZxeWJ6T0JaVktVWFVTbnVySnlMSHVJbFp5SDhoYWc?oc=5",
+     "published": "1/1 09:44",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국의 이란 추가 폭격 검토와 전면전 경고",
+   "summary": "경향신문과 YTN은 트럼프 미국 대통령이 고위 참모들과 이란에 대한 군사작전 방안을 논의하며 추가 공습 가능성을 검토하고 있으나, 엑시오스 통화에서는 아직 결정된 바가 없다고 밝혔다고 보도했다. 이에 이란 고위 안보 소식통은 미군이 재공격할 경우 전쟁을 중동 전역으로 확대하고 적과 연관된 모든 것을 표적으로 삼겠다고 경고했으며, 카타르와 오만 등은 긴장 완화를 논의하고 있다고 전했다.",
+   "sources": [
+    {
+     "outlet": "한겨레",
+     "title": "트럼프 “이란 폭격 재개, 아직 결정 안해”",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdU5MZkJFTnpkNnZ2QmRXTDdNU2UwbTZMa2NVNVhJYzhCcFRqTnNsdkhDclVDdWxWLWtTbndxLVh6OHBmUnN1TGxjcTVBTWUzQlRwN2R0ZjMxRV84dEtwWlZaSjFxbEpYRWJsTm5jeWJxQzc2MVV2dlpQSjNYaUtSV0tB?oc=5",
+     "published": "1/1 09:03",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "이란 안보소식통 “미 재공격시 중동 넘어 전면전···적과 연관된 모든 곳 표적”",
+     "url": "https://www.khan.co.kr/article/202701010910001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 09:10"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "트럼프 “이란 폭격 재개 아직 결정 안 해”",
+     "url": "https://www.khan.co.kr/article/202701010843001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/1 08:43"
+    },
+    {
+     "outlet": "YTN",
+     "title": "이란 \"미국 재공격하면 중동 전면전으로 확대\" 경고",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EOEFEaGQ4dGU2ckJJMy1NeHJ2MHNJazhPeXN5bk9OT0RSMkRVTzlyVFhxc1N5N00wNXVNTUhjcG9oWm9JUEl6ci15SXpaZThXMC1jVmdfRC1hUnhNQmc?oc=5",
+     "published": "1/1 07:41",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "미, 이란 재공격 가능성에...카타르·오만, 긴장 완화 논의",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OQ2J2ZG81UUlQZC1EUEp1aHhwb3hQdWZJUmFLeTBQVWduWFdEQlNLdlJLN2Q0a2MtZE5QRUR3dXR6Q29DV3hIellnVV9fQ3NzSHdTWWRKeHpiS09nVm1mVVJMc0RITDh2V2V3Q3ViaFE0OUpOc1E?oc=5",
+     "published": "1/1 05:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프, 이란 폭격 재개 여부에 \"아직 결정 안 해\"",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zOTBGWkJjVzlCRllzX2VoSm9aM3RuWnNjcFlLc2Y5UGlHalVXQzhjeDVVb2YwMTdXbHh2M3Z0U2N2LUlLc0VkUGdhRHVndlFzbTRJRTRPMDkzRUR4M2c?oc=5",
+     "published": "1/1 06:45",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "YTN",
+     "title": "트럼프, 새해에도 '미국 우선주의'...\"이란 공격, 아직 결정 안 해\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IaGN5MFNTa0V0WHhvbGhfYi1jemhpaFhPdUQ0VENaZ2tkSU4tbXVHVlpma2h6dm1QZkpPVXRjanFlTGtYZTFoaXExUnI0YU0tNXNETU83UnNMWk1NYjl4ZHJwbWlwX09lU096U3c4N1BqWldaOEE?oc=5",
+     "published": "1/1 07:46",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "경제",
+   "title": "Trump Imposes 35% Tariff on Canadian Auto Imports",
+   "summary": "NBC News, ABC News, and CNN reported on President Trump's proclamation imposing a 35% tariff on Canadian car and auto part imports. ABC News noted this raises the current 25% rate within a week of publication, highlighting Trump's quote, \"Canada has been ripping us off for years, but we won't allow it to continue any longer.\" NBC News observed that the new levy is lower than Trump's earlier threat of 50% and initially excludes large trucks. Meanwhile, CNN focused its reporting on how American consumers will ultimately absorb the financial burden of these trade penalties.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+     "published": "Dec 31, 5:21 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+     "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+     "published": "Dec 31, 4:48 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
+     "published": "Dec 31, 5:08 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412",
+     "published": "Dec 31, 7:14 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 캐나다산 자동차 수입품에 35% 관세 부과",
+   "summary_ko": "NBC 뉴스, ABC 뉴스, CNN은 캐나다산 자동차 및 부품 수입품에 35% 관세를 부과하는 트럼프 대통령의 선언을 보도했습니다. ABC 뉴스는 이 조치가 기존 25% 관세율을 인상하며 일주일 이내에 발효된다고 전하며 \"캐나다는 수년간 우리를 뜯어먹었지만, 더 이상 이를 방치하지 않을 것\"이라는 트럼프의 말을 조명했습니다. NBC 뉴스는 이번 관세가 트럼프가 이전에 위협했던 50%보다 낮으며 대형 트럭은 즉각 포함되지 않은 것으로 보인다고 분석했습니다. 한편 CNN은 미국 소비자들이 결국 이러한 무역 제재의 경제적 대가를 치르게 될 것이라는 점에 집중하여 보도했습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Wall Street Wraps Up Worst Year Since 2022",
+   "summary": "CNN reported that Wall Street experienced its worst year since 2022, though it noted there were still plenty of market winners in 2026. Because only the article headline was confirmed in the provided text, additional details about market performance remain unavailable.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
+     "published": "Dec 31, 5:30 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "월가, 2022년 이후 최악의 해 기록",
+   "summary_ko": "CNN은 월가가 2022년 이후 최악의 해를 보냈으나 2026년에도 여전히 많은 시장 승자가 존재했다고 보도했습니다. 제공된 텍스트에서는 기사 제목만 확인되었기 때문에 시장 성과에 대한 추가적인 세부 정보는 알 수 없습니다."
+  },
+  {
+   "section": "경제",
+   "title": "Trump Imposes 15% Tariff on Refined Copper Imports",
+   "summary": "ABC News reported that the Trump administration will impose a 15% tariff on refined copper imports starting Friday, with rates doubling to 30% in 2028. The White House stated the policy addresses national security risks from import dependency and boosts domestic production. The report highlighted that the decision caused copper prices to jump and could raise costs across home construction, electrical grids, appliances, and AI data center development, given that products like sheets, wires, and tubes are heavily impacted.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
+     "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+     "published": "Dec 31, 1:05 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 정제 구리 수입품에 15% 관세 부과",
+   "summary_ko": "ABC 뉴스는 트럼프 행정부가 금요일부터 정제 구리 수입품에 15% 관세를 부과하며 2028년에는 관세율이 30%로 두 배가 된다고 보도했습니다. 백악관은 이번 정책이 수입 의존에 따른 국가 안보 위험을 해결하고 국내 생산을 장려하기 위한 것이라고 밝혔습니다. 이 보도는 이번 결정으로 구리 가격이 급등했으며 시트, 전선, 관 같은 제품이 큰 영향을 받음에 따라 주택 건설, 전력망, 가전제품, AI 데이터 센터 구축 전반에서 비용이 상승할 수 있다고 강조했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Names Lee Zeldin as Acting UN Ambassador",
+   "summary": "NBC News and CNN reported that President Trump appointed Environmental Protection Agency administrator Lee Zeldin as the acting U.S. ambassador to the United Nations. NBC News detailed that Zeldin replaces outgoing ambassador Mike Waltz immediately, though Trump did not specify whether Zeldin would eventually be nominated for the position permanently. CNN covered the story by framing the appointment as the EPA chief taking on a secondary role within the administration, confirming Zeldin's dual responsibilities.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-appoints-epa-chief-lee-zeldin-acting-un-ambassador-rcna617285",
+     "published": "Dec 31, 4:45 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "EPA administrator picks up a second job: acting US ambassador to the UN",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42cHpKbm9uekM5TFdyQXE5VGgwWWN5bFhnRm9YSHJwalVFT3ZGZW4yN2V2TEl6cG03Uk1xczBvOTNWMnBmelB5dVU5RGZ1UzZ5Q0tLSmhmTDFmMzRxVnJ1UXVZQUxlODBrdGFzUW1UV3VNbEhvODFmdFZ3?oc=5",
+     "published": "Dec 31, 4:43 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "트럼프, 리 젤딘을 주유엔 대행 대사로 지명",
+   "summary_ko": "NBC 뉴스 및 CNN은 트럼프 대통령이 리 젤딘 환경보호청(EPA) 청장을 주유엔 미국 대행 대사로 임명했다고 보도했습니다. NBC 뉴스는 젤딘이 물러나는 마이크 월츠 대사를 즉시 대체하지만, 트럼프가 젤딘을 영구적으로 지명할지 여부는 밝히지 않았다고 기술했습니다. CNN은 젤딘의 이중 책임을 확인하며 이번 임명을 EPA 수장이 행정부 내에서 두 번째 직무를 맡게 된 것으로 보도했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "Trump Briefed on Potential Cuban Drone Threat",
+   "summary": "NBC News reported that President Trump was briefed on Israeli intelligence regarding potential Cuban drone threats targeting his Mar-a-Lago estate in Florida. The briefing followed a U.S. precision strike against Cuba using F-35 jets days earlier. In an exclusive interview, Trump minimized the potential peril, remarking, \"It’s not dangerous as long as we know about it.\" NBC News highlighted that while the administration remains watchful, the president publicly downplayed any immediate security concerns regarding the situation.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+     "url": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+     "published": "Dec 31, 6:53 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
+     "published": "Dec 31, 2:11 PM ET"
+    }
+   ],
+   "title_ko": "트럼프, 쿠바 드론 위협 가능성 브리핑 받아",
+   "summary_ko": "NBC 뉴스는 트럼프 대통령이 플로리다주 마라라고 리조트를 겨냥할 수 있는 쿠바 드론 위협에 관한 이스라엘 정보기관의 브리핑을 받았다고 보도했습니다. 이번 브리핑은 며칠 전 미국이 F-35 전투기를 사용해 쿠바에 정밀 타격을 가한 이후 이루어졌습니다. 독점 인터뷰에서 트럼프는 \"우리가 알고 있는 한 위험하지 않다\"고 말하며 잠재적 위험을 낮게 평가했습니다. NBC 뉴스는 행정부가 경계를 유지하는 가운데 대통령이 해당 상황에 대한 즉각적인 안보 우려를 공개적으로 일축했다고 전했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Florida Gay Bar Raises 100 Pride Flags After City Removal",
+   "summary": "CNN reported that a Florida gay bar raised 100 Pride and transgender flags after city officials removed two flags. Only the headline was confirmed in the available text, leaving further context about the specific location, city motivations, or community reactions unrecorded.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Florida gay bar raises 100 Pride and trans flags after city takes down two",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGpwRkJ2WnB6UUV6dzBqYmV3M1BqS0gtSXNVbUJBNlAyU2tldW9waDl6Ym9BNU15VzYtenl6SVA2QWZ5TzJzZnM5eTFCMTlfdk1iU29QaGI3LWZJQ3ZSSFNocUxpUng5TUJVMTFkamRVMGdlakQ4b1IzcmNPQlZ4VllnWW5KM1BoMDdGVGdIRFh0QTdydjB0ZFRrOA?oc=5",
+     "published": "Dec 31, 4:58 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "플로리다 게이 바, 시의 철거 조치 후 프라이드 깃발 100개 게양",
+   "summary_ko": "CNN은 시 당국이 깃발 2개를 철거한 후 플로리다의 한 게이 바가 100개의 프라이드 및 트랜스젠더 깃발을 게양했다고 보도했습니다. 제공된 텍스트에서는 기사의 제목만 확인되었으며, 구체적인 위치, 시 당국의 조치 이유, 지역사회 반응에 대한 자세한 정보는 포함되지 않았습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Kiefer Sutherland Charged Following Uber Driver Altercation",
+   "summary": "ABC News reported that actor Kiefer Sutherland faces three misdemeanor charges following an altercation with an Uber driver in Los Angeles. The charges—criminal threats, battery, and assault—were filed nearly a year after his January arrest near Sunset Boulevard. Authorities noted no injuries required medical treatment at the scene. If convicted, the \"24\" star could receive over two years in jail and face fines exceeding $10,000. ABC News sought comment from Sutherland's representative regarding the legal filing.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "Kiefer Sutherland charged with 3 misdemeanors in alleged Uber driver altercation",
+     "url": "https://abcnews.com/GMA/Culture/kiefer-sutherland-charged-3-misdemeanors-alleged-uber-driver/story?id=139290946",
+     "published": "Dec 31, 7:45 PM ET"
+    }
+   ],
+   "title_ko": "키퍼 서덜랜드, 우버 운전사와의 말다툼 후 고소당해",
+   "summary_ko": "ABC 뉴스는 배우 키퍼 서덜랜드가 로스앤젤레스에서 우버 운전사와의 말다툼 이후 3건의 경범죄 혐의로 고소당했다고 보도했습니다. 형사상 협박, 폭행, 중상해를 입힐 수 있는 유형력에 의한 공격 혐의는 선셋 블러バード 근처에서 일어난 그의 1월 체포 이후 1년 가깝게 지나 제기되었습니다. 당국은 현장에서 의료 치료가 필요한 부상은 보고되지 않았다고 밝혔습니다. 유죄가 확정될 경우 '24'의 스타 서덜랜드는 2년 이상의 징역형과 1만 달러를 초과하는 벌금형에 처해질 수 있습니다. ABC 뉴스는 이번 법적 절차에 대해 서덜랜드 측 대리인에게 입장을 요청했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "US Strikes Targets in Cuba and Issues Regional Warning",
+   "summary": "ABC News reported on U.S. military strikes hitting a military shipyard in Havana, Cuba, which President Trump claimed stored security-threatening drones. Local security footage captured the early-morning explosions that shook nearby residents. Following the attack, the U.S. State Department issued a rare regional alert for the Caribbean, labeling Cuba's status \"complex and unpredictable.\" Officials urged travelers to avoid crowds, monitor flights, consider sheltering in place, or depart Cuba due to potential transport disruptions.",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "title": "US State Department issues rare regional warning for Caribbean after Cuba attack",
+     "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803",
+     "published": "Dec 31, 11:38 AM ET"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Home security footage captures US strike on Cuba",
+     "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
+     "published": "Dec 31, 1:46 PM ET"
+    }
+   ],
+   "title_ko": "미국, 쿠바 내 목표물 타격 및 지역 경보 발령",
+   "summary_ko": "ABC 뉴스는 트럼프 대통령이 안보를 위협하는 드론이 보관되어 있다고 주장한 쿠바 하바나의 군사 조선소를 미군이 타격했다고 보도했습니다. 현지 방범 카메라에는 이른 아침 이웃 주민들을 뒤흔든 폭발 장면이 포착되었습니다. 공격 이후 미국 국무부는 쿠바의 상황을 \"복잡하고 예측할 수 없다\"고 규정하며 카리브해 지역에 이례적인 경보를 발령했습니다. 당국은 운송 차질 가능성을 이유로 여행객들에게 군중을 피하고 항공 편을 확인하며 대피하거나 쿠바를 떠날 것을 권고했습니다."
+  }
+ ]
+}
