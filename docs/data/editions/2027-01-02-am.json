@@ -1,0 +1,472 @@
+{
+ "id": "2027-01-02-am",
+ "date": "2027-01-02",
+ "slot": "am",
+ "collected_at": "2027-01-02 10:09 KST",
+ "window": "01/02 01:34 ~ 01/02 10:09 KST",
+ "note": "Google 뉴스 RSS로 수집한 언론사(링크가 Google 뉴스를 거쳐 원문으로 이동): 중앙일보, 한겨레, YTN, CNN",
+ "fill_note": {
+  "domestic": "",
+  "foreign": "이번 시간대에 경제 기사가 부족해 다른 분야 이슈로 채웠습니다."
+ },
+ "domestic": [
+  {
+   "section": "경제",
+   "title": "휘발유·경유 가격 하락세 속 중동 불안 우려",
+   "summary": "조선일보는 전국 주유소의 휘발유와 경유 가격이 각각 33주, 12주 연속으로 내리며 안정세를 나타냈다고 전했다. 정부가 휘발유 공급 가격 상한제를 풀었으나, 최근 중동 지역 긴장이 높아지면서 향후 국제 유가와 국내 가격 변동성에 대한 시장 우려가 제기되는 상황이다. 한편 YTN은 휘발유 가격이 33주 연속 하락하고 경유가 1,700원대에 진입했다는 사실을 간략히 전했다(제목 위주 보도).",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "주유소 휘발윳값 33주째 하락… 경유도 10달 만에 1700원대 진입",
+     "url": "https://www.chosun.com/economy/industry-company/2027/01/02/PB4WGLNKBNDSZDFOBLKNS2TWLI/",
+     "published": "1/2 09:34"
+    },
+    {
+     "outlet": "YTN",
+     "title": "휘발유 가격 33주 연속 하락...경유 1,700원대",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qVU1fcWVnOW0tYWVxNWNMcTlYZTVLQW9yNzlxSEdHbUZLZDZOaTBQWmlXZl8xNWZQMkZlczBmN3NXWjFKQm4za2ZXYTJLVGJ4Skxod0huY0hwanFXVXc?oc=5",
+     "published": "1/2 09:24",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "청년 정규직 감소와 자영업자 소득 및 유흥업계 위기",
+   "summary": "조선일보는 최근 3년간 청년 정규직이 38만 명 줄고 비정규직 비중이 46%에 달하는 등 청년층의 고용 질이 나빠졌다고 전했다. 이는 인구 감소보다는 정규직 진입 기회 축소의 영향이 크다고 짚었다. 한국경제는 주류 소비 감소와 음주 문화 변화로 지역 대표 유흥업소들의 폐업이 이어지고 있다고 보도했다. 또한 한국경제는 노동연구원 노동패널조사를 인용해 1인 자영업자의 30.5%가 월 200만 원 미만을 벌어 최저임금 수준에도 못 미치며, 주당 평균 근로시간은 41.9시간으로 임금근로자보다 길지만 월평균 소득은 더 적은 현실을 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "청년 정규직 3년 새 38만명 줄어…청년 비정규직 비중 46%",
+     "url": "https://www.chosun.com/national/labor/2027/01/02/NI7VVEWRPRENLCK6W52N5L6FSE/",
+     "published": "1/2 09:23"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
+     "url": "https://www.hankyung.com/article/202612312547g",
+     "published": "1/2 09:00"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"알바보다 못해\"…1인 자영업자 30% \"최저임금도 못벌어\"[사장님 고충백서]",
+     "url": "https://www.hankyung.com/article/202701015053i",
+     "published": "1/2 08:00"
+    }
+   ]
+  },
+  {
+   "section": "경제",
+   "title": "새해 자산시장 전망과 투자 흐름의 변화",
+   "summary": "조선일보는 아카디안자산운용 관계자를 인용해 미국 증시의 버블 붕괴 확률이 70%를 넘는다고 보도하며 분산 투자를 권고했다. 한국경제는 펀드매니저들이 유망 투자처로 미국 국채와 금을 선호하고 있으며 미 국채 10년물 금리는 연 4.8% 이상, 환율은 1300원 안팎을 내다봤다고 전했다. 아울러 증시 불안 속에 원금이 약속된 종합투자계좌(IMA)나 발행어음으로 자금이 몰리는 반면 목표전환형 펀드는 절반가량 손실을 내고 있다고 밝혔다. 골드만삭스운용은 2027년 글로벌 시장에서 AI 투자가 성장을 이끌겠으나 고금리 장기화로 선별적 투자가 요구된다고 분석했다. YTN은 증권가가 금리와 AI를 새해 변수로 꼽았다는 제목 위주의 보도를 냈다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "“코스피 반 토막이 버블 붕괴? ‘이 증시’ 붕괴 확률, 70% 넘어”",
+     "url": "https://www.chosun.com/economy/stock-finance/2027/01/02/OURKWDTBBREKZEOEANMF7AYNXE/",
+     "published": "1/2 09:40"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "주식 말고 어디에 투자할까…큰손들은 美 국채·금 찍었다[2027 주식투자 가이드]",
+     "url": "https://www.hankyung.com/article/202612286822i",
+     "published": "1/2 07:29"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "증시 불안에 원금 약속 IMA ·발행어음 '불티' [2027 주식투자 가이드]",
+     "url": "https://www.hankyung.com/article/202612313829i",
+     "published": "1/2 07:11"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "美성장·AI투자·신흥국…세계 증시를 움직일 10대 변수는",
+     "url": "https://www.hankyung.com/article/202612286258i",
+     "published": "1/2 07:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI'",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQi1qOVgxb2FTTmxrR21ZRVBjXzU2Nm5jcEg5Y2pwQ28tYldqemo3X3NVSzVIZS1mODEzM0d0RUZPTDZ4bFY4RTlSNVlIdmJBNEhTRG1QNDJuck9sN0dtLVNhU2tzUUUxVTh5VGtHMA?oc=5",
+     "published": "1/2 05:26",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "조희대 대법원장 탄핵 공방과 내란 관련 수사·재판",
+   "summary": "경향신문은 민주당이 조희대 대법원장 측의 격려금 예산 집행 해명에 대해 대법원장이 법원행정처장 뒤에 숨는다며 비판한 내용을 전했다. 반면 조 대법원장 측은 국가재정법상 예산 집행은 법원행정처장의 사무이므로 탄핵 사유가 될 수 없다고 반박했다. 또한 경향신문은 12·3 불법계엄 진상 규명을 위한 권창영 2차 종합특검이 기소한 11명 중 8명이 1심에서 무죄를 선고받았다고 지적했다. 조선일보는 박지원 민주당 의원이 대법원장 탄핵 인용에 집중하자고 촉구한 발언과, 이낙연 전 총리가 탄핵 기각을 전망하며 야당의 인사를 비판한 소식을 전했다. 중앙일보는 탄핵 역풍 관련 당내 쓴소리를 제목으로 보도했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "박지원 “내란 세력에 밀리면 5·18 뚫려… 조희대 탄핵 인용 매진해야”",
+     "url": "https://www.chosun.com/politics/assembly/2027/01/02/EP4PXWKZGRGDPJXTE5J3RC4XI4/",
+     "published": "1/2 09:58"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "이낙연 “한준호 임명·박상용 면직은 李 공소취소 빌드업”",
+     "url": "https://www.chosun.com/politics/assembly/2027/01/02/KWM5LQTCIFFERN4MKQKIYQGM7Y/",
+     "published": "1/2 09:00"
+    },
+    {
+     "outlet": "중앙일보",
+     "title": "“민주당 넘어진다” 잇단 쓴소리…탄핵 역풍에 재소환된 ‘친문’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PdHYtWnRlblJHWWVXOFE4dHhTZEpOXzNOZGlvUmxwUmdKcVQ4aUV5bEZTT1RjRndvaXpMbTEzOFY3TW9VWGRhd1FIcTFsWXhnbENPQndB?oc=5",
+     "published": "1/2 06:00",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "민주당 “조희대 측, 국가재정법을 방탄막으로…법원행정처장 뒤에 숨지 말라”",
+     "url": "https://www.khan.co.kr/article/202701020853001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/2 08:53"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "내란 단죄한다던 종합특검…하지만 ‘7전7패’ 초라한 성적표 [법정 417호, 내란의 기록]",
+     "url": "https://www.khan.co.kr/article/202701020600101/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/2 06:00"
+    },
+    {
+     "outlet": "YTN",
+     "title": "올해도 이어지는 '특검 정국'...'무용론' 불식 과제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUnplcTJNT3NJc253TjZOT3NNZ2hPcmxxZFV3Z3ZuNDU2bFlJc1cxeURMN04yMFp3NkpsRG5WTXpaNmM3ZkZXRlp3ckNfcWZWckxFN0VFSkdQeEFUdkNOTlVDendNTWNvY01fQS1LUQ?oc=5",
+     "published": "1/2 05:06",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "정치",
+   "title": "김정은 위원장 새해 금수산태양궁전 참배 및 김주애 동행",
+   "summary": "경향신문은 김정은 북한 국무위원장이 새해 첫날 금수산태양궁전을 참배했으며 딸 주애가 2년 연속으로 참배 대열 한가운데 섰다고 전했다. 북한 조선중앙통신 보도에서는 주애의 동행을 명시하지 않았으나, 공개된 사진상 흰색 치마정장을 입고 김 위원장과 리설주 여사 사이에 자리한 모습이 확인됐다. 박태성 내각총리와 조용원 부장 등 주요 간부들이 앞줄에 섰고 김여정 부장은 둘째 줄 끝에 자리했다. 조선일보 또한 주애가 2년 연속 중앙에 자리했다는 사실을 보도했으며, YTN은 김 위원장의 참배 및 주애 동행 소식을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "김정은, 김일성·김정일 무덤 참배… 딸 주애 2년 연속 중앙에",
+     "url": "https://www.chosun.com/politics/north_korea/2027/01/02/ETFH52EVNRHSXG3WFE7FUL23TI/",
+     "published": "1/2 09:15"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "김정은, 새해 첫날 금수산태양궁전 참배…딸 주애 2년 연속 한가운데 섰다",
+     "url": "https://www.khan.co.kr/article/202701020823001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/2 08:23"
+    },
+    {
+     "outlet": "YTN",
+     "title": "김정은, 새해 첫날 금수산태양궁전 참배...주애 동행",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4aU4tLUU3OW5UVmVKSXNxMy1uSnBFRGVCRXZJSlJVeDJycXA5R2V5dG9MM08zOFpLVlV5bW9iZGRjWndMSVdHd1R1X3VWLXFCbFllMW0zVk5yXzBDbUE?oc=5",
+     "published": "1/2 07:42",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "사회",
+   "title": "천마산 새해 일출 산행 고교생 추락 사망",
+   "summary": "조선일보는 새해 첫날 경기 남양주 천마산에서 일출을 감상하고 내려오던 고등학생이 50m 아래로 굴러떨어져 숨졌다고 보도했다. 소방 당국이 현장으로 출동해 구조를 펼쳤으나 해당 학생은 끝내 숨을 거두었으며, 경찰은 자세한 사고 경위를 파악하고 있다. YTN 또한 새해 해맞이 산행에 나섰던 10대가 하산길에 추락해 숨졌다는 내용을 제목으로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "새해 일출 보러 간 고교생, 하산 중 추락해 숨져",
+     "url": "https://www.chosun.com/national/incident/2027/01/02/GPVOHDVO6ZAPPKCTFDENAQVQWA/",
+     "published": "1/2 09:26"
+    },
+    {
+     "outlet": "YTN",
+     "title": "새해 해맞이 산행 10대, 하산길에 추락해 숨져",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjOG5WMElGYV8tdXQ4NW9iUHg5bi1EUW9HaXVldkF5MEEzWnlQcVYxNl9taHp3dFpwLVdhTUZJeWRpS3QwNmpDNEgxYXFSajFHY2NBN0tHd3ctWVVUUnc?oc=5",
+     "published": "1/2 09:21",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ]
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "스완지시티 엄지성, 새해 첫 경기서 시즌 8호골 달성",
+   "summary": "조선일보는 스완지 시티 소속 엄지성이 찰턴 애슬레틱과의 경기에서 감아차기 득점을 성공시키며 팀의 3대1 승리를 견인했다고 전했다. 엄지성은 최근 5경기 연속으로 공격 포인트를 달성하며 시즌 8호 골(총 21경기 8골 6도움)을 기록해 자신의 커리어 하이를 이어가고 있다. 매체는 엄지성이 현지 언론으로부터 평점 8.9점과 함께 경기 최우수 선수로 평가받았으며, 현지 팬들과 언론에서 뛰어난 활약에 찬사를 보내고 구단에 재계약을 요구하는 반응이 잇따르고 있다고 덧붙였다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "미쳤다! 엄지성, 새해 첫 경기부터 폭발! 환상 감아차기로 5경기 연속 공격포인트+시즌 8호골 작렬...'평점 8.9점' 최우수선수까지 선정, 英언론 '손쓸 도리가 없었다' 극찬",
+     "url": "https://www.chosun.com/sports/world-football/2027/01/02/MY3DAMRRMZSTAZJSGQ4DSMZXMQ/",
+     "published": "1/2 09:58"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "국가대표 윙 걱정 끝? ... 엄지성, 英 2부리그 8호골 ‘쾅’",
+     "url": "https://www.chosun.com/international/international_general/2027/01/02/X4NWGO2EGVGD7CMNCHJJU46U6Q/",
+     "published": "1/2 09:52"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "'엄지성은 리그 최고 선수…당장 백지수표를 써줘!' 엄지성 새해 첫 골 대폭발, 영국에서 반응 터졌다",
+     "url": "https://www.chosun.com/sports/world-football/2027/01/02/MVSDCN3DMQZGKZRVGVQWIZDBMM/",
+     "published": "1/2 09:38"
+    }
+   ]
+  },
+  {
+   "section": "지구촌",
+   "title": "미국·이스라엘의 이란 공습과 이란의 탄도미사일 대응",
+   "summary": "조선일보는 미국과 이스라엘이 새해 첫날 테헤란과 마슈하드 등 이란 전역의 군사 시설과 주요 도시를 공습했다고 보도했다. 이번 공격은 이란 최고 지도자 모즈타바 하메네이를 표적으로 삼았으며, 지도부의 안전 여부는 명확히 확인되지 않았다. 이에 맞서 이란은 최고 수준의 군사 대응 태세를 갖추고 이스라엘과 중동 지역 미군 기지를 겨냥해 탄도미사일 보복 공격을 단행하면서 긴장이 격화됐다. 한겨레는 미국과 이스라엘의 대규모 공격 재개와 폭발음 발생, 그리고 이란의 미사일 반격 개시 소식을 신속히 제목 위주로 전했다.",
+   "sources": [
+    {
+     "outlet": "조선일보",
+     "title": "미·이스라엘, 테헤란 등 이란 전역 공습… “모즈타바 암살 시도”",
+     "url": "https://www.chosun.com/international/international_general/2027/01/02/OSCJQ27UKBEMRADBC57GBFLY3Q/",
+     "published": "1/2 08:10"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "美·이스라엘 이란 공습… “최고 지도자 모즈타바 표적”",
+     "url": "https://www.chosun.com/international/international_general/2027/01/02/GE4DAYLEME3GCYLBGFRTCMRVGE/",
+     "published": "1/2 09:46"
+    },
+    {
+     "outlet": "조선일보",
+     "title": "이란 탄도미사일 보복 개시 “이스라엘과 중동 미군 기지 표적”",
+     "url": "https://www.chosun.com/international/international_general/2027/01/02/7P5UUAVWTVAANJBPX34QAFF22Q/",
+     "published": "1/2 09:15"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "미국·이스라엘, 이란 대규모 공격 재개…테헤란 등 폭발음",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktDQ1FlQlNHakFxcHB4anp2dmZ5U0xRREU5cTNLUlZpSG1kRmV1UE00S20zUnBQOGpWbmhkNGx5ZU5CU19UMjNJSDhhcVExMGFaLWxhQ09hcTk1SFFSb3Z5ZVcxcnJTbGo0cE1SMG9Ha2x5Y2RRZ01wd283STZrZWp3?oc=5",
+     "published": "1/2 09:36",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "한겨레",
+     "title": "[속보] 이란, 이스라엘·중동 미군기지에 미사일 반격",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUJjeWRobk5ibnMyRmExMDlCVERqWU5MVm9yWTJFeEpxNUkwU3FmUnNDZ0R4U3FLZmxNS3B0WGVnU2ZvYWFhQzNHWVJuX1g0WkZlYnJxV09WdDA3c25XN2NyNGhTd1N5VlkzUlBEYmV0N0VpaWhRRHNCUGlIRERjN1VR?oc=5",
+     "published": "1/2 09:29",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "[속보]“‘진실의 동맹’ 작전 개시”…미·이스라엘 이란 주요 도시 동시 공습",
+     "url": "https://www.khan.co.kr/article/202701021000011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/2 10:00"
+    },
+    {
+     "outlet": "경향신문",
+     "title": "새해 첫날 이란 때린 미·이스라엘···트럼프 “현대전 사상 유례 찾기 힘든 규모로 타격” 공식 확인",
+     "url": "https://www.khan.co.kr/article/202701020926001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "published": "1/2 09:26"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20270102013252071",
+     "published": "1/2 10:03"
+    }
+   ]
+  }
+ ],
+ "foreign": [
+  {
+   "section": "정치",
+   "title": "Wisconsin Governor Commutes Sentence of 'Making a Murderer' Subject",
+   "summary": "CNN briefly reported that Wisconsin's lame-duck governor commuted the life sentence of the individual featured in the documentary 'Making a Murderer.' ABC News provided extensive coverage, explaining that Governor Tony Evers reduced the life sentence of Brendan Dassey, who was convicted of rape and murder as a teenager. Under Evers' action, Dassey will enter extended supervision outside prison in 2036 instead of waiting until 2048 to become eligible. His attorney viewed this as giving him a concrete release date, while the victim's family opposed the move and former prosecutor Ken Kratz called it a slap in the face to victims.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
+     "published": "Jan 1, 2:20 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "'Making a Murderer' subject gets life prison sentence commuted",
+     "url": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507",
+     "published": "Jan 1, 3:50 PM ET"
+    }
+   ],
+   "title_ko": "위스콘신 주지사, '살인자 만들기' 주인공 브렌던 대시 감형",
+   "summary_ko": "CNN은 임기 말의 위스콘신 주지사가 다큐멘터리 '살인자 만들기'에 등장한 인물의 무기징역형을 감형했다고 간략히 전했습니다. ABC 뉴스는 보다 상세히 보도하며, 토니 에버스 주지사가 십 대 시절 강간 및 살인 혐의로 유죄 판결을 받은 브렌던 대시의 종신형을 감형했다고 설명했습니다. 이번 조치로 대시는 감형 자격이 주어지는 2048년 대신 2036년에 교도소 밖에서 연장 보호관찰을 받게 됩니다. 대시 측 변호인은 명확한 석방 일정이 생겼다며 환영했으나, 피해자 유족은 이에 반대했고 당시 사건을 기소했던 켄 크라츠 검사는 피해자들의 뺨을 때리는 처사라며 비판했습니다."
+  },
+  {
+   "section": "정치",
+   "title": "2028 Democratic Contenders Divided Over Trump Scholarship Program",
+   "summary": "CNN published a headline stating that potential 2028 Democratic contenders are sharply divided over a scholarship program established by Donald Trump. Because only the headline was provided in the excerpt without further accompanying text or reporting details, no additional factual background or specific positions of individual candidates are confirmed in the source material.",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "title": "Potential 2028 Democratic contenders sharply divided over Trump scholarship program",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmlqbDB1UVhfUlA5OG9vZHFkdjUyUTBReW02TC1Va3VpcmxrSjVqcmE4anZVRkdYNk9iSzhtS3dkZ3ZtWkFpZndUVmdqU083anlEZXFrLWZERjR0YzNYemhabUN4eUVNX1BsMVptMVowMUJvT0RoU0NLRE1UM1BVcmJxcFBlbzRwejhleQ?oc=5",
+     "published": "Jan 1, 1:28 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "2028년 민주당 대선 주자들, 트럼프 장학금 프로그램에 분열",
+   "summary_ko": "CNN은 2028년 대선 출마 가능성이 있는 민주당 주자들이 도널드 트럼프의 장학금 프로그램을 두고 첨예하게 갈라져 있다는 기사 제목을 보도했습니다. 발췌문에는 본문 없이 헤드라인만 포함되어 있어, 개별 후보들의 구체적인 입장이나 세부 사실에 대한 추가 정보는 확인되지 않았습니다."
+  },
+  {
+   "section": "사회",
+   "title": "JetBlue Flight Lands with Gear Up at Florida Airport",
+   "summary": "NBC News reported that Fort Lauderdale-Hollywood International Airport closed and a ground stop was issued after a JetBlue flight landed with its nose gear up, noting that five people were taken to the hospital. ABC News detailed that JetBlue Flight 1784 landed with collapsed gear around 4:50 p.m., causing the Airbus A320 to slide partially off the runway before passengers deplaned using evacuation slides. CNN confirmed via its headline that a JetBlue flight landed with its front landing gear up at the Fort Lauderdale facility.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
+     "url": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
+     "published": "Jan 1, 6:19 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5",
+     "published": "Jan 1, 5:35 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Fort Lauderdale airport closes after JetBlue flight lands with collapsed nose gear",
+     "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+     "published": "Jan 1, 6:25 PM ET"
+    }
+   ],
+   "title_ko": "플로리다 공항서 노즈기어 접힌 채 착륙한 제트블루 여객기",
+   "summary_ko": "NBC 뉴스는 제트블루 여객기가 앞바퀴(노즈기어)가 접힌 채 착륙한 후 포트로더데일-할리우드 국제공항이 폐쇄되고 지상 대기 명령이 내려졌으며, 5명이 병원으로 이송되었다고 보도했습니다. ABC 뉴스는 제트블루 1784편(에어버스 A320)이 오후 4시 50분경 노즈기어가 접힌 채 착륙해 활주로를 일부 벗어났고 승객들이 탈출용 슬라이드로 대피했다고 상세히 전했습니다. CNN 역시 헤드라인을 통해 해당 여객기가 앞바퀴가 올라간 상태로 착륙했다고 확인 보도했습니다."
+  },
+  {
+   "section": "사회",
+   "title": "Box Truck Explosion Injures Eight in Downtown Manhattan",
+   "summary": "NBC News reported that eight people sustained injuries when a box truck exploded in downtown Manhattan around 11:30 a.m. on Friday. The blast shattered apartment windows and spread debris across the street. Authorities indicated the event appeared accidental with no evidence of criminal or nefarious intent, and one person was taken into custody following the blast.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Eight injured after truck explodes in New York City, fire official says",
+     "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+     "published": "Jan 1, 12:32 PM ET"
+    }
+   ],
+   "title_ko": "맨해튼 도심서 화물 트럭 폭발로 8명 부상",
+   "summary_ko": "NBC 뉴스는 금요일 오전 11시 30분경 맨해튼 도심에서 박스형 트럭이 폭발해 8명이 부상을 입었다고 보도했습니다. 이 폭발로 인근 아파트 건물 유리창이 깨지고 파편이 사방으로 튀었습니다. 경찰 당국은 이번 폭발이 사고로 보이며 악의적인 의도의 증거는 없다고 밝혔고, 현장에서 1명이 구금되었습니다."
+  },
+  {
+   "section": "연예·스포츠",
+   "title": "Rose Bowl Game and Parade Postponed Due to Severe Storm",
+   "summary": "NBC News reported that Southern California was struck by a severe winter storm featuring catastrophic rain, tornadoes, and flooding, which forced the Rose Bowl Game and Rose Parade to be postponed until Saturday. The broadcast highlighted severe impacts across the region, including flooded roadways and homes swept away by dangerous floodwaters.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Rose Bowl game, parade postponed due to severe weather in Southern California",
+     "url": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542",
+     "published": "Jan 1, 4:22 PM ET"
+    }
+   ],
+   "title_ko": "극심한 폭우·폭풍으로 로즈볼 경기 및 퍼레이드 연기",
+   "summary_ko": "NBC 뉴스는 남부 캘리포니아를 덮친 위험한 겨울 폭풍으로 인해 거리 침수와 토네이도가 발생하면서 로즈볼 경기와 퍼레이드가 토요일로 연기되었다고 보도했습니다. 방송은 도로 침수와 홍수에 휩쓸려 떠내려간 주택 등 지역 전역의 극심한 폭풍 피해 상황을 함께 전했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "U.S. and Israel Launch Major Strikes Against Iran",
+   "summary": "NBC News reported that the U.S. and Israel conducted major joint strikes across Iran following explosions throughout the country. Reports detailed that Donald Trump announced the attacks, while Israel's military under Prime Minister Gadi Eisenkot joined the operation. In response, Tel Aviv experienced sirens and retaliatory incoming fire, sending correspondents into air raid bunkers. CNN similarly ran a headline confirming that air raid sirens sounded in Tel Aviv after a series of Iranian explosions.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+     "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+     "published": "Jan 1, 6:35 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+     "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+     "published": "Jan 1, 7:36 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Israel anticipating a retaliatory attack from Iran after new U.S. strikes",
+     "url": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
+     "published": "Jan 1, 6:49 PM ET"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "U.S. and Israel launch major new attacks on Iran",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+     "published": "Jan 1, 7:14 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Sirens heard in Tel Aviv after wave of Iran explosions",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlBoc1ZSc0FmWThLbENvOEhQOTBPaDZBTUpOYURWYmw5UlpHdjU4XzNTYVpFMnh1b1dfZllES1BfNlNOUUpjOE1NXzVMUGFXby1SMGNiYThWMzF2YUNYVmJ1YndfYkhEZGdQYlJCdDFjX3ZqbzVrVERUclJSRHEtaEZpNE1YX1BlclZ4anN3?oc=5",
+     "published": "Jan 1, 6:22 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "published": "Jan 1, 8:02 PM ET"
+    }
+   ],
+   "title_ko": "미국과 이스라엘, 이란에 대규모 공습 단행",
+   "summary_ko": "NBC 뉴스는 이란 전역에서 폭발이 보고된 후 미국과 이스라엘이 합동으로 대규모 공습을 단행했다고 보도했습니다. 도널드 트럼프 대통령이 공격을 발표했으며 가디 아이젠코트 신임 총리가 이끄는 이스라엘 군도 작전에 동참했습니다. 이후 이란의 보복 공격 속에 텔아비브 전역에 사이렌이 울려 특파원이 방공호로 대피하기도 했습니다. CNN 역시 헤드라인을 통해 이란 폭발 사태 이후 텔아비브에 사이렌이 울렸다고 확인했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "U.S. Intelligence and Strikes Targeting Cuban Drone Program",
+   "summary": "NBC News reported on a declassified letter indicating Cuba has developed a drone program since at least 2019 using components from China and potentially Russia. Meanwhile, CNN ran three related headlines reporting that an intelligence letter avoided designating Cuba's drone program a direct homeland threat, detailing the interior of a Cuban drone facility struck by U.S. air operations, and showing drones Cuba displayed that survived the attacks.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+     "url": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
+     "published": "Jan 1, 12:14 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5",
+     "published": "Jan 1, 12:45 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Inside the Cuban military drone facility hit by US airstrikes",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5",
+     "published": "Jan 1, 7:27 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Cuba displays drones that survived US strikes",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2xYZEtsMmpqUTVURVlXTXhPZVlFazFwYlhWV1JMQnFBb2k4X3pIUHdJd1REdnFFZG92akY3OXUxTERaUU9uS08zbmMxaWc0Nl9fREZnV1BEdXRaQmh6anpOZnM5dUVaQlk2TmRGaEhZVTBXUUZLalYzdjF6VDlMNWwtdnpVOFBBWmtQdWZtRzJOQQ?oc=5",
+     "published": "Jan 1, 3:29 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "미 정보당국, 쿠바 무인기 프로그램 분석 및 폭격 단행",
+   "summary_ko": "NBC 뉴스는 기밀 해제된 서한을 인용해 쿠바가 중국과 러시아의 부품 및 지원을 받아 최소 2019년부터 무인기(드론) 프로그램을 구축해 왔다고 전했습니다. 한편 CNN은 미 정보 문서가 쿠바의 드론 프로그램을 본토에 대한 직접적 위협으로 규정하는 데까지는 이르지 않았다는 기사와, 미국의 공습을 받은 쿠바 드론 시설 내부 및 공격에서 파괴되지 않고 살아남은 드론을 쿠바가 공개했다는 기사 제목들을 보도했습니다."
+  },
+  {
+   "section": "지구촌",
+   "title": "Russia-Ukraine Ceasefire Falters with New Missile Alerts",
+   "summary": "NBC News reported that air raid and missile alerts sounded across Ukraine moments after a U.S.-brokered New Year truce lapsed. Both nations claimed thousands of truce breaches during the period, with Kyiv recording 5,726 violations and Moscow alleging 4,007. Separately, CNN published a headline reporting that the two-day ceasefire had largely held despite clashes along the front lines.",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+     "published": "Jan 1, 4:27 PM ET"
+    },
+    {
+     "outlet": "CNN",
+     "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
+     "published": "Jan 1, 2:28 PM ET",
+     "via": "Google 뉴스 링크(원문으로 이동)"
+    }
+   ],
+   "title_ko": "러시아-우크라이나 휴전 종료 직후 미사일 경보 발령",
+   "summary_ko": "NBC 뉴스는 미국 중재로 맺어진 새해 휴전이 종료된 지 불과 몇 분 만에 우크라이나 전역에 미사일 경보가 울렸다고 전했습니다. 휴전 기간 동안 양측은 상대방이 정전을 위반했다고 주장하며 키이우는 5,726건, 모스크바는 4,007건의 위반을 지적했습니다. 반면 CNN은 전선에서의 국지적 충돌에도 불구하고 이틀간의 휴전이 대체로 유지되었다는 제목의 기사를 보도했습니다."
+  }
+ ]
+}
